@@ -1,0 +1,2489 @@
+{
+ "slug": "titan",
+ "title": "WHAT IF YOU FLEW 70 MILES ACROSS TITAN?",
+ "fps": 30,
+ "total": 13261,
+ "segments": [
+  {
+   "shot": "S1",
+   "a": 0,
+   "b": 71,
+   "t0": 0,
+   "t1": 71,
+   "line": "You're dangling over Saturn's moon Titan, under a parachute, in orange fog."
+  },
+  {
+   "shot": "S1",
+   "a": 71,
+   "b": 142,
+   "t0": 71,
+   "t1": 142,
+   "line": "You're dangling over Saturn's moon Titan, under a parachute, in orange fog."
+  },
+  {
+   "shot": "S2",
+   "a": 142,
+   "b": 250,
+   "t0": 0,
+   "t1": 108,
+   "line": "Below you, a car-sized robot drops out on a metal arm."
+  },
+  {
+   "shot": "S3",
+   "a": 250,
+   "b": 328,
+   "t0": 0,
+   "t1": 78,
+   "line": "Its eight sets of rotors start to spin."
+  },
+  {
+   "shot": "S4",
+   "a": 328,
+   "b": 384,
+   "t0": 0,
+   "t1": 56,
+   "line": "Nobody on Earth can steer it."
+  },
+  {
+   "shot": "S5",
+   "a": 384,
+   "b": 457,
+   "t0": 0,
+   "t1": 73,
+   "line": "Home is nearly a billion miles away."
+  },
+  {
+   "shot": "S6",
+   "a": 457,
+   "b": 538,
+   "t0": 0,
+   "t1": 81,
+   "line": "Every move it makes, it decides on its own."
+  },
+  {
+   "shot": "S7",
+   "a": 538,
+   "b": 575,
+   "t0": 0,
+   "t1": 37,
+   "line": "Then it lets go."
+  },
+  {
+   "shot": "S8",
+   "a": 575,
+   "b": 679,
+   "t0": 0,
+   "t1": 104,
+   "line": "This is Dragonfly, NASA's flying robot for Titan."
+  },
+  {
+   "shot": "S9",
+   "a": 679,
+   "b": 794,
+   "t0": 0,
+   "t1": 115,
+   "line": "And this month, it got its eyes. Seven brand-new cameras."
+  },
+  {
+   "shot": "S10",
+   "a": 794,
+   "b": 924,
+   "t0": 0,
+   "t1": 130,
+   "line": "So what if you rode along, seventy miles across Titan?"
+  },
+  {
+   "shot": "S11",
+   "a": 924,
+   "b": 1010,
+   "t0": 0,
+   "t1": 86,
+   "line": "First, the bad news. You ride on the outside."
+  },
+  {
+   "shot": "S12",
+   "a": 1010,
+   "b": 1097,
+   "t0": 0,
+   "t1": 87,
+   "line": "You're clipped to the top deck, next to the big antenna."
+  },
+  {
+   "shot": "S13",
+   "a": 1097,
+   "b": 1208,
+   "t0": 0,
+   "t1": 111,
+   "line": "Rule one: it's minus two hundred ninety degrees Fahrenheit out here."
+  },
+  {
+   "shot": "S14",
+   "a": 1208,
+   "b": 1315,
+   "t0": 0,
+   "t1": 107,
+   "line": "Rule two: you can't call home. It flies itself."
+  },
+  {
+   "shot": "S15",
+   "a": 1315,
+   "b": 1433,
+   "t0": 0,
+   "t1": 118,
+   "line": "Rule three: you brought one phone camera. Try to keep up."
+  },
+  {
+   "shot": "S16",
+   "a": 1433,
+   "b": 1492,
+   "t0": 0,
+   "t1": 59,
+   "line": "Because the robot brought seven."
+  },
+  {
+   "shot": "S17",
+   "a": 1492,
+   "b": 1549,
+   "t0": 0,
+   "t1": 57,
+   "line": "And the strangest rule of all?"
+  },
+  {
+   "shot": "S18",
+   "a": 1549,
+   "b": 1624,
+   "t0": 0,
+   "t1": 75,
+   "line": "Here, flying is easier than driving."
+  },
+  {
+   "shot": "S19",
+   "a": 1624,
+   "b": 1692,
+   "t0": 0,
+   "t1": 68,
+   "line": "How? Hold that thought. First, you have to get there."
+  },
+  {
+   "shot": "S19",
+   "a": 1692,
+   "b": 1760,
+   "t0": 68,
+   "t1": 136,
+   "line": "How? Hold that thought. First, you have to get there."
+  },
+  {
+   "shot": "S20",
+   "a": 1760,
+   "b": 1858,
+   "t0": 0,
+   "t1": 98,
+   "line": "Dragonfly is set to launch in July twenty twenty-eight."
+  },
+  {
+   "shot": "S21",
+   "a": 1858,
+   "b": 1941,
+   "t0": 0,
+   "t1": 83,
+   "line": "Then comes a six-year voyage out to Saturn."
+  },
+  {
+   "shot": "S22",
+   "a": 1941,
+   "b": 2031,
+   "t0": 0,
+   "t1": 90,
+   "line": "Six years, folded up in a capsule, in the dark."
+  },
+  {
+   "shot": "S23",
+   "a": 2031,
+   "b": 2086,
+   "t0": 0,
+   "t1": 55,
+   "line": "Bring a very long playlist."
+  },
+  {
+   "shot": "S24",
+   "a": 2086,
+   "b": 2163,
+   "t0": 0,
+   "t1": 77,
+   "line": "You reach Titan in late twenty thirty-four."
+  },
+  {
+   "shot": "S25",
+   "a": 2163,
+   "b": 2270,
+   "t0": 0,
+   "t1": 107,
+   "line": "Saturn's biggest moon, wrapped in a thick orange haze."
+  },
+  {
+   "shot": "S26",
+   "a": 2270,
+   "b": 2361,
+   "t0": 0,
+   "t1": 91,
+   "line": "Titan is about fifty percent wider than our Moon."
+  },
+  {
+   "shot": "S27",
+   "a": 2361,
+   "b": 2464,
+   "t0": 0,
+   "t1": 103,
+   "line": "And out here, sunlight is about a hundred times fainter."
+  },
+  {
+   "shot": "S28",
+   "a": 2464,
+   "b": 2559,
+   "t0": 0,
+   "t1": 95,
+   "line": "Light from the Sun takes about eighty minutes to get here."
+  },
+  {
+   "shot": "S29",
+   "a": 2559,
+   "b": 2671,
+   "t0": 0,
+   "t1": 112,
+   "line": "Remember that. It matters more than you think."
+  },
+  {
+   "shot": "S30",
+   "a": 2671,
+   "b": 2773,
+   "t0": 0,
+   "t1": 102,
+   "line": "Your capsule hits Titan's air, heat shield first."
+  },
+  {
+   "shot": "S31",
+   "a": 2773,
+   "b": 2869,
+   "t0": 0,
+   "t1": 96,
+   "line": "A small drogue parachute pops out to slow you down."
+  },
+  {
+   "shot": "S32",
+   "a": 2869,
+   "b": 2926,
+   "t0": 0,
+   "t1": 57,
+   "line": "Then the big main parachute."
+  },
+  {
+   "shot": "S33",
+   "a": 2926,
+   "b": 2993,
+   "t0": 0,
+   "t1": 67,
+   "line": "The heat shield drops away beneath you."
+  },
+  {
+   "shot": "S34",
+   "a": 2993,
+   "b": 3110,
+   "t0": 0,
+   "t1": 117,
+   "line": "Now the tricky part. Dragonfly is still tucked inside the backshell."
+  },
+  {
+   "shot": "S35",
+   "a": 3110,
+   "b": 3199,
+   "t0": 0,
+   "t1": 89,
+   "line": "A pose mechanism lowers it out on a metal frame."
+  },
+  {
+   "shot": "S36",
+   "a": 3199,
+   "b": 3290,
+   "t0": 0,
+   "t1": 91,
+   "line": "Its rotors spin up while you're all still hanging there."
+  },
+  {
+   "shot": "S37",
+   "a": 3290,
+   "b": 3399,
+   "t0": 0,
+   "t1": 109,
+   "line": "Then, release. It flies down on its own power."
+  },
+  {
+   "shot": "S38",
+   "a": 3399,
+   "b": 3498,
+   "t0": 0,
+   "t1": 99,
+   "line": "Lasers check the ground below. That's its lidar."
+  },
+  {
+   "shot": "S39",
+   "a": 3498,
+   "b": 3601,
+   "t0": 0,
+   "t1": 103,
+   "line": "NASA engineers call this first flight the hardest one."
+  },
+  {
+   "shot": "S40",
+   "a": 3601,
+   "b": 3693,
+   "t0": 0,
+   "t1": 92,
+   "line": "It uses every flight sensor on the lander at once."
+  },
+  {
+   "shot": "S41",
+   "a": 3693,
+   "b": 3733,
+   "t0": 0,
+   "t1": 40,
+   "line": "And nobody can help."
+  },
+  {
+   "shot": "S42",
+   "a": 3733,
+   "b": 3808,
+   "t0": 0,
+   "t1": 75,
+   "line": "Everything on Titan has to happen on its own."
+  },
+  {
+   "shot": "S43",
+   "a": 3808,
+   "b": 3922,
+   "t0": 0,
+   "t1": 114,
+   "line": "In October, the team flew that whole first flight in a simulation."
+  },
+  {
+   "shot": "S44",
+   "a": 3922,
+   "b": 4029,
+   "t0": 0,
+   "t1": 107,
+   "line": "On a computer testbed, it found a safe spot and landed."
+  },
+  {
+   "shot": "S45",
+   "a": 4029,
+   "b": 4097,
+   "t0": 0,
+   "t1": 68,
+   "line": "Your real landing comes in twenty thirty-four. No pressure."
+  },
+  {
+   "shot": "S45",
+   "a": 4097,
+   "b": 4166,
+   "t0": 68,
+   "t1": 137,
+   "line": "Your real landing comes in twenty thirty-four. No pressure."
+  },
+  {
+   "shot": "S46",
+   "a": 4166,
+   "b": 4288,
+   "t0": 0,
+   "t1": 122,
+   "line": "So why fly here at all? Rovers on Mars just drive."
+  },
+  {
+   "shot": "S47",
+   "a": 4288,
+   "b": 4399,
+   "t0": 0,
+   "t1": 111,
+   "line": "Here's the twist. On Titan, flying is the easy way."
+  },
+  {
+   "shot": "S48",
+   "a": 4399,
+   "b": 4471,
+   "t0": 0,
+   "t1": 72,
+   "line": "The air is thick. Really thick."
+  },
+  {
+   "shot": "S49",
+   "a": 4471,
+   "b": 4580,
+   "t0": 0,
+   "t1": 109,
+   "line": "The pressure at the ground is about sixty percent higher than Earth's."
+  },
+  {
+   "shot": "S50",
+   "a": 4580,
+   "b": 4674,
+   "t0": 0,
+   "t1": 94,
+   "line": "It feels like swimming fifteen meters under the sea."
+  },
+  {
+   "shot": "S51",
+   "a": 4674,
+   "b": 4778,
+   "t0": 0,
+   "t1": 104,
+   "line": "And Titan's air reaches ten times higher than Earth's."
+  },
+  {
+   "shot": "S52",
+   "a": 4778,
+   "b": 4868,
+   "t0": 0,
+   "t1": 90,
+   "line": "Up to about six hundred kilometers into space."
+  },
+  {
+   "shot": "S53",
+   "a": 4868,
+   "b": 4956,
+   "t0": 0,
+   "t1": 88,
+   "line": "Thick, calm air, plus low gravity."
+  },
+  {
+   "shot": "S54",
+   "a": 4956,
+   "b": 5063,
+   "t0": 0,
+   "t1": 107,
+   "line": "NASA says that makes flying the ideal way to get around."
+  },
+  {
+   "shot": "S55",
+   "a": 5063,
+   "b": 5147,
+   "t0": 0,
+   "t1": 84,
+   "line": "A rover would crawl over rough, sandy ground."
+  },
+  {
+   "shot": "S56",
+   "a": 5147,
+   "b": 5209,
+   "t0": 0,
+   "t1": 62,
+   "line": "Dragonfly just hops over it."
+  },
+  {
+   "shot": "S57",
+   "a": 5209,
+   "b": 5299,
+   "t0": 0,
+   "t1": 90,
+   "line": "It weighs about eight hundred seventy-five kilograms."
+  },
+  {
+   "shot": "S58",
+   "a": 5299,
+   "b": 5391,
+   "t0": 0,
+   "t1": 92,
+   "line": "About the size of a car, with eight sets of blades."
+  },
+  {
+   "shot": "S59",
+   "a": 5391,
+   "b": 5489,
+   "t0": 0,
+   "t1": 98,
+   "line": "Each blade is about one point three five meters long."
+  },
+  {
+   "shot": "S60",
+   "a": 5489,
+   "b": 5602,
+   "t0": 0,
+   "t1": 113,
+   "line": "Remember that faint sunlight? That's why it skips solar power."
+  },
+  {
+   "shot": "S61",
+   "a": 5602,
+   "b": 5728,
+   "t0": 0,
+   "t1": 126,
+   "line": "Instead, it carries a nuclear battery called an M M R T G."
+  },
+  {
+   "shot": "S62",
+   "a": 5728,
+   "b": 5799,
+   "t0": 0,
+   "t1": 71,
+   "line": "The same kind that powers Curiosity and Perseverance on Mars."
+  },
+  {
+   "shot": "S62",
+   "a": 5799,
+   "b": 5870,
+   "t0": 71,
+   "t1": 142,
+   "line": "The same kind that powers Curiosity and Perseverance on Mars."
+  },
+  {
+   "shot": "S63",
+   "a": 5870,
+   "b": 5982,
+   "t0": 0,
+   "t1": 112,
+   "line": "Now the news. This month, Dragonfly got its eyes."
+  },
+  {
+   "shot": "S64",
+   "a": 5982,
+   "b": 6101,
+   "t0": 0,
+   "t1": 119,
+   "line": "Seven science cameras, built by Malin Space Science Systems."
+  },
+  {
+   "shot": "S65",
+   "a": 6101,
+   "b": 6201,
+   "t0": 0,
+   "t1": 100,
+   "line": "By mid-November, all seven were installed and tested."
+  },
+  {
+   "shot": "S66",
+   "a": 6201,
+   "b": 6299,
+   "t0": 0,
+   "t1": 98,
+   "line": "At the Johns Hopkins Applied Physics Lab, in Maryland."
+  },
+  {
+   "shot": "S67",
+   "a": 6299,
+   "b": 6415,
+   "t0": 0,
+   "t1": 116,
+   "line": "But cameras hate the cold. Remember minus two hundred ninety?"
+  },
+  {
+   "shot": "S68",
+   "a": 6415,
+   "b": 6511,
+   "t0": 0,
+   "t1": 96,
+   "line": "So each one peeks out through a window in a foam jacket."
+  },
+  {
+   "shot": "S69",
+   "a": 6511,
+   "b": 6614,
+   "t0": 0,
+   "t1": 103,
+   "line": "Two cameras face forward: one wide, one sharper."
+  },
+  {
+   "shot": "S70",
+   "a": 6614,
+   "b": 6688,
+   "t0": 0,
+   "t1": 74,
+   "line": "The wide one sees ninety degrees across."
+  },
+  {
+   "shot": "S71",
+   "a": 6688,
+   "b": 6781,
+   "t0": 0,
+   "t1": 93,
+   "line": "Together, they see in stereo, like your two eyes."
+  },
+  {
+   "shot": "S72",
+   "a": 6781,
+   "b": 6882,
+   "t0": 0,
+   "t1": 101,
+   "line": "Two more face sideways, for sweeping panoramas."
+  },
+  {
+   "shot": "S73",
+   "a": 6882,
+   "b": 6963,
+   "t0": 0,
+   "t1": 81,
+   "line": "Two point straight down, at the ground."
+  },
+  {
+   "shot": "S74",
+   "a": 6963,
+   "b": 7059,
+   "t0": 0,
+   "t1": 96,
+   "line": "Their job: is this landing spot safe for the drill?"
+  },
+  {
+   "shot": "S75",
+   "a": 7059,
+   "b": 7151,
+   "t0": 0,
+   "t1": 92,
+   "line": "And one microscope camera stares at the drill site."
+  },
+  {
+   "shot": "S76",
+   "a": 7151,
+   "b": 7232,
+   "t0": 0,
+   "t1": 81,
+   "line": "It can pick out sand grains a millimeter wide."
+  },
+  {
+   "shot": "S77",
+   "a": 7232,
+   "b": 7323,
+   "t0": 0,
+   "t1": 91,
+   "line": "Plus two navigation cameras, added this summer."
+  },
+  {
+   "shot": "S78",
+   "a": 7323,
+   "b": 7399,
+   "t0": 0,
+   "t1": 76,
+   "line": "So, scoreboard. Your phone: one camera. Dragonfly: nine."
+  },
+  {
+   "shot": "S78",
+   "a": 7399,
+   "b": 7475,
+   "t0": 76,
+   "t1": 152,
+   "line": "So, scoreboard. Your phone: one camera. Dragonfly: nine."
+  },
+  {
+   "shot": "S79",
+   "a": 7475,
+   "b": 7535,
+   "t0": 0,
+   "t1": 60,
+   "line": "Its camera team has a name for them."
+  },
+  {
+   "shot": "S80",
+   "a": 7535,
+   "b": 7636,
+   "t0": 0,
+   "t1": 101,
+   "line": "Our eyes to see and explore this whole new world."
+  },
+  {
+   "shot": "S81",
+   "a": 7636,
+   "b": 7741,
+   "t0": 0,
+   "t1": 105,
+   "line": "But the first test pictures came out strange."
+  },
+  {
+   "shot": "S82",
+   "a": 7741,
+   "b": 7818,
+   "t0": 0,
+   "t1": 77,
+   "line": "On November ninth, they snapped the cleanroom."
+  },
+  {
+   "shot": "S83",
+   "a": 7818,
+   "b": 7870,
+   "t0": 0,
+   "t1": 52,
+   "line": "And everything came out yellow."
+  },
+  {
+   "shot": "S84",
+   "a": 7870,
+   "b": 7993,
+   "t0": 0,
+   "t1": 123,
+   "line": "Not broken. These cameras just catch light differently than your eyes."
+  },
+  {
+   "shot": "S85",
+   "a": 7993,
+   "b": 8072,
+   "t0": 0,
+   "t1": 79,
+   "line": "So how do you see Titan in its real colours?"
+  },
+  {
+   "shot": "S86",
+   "a": 8072,
+   "b": 8133,
+   "t0": 0,
+   "t1": 61,
+   "line": "Dragonfly brings its own lights."
+  },
+  {
+   "shot": "S87",
+   "a": 8133,
+   "b": 8257,
+   "t0": 0,
+   "t1": 124,
+   "line": "An array of LEDs, from infrared all the way to ultraviolet."
+  },
+  {
+   "shot": "S88",
+   "a": 8257,
+   "b": 8370,
+   "t0": 0,
+   "t1": 113,
+   "line": "With them, scientists can see Titan the way human eyes would."
+  },
+  {
+   "shot": "S89",
+   "a": 8370,
+   "b": 8407,
+   "t0": 0,
+   "t1": 37,
+   "line": "And they'll need them."
+  },
+  {
+   "shot": "S90",
+   "a": 8407,
+   "b": 8499,
+   "t0": 0,
+   "t1": 92,
+   "line": "A Titan night lasts almost eight Earth days."
+  },
+  {
+   "shot": "S91",
+   "a": 8499,
+   "b": 8604,
+   "t0": 0,
+   "t1": 105,
+   "line": "Eight days of dark. Your phone battery won't make it."
+  },
+  {
+   "shot": "S92",
+   "a": 8604,
+   "b": 8735,
+   "t0": 0,
+   "t1": 131,
+   "line": "But in the dark, ultraviolet light could make some organic molecules glow."
+  },
+  {
+   "shot": "S93",
+   "a": 8735,
+   "b": 8811,
+   "t0": 0,
+   "t1": 76,
+   "line": "Tiny clues, shining in the sand."
+  },
+  {
+   "shot": "S94",
+   "a": 8811,
+   "b": 8924,
+   "t0": 0,
+   "t1": 113,
+   "line": "And about that sand. It isn't sand."
+  },
+  {
+   "shot": "S95",
+   "a": 8924,
+   "b": 9011,
+   "t0": 0,
+   "t1": 87,
+   "line": "Dragonfly lifts off. You hold on."
+  },
+  {
+   "shot": "S96",
+   "a": 9011,
+   "b": 9096,
+   "t0": 0,
+   "t1": 85,
+   "line": "It can cover tens of miles in under an hour."
+  },
+  {
+   "shot": "S97",
+   "a": 9096,
+   "b": 9176,
+   "t0": 0,
+   "t1": 80,
+   "line": "Below you stretch giant, straight dunes."
+  },
+  {
+   "shot": "S98",
+   "a": 9176,
+   "b": 9265,
+   "t0": 0,
+   "t1": 89,
+   "line": "They look a lot like the dunes of Namibia, on Earth."
+  },
+  {
+   "shot": "S99",
+   "a": 9265,
+   "b": 9352,
+   "t0": 0,
+   "t1": 87,
+   "line": "But the grains are dark and made of hydrocarbons."
+  },
+  {
+   "shot": "S100",
+   "a": 9352,
+   "b": 9437,
+   "t0": 0,
+   "t1": 85,
+   "line": "NASA says they look something like coffee grounds."
+  },
+  {
+   "shot": "S101",
+   "a": 9437,
+   "b": 9533,
+   "t0": 0,
+   "t1": 96,
+   "line": "A whole desert of coffee grounds. Don't drink it."
+  },
+  {
+   "shot": "S102",
+   "a": 9533,
+   "b": 9629,
+   "t0": 0,
+   "t1": 96,
+   "line": "Time to land. The down cameras check the ground."
+  },
+  {
+   "shot": "S103",
+   "a": 9629,
+   "b": 9705,
+   "t0": 0,
+   "t1": 76,
+   "line": "Flat. Safe. Down it goes."
+  },
+  {
+   "shot": "S104",
+   "a": 9705,
+   "b": 9789,
+   "t0": 0,
+   "t1": 84,
+   "line": "Out comes the drill. Its name is Drako."
+  },
+  {
+   "shot": "S105",
+   "a": 9789,
+   "b": 9886,
+   "t0": 0,
+   "t1": 97,
+   "line": "It grabs surface samples for the lab inside the robot."
+  },
+  {
+   "shot": "S106",
+   "a": 9886,
+   "b": 9959,
+   "t0": 0,
+   "t1": 73,
+   "line": "A seismometer listens for Titan shaking."
+  },
+  {
+   "shot": "S107",
+   "a": 9959,
+   "b": 10052,
+   "t0": 0,
+   "t1": 93,
+   "line": "And the microscope camera zooms in on every grain."
+  },
+  {
+   "shot": "S108",
+   "a": 10052,
+   "b": 10142,
+   "t0": 0,
+   "t1": 90,
+   "line": "Then you wait. A long time."
+  },
+  {
+   "shot": "S109",
+   "a": 10142,
+   "b": 10256,
+   "t0": 0,
+   "t1": 114,
+   "line": "Dragonfly plans one flight every one or two Titan days."
+  },
+  {
+   "shot": "S110",
+   "a": 10256,
+   "b": 10360,
+   "t0": 0,
+   "t1": 104,
+   "line": "And one Titan day lasts about sixteen Earth days."
+  },
+  {
+   "shot": "S111",
+   "a": 10360,
+   "b": 10460,
+   "t0": 0,
+   "t1": 100,
+   "line": "So, one flight. Then two to four weeks on the ground."
+  },
+  {
+   "shot": "S112",
+   "a": 10460,
+   "b": 10507,
+   "t0": 0,
+   "t1": 47,
+   "line": "Good time to check the weather."
+  },
+  {
+   "shot": "S113",
+   "a": 10507,
+   "b": 10575,
+   "t0": 0,
+   "t1": 68,
+   "line": "Titan has clouds. And rain."
+  },
+  {
+   "shot": "S114",
+   "a": 10575,
+   "b": 10651,
+   "t0": 0,
+   "t1": 76,
+   "line": "But the rain isn't water. It's methane."
+  },
+  {
+   "shot": "S115",
+   "a": 10651,
+   "b": 10739,
+   "t0": 0,
+   "t1": 88,
+   "line": "It fills rivers, lakes and whole seas."
+  },
+  {
+   "shot": "S116",
+   "a": 10739,
+   "b": 10808,
+   "t0": 0,
+   "t1": 69,
+   "line": "Of liquid methane and ethane. Basically, liquid natural gas."
+  },
+  {
+   "shot": "S116",
+   "a": 10808,
+   "b": 10878,
+   "t0": 69,
+   "t1": 139,
+   "line": "Of liquid methane and ethane. Basically, liquid natural gas."
+  },
+  {
+   "shot": "S117",
+   "a": 10878,
+   "b": 10995,
+   "t0": 0,
+   "t1": 117,
+   "line": "Only Earth and Titan are known to have liquid pooling on the surface."
+  },
+  {
+   "shot": "S118",
+   "a": 10995,
+   "b": 11063,
+   "t0": 0,
+   "t1": 68,
+   "line": "But Dragonfly isn't going swimming."
+  },
+  {
+   "shot": "S119",
+   "a": 11063,
+   "b": 11177,
+   "t0": 0,
+   "t1": 114,
+   "line": "It's heading for dunes, and a crater called Selk."
+  },
+  {
+   "shot": "S120",
+   "a": 11177,
+   "b": 11251,
+   "t0": 0,
+   "t1": 74,
+   "line": "Because the real secret might be underneath."
+  },
+  {
+   "shot": "S121",
+   "a": 11251,
+   "b": 11345,
+   "t0": 0,
+   "t1": 94,
+   "line": "Titan is thought to hide an ocean of liquid water."
+  },
+  {
+   "shot": "S122",
+   "a": 11345,
+   "b": 11458,
+   "t0": 0,
+   "t1": 113,
+   "line": "About fifty-five to eighty kilometers below the icy ground."
+  },
+  {
+   "shot": "S123",
+   "a": 11458,
+   "b": 11534,
+   "t0": 0,
+   "t1": 76,
+   "line": "Cassini's gravity measurements revealed it."
+  },
+  {
+   "shot": "S124",
+   "a": 11534,
+   "b": 11612,
+   "t0": 0,
+   "t1": 78,
+   "line": "So what is Dragonfly really hunting for?"
+  },
+  {
+   "shot": "S125",
+   "a": 11612,
+   "b": 11652,
+   "t0": 0,
+   "t1": 40,
+   "line": "Not life itself."
+  },
+  {
+   "shot": "S126",
+   "a": 11652,
+   "b": 11772,
+   "t0": 0,
+   "t1": 120,
+   "line": "Its lead scientist says it's the chemistry that came before biology."
+  },
+  {
+   "shot": "S127",
+   "a": 11772,
+   "b": 11848,
+   "t0": 0,
+   "t1": 76,
+   "line": "The recipe, before anything was alive."
+  },
+  {
+   "shot": "S128",
+   "a": 11848,
+   "b": 11970,
+   "t0": 0,
+   "t1": 122,
+   "line": "Titan is like a kitchen with the ingredients still out."
+  },
+  {
+   "shot": "S129",
+   "a": 11970,
+   "b": 12054,
+   "t0": 0,
+   "t1": 84,
+   "line": "Over a planned mission of three point three years,"
+  },
+  {
+   "shot": "S130",
+   "a": 12054,
+   "b": 12148,
+   "t0": 0,
+   "t1": 94,
+   "line": "Dragonfly could visit twenty to thirty different sites."
+  },
+  {
+   "shot": "S131",
+   "a": 12148,
+   "b": 12228,
+   "t0": 0,
+   "t1": 80,
+   "line": "About seventy miles from where it first lands."
+  },
+  {
+   "shot": "S132",
+   "a": 12228,
+   "b": 12303,
+   "t0": 0,
+   "t1": 75,
+   "line": "Seventy miles, one hop at a time."
+  },
+  {
+   "shot": "S133",
+   "a": 12303,
+   "b": 12383,
+   "t0": 0,
+   "t1": 80,
+   "line": "Lead scientist Zibi Turtle sums it up."
+  },
+  {
+   "shot": "S134",
+   "a": 12383,
+   "b": 12475,
+   "t0": 0,
+   "t1": 92,
+   "line": "We'll see Titan from perspectives we've never had before."
+  },
+  {
+   "shot": "S135",
+   "a": 12475,
+   "b": 12583,
+   "t0": 0,
+   "t1": 108,
+   "line": "And you'd be riding along for every single frame."
+  },
+  {
+   "shot": "S136",
+   "a": 12583,
+   "b": 12675,
+   "t0": 0,
+   "t1": 92,
+   "line": "So, back to that parachute, in the orange fog."
+  },
+  {
+   "shot": "S137",
+   "a": 12675,
+   "b": 12753,
+   "t0": 0,
+   "t1": 78,
+   "line": "Now you know why the robot below you flies."
+  },
+  {
+   "shot": "S138",
+   "a": 12753,
+   "b": 12825,
+   "t0": 0,
+   "t1": 72,
+   "line": "Thick air. Low gravity. Nine cameras. Zero help from Earth."
+  },
+  {
+   "shot": "S138",
+   "a": 12825,
+   "b": 12898,
+   "t0": 72,
+   "t1": 145,
+   "line": "Thick air. Low gravity. Nine cameras. Zero help from Earth."
+  },
+  {
+   "shot": "S139",
+   "a": 12898,
+   "b": 13008,
+   "t0": 0,
+   "t1": 110,
+   "line": "The eyes are in. Next, the rest of its instruments arrive."
+  },
+  {
+   "shot": "S140",
+   "a": 13008,
+   "b": 13099,
+   "t0": 0,
+   "t1": 91,
+   "line": "Would you ride on Dragonfly, or wait for the photos?"
+  },
+  {
+   "shot": "S141",
+   "a": 13099,
+   "b": 13140,
+   "t0": 0,
+   "t1": 41,
+   "line": "Tell me in the comments."
+  },
+  {
+   "shot": "S142",
+   "a": 13140,
+   "b": 13261,
+   "t0": 0,
+   "t1": 121,
+   "line": "Tomorrow: what if you swam under the ice of Europa?"
+  }
+ ],
+ "shots": [
+  {
+   "id": "S1",
+   "size": "close",
+   "key": 88,
+   "len": 142,
+   "first": 0,
+   "line": "You're dangling over Saturn's moon Titan, under a parachute, in orange fog.",
+   "note": "ch0"
+  },
+  {
+   "id": "S2",
+   "size": "med",
+   "key": 67,
+   "len": 108,
+   "first": 142,
+   "line": "Below you, a car-sized robot drops out on a metal arm.",
+   "note": "ch0"
+  },
+  {
+   "id": "S3",
+   "size": "insert",
+   "key": 48,
+   "len": 78,
+   "first": 250,
+   "line": "Its eight sets of rotors start to spin.",
+   "note": "ch0"
+  },
+  {
+   "id": "S4",
+   "size": "wide",
+   "key": 35,
+   "len": 56,
+   "first": 328,
+   "line": "Nobody on Earth can steer it.",
+   "note": "ch0"
+  },
+  {
+   "id": "S5",
+   "size": "pullout",
+   "key": 45,
+   "len": 73,
+   "first": 384,
+   "line": "Home is nearly a billion miles away.",
+   "note": "ch0"
+  },
+  {
+   "id": "S6",
+   "size": "low",
+   "key": 50,
+   "len": 81,
+   "first": 457,
+   "line": "Every move it makes, it decides on its own.",
+   "note": "ch0"
+  },
+  {
+   "id": "S7",
+   "size": "high",
+   "key": 23,
+   "len": 37,
+   "first": 538,
+   "line": "Then it lets go.",
+   "note": "ch0"
+  },
+  {
+   "id": "S8",
+   "size": "wide",
+   "key": 64,
+   "len": 104,
+   "first": 575,
+   "line": "This is Dragonfly, NASA's flying robot for Titan.",
+   "note": "ch0"
+  },
+  {
+   "id": "S9",
+   "size": "med",
+   "key": 71,
+   "len": 115,
+   "first": 679,
+   "line": "And this month, it got its eyes. Seven brand-new cameras.",
+   "note": "ch0"
+  },
+  {
+   "id": "S10",
+   "size": "pan",
+   "key": 81,
+   "len": 130,
+   "first": 794,
+   "line": "So what if you rode along, seventy miles across Titan?",
+   "note": "ch0"
+  },
+  {
+   "id": "S11",
+   "size": "med",
+   "key": 53,
+   "len": 86,
+   "first": 924,
+   "line": "First, the bad news. You ride on the outside.",
+   "note": "ch1"
+  },
+  {
+   "id": "S12",
+   "size": "insert",
+   "key": 54,
+   "len": 87,
+   "first": 1010,
+   "line": "You're clipped to the top deck, next to the big antenna.",
+   "note": "ch1"
+  },
+  {
+   "id": "S13",
+   "size": "close",
+   "key": 69,
+   "len": 111,
+   "first": 1097,
+   "line": "Rule one: it's minus two hundred ninety degrees Fahrenheit out here.",
+   "note": "ch1"
+  },
+  {
+   "id": "S14",
+   "size": "wide",
+   "key": 66,
+   "len": 107,
+   "first": 1208,
+   "line": "Rule two: you can't call home. It flies itself.",
+   "note": "ch1"
+  },
+  {
+   "id": "S15",
+   "size": "high",
+   "key": 73,
+   "len": 118,
+   "first": 1315,
+   "line": "Rule three: you brought one phone camera. Try to keep up.",
+   "note": "ch1"
+  },
+  {
+   "id": "S16",
+   "size": "close",
+   "key": 37,
+   "len": 59,
+   "first": 1433,
+   "line": "Because the robot brought seven.",
+   "note": "ch1"
+  },
+  {
+   "id": "S17",
+   "size": "pullout",
+   "key": 35,
+   "len": 57,
+   "first": 1492,
+   "line": "And the strangest rule of all?",
+   "note": "ch1"
+  },
+  {
+   "id": "S18",
+   "size": "low",
+   "key": 46,
+   "len": 75,
+   "first": 1549,
+   "line": "Here, flying is easier than driving.",
+   "note": "ch1"
+  },
+  {
+   "id": "S19",
+   "size": "pan",
+   "key": 84,
+   "len": 136,
+   "first": 1624,
+   "line": "How? Hold that thought. First, you have to get there.",
+   "note": "ch1"
+  },
+  {
+   "id": "S20",
+   "size": "wide",
+   "key": 61,
+   "len": 98,
+   "first": 1760,
+   "line": "Dragonfly is set to launch in July twenty twenty-eight.",
+   "note": "ch2"
+  },
+  {
+   "id": "S21",
+   "size": "pan",
+   "key": 51,
+   "len": 83,
+   "first": 1858,
+   "line": "Then comes a six-year voyage out to Saturn.",
+   "note": "ch2"
+  },
+  {
+   "id": "S22",
+   "size": "close",
+   "key": 56,
+   "len": 90,
+   "first": 1941,
+   "line": "Six years, folded up in a capsule, in the dark.",
+   "note": "ch2"
+  },
+  {
+   "id": "S23",
+   "size": "insert",
+   "key": 34,
+   "len": 55,
+   "first": 2031,
+   "line": "Bring a very long playlist.",
+   "note": "ch2"
+  },
+  {
+   "id": "S24",
+   "size": "wide",
+   "key": 48,
+   "len": 77,
+   "first": 2086,
+   "line": "You reach Titan in late twenty thirty-four.",
+   "note": "ch2"
+  },
+  {
+   "id": "S25",
+   "size": "pullout",
+   "key": 66,
+   "len": 107,
+   "first": 2163,
+   "line": "Saturn's biggest moon, wrapped in a thick orange haze.",
+   "note": "ch2"
+  },
+  {
+   "id": "S26",
+   "size": "med",
+   "key": 56,
+   "len": 91,
+   "first": 2270,
+   "line": "Titan is about fifty percent wider than our Moon.",
+   "note": "ch2"
+  },
+  {
+   "id": "S27",
+   "size": "high",
+   "key": 64,
+   "len": 103,
+   "first": 2361,
+   "line": "And out here, sunlight is about a hundred times fainter.",
+   "note": "ch2"
+  },
+  {
+   "id": "S28",
+   "size": "tilt",
+   "key": 59,
+   "len": 95,
+   "first": 2464,
+   "line": "Light from the Sun takes about eighty minutes to get here.",
+   "note": "ch2"
+  },
+  {
+   "id": "S29",
+   "size": "close",
+   "key": 69,
+   "len": 112,
+   "first": 2559,
+   "line": "Remember that. It matters more than you think.",
+   "note": "ch2"
+  },
+  {
+   "id": "S30",
+   "size": "med",
+   "key": 63,
+   "len": 102,
+   "first": 2671,
+   "line": "Your capsule hits Titan's air, heat shield first.",
+   "note": "ch3"
+  },
+  {
+   "id": "S31",
+   "size": "pan",
+   "key": 60,
+   "len": 96,
+   "first": 2773,
+   "line": "A small drogue parachute pops out to slow you down.",
+   "note": "ch3"
+  },
+  {
+   "id": "S32",
+   "size": "wide",
+   "key": 35,
+   "len": 57,
+   "first": 2869,
+   "line": "Then the big main parachute.",
+   "note": "ch3"
+  },
+  {
+   "id": "S33",
+   "size": "tilt",
+   "key": 42,
+   "len": 67,
+   "first": 2926,
+   "line": "The heat shield drops away beneath you.",
+   "note": "ch3"
+  },
+  {
+   "id": "S34",
+   "size": "close",
+   "key": 73,
+   "len": 117,
+   "first": 2993,
+   "line": "Now the tricky part. Dragonfly is still tucked inside the backshell.",
+   "note": "ch3"
+  },
+  {
+   "id": "S35",
+   "size": "insert",
+   "key": 55,
+   "len": 89,
+   "first": 3110,
+   "line": "A pose mechanism lowers it out on a metal frame.",
+   "note": "ch3"
+  },
+  {
+   "id": "S36",
+   "size": "low",
+   "key": 56,
+   "len": 91,
+   "first": 3199,
+   "line": "Its rotors spin up while you're all still hanging there.",
+   "note": "ch3"
+  },
+  {
+   "id": "S37",
+   "size": "pullout",
+   "key": 68,
+   "len": 109,
+   "first": 3290,
+   "line": "Then, release. It flies down on its own power.",
+   "note": "ch3"
+  },
+  {
+   "id": "S38",
+   "size": "high",
+   "key": 61,
+   "len": 99,
+   "first": 3399,
+   "line": "Lasers check the ground below. That's its lidar.",
+   "note": "ch3"
+  },
+  {
+   "id": "S39",
+   "size": "med",
+   "key": 64,
+   "len": 103,
+   "first": 3498,
+   "line": "NASA engineers call this first flight the hardest one.",
+   "note": "ch3"
+  },
+  {
+   "id": "S40",
+   "size": "wide",
+   "key": 57,
+   "len": 92,
+   "first": 3601,
+   "line": "It uses every flight sensor on the lander at once.",
+   "note": "ch3"
+  },
+  {
+   "id": "S41",
+   "size": "pan",
+   "key": 25,
+   "len": 40,
+   "first": 3693,
+   "line": "And nobody can help.",
+   "note": "ch3"
+  },
+  {
+   "id": "S42",
+   "size": "close",
+   "key": 46,
+   "len": 75,
+   "first": 3733,
+   "line": "Everything on Titan has to happen on its own.",
+   "note": "ch3"
+  },
+  {
+   "id": "S43",
+   "size": "tilt",
+   "key": 71,
+   "len": 114,
+   "first": 3808,
+   "line": "In October, the team flew that whole first flight in a simulation.",
+   "note": "ch3"
+  },
+  {
+   "id": "S44",
+   "size": "med",
+   "key": 66,
+   "len": 107,
+   "first": 3922,
+   "line": "On a computer testbed, it found a safe spot and landed.",
+   "note": "ch3"
+  },
+  {
+   "id": "S45",
+   "size": "wide",
+   "key": 85,
+   "len": 137,
+   "first": 4029,
+   "line": "Your real landing comes in twenty thirty-four. No pressure.",
+   "note": "ch3"
+  },
+  {
+   "id": "S46",
+   "size": "pan",
+   "key": 76,
+   "len": 122,
+   "first": 4166,
+   "line": "So why fly here at all? Rovers on Mars just drive.",
+   "note": "ch4"
+  },
+  {
+   "id": "S47",
+   "size": "med",
+   "key": 69,
+   "len": 111,
+   "first": 4288,
+   "line": "Here's the twist. On Titan, flying is the easy way.",
+   "note": "ch4"
+  },
+  {
+   "id": "S48",
+   "size": "close",
+   "key": 45,
+   "len": 72,
+   "first": 4399,
+   "line": "The air is thick. Really thick.",
+   "note": "ch4"
+  },
+  {
+   "id": "S49",
+   "size": "wide",
+   "key": 68,
+   "len": 109,
+   "first": 4471,
+   "line": "The pressure at the ground is about sixty percent higher than Earth's.",
+   "note": "ch4"
+  },
+  {
+   "id": "S50",
+   "size": "insert",
+   "key": 58,
+   "len": 94,
+   "first": 4580,
+   "line": "It feels like swimming fifteen meters under the sea.",
+   "note": "ch4"
+  },
+  {
+   "id": "S51",
+   "size": "tilt",
+   "key": 64,
+   "len": 104,
+   "first": 4674,
+   "line": "And Titan's air reaches ten times higher than Earth's.",
+   "note": "ch4"
+  },
+  {
+   "id": "S52",
+   "size": "pullout",
+   "key": 56,
+   "len": 90,
+   "first": 4778,
+   "line": "Up to about six hundred kilometers into space.",
+   "note": "ch4"
+  },
+  {
+   "id": "S53",
+   "size": "high",
+   "key": 55,
+   "len": 88,
+   "first": 4868,
+   "line": "Thick, calm air, plus low gravity.",
+   "note": "ch4"
+  },
+  {
+   "id": "S54",
+   "size": "wide",
+   "key": 66,
+   "len": 107,
+   "first": 4956,
+   "line": "NASA says that makes flying the ideal way to get around.",
+   "note": "ch4"
+  },
+  {
+   "id": "S55",
+   "size": "low",
+   "key": 52,
+   "len": 84,
+   "first": 5063,
+   "line": "A rover would crawl over rough, sandy ground.",
+   "note": "ch4"
+  },
+  {
+   "id": "S56",
+   "size": "pan",
+   "key": 38,
+   "len": 62,
+   "first": 5147,
+   "line": "Dragonfly just hops over it.",
+   "note": "ch4"
+  },
+  {
+   "id": "S57",
+   "size": "med",
+   "key": 56,
+   "len": 90,
+   "first": 5209,
+   "line": "It weighs about eight hundred seventy-five kilograms.",
+   "note": "ch4"
+  },
+  {
+   "id": "S58",
+   "size": "pullout",
+   "key": 57,
+   "len": 92,
+   "first": 5299,
+   "line": "About the size of a car, with eight sets of blades.",
+   "note": "ch4"
+  },
+  {
+   "id": "S59",
+   "size": "insert",
+   "key": 61,
+   "len": 98,
+   "first": 5391,
+   "line": "Each blade is about one point three five meters long.",
+   "note": "ch4"
+  },
+  {
+   "id": "S60",
+   "size": "close",
+   "key": 70,
+   "len": 113,
+   "first": 5489,
+   "line": "Remember that faint sunlight? That's why it skips solar power.",
+   "note": "ch4"
+  },
+  {
+   "id": "S61",
+   "size": "wide",
+   "key": 78,
+   "len": 126,
+   "first": 5602,
+   "line": "Instead, it carries a nuclear battery called an M M R T G.",
+   "note": "ch4"
+  },
+  {
+   "id": "S62",
+   "size": "high",
+   "key": 88,
+   "len": 142,
+   "first": 5728,
+   "line": "The same kind that powers Curiosity and Perseverance on Mars.",
+   "note": "ch4"
+  },
+  {
+   "id": "S63",
+   "size": "wide",
+   "key": 69,
+   "len": 112,
+   "first": 5870,
+   "line": "Now the news. This month, Dragonfly got its eyes.",
+   "note": "ch5"
+  },
+  {
+   "id": "S64",
+   "size": "pan",
+   "key": 74,
+   "len": 119,
+   "first": 5982,
+   "line": "Seven science cameras, built by Malin Space Science Systems.",
+   "note": "ch5"
+  },
+  {
+   "id": "S65",
+   "size": "close",
+   "key": 62,
+   "len": 100,
+   "first": 6101,
+   "line": "By mid-November, all seven were installed and tested.",
+   "note": "ch5"
+  },
+  {
+   "id": "S66",
+   "size": "high",
+   "key": 61,
+   "len": 98,
+   "first": 6201,
+   "line": "At the Johns Hopkins Applied Physics Lab, in Maryland.",
+   "note": "ch5"
+  },
+  {
+   "id": "S67",
+   "size": "med",
+   "key": 72,
+   "len": 116,
+   "first": 6299,
+   "line": "But cameras hate the cold. Remember minus two hundred ninety?",
+   "note": "ch5"
+  },
+  {
+   "id": "S68",
+   "size": "insert",
+   "key": 60,
+   "len": 96,
+   "first": 6415,
+   "line": "So each one peeks out through a window in a foam jacket.",
+   "note": "ch5"
+  },
+  {
+   "id": "S69",
+   "size": "wide",
+   "key": 64,
+   "len": 103,
+   "first": 6511,
+   "line": "Two cameras face forward: one wide, one sharper.",
+   "note": "ch5"
+  },
+  {
+   "id": "S70",
+   "size": "pan",
+   "key": 46,
+   "len": 74,
+   "first": 6614,
+   "line": "The wide one sees ninety degrees across.",
+   "note": "ch5"
+  },
+  {
+   "id": "S71",
+   "size": "med",
+   "key": 58,
+   "len": 93,
+   "first": 6688,
+   "line": "Together, they see in stereo, like your two eyes.",
+   "note": "ch5"
+  },
+  {
+   "id": "S72",
+   "size": "pullout",
+   "key": 63,
+   "len": 101,
+   "first": 6781,
+   "line": "Two more face sideways, for sweeping panoramas.",
+   "note": "ch5"
+  },
+  {
+   "id": "S73",
+   "size": "tilt",
+   "key": 50,
+   "len": 81,
+   "first": 6882,
+   "line": "Two point straight down, at the ground.",
+   "note": "ch5"
+  },
+  {
+   "id": "S74",
+   "size": "high",
+   "key": 60,
+   "len": 96,
+   "first": 6963,
+   "line": "Their job: is this landing spot safe for the drill?",
+   "note": "ch5"
+  },
+  {
+   "id": "S75",
+   "size": "close",
+   "key": 57,
+   "len": 92,
+   "first": 7059,
+   "line": "And one microscope camera stares at the drill site.",
+   "note": "ch5"
+  },
+  {
+   "id": "S76",
+   "size": "med",
+   "key": 50,
+   "len": 81,
+   "first": 7151,
+   "line": "It can pick out sand grains a millimeter wide.",
+   "note": "ch5"
+  },
+  {
+   "id": "S77",
+   "size": "med",
+   "key": 56,
+   "len": 91,
+   "first": 7232,
+   "line": "Plus two navigation cameras, added this summer.",
+   "note": "ch5"
+  },
+  {
+   "id": "S78",
+   "size": "wide",
+   "key": 94,
+   "len": 152,
+   "first": 7323,
+   "line": "So, scoreboard. Your phone: one camera. Dragonfly: nine.",
+   "note": "ch5"
+  },
+  {
+   "id": "S79",
+   "size": "low",
+   "key": 37,
+   "len": 60,
+   "first": 7475,
+   "line": "Its camera team has a name for them.",
+   "note": "ch5"
+  },
+  {
+   "id": "S80",
+   "size": "pullout",
+   "key": 63,
+   "len": 101,
+   "first": 7535,
+   "line": "Our eyes to see and explore this whole new world.",
+   "note": "ch5"
+  },
+  {
+   "id": "S81",
+   "size": "close",
+   "key": 65,
+   "len": 105,
+   "first": 7636,
+   "line": "But the first test pictures came out strange.",
+   "note": "ch5"
+  },
+  {
+   "id": "S82",
+   "size": "wide",
+   "key": 48,
+   "len": 77,
+   "first": 7741,
+   "line": "On November ninth, they snapped the cleanroom.",
+   "note": "ch6"
+  },
+  {
+   "id": "S83",
+   "size": "med",
+   "key": 32,
+   "len": 52,
+   "first": 7818,
+   "line": "And everything came out yellow.",
+   "note": "ch6"
+  },
+  {
+   "id": "S84",
+   "size": "pan",
+   "key": 76,
+   "len": 123,
+   "first": 7870,
+   "line": "Not broken. These cameras just catch light differently than your eyes.",
+   "note": "ch6"
+  },
+  {
+   "id": "S85",
+   "size": "close",
+   "key": 49,
+   "len": 79,
+   "first": 7993,
+   "line": "So how do you see Titan in its real colours?",
+   "note": "ch6"
+  },
+  {
+   "id": "S86",
+   "size": "med",
+   "key": 38,
+   "len": 61,
+   "first": 8072,
+   "line": "Dragonfly brings its own lights.",
+   "note": "ch6"
+  },
+  {
+   "id": "S87",
+   "size": "insert",
+   "key": 77,
+   "len": 124,
+   "first": 8133,
+   "line": "An array of LEDs, from infrared all the way to ultraviolet.",
+   "note": "ch6"
+  },
+  {
+   "id": "S88",
+   "size": "wide",
+   "key": 70,
+   "len": 113,
+   "first": 8257,
+   "line": "With them, scientists can see Titan the way human eyes would.",
+   "note": "ch6"
+  },
+  {
+   "id": "S89",
+   "size": "low",
+   "key": 23,
+   "len": 37,
+   "first": 8370,
+   "line": "And they'll need them.",
+   "note": "ch6"
+  },
+  {
+   "id": "S90",
+   "size": "pullout",
+   "key": 57,
+   "len": 92,
+   "first": 8407,
+   "line": "A Titan night lasts almost eight Earth days.",
+   "note": "ch6"
+  },
+  {
+   "id": "S91",
+   "size": "med",
+   "key": 65,
+   "len": 105,
+   "first": 8499,
+   "line": "Eight days of dark. Your phone battery won't make it.",
+   "note": "ch6"
+  },
+  {
+   "id": "S92",
+   "size": "close",
+   "key": 81,
+   "len": 131,
+   "first": 8604,
+   "line": "But in the dark, ultraviolet light could make some organic molecules glow.",
+   "note": "ch6"
+  },
+  {
+   "id": "S93",
+   "size": "tilt",
+   "key": 47,
+   "len": 76,
+   "first": 8735,
+   "line": "Tiny clues, shining in the sand.",
+   "note": "ch6"
+  },
+  {
+   "id": "S94",
+   "size": "high",
+   "key": 70,
+   "len": 113,
+   "first": 8811,
+   "line": "And about that sand. It isn't sand.",
+   "note": "ch6"
+  },
+  {
+   "id": "S95",
+   "size": "low",
+   "key": 54,
+   "len": 87,
+   "first": 8924,
+   "line": "Dragonfly lifts off. You hold on.",
+   "note": "ch7"
+  },
+  {
+   "id": "S96",
+   "size": "pan",
+   "key": 53,
+   "len": 85,
+   "first": 9011,
+   "line": "It can cover tens of miles in under an hour.",
+   "note": "ch7"
+  },
+  {
+   "id": "S97",
+   "size": "wide",
+   "key": 50,
+   "len": 80,
+   "first": 9096,
+   "line": "Below you stretch giant, straight dunes.",
+   "note": "ch7"
+  },
+  {
+   "id": "S98",
+   "size": "med",
+   "key": 55,
+   "len": 89,
+   "first": 9176,
+   "line": "They look a lot like the dunes of Namibia, on Earth.",
+   "note": "ch7"
+  },
+  {
+   "id": "S99",
+   "size": "close",
+   "key": 54,
+   "len": 87,
+   "first": 9265,
+   "line": "But the grains are dark and made of hydrocarbons.",
+   "note": "ch7"
+  },
+  {
+   "id": "S100",
+   "size": "insert",
+   "key": 53,
+   "len": 85,
+   "first": 9352,
+   "line": "NASA says they look something like coffee grounds.",
+   "note": "ch7"
+  },
+  {
+   "id": "S101",
+   "size": "pullout",
+   "key": 60,
+   "len": 96,
+   "first": 9437,
+   "line": "A whole desert of coffee grounds. Don't drink it.",
+   "note": "ch7"
+  },
+  {
+   "id": "S102",
+   "size": "tilt",
+   "key": 60,
+   "len": 96,
+   "first": 9533,
+   "line": "Time to land. The down cameras check the ground.",
+   "note": "ch7"
+  },
+  {
+   "id": "S103",
+   "size": "wide",
+   "key": 47,
+   "len": 76,
+   "first": 9629,
+   "line": "Flat. Safe. Down it goes.",
+   "note": "ch7"
+  },
+  {
+   "id": "S104",
+   "size": "close",
+   "key": 52,
+   "len": 84,
+   "first": 9705,
+   "line": "Out comes the drill. Its name is Drako.",
+   "note": "ch7"
+  },
+  {
+   "id": "S105",
+   "size": "med",
+   "key": 60,
+   "len": 97,
+   "first": 9789,
+   "line": "It grabs surface samples for the lab inside the robot.",
+   "note": "ch7"
+  },
+  {
+   "id": "S106",
+   "size": "insert",
+   "key": 45,
+   "len": 73,
+   "first": 9886,
+   "line": "A seismometer listens for Titan shaking.",
+   "note": "ch7"
+  },
+  {
+   "id": "S107",
+   "size": "pan",
+   "key": 58,
+   "len": 93,
+   "first": 9959,
+   "line": "And the microscope camera zooms in on every grain.",
+   "note": "ch7"
+  },
+  {
+   "id": "S108",
+   "size": "high",
+   "key": 56,
+   "len": 90,
+   "first": 10052,
+   "line": "Then you wait. A long time.",
+   "note": "ch7"
+  },
+  {
+   "id": "S109",
+   "size": "wide",
+   "key": 71,
+   "len": 114,
+   "first": 10142,
+   "line": "Dragonfly plans one flight every one or two Titan days.",
+   "note": "ch8"
+  },
+  {
+   "id": "S110",
+   "size": "close",
+   "key": 64,
+   "len": 104,
+   "first": 10256,
+   "line": "And one Titan day lasts about sixteen Earth days.",
+   "note": "ch8"
+  },
+  {
+   "id": "S111",
+   "size": "pan",
+   "key": 62,
+   "len": 100,
+   "first": 10360,
+   "line": "So, one flight. Then two to four weeks on the ground.",
+   "note": "ch8"
+  },
+  {
+   "id": "S112",
+   "size": "med",
+   "key": 29,
+   "len": 47,
+   "first": 10460,
+   "line": "Good time to check the weather.",
+   "note": "ch8"
+  },
+  {
+   "id": "S113",
+   "size": "wide",
+   "key": 42,
+   "len": 68,
+   "first": 10507,
+   "line": "Titan has clouds. And rain.",
+   "note": "ch8"
+  },
+  {
+   "id": "S114",
+   "size": "close",
+   "key": 47,
+   "len": 76,
+   "first": 10575,
+   "line": "But the rain isn't water. It's methane.",
+   "note": "ch8"
+  },
+  {
+   "id": "S115",
+   "size": "pullout",
+   "key": 55,
+   "len": 88,
+   "first": 10651,
+   "line": "It fills rivers, lakes and whole seas.",
+   "note": "ch8"
+  },
+  {
+   "id": "S116",
+   "size": "insert",
+   "key": 86,
+   "len": 139,
+   "first": 10739,
+   "line": "Of liquid methane and ethane. Basically, liquid natural gas.",
+   "note": "ch8"
+  },
+  {
+   "id": "S117",
+   "size": "high",
+   "key": 73,
+   "len": 117,
+   "first": 10878,
+   "line": "Only Earth and Titan are known to have liquid pooling on the surface.",
+   "note": "ch8"
+  },
+  {
+   "id": "S118",
+   "size": "low",
+   "key": 42,
+   "len": 68,
+   "first": 10995,
+   "line": "But Dragonfly isn't going swimming.",
+   "note": "ch8"
+  },
+  {
+   "id": "S119",
+   "size": "tilt",
+   "key": 71,
+   "len": 114,
+   "first": 11063,
+   "line": "It's heading for dunes, and a crater called Selk.",
+   "note": "ch8"
+  },
+  {
+   "id": "S120",
+   "size": "wide",
+   "key": 46,
+   "len": 74,
+   "first": 11177,
+   "line": "Because the real secret might be underneath.",
+   "note": "ch9"
+  },
+  {
+   "id": "S121",
+   "size": "med",
+   "key": 58,
+   "len": 94,
+   "first": 11251,
+   "line": "Titan is thought to hide an ocean of liquid water.",
+   "note": "ch9"
+  },
+  {
+   "id": "S122",
+   "size": "close",
+   "key": 70,
+   "len": 113,
+   "first": 11345,
+   "line": "About fifty-five to eighty kilometers below the icy ground.",
+   "note": "ch9"
+  },
+  {
+   "id": "S123",
+   "size": "pullout",
+   "key": 47,
+   "len": 76,
+   "first": 11458,
+   "line": "Cassini's gravity measurements revealed it.",
+   "note": "ch9"
+  },
+  {
+   "id": "S124",
+   "size": "pan",
+   "key": 48,
+   "len": 78,
+   "first": 11534,
+   "line": "So what is Dragonfly really hunting for?",
+   "note": "ch9"
+  },
+  {
+   "id": "S125",
+   "size": "insert",
+   "key": 25,
+   "len": 40,
+   "first": 11612,
+   "line": "Not life itself.",
+   "note": "ch9"
+  },
+  {
+   "id": "S126",
+   "size": "high",
+   "key": 74,
+   "len": 120,
+   "first": 11652,
+   "line": "Its lead scientist says it's the chemistry that came before biology.",
+   "note": "ch9"
+  },
+  {
+   "id": "S127",
+   "size": "close",
+   "key": 47,
+   "len": 76,
+   "first": 11772,
+   "line": "The recipe, before anything was alive.",
+   "note": "ch9"
+  },
+  {
+   "id": "S128",
+   "size": "wide",
+   "key": 76,
+   "len": 122,
+   "first": 11848,
+   "line": "Titan is like a kitchen with the ingredients still out.",
+   "note": "ch9"
+  },
+  {
+   "id": "S129",
+   "size": "wide",
+   "key": 52,
+   "len": 84,
+   "first": 11970,
+   "line": "Over a planned mission of three point three years,",
+   "note": "ch10"
+  },
+  {
+   "id": "S130",
+   "size": "pan",
+   "key": 58,
+   "len": 94,
+   "first": 12054,
+   "line": "Dragonfly could visit twenty to thirty different sites.",
+   "note": "ch10"
+  },
+  {
+   "id": "S131",
+   "size": "pullout",
+   "key": 50,
+   "len": 80,
+   "first": 12148,
+   "line": "About seventy miles from where it first lands.",
+   "note": "ch10"
+  },
+  {
+   "id": "S132",
+   "size": "high",
+   "key": 46,
+   "len": 75,
+   "first": 12228,
+   "line": "Seventy miles, one hop at a time.",
+   "note": "ch10"
+  },
+  {
+   "id": "S133",
+   "size": "med",
+   "key": 50,
+   "len": 80,
+   "first": 12303,
+   "line": "Lead scientist Zibi Turtle sums it up.",
+   "note": "ch10"
+  },
+  {
+   "id": "S134",
+   "size": "wide",
+   "key": 57,
+   "len": 92,
+   "first": 12383,
+   "line": "We'll see Titan from perspectives we've never had before.",
+   "note": "ch10"
+  },
+  {
+   "id": "S135",
+   "size": "low",
+   "key": 67,
+   "len": 108,
+   "first": 12475,
+   "line": "And you'd be riding along for every single frame.",
+   "note": "ch10"
+  },
+  {
+   "id": "S136",
+   "size": "wide",
+   "key": 57,
+   "len": 92,
+   "first": 12583,
+   "line": "So, back to that parachute, in the orange fog.",
+   "note": "ch11"
+  },
+  {
+   "id": "S137",
+   "size": "med",
+   "key": 48,
+   "len": 78,
+   "first": 12675,
+   "line": "Now you know why the robot below you flies.",
+   "note": "ch11"
+  },
+  {
+   "id": "S138",
+   "size": "close",
+   "key": 90,
+   "len": 145,
+   "first": 12753,
+   "line": "Thick air. Low gravity. Nine cameras. Zero help from Earth.",
+   "note": "ch11"
+  },
+  {
+   "id": "S139",
+   "size": "pan",
+   "key": 68,
+   "len": 110,
+   "first": 12898,
+   "line": "The eyes are in. Next, the rest of its instruments arrive.",
+   "note": "ch11"
+  },
+  {
+   "id": "S140",
+   "size": "pullout",
+   "key": 56,
+   "len": 91,
+   "first": 13008,
+   "line": "Would you ride on Dragonfly, or wait for the photos?",
+   "note": "ch11"
+  },
+  {
+   "id": "S141",
+   "size": "insert",
+   "key": 25,
+   "len": 41,
+   "first": 13099,
+   "line": "Tell me in the comments.",
+   "note": "ch11"
+  },
+  {
+   "id": "S142",
+   "size": "wide",
+   "key": 75,
+   "len": 121,
+   "first": 13140,
+   "line": "Tomorrow: what if you swam under the ice of Europa?",
+   "note": "ch11"
+  }
+ ],
+ "fx": [],
+ "audio": {
+  "voice": "titan/voice.wav",
+  "sfx": "titan/sfx.wav",
+  "music": "titan/music.wav",
+  "voiceVol": 1,
+  "sfxVol": 1,
+  "musicVol": 1
+ }
+}

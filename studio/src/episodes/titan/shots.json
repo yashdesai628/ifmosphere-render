@@ -1,0 +1,8474 @@
+{
+ "slug": "titan",
+ "id": "Titan",
+ "title": [
+  "WHAT IF YOU FLEW",
+  "70 MILES ACROSS TITAN?"
+ ],
+ "accent": [
+  "TITAN"
+ ],
+ "voice": {
+  "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+  "model": "eleven_multilingual_v2",
+  "settings": {
+   "stability": 0.45,
+   "similarity_boost": 0.8,
+   "style": 0.34,
+   "use_speaker_boost": true,
+   "speed": 1.0
+  }
+ },
+ "short_vo": {
+  "stability": 0.42,
+  "style": 0.4,
+  "speed": 1.03
+ },
+ "short_music": {
+  "mood": "wonder",
+  "energy": 0.85
+ },
+ "mix": {
+  "music_under": 17,
+  "sfx_under": 7,
+  "duck_db": 6
+ },
+ "sets": {
+  "descent": "Entry and descent at Titan, Jump treatment. far: thick glowing orange-gold haze with soft light rays and darker haze bands; mid: a cone-shaped grey backshell hanging under a big orange-and-cream main parachute (setp.chute 'main') or a small drogue chute ('drogue'), with NASA's Dragonfly rotorcraft (car-sized boxy lander body in warm orange-gold, dark top deck with a round white high-gain antenna dish, two landing skids, EIGHT rotors: four arms each with a stacked coaxial pair of dark blades, 4 px dark outlines, orange rim light) tucked under the backshell on a metal pose frame; near: drifting haze wisps sliding past. setp.pose 0..1 = the frame lowers Dragonfly out below the backshell; setp.rotors 0..1 = the rotors go from still to blurred spinning discs; setp.sep 0..1 = Dragonfly releases and flies away down-right on its own while the backshell drifts up; setp.shield 0..1 = a round heat shield falls away below and shrinks into the haze; setp.lidar 0..1 = thin green laser lines sweep from Dragonfly's belly down into the haze; setp.t 0..1 slow drift; setp.glow 'gold'|'orange'|'cyan'.",
+  "titansky": "Flying low over Titan, Jump treatment. far: hazy orange-gold sky with soft light rays and a faint pale Sun smudge; mid: long straight parallel dark-brown dunes stretching to the horizon, NASA's Dragonfly rotorcraft (car-sized boxy lander body in warm orange-gold, dark top deck with a round white high-gain antenna dish, two landing skids, EIGHT rotors: four arms each with a stacked coaxial pair of dark blades, 4 px dark outlines, orange rim light) flying across with its rotors blurred; near: haze wisps and a few dark grains blowing past. setp.alt 0..1 = flying height (0 skimming the dune crests, 1 high with a wide view); setp.speed 0..1 = motion streaks and how fast the dunes scroll; setp.lights 0..1 = Dragonfly's front LED panel glows; setp.t 0..1 slow drift; setp.glow 'gold'|'orange'|'cyan'.",
+  "dunes": "On the ground among Titan's dunes, Jump treatment. far: orange haze sky and the next huge straight dune crest; mid: dark coffee-brown dune sand with ripples, NASA's Dragonfly rotorcraft (car-sized boxy lander body in warm orange-gold, dark top deck with a round white high-gain antenna dish, two landing skids, EIGHT rotors: four arms each with a stacked coaxial pair of dark blades, 4 px dark outlines, orange rim light) landed on its skids; near: out-of-focus dark grains and a ripple edge sliding past. setp.drill 0..1 = a drill arm reaches down from Dragonfly's belly and bores into the sand with dust puffs; setp.seismo 0..1 = a small seismometer puck sits on the sand with a cream wavy line drawing out; setp.scan 0..1 = two thin cyan camera cones point down from the belly to the ground; setp.t 0..1 slow drift; setp.glow 'gold'|'orange'|'cyan'.",
+  "night": "Titan at night on the dunes: deep blue-black sky with a faint dark-orange haze glow on the horizon, dark dune shapes, NASA's Dragonfly rotorcraft (car-sized boxy lander body in warm orange-gold, dark top deck with a round white high-gain antenna dish, two landing skids, EIGHT rotors: four arms each with a stacked coaxial pair of dark blades, 4 px dark outlines, orange rim light) landed and lit by its own front LED light panel throwing a cone of light onto the sand. setp.led 'white'|'uv'|'ir' = the light cone is warm white, glowing violet, or deep red; setp.glow 0..1 = tiny cyan-violet specks in the sand light up inside the cone; setp.t 0..1 slow push; setp.tint 'cyan'|'gold'.",
+  "lab": "A bright white cleanroom at the Johns Hopkins Applied Physics Laboratory, Jump treatment: far: white walls, a big control-room window band with soft blue light, ceiling light panels; mid: NASA's Dragonfly rotorcraft (car-sized boxy lander body in warm orange-gold, dark top deck with a round white high-gain antenna dish, two landing skids, EIGHT rotors: four arms each with a stacked coaxial pair of dark blades, 4 px dark outlines, orange rim light) sitting on a grey test stand with its rotor blades not yet fitted (bare rotor hubs), seven small round cyan camera lenses on its body; near: an out-of-focus white cleanroom curtain edge and a cable sliding past. No people. setp.cams 0..7 = how many camera lenses light up cyan one by one; setp.flash 0..1 = a white camera-flash pop; setp.yellow 0..1 = a yellow photo tint washes over the whole frame like a camera test image; setp.t 0..1 slow dolly; setp.glow 'cyan'|'gold'.",
+  "camdiagram": "A clean labelled diagram of Dragonfly's cameras on a dark navy blueprint grid: a three-quarter view of the Dragonfly lander body (rotors drawn as simple outlines) with nine small camera lenses marked as cream dots. setp.hl 0..4 = which group glows gold with its view cone drawn as a translucent cyan wedge (0 two forward cameras with a wide 90-degree cone and a narrower overlapping cone; 1 two side cameras with cones out left and right for a panorama; 2 two downward cameras with cones to the ground; 3 the microscopic imager aimed at a drill spot under the body; 4 the two small navigation cameras); setp.t 0..1 slow orbit push; setp.glow 'gold'|'cyan'.",
+  "camview": "What Dragonfly's camera sees: a full-frame view of Titan's ground through a camera viewfinder overlay (thin cream corner brackets, a small REC dot, a tiny crosshair). The scene: dark dunes under orange haze. setp.tint 'yellow'|'true'|'uv' = the image is washed yellow (test-image look), shows natural colours (tan haze, brown dunes), or is dark with violet light and glowing specks; setp.mode 'wide'|'stereo'|'pano'|'micro' = one wide view, two side-by-side overlapping frames, a long three-frame stitched strip, or a big macro of round sand grains with a 1 mm scale bar; setp.t 0..1 slow pan; setp.glow 'gold'|'cyan'.",
+  "voyage": "Deep space cruise, Jump treatment: far: deep-navy starfield with slow light rays; mid: a small blue Earth on the far left and a big pale-gold ringed Saturn with a small orange Titan beside it on the right, joined by a long dotted gold path; a small cone-shaped capsule rides the path; near: dust motes drifting. setp.prog 0..1 = the capsule moves along the path leaving a solid gold trail; setp.t 0..1 slow drift; setp.glow 'gold'|'cyan'.",
+  "approach": "Arriving at Titan: a huge fuzzy orange-gold Titan disc fills the lower right with a thick glowing hazy atmosphere ring, Saturn's rings and pale-gold globe in the upper left, black-navy space and stars. setp.entry 0..1 = a small capsule streaks into the haze with an orange-white plasma glow and a trail; setp.zoom 0..1 = push in toward Titan; setp.t 0..1 slow drift; setp.glow 'gold'|'orange'.",
+  "seas": "A methane sea shore on Titan, Jump treatment: far: low heavy grey-orange clouds over a wide dark glassy sea that reflects the haze; mid: a rocky shoreline with a river channel winding into the sea; near: wet dark pebbles and a haze wisp sliding past. setp.rain 0..1 = thin slow fat methane raindrops fall and ripple the sea; setp.t 0..1 slow pan; setp.glow 'gold'|'cyan'.",
+  "inside": "A clean cutaway diagram of Titan on deep navy, flat vector with 4 px outlines: from outside in, a thick orange haze atmosphere shell, a cream-white icy crust, a dark blue liquid water ocean layer, and a brown rocky core. setp.hl 0..3 = which layer glows with a gold outline and a short cream leader line (0 atmosphere, 1 ice crust, 2 hidden ocean, 3 rock core); setp.t 0..1 slow push; setp.glow 'gold'|'cyan'.",
+  "compare": "Side-by-side comparison on deep navy: on the left a slice of Earth's surface with a thin blue air layer; on the right a slice of Titan's surface with a much taller orange-gold air layer, both with a height scale bar in cream. setp.grow 0..1 = Titan's air column grows up to ten times taller than Earth's; setp.t 0..1 slow push; setp.glow 'gold'|'cyan'.",
+  "route": "A flat top-down map of Dragonfly's region on Titan on a dark orange-brown map grid: rows of long parallel dune lines, a round crater rim labelled by shape only (no text), and a dotted gold flight path hopping from a landing-site star marker toward the crater with small dot stops. setp.prog 0..1 = how far the path has been flown, with a tiny Dragonfly icon at its tip; setp.t 0..1 slow zoom; setp.glow 'gold'|'cyan'.",
+  "void": "Plain deep-navy SpaceBackdrop stage with slow light rays and almost no stars, for big numbers, bars and diagrams. setp.glow 'gold'|'cyan'|'red'|'orange' tints the rays."
+ },
+ "props": {
+  "counter": "Big flat panel, 4 px dark outline, dark #1E1B2E face, cream flip digits in FONTS.title with thousands separators, label in FONTS.ui underneath. pp.from and pp.to: the number counts from->to across the shot (ease-out); pp.label text; pp.color gold|red|cyan.",
+  "clock": "Round analogue clock face, cream disc, 4 px dark outline, ticks, one hand. pp.from..pp.to in hours: the hand sweeps; pp.glow true adds a gold bloom.",
+  "bar": "Horizontal progress bar with 4 px outline, filled with pp.color (gold|red|cyan) to pp.frac of its width over the shot; pp.label above in FONTS.ui.",
+  "arrow": "Thick outlined curved arrow, pp.color gold|cyan|red, draws on across the shot.",
+  "flag": "Small green check mark badge in a round outlined cream disc with a tiny sparkle; or red cross when pp.bad true.",
+  "calendar": "Small wall calendar page, cream with a red top strip, 4 px outline; pp.text the date in FONTS.title (max 8 chars).",
+  "magnifier": "Outlined magnifying glass with a cream handle and pale glass; pp.s scale; pp.glow true adds a cyan bloom in the lens.",
+  "ring": "Pulsing cyan circle outline, 4 px, soft bloom, that expands and fades each second; pp.s scale.",
+  "scale": "Small balance scale icon, cream, 4 px outline, one pan tipped low; pp.s scale; pp.label text beneath.",
+  "_probe_old": "Icon of the BepiColombo stack: a small gold-foil box body with two dark solar-panel wings, a round grey antenna dish and a silver conical sunshield on top, 4 px outline; pp.s scale; pp.glow true adds an orange thruster flame at the bottom.",
+  "thermo": "Tall outlined thermometer, cream glass tube, blue fluid sunk almost to the bulb, a frost crust on the glass; pp.label text beneath in FONTS.ui; pp.s scale.",
+  "dfly": "Icon of NASA's Dragonfly rotorcraft: a car-sized boxy lander body in warm orange-gold with a dark top deck and a round white high-gain antenna dish on top, two short landing skids, and EIGHT rotors (four arms, each with a stacked coaxial pair of dark blades) at the corners, 4 px dark outline; pp.s scale; pp.spin true blurs all rotors into spinning discs with motion lines; pp.lights true adds a small bright LED panel glowing on the front.",
+  "cam": "Small outlined camera module icon: a dark rounded box with a big round cyan glass lens and a tiny gold rim, 4 px outline; pp.s scale; pp.n optional count (1..9) draws a neat row of that many small camera modules; pp.flash true pops a white flash bloom at p 0.4.",
+  "phone": "Outlined smartphone held up, cream body, dark screen with one small round camera lens on the back corner; pp.s scale; pp.dead true shows a red empty battery icon on the screen; pp.nosignal true shows a crossed-out signal bars icon.",
+  "chute": "Big outlined parachute canopy with orange and cream gores and thin cream lines meeting at a point below; pp.small true draws a small drogue chute; pp.s scale.",
+  "diver": "Outlined vintage brass diving helmet with a round glass port and a few cyan bubbles rising; pp.s scale.",
+  "coffee": "Outlined cream coffee cup on a saucer, filled to the brim with dark brown coffee grounds heaped up like a tiny dune; pp.s scale.",
+  "rtg": "Outlined MMRTG nuclear battery: a dark grey cylinder with eight long thin cooling fins around it and a warm orange glow seeping from the fin gaps, a small yellow radiation trefoil sticker; pp.s scale.",
+  "drill": "Outlined compact drill arm: a grey jointed arm ending in a short silver drill bit with a spiral, small dust puffs where it touches; pp.s scale; pp.spin true spins the bit with motion lines.",
+  "seismo": "Outlined small seismometer puck on three short legs with a cream wavy seismograph line drawing out of it; pp.s scale.",
+  "led": "Outlined LED light bar: a dark strip with six round bulbs in a rainbow from deep red (infrared) through white to violet (ultraviolet), each with a soft bloom; pp.s scale; pp.uv true makes only the violet bulbs glow strongly.",
+  "saturn": "Small outlined pale-gold Saturn with tilted cream rings, 4 px outline; pp.s scale.",
+  "earth": "Small outlined blue-green Earth ball with white cloud swirls, 4 px outline; pp.s scale.",
+  "moon": "Small outlined grey Moon ball with craters, 4 px outline; pp.s scale.",
+  "titanball": "Small outlined Titan ball: a smooth fuzzy orange-gold ball with a soft hazy rim, 4 px outline; pp.s scale.",
+  "sun": "Small outlined yellow Sun disc with short rays and a soft glow, 4 px outline; pp.s scale; pp.dim true makes it smaller and much paler (far away).",
+  "car": "Simple outlined side-view family car silhouette in cream, 4 px outline; pp.s scale.",
+  "grain": "A cluster of five big round dark-brown grains with tiny highlights, like magnified sand, with a thin cream 1 mm scale bar under them; pp.s scale.",
+  "playlist": "Outlined cream music card showing a play button and a very long scrolling list of lines that runs off the bottom; pp.s scale.",
+  "tag": "Outlined cream tag on a short string with pp.text in FONTS.ui (max 12 chars); pp.color gold|cyan|red sets the string and underline.",
+  "parka": "Pip costume overlay: a puffy bright orange winter parka with a cream fur-trimmed hood edge worn over the hoodie, never covering the face, 4 px outline.",
+  "europa": "Small outlined Europa ball: cream-white ice with thin red-brown crack lines, 4 px outline; pp.s scale.",
+  "glowdot": "A small scatter of tiny bright cyan-violet glowing specks on dark sand, softly pulsing; pp.s scale."
+ },
+ "actions": {
+  "lookup": "Pip tilts head back, arms loose, small sway; eyes lift at p 0.2.",
+  "duck": "Pip drops into a crouch with both arms over the head at p 0.15 and holds with a small tremble.",
+  "spin": "Pip turns one slow full rotation across the shot while looking around.",
+  "flinch": "A quick squash and lean away at p 0.2 with arms up, then settles back by p 0.7.",
+  "pointup": "Pip's arm swings up to point up at p 0.2 with a small overshoot.",
+  "shiver": "Pip hugs both arms tight to the body and shivers in small fast side-to-side jitters from p 0.1, with three tiny white breath puffs rising.",
+  "hang": "Pip holds on with both hands raised above the head as if gripping a strap, legs dangling and swinging gently, small sway."
+ },
+ "sfx_new": {},
+ "chapters": [
+  {
+   "n": 0,
+   "title": "COLD OPEN",
+   "sub": "",
+   "music": {
+    "mood": "tense",
+    "energy": 0.8
+   },
+   "vo": {
+    "stability": 0.42,
+    "style": 0.38,
+    "speed": 1.01
+   },
+   "bed": {
+    "clip": "roof_wind",
+    "gain": 0.05
+   }
+  },
+  {
+   "n": 1,
+   "title": "THE RULES",
+   "sub": "Hold on tight",
+   "music": {
+    "mood": "playful",
+    "energy": 0.55
+   },
+   "vo": {
+    "stability": 0.44,
+    "style": 0.42,
+    "speed": 1.0
+   },
+   "bed": {
+    "clip": "roof_wind",
+    "gain": 0.04
+   }
+  },
+  {
+   "n": 2,
+   "title": "THE TRIP",
+   "sub": "Six years out",
+   "music": {
+    "mood": "wonder",
+    "energy": 0.5
+   },
+   "vo": {
+    "stability": 0.47,
+    "style": 0.38,
+    "speed": 0.98
+   },
+   "bed": {
+    "clip": "space_swell",
+    "gain": 0.05
+   }
+  },
+  {
+   "n": 3,
+   "title": "THE DROP",
+   "sub": "No help from home",
+   "music": {
+    "mood": "tense",
+    "energy": 0.8
+   },
+   "vo": {
+    "stability": 0.42,
+    "style": 0.38,
+    "speed": 1.02
+   },
+   "bed": {
+    "clip": "roof_wind",
+    "gain": 0.05
+   }
+  },
+  {
+   "n": 4,
+   "title": "THE AIR",
+   "sub": "Why it flies",
+   "music": {
+    "mood": "mystery",
+    "energy": 0.6
+   },
+   "vo": {
+    "stability": 0.45,
+    "style": 0.38,
+    "speed": 1.0
+   },
+   "bed": {
+    "clip": "roof_wind",
+    "gain": 0.04
+   }
+  },
+  {
+   "n": 5,
+   "title": "THE EYES",
+   "sub": "Seven new cameras",
+   "music": {
+    "mood": "wonder",
+    "energy": 0.55
+   },
+   "vo": {
+    "stability": 0.47,
+    "style": 0.38,
+    "speed": 0.99
+   },
+   "bed": {
+    "clip": "room_tone",
+    "gain": 0.04
+   }
+  },
+  {
+   "n": 6,
+   "title": "THE YELLOW WORLD",
+   "sub": "Bring your own lights",
+   "music": {
+    "mood": "mystery",
+    "energy": 0.5
+   },
+   "vo": {
+    "stability": 0.46,
+    "style": 0.38,
+    "speed": 0.98
+   },
+   "bed": {
+    "clip": "drone_hum",
+    "gain": 0.04
+   }
+  },
+  {
+   "n": 7,
+   "title": "THE HOP",
+   "sub": "Tens of miles in an hour",
+   "music": {
+    "mood": "triumph",
+    "energy": 0.8
+   },
+   "vo": {
+    "stability": 0.43,
+    "style": 0.38,
+    "speed": 1.02
+   },
+   "bed": {
+    "clip": "roof_wind",
+    "gain": 0.05
+   }
+  },
+  {
+   "n": 8,
+   "title": "THE WAIT",
+   "sub": "Methane weather",
+   "music": {
+    "mood": "playful",
+    "energy": 0.5
+   },
+   "vo": {
+    "stability": 0.45,
+    "style": 0.42,
+    "speed": 1.0
+   },
+   "bed": {
+    "clip": "roof_wind",
+    "gain": 0.04
+   }
+  },
+  {
+   "n": 9,
+   "title": "THE DEEP",
+   "sub": "What it's really after",
+   "music": {
+    "mood": "mystery",
+    "energy": 0.5
+   },
+   "vo": {
+    "stability": 0.47,
+    "style": 0.38,
+    "speed": 0.97
+   },
+   "bed": {
+    "clip": "drone_hum",
+    "gain": 0.04
+   }
+  },
+  {
+   "n": 10,
+   "title": "THE BIG PICTURE",
+   "sub": "Seventy miles",
+   "music": {
+    "mood": "triumph",
+    "energy": 0.7
+   },
+   "vo": {
+    "stability": 0.45,
+    "style": 0.38,
+    "speed": 1.0
+   },
+   "bed": {
+    "clip": "space_swell",
+    "gain": 0.05
+   }
+  },
+  {
+   "n": 11,
+   "title": "THE END",
+   "sub": "Ride along?",
+   "music": {
+    "mood": "warm",
+    "energy": 0.5
+   },
+   "vo": {
+    "stability": 0.46,
+    "style": 0.38,
+    "speed": 0.97
+   },
+   "bed": {
+    "clip": "space_swell",
+    "gain": 0.05
+   }
+  }
+ ],
+ "film": [
+  {
+   "id": "S1",
+   "ch": 0,
+   "size": "close",
+   "vo": "You're dangling over Saturn's moon Titan, under a parachute, in orange fog.",
+   "dir": "low, tense, close; stress 'Titan'",
+   "set": "descent",
+   "setp": {
+    "chute": "main",
+    "pose": 0.1,
+    "rotors": 0.0,
+    "t": 0.2,
+    "glow": "orange"
+   },
+   "cam": [
+    [
+     0.374,
+     0.6,
+     1.7
+    ],
+    [
+     0.45,
+     0.604,
+     1.55
+    ]
+   ],
+   "pip": {
+    "x": 0.28,
+    "pose": "stand",
+    "expr": "worried",
+    "rim": "rimL",
+    "to": "stand",
+    "act": "hang"
+   },
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "color": "orange",
+     "text": "TITAN"
+    }
+   ],
+   "sfx": [
+    {
+     "clip": "roof_wind",
+     "at": 0.0,
+     "gain": 0.35
+    },
+    {
+     "clip": "drone_hit",
+     "at": 0.0,
+     "gain": 0.35
+    }
+   ]
+  },
+  {
+   "id": "S2",
+   "ch": 0,
+   "size": "med",
+   "vo": "Below you, a car-sized robot drops out on a metal arm.",
+   "dir": "building; stress 'drops'",
+   "set": "descent",
+   "setp": {
+    "chute": "main",
+    "pose": 0.7,
+    "rotors": 0.0,
+    "t": 0.4,
+    "glow": "gold"
+   },
+   "cam": [
+    [
+     0.507,
+     0.55,
+     1.25
+    ],
+    [
+     0.5,
+     0.493,
+     1.4
+    ]
+   ],
+   "pip": {
+    "x": 0.25,
+    "pose": "crouch",
+    "expr": "shock",
+    "rim": "rimR",
+    "to": "stand"
+   },
+   "text": [
+    {
+     "kind": "label",
+     "slot": "br",
+     "color": "cream",
+     "text": "A CAR-SIZED ROBOT"
+    }
+   ],
+   "sfx": [
+    {
+     "clip": "clink",
+     "at": 0.4,
+     "gain": 0.3
+    }
+   ]
+  },
+  {
+   "id": "S3",
+   "ch": 0,
+   "size": "insert",
+   "vo": "Its eight sets of rotors start to spin.",
+   "dir": "rising tension; stress 'spin'",
+   "set": "descent",
+   "setp": {
+    "chute": "main",
+    "pose": 1.0,
+    "rotors": 0.7,
+    "t": 0.6,
+    "glow": "gold"
+   },
+   "cam": [
+    [
+     0.602,
+     0.45,
+     2.0
+    ],
+    [
+     0.55,
+     0.481,
+     1.8
+    ]
+   ],
+   "pip": {
+    "x": 0.427,
+    "pose": "stand",
+    "expr": "shock",
+    "rim": "rimL",
+    "act": "lookup"
+   },
+   "text": [
+    {
+     "kind": "pill",
+     "slot": "tr",
+     "color": "gold",
+     "label": "ROTORS",
+     "value": "8 SETS"
+    }
+   ],
+   "sfx": [
+    {
+     "clip": "rotor_spin",
+     "at": 0.1,
+     "gain": 0.3
+    }
+   ]
+  },
+  {
+   "id": "S4",
+   "ch": 0,
+   "size": "wide",
+   "vo": "Nobody on Earth can steer it.",
+   "dir": "flat, ominous; stress 'nobody'",
+   "set": "void",
+   "setp": {
+    "glow": "orange"
+   },
+   "cam": [
+    [
+     0.521,
+     0.5,
+     1.0
+    ],
+    [
+     0.5,
+     0.534,
+     1.1
+    ]
+   ],
+   "pip": {
+    "x": 0.3,
+    "pose": "front",
+    "expr": "worried",
+    "rim": "rimR",
+    "to": "shrug"
+   },
+   "props": [
+    {
+     "k": "earth",
+     "x": 0.62,
+     "y": 0.48,
+     "s": 1.0,
+     "z": "back"
+    }
+   ],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "color": "red",
+     "text": "NO PILOT"
+    }
+   ],
+   "sfx": [
+    {
+     "clip": "drone_hit",
+     "at": 0.1,
+     "gain": 0.3
+    }
+   ]
+  },
+  {
+   "id": "S5",
+   "ch": 0,
+   "size": "pullout",
+   "vo": "Home is nearly a billion miles away.",
+   "dir": "hushed; stress 'billion'",
+   "set": "voyage",
+   "setp": {
+    "prog": 1.0,
+    "t": 0.7,
+    "glow": "gold"
+   },
+   "cam": [
+    [
+     0.451,
+     0.5,
+     1.6
+    ],
+    [
+     0.5,
+     0.461,
+     1.0
+    ]
+   ],
+   "pip": {
+    "x": 0.22,
+    "pose": "float",
+    "expr": "tired",
+    "rim": "rimL",
+    "to": "float"
+   },
+   "text": [
+    {
+     "kind": "chip",
+     "slot": "tr",
+     "color": "gold",
+     "text": "~1 BILLION MILES"
+    }
+   ],
+   "sfx": [
+    {
+     "clip": "space_swell",
+     "at": 0.0,
+     "gain": 0.3
+    }
+   ]
+  },
+  {
+   "id": "S6",
+   "ch": 0,
+   "size": "low",
+   "vo": "Every move it makes, it decides on its own.",
+   "dir": "clipped; stress 'its own'",
+   "set": "descent",
+   "setp": {
+    "chute": "main",
+    "pose": 1.0,
+    "rotors": 1.0,
+    "lidar": 0.6,
+    "t": 0.3,
+    "glow": "cyan"
+   },
+   "cam": [
+    [
+     0.514,
+     0.75,
+     1.2
+    ],
+    [
+     0.5,
+     0.693,
+     1.35
+    ]
+   ],
+   "pip": {
+    "x": 0.72,
+    "pose": "stand",
+    "expr": "neutral",
+    "rim": "rimR",
+    "to": "think"
+   },
+   "text": [
+    {
+     "kind": "label",
+     "slot": "bl",
+     "color": "cream",
+     "text": "IT FLIES ITSELF"
+    }
+   ],
+   "sfx": [
+    {
+     "clip": "glitch",
+     "at": 0.3,
+     "gain": 0.2
+    }
+   ]
+  },
+  {
+   "id": "S7",
+   "ch": 0,
+   "size": "high",
+   "vo": "Then it lets go.",
+   "dir": "a beat, then drop; stress 'lets go'",
+   "set": "descent",
+   "setp": {
+    "chute": "main",
+    "pose": 1.0,
+    "rotors": 1.0,
+    "sep": 1.0,
+    "t": 0.6,
+    "glow": "gold"
+   },
+   "cam": [
+    [
+     0.477,
+     0.3,
+     1.1
+    ],
+    [
+     0.5,
+     0.399,
+     1.25
+    ]
+   ],
+   "pip": {
+    "x": 0.3,
+    "pose": "stand",
+    "expr": "shock",
+    "rim": "rimL",
+    "to": "jump"
+   },
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "color": "gold",
+     "text": "RELEASE"
+    }
+   ],
+   "sfx": [
+    {
+     "clip": "fall_whoosh",
+     "at": 0.2,
+     "gain": 0.4
+    },
+    {
+     "clip": "rotor_spin",
+     "at": 0.3,
+     "gain": 0.3
+    }
+   ]
+  },
+  {
+   "id": "S8",
+   "ch": 0,
+   "size": "wide",
+   "vo": "This is Dragonfly, NASA's flying robot for Titan.",
+   "dir": "proud reveal; stress 'Dragonfly'",
+   "set": "titansky",
+   "setp": {
+    "alt": 0.5,
+    "speed": 0.4,
+    "t": 0.3,
+    "glow": "gold"
+   },
+   "cam": [
+    [
+     0.548,
+     0.5,
+     1.0
+    ],
+    [
+     0.5,
+     0.455,
+     1.1
+    ]
+   ],
+   "pip": {
+    "x": 0.2,
+    "pose": "stand",
+    "expr": "happy",
+    "rim": "rimR",
+    "to": "cheer"
+   },
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "color": "gold",
+     "text": "DRAGONFLY"
+    }
+   ],
+   "sfx": [
+    {
+     "clip": "title_boom",
+     "at": 0.1,
+     "gain": 0.35
+    }
+   ]
+  },
+  {
+   "id": "S9",
+   "ch": 0,
+   "size": "med",
+   "vo": "And this month, it got its eyes. Seven brand-new cameras.",
+   "dir": "bright, newsy; stress 'seven'",
+   "set": "lab",
+   "setp": {
+    "cams": 7.0,
+    "t": 0.3,
+    "glow": "cyan"
+   },
+   "cam": [
+    [
+     0.472,
+     0.55,
+     1.25
+    ],
+    [
+     0.5,
+     0.543,
+     1.4
+    ]
+   ],
+   "pip": {
+    "x": 0.22,
+    "pose": "stand",
+    "expr": "happy",
+    "rim": "rimL",
+    "to": "point"
+   },
+   "props": [
+    {
+     "k": "cam",
+     "x": 0.72,
+     "y": 0.68,
+     "s": 0.8,
+     "z": "back",
+     "p": {
+      "n": 7
+     }
+    }
+   ],
+   "text": [
+    {
+     "kind": "chip",
+     "slot": "tr",
+     "color": "cyan",
+     "text": "NASA, 24 NOV 2026"
+    }
+   ],
+   "sfx": [
+    {
+     "clip": "sparkle",
+     "at": 0.1,
+     "gain": 0.3
+    }
+   ]
+  },
+  {
+   "id": "S10",
+   "ch": 0,
+   "size": "pan",
+   "vo": "So what if you rode along, seventy miles across Titan?",
+   "dir": "playful, leaning in; stress 'you'",
+   "set": "route",
+   "setp": {
+    "prog": 0.2,
+    "t": 0.2,
+    "glow": "gold"
+   },
+   "cam": [
+    [
+     0.257,
+     0.5,
+     1.3
+    ],
+    [
+     0.7,
+     0.493,
+     1.3
+    ]
+   ],
+   "pip": {
+    "x": 0.39,
+    "pose": "stand",
+    "expr": "smug",
+    "rim": "rimR",
+    "to": "point"
+   },
+   "props": [
+    {
+     "k": "dfly",
+     "x": 0.78,
+     "y": 0.3,
+     "s": 0.6,
+     "z": "back",
+     "p": {
+      "spin": true
+     }
+    }
+   ],
+   "text": [
+    {
+     "kind": "label",
+     "slot": "br",
+     "color": "cream",
+     "text": "70 MILES ACROSS TITAN"
+    }
+   ],
+   "sfx": [
+    {
+     "clip": "fall_whoosh",
+     "at": 0.2,
+     "gain": 0.3
+    }
+   ]
+  },
+  {
+   "id": "S11",
+   "ch": 1,
+   "size": "med",
+   "vo": "First, the bad news. You ride on the outside.",
+   "dir": "deadpan; stress 'outside'",
+   "set": "titansky",
+   "setp": {
+    "alt": 0.3,
+    "speed": 0.2,
+    "t": 0.4,
+    "glow": "gold"
+   },
+   "cam": [
+    [
+     0.478,
+     0.55,
+     1.25
+    ],
+    [
+     0.5,
+     0.5,
+     1.4
+    ]
+   ],
+   "pip": {
+    "x": 0.24,
+    "pose": "front",
+    "expr": "oops",
+    "rim": "rimL",
+    "to": "shrug"
+   },
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "color": "red",
+     "text": "NO CABIN."
+    }
+   ],
+   "sfx": [
+    {
+     "clip": "buzzer",
+     "at": 0.4,
+     "gain": 0.25
+    }
+   ]
+  },
+  {
+   "id": "S12",
+   "ch": 1,
+   "size": "insert",
+   "vo": "You're clipped to the top deck, next to the big antenna.",
+   "dir": "wry; stress 'antenna'",
+   "set": "void",
+   "setp": {
+    "glow": "gold"
+   },
+   "cam": [
+    [
+     0.577,
+     0.45,
+     2.0
+    ],
+    [
+     0.55,
+     0.454,
+     1.8
+    ]
+   ],
+   "pip": {
+    "x": 0.402,
+    "pose": "crouch",
+    "expr": "tired",
+    "rim": "rimR",
+    "to": "stand",
+    "act": "hang"
+   },
+   "props": [
+    {
+     "k": "dfly",
+     "x": 0.62,
+     "y": 0.5,
+     "s": 1.4,
+     "z": "back"
+    }
+   ],
+   "text": [
+    {
+     "kind": "label",
+     "slot": "br",
+     "color": "cream",
+     "text": "SEAT: THE TOP DECK"
+    }
+   ],
+   "sfx": [
+    {
+     "clip": "clink",
+     "at": 0.3,
+     "gain": 0.3
+    }
+   ]
+  },
+  {
+   "id": "S13",
+   "ch": 1,
+   "size": "close",
+   "vo": "Rule one: it's minus two hundred ninety degrees Fahrenheit out here.",
+   "dir": "firm, counting; stress 'minus two ninety'",
+   "set": "dunes",
+   "setp": {
+    "t": 0.2,
+    "glow": "cyan"
+   },
+   "cam": [
+    [
+     0.365,
+     0.6,
+     1.7
+    ],
+    [
+     0.45,
+     0.569,
+     1.55
+    ]
+   ],
+   "pip": {
+    "x": 0.32,
+    "pose": "stand",
+    "expr": "worried",
+    "rim": "rimL",
+    "to": "stand",
+    "act": "shiver",
+    "over": "parka"
+   },
+   "props": [
+    {
+     "k": "thermo",
+     "x": 0.78,
+     "y": 0.45,
+     "s": 1.0,
+     "z": "back",
+     "p": {
+      "label": "TITAN"
+     }
+    }
+   ],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "color": "cyan",
+     "text": "RULE 1: -290\u00b0F"
+    }
+   ],
+   "sfx": [
+    {
+     "clip": "drone_hit",
+     "at": 0.2,
+     "gain": 0.25
+    }
+   ]
+  },
+  {
+   "id": "S14",
+   "ch": 1,
+   "size": "wide",
+   "vo": "Rule two: you can't call home. It flies itself.",
+   "dir": "serious; stress 'can't call'",
+   "set": "void",
+   "setp": {
+    "glow": "red"
+   },
+   "cam": [
+    [
+     0.505,
+     0.5,
+     1.0
+    ],
+    [
+     0.5,
+     0.462,
+     1.1
+    ]
+   ],
+   "pip": {
+    "x": 0.35,
+    "pose": "stand",
+    "expr": "oops",
+    "rim": "rimR",
+    "to": "hold"
+   },
+   "props": [
+    {
+     "k": "phone",
+     "x": 0.64,
+     "y": 0.5,
+     "s": 1.1,
+     "z": "back",
+     "p": {
+      "nosignal": true
+     }
+    }
+   ],
+   "text": [
+    {
+     "kind": "chip",
+     "slot": "top",
+     "color": "red",
+     "text": "RULE 2: NO CALLS"
+    }
+   ],
+   "sfx": [
+    {
+     "clip": "phone_buzz",
+     "at": 0.3,
+     "gain": 0.25
+    }
+   ]
+  },
+  {
+   "id": "S15",
+   "ch": 1,
+   "size": "high",
+   "vo": "Rule three: you brought one phone camera. Try to keep up.",
+   "dir": "comic, light; stress 'one'",
+   "set": "titansky",
+   "setp": {
+    "alt": 0.6,
+    "speed": 0.3,
+    "t": 0.6,
+    "glow": "gold"
+   },
+   "cam": [
+    [
+     0.508,
+     0.3,
+     1.1
+    ],
+    [
+     0.5,
+     0.369,
+     1.25
+    ]
+   ],
+   "pip": {
+    "x": 0.28,
+    "pose": "stand",
+    "expr": "smug",
+    "rim": "rimL",
+    "to": "hold"
+   },
+   "props": [
+    {
+     "k": "phone",
+     "x": 0.7,
+     "y": 0.55,
+     "s": 0.8,
+     "z": "back"
+    }
+   ],
+   "text": [
+    {
+     "kind": "chip",
+     "slot": "top",
+     "color": "gold",
+     "text": "RULE 3: KEEP UP"
+    }
+   ],
+   "sfx": [
+    {
+     "clip": "copy_click",
+     "at": 0.4,
+     "gain": 0.3
+    }
+   ]
+  },
+  {
+   "id": "S16",
+   "ch": 1,
+   "size": "close",
+   "vo": "Because the robot brought seven.",
+   "dir": "punchline; stress 'seven'",
+   "set": "lab",
+   "setp": {
+    "cams": 7.0,
+    "flash": 0.6,
+    "t": 0.6,
+    "glow": "cyan"
+   },
+   "cam": [
+    [
+     0.363,
+     0.6,
+     1.7
+    ],
+    [
+     0.45,
+     0.632,
+     1.55
+    ]
+   ],
+   "pip": {
+    "x": 0.25,
+    "pose": "front",
+    "expr": "oops",
+    "rim": "rimR",
+    "to": "shrug"
+   },
+   "text": [
+    {
+     "kind": "pill",
+     "slot": "top",
+     "color": "gold",
+     "label": "THE ROBOT BROUGHT",
+     "value": "7 CAMERAS"
+    }
+   ],
+   "sfx": [
+    {
+     "clip": "copy_click",
+     "at": 0.1,
+     "gain": 0.3
+    },
+    {
+     "clip": "copy_click",
+     "at": 0.3,
+     "gain": 0.25
+    }
+   ]
+  },
+  {
+   "id": "S17",
+   "ch": 1,
+   "size": "pullout",
+   "vo": "And the strangest rule of all?",
+   "dir": "sly, slowing; stress 'strangest'",
+   "set": "descent",
+   "setp": {
+    "chute": "main",
+    "pose": 1.0,
+    "rotors": 0.4,
+    "t": 0.8,
+    "glow": "gold"
+   },
+   "cam": [
+    [
+     0.54,
+     0.5,
+     1.6
+    ],
+    [
+     0.5,
+     0.47,
+     1.0
+    ]
+   ],
+   "pip": {
+    "x": 0.7,
+    "pose": "stand",
+    "expr": "smug",
+    "rim": "rimL",
+    "to": "think"
+   },
+   "text": [
+    {
+     "kind": "chip",
+     "slot": "tr",
+     "color": "gold",
+     "text": "THE STRANGE PART"
+    }
+   ],
+   "sfx": [
+    {
+     "clip": "glitch",
+     "at": 0.3,
+     "gain": 0.25
+    }
+   ]
+  },
+  {
+   "id": "S18",
+   "ch": 1,
+   "size": "low",
+   "vo": "Here, flying is easier than driving.",
+   "dir": "the tease; stress 'easier'",
+   "set": "titansky",
+   "setp": {
+    "alt": 0.2,
+    "speed": 0.8,
+    "t": 0.2,
+    "glow": "gold"
+   },
+   "cam": [
+    [
+     0.501,
+     0.75,
+     1.2
+    ],
+    [
+     0.5,
+     0.71,
+     1.35
+    ]
+   ],
+   "pip": {
+    "x": 0.3,
+    "pose": "float",
+    "expr": "cool",
+    "rim": "rimR",
+    "to": "float"
+   },
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "color": "gold",
+     "text": "FLY > DRIVE"
+    }
+   ],
+   "sfx": [
+    {
+     "clip": "rotor_spin",
+     "at": 0.0,
+     "gain": 0.3
+    },
+    {
+     "clip": "fall_whoosh",
+     "at": 0.1,
+     "gain": 0.3
+    }
+   ]
+  },
+  {
+   "id": "S19",
+   "ch": 1,
+   "size": "pan",
+   "vo": "How? Hold that thought. First, you have to get there.",
+   "dir": "brisk pivot; stress 'get there'",
+   "set": "void",
+   "setp": {
+    "glow": "cyan"
+   },
+   "cam": [
+    [
+     0.309,
+     0.5,
+     1.3
+    ],
+    [
+     0.7,
+     0.528,
+     1.3
+    ]
+   ],
+   "pip": {
+    "x": 0.39,
+    "pose": "stand",
+    "expr": "happy",
+    "rim": "rimL",
+    "to": "wave"
+   },
+   "props": [
+    {
+     "k": "saturn",
+     "x": 0.66,
+     "y": 0.45,
+     "s": 1.1,
+     "z": "back"
+    }
+   ],
+   "text": [
+    {
+     "kind": "label",
+     "slot": "br",
+     "color": "cream",
+     "text": "FIRST: GETTING THERE"
+    }
+   ],
+   "sfx": [
+    {
+     "clip": "fall_whoosh",
+     "at": 0.1,
+     "gain": 0.3
+    }
+   ]
+  },
+  {
+   "id": "S20",
+   "ch": 2,
+   "size": "wide",
+   "vo": "Dragonfly is set to launch in July twenty twenty-eight.",
+   "dir": "measured; stress 'July'",
+   "set": "void",
+   "setp": {
+    "glow": "gold"
+   },
+   "cam": [
+    [
+     0.508,
+     0.5,
+     1.0
+    ],
+    [
+     0.5,
+     0.503,
+     1.1
+    ]
+   ],
+   "pip": {
+    "x": 0.25,
+    "pose": "stand",
+    "expr": "neutral",
+    "rim": "rimR",
+    "to": "point"
+   },
+   "props": [
+    {
+     "k": "calendar",
+     "x": 0.6,
+     "y": 0.48,
+     "s": 1.1,
+     "z": "back",
+     "p": {
+      "text": "JUL 2028"
+     }
+    }
+   ],
+   "text": [
+    {
+     "kind": "pill",
+     "slot": "tr",
+     "color": "gold",
+     "label": "LAUNCH",
+     "value": "JULY 2028"
+    }
+   ],
+   "sfx": [
+    {
+     "clip": "counter_tick",
+     "at": 0.1,
+     "gain": 0.25
+    }
+   ]
+  },
+  {
+   "id": "S21",
+   "ch": 2,
+   "size": "pan",
+   "vo": "Then comes a six-year voyage out to Saturn.",
+   "dir": "wonder; stress 'six-year'",
+   "set": "voyage",
+   "setp": {
+    "prog": 0.3,
+    "t": 0.3,
+    "glow": "gold"
+   },
+   "cam": [
+    [
+     0.341,
+     0.5,
+     1.3
+    ],
+    [
+     0.7,
+     0.535,
+     1.3
+    ]
+   ],
+   "pip": {
+    "x": 0.39,
+    "pose": "float",
+    "expr": "tired",
+    "rim": "rimL",
+    "to": "shrug"
+   },
+   "text": [
+    {
+     "kind": "chip",
+     "slot": "tr",
+     "color": "gold",
+     "text": "6-YEAR VOYAGE"
+    }
+   ],
+   "sfx": [
+    {
+     "clip": "space_swell",
+     "at": 0.0,
+     "gain": 0.3
+    }
+   ]
+  },
+  {
+   "id": "S22",
+   "ch": 2,
+   "size": "close",
+   "vo": "Six years, folded up in a capsule, in the dark.",
+   "dir": "comic weariness; stress 'six years'",
+   "set": "voyage",
+   "setp": {
+    "prog": 0.55,
+    "t": 0.6,
+    "glow": "cyan"
+   },
+   "cam": [
+    [
+     0.432,
+     0.6,
+     1.7
+    ],
+    [
+     0.45,
+     0.64,
+     1.55
+    ]
+   ],
+   "pip": {
+    "x": 0.35,
+    "pose": "crouch",
+    "expr": "tired",
+    "rim": "rimR",
+    "to": "crouch"
+   },
+   "text": [
+    {
+     "kind": "label",
+     "slot": "br",
+     "color": "cream",
+     "text": "FOLDED UP. IN THE DARK."
+    }
+   ],
+   "sfx": [
+    {
+     "clip": "tumble",
+     "at": 0.2,
+     "gain": 0.2
+    }
+   ]
+  },
+  {
+   "id": "S23",
+   "ch": 2,
+   "size": "insert",
+   "vo": "Bring a very long playlist.",
+   "dir": "deadpan; stress 'very long'",
+   "set": "void",
+   "setp": {
+    "glow": "gold"
+   },
+   "cam": [
+    [
+     0.611,
+     0.45,
+     2.0
+    ],
+    [
+     0.55,
+     0.422,
+     1.8
+    ]
+   ],
+   "pip": {
+    "x": 0.436,
+    "pose": "stand",
+    "expr": "smug",
+    "rim": "rimL",
+    "to": "hold"
+   },
+   "props": [
+    {
+     "k": "playlist",
+     "x": 0.62,
+     "y": 0.5,
+     "s": 1.2,
+     "z": "back"
+    }
+   ],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "color": "gold",
+     "text": "LONG PLAYLIST"
+    }
+   ],
+   "sfx": [
+    {
+     "clip": "laugh",
+     "at": 0.4,
+     "gain": 0.2
+    }
+   ]
+  },
+  {
+   "id": "S24",
+   "ch": 2,
+   "size": "wide",
+   "vo": "You reach Titan in late twenty thirty-four.",
+   "dir": "arriving, awed; stress 'twenty thirty-four'",
+   "set": "approach",
+   "setp": {
+    "zoom": 0.3,
+    "t": 0.3,
+    "glow": "gold"
+   },
+   "cam": [
+    [
+     0.46,
+     0.5,
+     1.0
+    ],
+    [
+     0.5,
+     0.48,
+     1.1
+    ]
+   ],
+   "pip": {
+    "x": 0.22,
+    "pose": "float",
+    "expr": "happy",
+    "rim": "rimR",
+    "to": "float"
+   },
+   "text": [
+    {
+     "kind": "pill",
+     "slot": "tr",
+     "color": "gold",
+     "label": "ARRIVAL",
+     "value": "LATE 2034"
+    }
+   ],
+   "sfx": [
+    {
+     "clip": "ding",
+     "at": 0.1,
+     "gain": 0.3
+    }
+   ]
+  },
+  {
+   "id": "S25",
+   "ch": 2,
+   "size": "pullout",
+   "vo": "Saturn's biggest moon, wrapped in a thick orange haze.",
+   "dir": "wonder; stress 'orange'",
+   "set": "approach",
+   "setp": {
+    "zoom": 0.7,
+    "t": 0.6,
+    "glow": "orange"
+   },
+   "cam": [
+    [
+     0.528,
+     0.5,
+     1.6
+    ],
+    [
+     0.5,
+     0.506,
+     1.0
+    ]
+   ],
+   "pip": {
+    "x": 0.291,
+    "pose": "stand",
+    "expr": "cool",
+    "rim": "rimL",
+    "act": "lookup"
+   },
+   "text": [
+    {
+     "kind": "label",
+     "slot": "br",
+     "color": "cream",
+     "text": "SATURN'S BIGGEST MOON"
+    }
+   ],
+   "sfx": [
+    {
+     "clip": "sparkle",
+     "at": 0.1,
+     "gain": 0.3
+    }
+   ]
+  },
+  {
+   "id": "S26",
+   "ch": 2,
+   "size": "med",
+   "vo": "Titan is about fifty percent wider than our Moon.",
+   "dir": "clear; stress 'fifty percent'",
+   "set": "void",
+   "setp": {
+    "glow": "gold"
+   },
+   "cam": [
+    [
+     0.545,
+     0.55,
+     1.25
+    ],
+    [
+     0.5,
+     0.546,
+     1.4
+    ]
+   ],
+   "pip": {
+    "x": 0.25,
+    "pose": "stand",
+    "expr": "neutral",
+    "rim": "rimR",
+    "to": "point"
+   },
+   "props": [
+    {
+     "k": "moon",
+     "x": 0.5,
+     "y": 0.5,
+     "s": 0.8,
+     "z": "back"
+    },
+    {
+     "k": "titanball",
+     "x": 0.72,
+     "y": 0.48,
+     "s": 1.2,
+     "z": "back"
+    }
+   ],
+   "text": [
+    {
+     "kind": "chip",
+     "slot": "tr",
+     "color": "gold",
+     "text": "~50% WIDER THAN OUR MOON"
+    }
+   ],
+   "sfx": [
+    {
+     "clip": "pop",
+     "at": 0.1,
+     "gain": 0.3
+    }
+   ]
+  },
+  {
+   "id": "S27",
+   "ch": 2,
+   "size": "high",
+   "vo": "And out here, sunlight is about a hundred times fainter.",
+   "dir": "hushed; stress 'hundred'",
+   "set": "dunes",
+   "setp": {
+    "t": 0.5,
+    "glow": "gold"
+   },
+   "cam": [
+    [
+     0.54,
+     0.3,
+     1.1
+    ],
+    [
+     0.5,
+     0.43,
+     1.25
+    ]
+   ],
+   "pip": {
+    "x": 0.3,
+    "pose": "stand",
+    "expr": "worried",
+    "rim": "rimL",
+    "act": "lookup"
+   },
+   "props": [
+    {
+     "k": "sun",
+     "x": 0.78,
+     "y": 0.25,
+     "s": 0.7,
+     "z": "back",
+     "p": {
+      "dim": true
+     }
+    }
+   ],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "color": "gold",
+     "text": "100x FAINTER"
+    }
+   ],
+   "sfx": [
+    {
+     "clip": "power_down",
+     "at": 0.1,
+     "gain": 0.25
+    }
+   ]
+  },
+  {
+   "id": "S28",
+   "ch": 2,
+   "size": "tilt",
+   "vo": "Light from the Sun takes about eighty minutes to get here.",
+   "dir": "measured; stress 'eighty minutes'",
+   "set": "void",
+   "setp": {
+    "glow": "gold"
+   },
+   "cam": [
+    [
+     0.487,
+     0.8,
+     1.3
+    ],
+    [
+     0.5,
+     0.23,
+     1.3
+    ]
+   ],
+   "pip": {
+    "x": 0.3,
+    "pose": "stand",
+    "expr": "neutral",
+    "rim": "rimR",
+    "to": "think"
+   },
+   "props": [
+    {
+     "k": "clock",
+     "x": 0.62,
+     "y": 0.5,
+     "s": 1.0,
+     "z": "back",
+     "p": {
+      "from": 0,
+      "to": 1.33
+     }
+    }
+   ],
+   "text": [
+    {
+     "kind": "pill",
+     "slot": "tr",
+     "color": "gold",
+     "label": "SUNLIGHT",
+     "value": "~80 MIN TRIP"
+    }
+   ],
+   "sfx": [
+    {
+     "clip": "counter_tick",
+     "at": 0.1,
+     "gain": 0.25
+    }
+   ]
+  },
+  {
+   "id": "S29",
+   "ch": 2,
+   "size": "close",
+   "vo": "Remember that. It matters more than you think.",
+   "dir": "teasing loop; stress 'remember'",
+   "set": "approach",
+   "setp": {
+    "entry": 0.2,
+    "zoom": 0.9,
+    "t": 0.8,
+    "glow": "gold"
+   },
+   "cam": [
+    [
+     0.384,
+     0.6,
+     1.7
+    ],
+    [
+     0.45,
+     0.589,
+     1.55
+    ]
+   ],
+   "pip": {
+    "x": 0.603,
+    "pose": "stand",
+    "expr": "smug",
+    "rim": "rimL",
+    "to": "point"
+   },
+   "text": [
+    {
+     "kind": "label",
+     "slot": "bl",
+     "color": "cream",
+     "text": "REMEMBER THIS"
+    }
+   ],
+   "sfx": [
+    {
+     "clip": "drone_hit",
+     "at": 0.1,
+     "gain": 0.3
+    }
+   ]
+  },
+  {
+   "id": "S30",
+   "ch": 3,
+   "size": "med",
+   "vo": "Your capsule hits Titan's air, heat shield first.",
+   "dir": "sudden, loud; stress 'heat shield'",
+   "set": "approach",
+   "setp": {
+    "entry": 1.0,
+    "zoom": 1.0,
+    "t": 0.4,
+    "glow": "orange"
+   },
+   "cam": [
+    [
+     0.451,
+     0.55,
+     1.25
+    ],
+    [
+     0.5,
+     0.481,
+     1.4
+    ]
+   ],
+   "pip": {
+    "x": 0.25,
+    "pose": "crouch",
+    "expr": "shock",
+    "rim": "rimR",
+    "to": "stand",
+    "act": "flinch"
+   },
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "color": "orange",
+     "text": "ENTRY"
+    }
+   ],
+   "sfx": [
+    {
+     "clip": "fireball_roar",
+     "at": 0.1,
+     "gain": 0.35
+    },
+    {
+     "clip": "fall_whoosh",
+     "at": 0.2,
+     "gain": 0.55
+    }
+   ]
+  },
+  {
+   "id": "S31",
+   "ch": 3,
+   "size": "pan",
+   "vo": "A small drogue parachute pops out to slow you down.",
+   "dir": "quick; stress 'drogue'",
+   "set": "descent",
+   "setp": {
+    "chute": "drogue",
+    "pose": 0.0,
+    "rotors": 0.0,
+    "t": 0.2,
+    "glow": "orange"
+   },
+   "cam": [
+    [
+     0.265,
+     0.5,
+     1.3
+    ],
+    [
+     0.7,
+     0.472,
+     1.3
+    ]
+   ],
+   "pip": {
+    "x": 0.39,
+    "pose": "stand",
+    "expr": "worried",
+    "rim": "rimL",
+    "act": "lookup"
+   },
+   "props": [
+    {
+     "k": "chute",
+     "x": 0.75,
+     "y": 0.3,
+     "s": 0.8,
+     "z": "back",
+     "p": {
+      "small": true
+     }
+    }
+   ],
+   "text": [
+    {
+     "kind": "label",
+     "slot": "br",
+     "color": "cream",
+     "text": "1: DROGUE CHUTE"
+    }
+   ],
+   "sfx": [
+    {
+     "clip": "pop",
+     "at": 0.1,
+     "gain": 0.3
+    }
+   ]
+  },
+  {
+   "id": "S32",
+   "ch": 3,
+   "size": "wide",
+   "vo": "Then the big main parachute.",
+   "dir": "relief; stress 'main'",
+   "set": "descent",
+   "setp": {
+    "chute": "main",
+    "pose": 0.0,
+    "rotors": 0.0,
+    "t": 0.5,
+    "glow": "gold"
+   },
+   "cam": [
+    [
+     0.525,
+     0.5,
+     1.0
+    ],
+    [
+     0.5,
+     0.473,
+     1.1
+    ]
+   ],
+   "pip": {
+    "x": 0.22,
+    "pose": "float",
+    "expr": "happy",
+    "rim": "rimR",
+    "to": "float"
+   },
+   "text": [
+    {
+     "kind": "label",
+     "slot": "br",
+     "color": "cream",
+     "text": "2: MAIN CHUTE"
+    }
+   ],
+   "sfx": [
+    {
+     "clip": "fall_whoosh",
+     "at": 0.1,
+     "gain": 0.3
+    }
+   ]
+  },
+  {
+   "id": "S33",
+   "ch": 3,
+   "size": "tilt",
+   "vo": "The heat shield drops away beneath you.",
+   "dir": "watching it fall; stress 'drops away'",
+   "set": "descent",
+   "setp": {
+    "chute": "main",
+    "pose": 0.0,
+    "shield": 1.0,
+    "t": 0.7,
+    "glow": "gold"
+   },
+   "cam": [
+    [
+     0.49,
+     0.8,
+     1.3
+    ],
+    [
+     0.5,
+     0.282,
+     1.3
+    ]
+   ],
+   "pip": {
+    "x": 0.3,
+    "pose": "crouch",
+    "expr": "shock",
+    "rim": "rimL",
+    "to": "crouch"
+   },
+   "text": [
+    {
+     "kind": "chip",
+     "slot": "tr",
+     "color": "gold",
+     "text": "HEAT SHIELD: GONE"
+    }
+   ],
+   "sfx": [
+    {
+     "clip": "fall_whoosh",
+     "at": 0.2,
+     "gain": 0.3
+    }
+   ]
+  },
+  {
+   "id": "S34",
+   "ch": 3,
+   "size": "close",
+   "vo": "Now the tricky part. Dragonfly is still tucked inside the backshell.",
+   "dir": "careful; stress 'tricky'",
+   "set": "descent",
+   "setp": {
+    "chute": "main",
+    "pose": 0.0,
+    "rotors": 0.0,
+    "t": 0.9,
+    "glow": "cyan"
+   },
+   "cam": [
+    [
+     0.384,
+     0.6,
+     1.7
+    ],
+    [
+     0.45,
+     0.637,
+     1.55
+    ]
+   ],
+   "pip": {
+    "x": 0.603,
+    "pose": "stand",
+    "expr": "worried",
+    "rim": "rimR",
+    "to": "think"
+   },
+   "text": [
+    {
+     "kind": "chip",
+     "slot": "top",
+     "color": "cyan",
+     "text": "STILL TUCKED IN"
+    }
+   ],
+   "sfx": [
+    {
+     "clip": "drone_hit",
+     "at": 0.1,
+     "gain": 0.3
+    }
+   ]
+  },
+  {
+   "id": "S35",
+   "ch": 3,
+   "size": "insert",
+   "vo": "A pose mechanism lowers it out on a metal frame.",
+   "dir": "mechanical, steady; stress 'lowers'",
+   "set": "descent",
+   "setp": {
+    "chute": "main",
+    "pose": 0.8,
+    "rotors": 0.0,
+    "t": 0.2,
+    "glow": "gold"
+   },
+   "cam": [
+    [
+     0.619,
+     0.45,
+     2.0
+    ],
+    [
+     0.55,
+     0.475,
+     1.8
+    ]
+   ],
+   "pip": {
+    "x": 0.444,
+    "pose": "stand",
+    "expr": "neutral",
+    "rim": "rimL",
+    "to": "point"
+   },
+   "text": [
+    {
+     "kind": "label",
+     "slot": "br",
+     "color": "cream",
+     "text": "THE POSE MECHANISM"
+    }
+   ],
+   "sfx": [
+    {
+     "clip": "window_whirr",
+     "at": 0.2,
+     "gain": 0.3
+    }
+   ]
+  },
+  {
+   "id": "S36",
+   "ch": 3,
+   "size": "low",
+   "vo": "Its rotors spin up while you're all still hanging there.",
+   "dir": "rising; stress 'still hanging'",
+   "set": "descent",
+   "setp": {
+    "chute": "main",
+    "pose": 1.0,
+    "rotors": 1.0,
+    "t": 0.5,
+    "glow": "gold"
+   },
+   "cam": [
+    [
+     0.534,
+     0.75,
+     1.2
+    ],
+    [
+     0.5,
+     0.722,
+     1.35
+    ]
+   ],
+   "pip": {
+    "x": 0.3,
+    "pose": "stand",
+    "expr": "shock",
+    "rim": "rimR",
+    "to": "stand",
+    "act": "hang"
+   },
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "color": "gold",
+     "text": "SPIN UP"
+    }
+   ],
+   "sfx": [
+    {
+     "clip": "rotor_spin",
+     "at": 0.1,
+     "gain": 0.3
+    }
+   ]
+  },
+  {
+   "id": "S37",
+   "ch": 3,
+   "size": "pullout",
+   "vo": "Then, release. It flies down on its own power.",
+   "dir": "triumphant drop; stress 'its own power'",
+   "set": "descent",
+   "setp": {
+    "chute": "main",
+    "pose": 1.0,
+    "rotors": 1.0,
+    "sep": 0.9,
+    "t": 0.8,
+    "glow": "gold"
+   },
+   "cam": [
+    [
+     0.456,
+     0.5,
+     1.6
+    ],
+    [
+     0.5,
+     0.514,
+     1.0
+    ]
+   ],
+   "pip": {
+    "x": 0.25,
+    "pose": "float",
+    "expr": "happy",
+    "rim": "rimL",
+    "to": "float"
+   },
+   "text": [
+    {
+     "kind": "chip",
+     "slot": "tr",
+     "color": "gold",
+     "text": "ON ITS OWN POWER"
+    }
+   ],
+   "sfx": [
+    {
+     "clip": "fall_whoosh",
+     "at": 0.1,
+     "gain": 0.3
+    },
+    {
+     "clip": "rotor_spin",
+     "at": 0.2,
+     "gain": 0.25
+    }
+   ]
+  },
+  {
+   "id": "S38",
+   "ch": 3,
+   "size": "high",
+   "vo": "Lasers check the ground below. That's its lidar.",
+   "dir": "clear; stress 'lidar'",
+   "set": "descent",
+   "setp": {
+    "chute": "main",
+    "pose": 1.0,
+    "rotors": 1.0,
+    "sep": 1.0,
+    "lidar": 1.0,
+    "t": 0.4,
+    "glow": "cyan"
+   },
+   "cam": [
+    [
+     0.481,
+     0.3,
+     1.1
+    ],
+    [
+     0.5,
+     0.403,
+     1.25
+    ]
+   ],
+   "pip": {
+    "x": 0.7,
+    "pose": "stand",
+    "expr": "cool",
+    "rim": "rimR",
+    "to": "point"
+   },
+   "text": [
+    {
+     "kind": "label",
+     "slot": "bl",
+     "color": "cream",
+     "text": "LIDAR SCANS THE GROUND"
+    }
+   ],
+   "sfx": [
+    {
+     "clip": "select_draw",
+     "at": 0.2,
+     "gain": 0.25
+    }
+   ]
+  },
+  {
+   "id": "S39",
+   "ch": 3,
+   "size": "med",
+   "vo": "NASA engineers call this first flight the hardest one.",
+   "dir": "serious; stress 'hardest'",
+   "set": "void",
+   "setp": {
+    "glow": "red"
+   },
+   "cam": [
+    [
+     0.454,
+     0.55,
+     1.25
+    ],
+    [
+     0.5,
+     0.538,
+     1.4
+    ]
+   ],
+   "pip": {
+    "x": 0.3,
+    "pose": "front",
+    "expr": "worried",
+    "rim": "rimL",
+    "to": "front"
+   },
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "color": "red",
+     "text": "HARDEST FLIGHT"
+    }
+   ],
+   "sfx": [
+    {
+     "clip": "drone_hit",
+     "at": 0.1,
+     "gain": 0.3
+    }
+   ]
+  },
+  {
+   "id": "S40",
+   "ch": 3,
+   "size": "wide",
+   "vo": "It uses every flight sensor on the lander at once.",
+   "dir": "quick list feel; stress 'every'",
+   "set": "camdiagram",
+   "setp": {
+    "hl": 4.0,
+    "t": 0.3,
+    "glow": "cyan"
+   },
+   "cam": [
+    [
+     0.487,
+     0.5,
+     1.0
+    ],
+    [
+     0.5,
+     0.47,
+     1.1
+    ]
+   ],
+   "pip": {
+    "x": 0.2,
+    "pose": "stand",
+    "expr": "neutral",
+    "rim": "rimR",
+    "to": "point"
+   },
+   "text": [
+    {
+     "kind": "chip",
+     "slot": "tr",
+     "color": "cyan",
+     "text": "EVERY SENSOR AT ONCE"
+    }
+   ],
+   "sfx": [
+    {
+     "clip": "typing_dots",
+     "at": 0.1,
+     "gain": 0.25
+    }
+   ]
+  },
+  {
+   "id": "S41",
+   "ch": 3,
+   "size": "pan",
+   "vo": "And nobody can help.",
+   "dir": "flat; stress 'nobody'",
+   "set": "void",
+   "setp": {
+    "glow": "orange"
+   },
+   "cam": [
+    [
+     0.322,
+     0.5,
+     1.3
+    ],
+    [
+     0.7,
+     0.464,
+     1.3
+    ]
+   ],
+   "pip": {
+    "x": 0.39,
+    "pose": "stand",
+    "expr": "tired",
+    "rim": "rimL",
+    "to": "shrug"
+   },
+   "props": [
+    {
+     "k": "phone",
+     "x": 0.62,
+     "y": 0.5,
+     "s": 0.9,
+     "z": "back",
+     "p": {
+      "nosignal": true
+     }
+    }
+   ],
+   "text": [
+    {
+     "kind": "label",
+     "slot": "br",
+     "color": "cream",
+     "text": "NO HELP FROM EARTH"
+    }
+   ],
+   "sfx": [
+    {
+     "clip": "power_down",
+     "at": 0.1,
+     "gain": 0.25
+    }
+   ]
+  },
+  {
+   "id": "S42",
+   "ch": 3,
+   "size": "close",
+   "vo": "Everything on Titan has to happen on its own.",
+   "dir": "quoting the engineer; stress 'everything'",
+   "set": "titansky",
+   "setp": {
+    "alt": 0.4,
+    "speed": 0.3,
+    "lights": 0.4,
+    "t": 0.1,
+    "glow": "cyan"
+   },
+   "cam": [
+    [
+     0.404,
+     0.6,
+     1.7
+    ],
+    [
+     0.45,
+     0.584,
+     1.55
+    ]
+   ],
+   "pip": {
+    "x": 0.3,
+    "pose": "stand",
+    "expr": "cool",
+    "rim": "rimR",
+    "to": "cheer"
+   },
+   "text": [
+    {
+     "kind": "chip",
+     "slot": "top",
+     "color": "cyan",
+     "text": "100% AUTONOMOUS"
+    }
+   ],
+   "sfx": [
+    {
+     "clip": "ding",
+     "at": 0.1,
+     "gain": 0.3
+    }
+   ]
+  },
+  {
+   "id": "S43",
+   "ch": 3,
+   "size": "tilt",
+   "vo": "In October, the team flew that whole first flight in a simulation.",
+   "dir": "newsy; stress 'simulation'",
+   "set": "lab",
+   "setp": {
+    "cams": 2.0,
+    "t": 0.5,
+    "glow": "cyan"
+   },
+   "cam": [
+    [
+     0.503,
+     0.8,
+     1.3
+    ],
+    [
+     0.5,
+     0.275,
+     1.3
+    ]
+   ],
+   "pip": {
+    "x": 0.24,
+    "pose": "stand",
+    "expr": "happy",
+    "rim": "rimL",
+    "to": "point"
+   },
+   "text": [
+    {
+     "kind": "chip",
+     "slot": "tr",
+     "color": "cyan",
+     "text": "NASA SIM, OCT 2026"
+    }
+   ],
+   "sfx": [
+    {
+     "clip": "copy_click",
+     "at": 0.2,
+     "gain": 0.25
+    }
+   ]
+  },
+  {
+   "id": "S44",
+   "ch": 3,
+   "size": "med",
+   "vo": "On a computer testbed, it found a safe spot and landed.",
+   "dir": "pleased; stress 'safe spot'",
+   "set": "route",
+   "setp": {
+    "prog": 0.1,
+    "t": 0.6,
+    "glow": "gold"
+   },
+   "cam": [
+    [
+     0.463,
+     0.55,
+     1.25
+    ],
+    [
+     0.5,
+     0.493,
+     1.4
+    ]
+   ],
+   "pip": {
+    "x": 0.3,
+    "pose": "front",
+    "expr": "happy",
+    "rim": "rimR",
+    "to": "shrug"
+   },
+   "props": [
+    {
+     "k": "flag",
+     "x": 0.75,
+     "y": 0.3,
+     "s": 0.9,
+     "z": "back"
+    }
+   ],
+   "text": [
+    {
+     "kind": "label",
+     "slot": "br",
+     "color": "cream",
+     "text": "SIMULATED LANDING: OK"
+    }
+   ],
+   "sfx": [
+    {
+     "clip": "land",
+     "at": 0.3,
+     "gain": 0.3
+    }
+   ]
+  },
+  {
+   "id": "S45",
+   "ch": 3,
+   "size": "wide",
+   "vo": "Your real landing comes in twenty thirty-four. No pressure.",
+   "dir": "deadpan joke; stress 'no pressure'",
+   "set": "dunes",
+   "setp": {
+    "scan": 0.6,
+    "t": 0.3,
+    "glow": "gold"
+   },
+   "cam": [
+    [
+     0.532,
+     0.5,
+     1.0
+    ],
+    [
+     0.5,
+     0.476,
+     1.1
+    ]
+   ],
+   "pip": {
+    "x": 0.25,
+    "pose": "stand",
+    "expr": "smug",
+    "rim": "rimL",
+    "to": "shrug"
+   },
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "color": "gold",
+     "text": "NO PRESSURE."
+    }
+   ],
+   "sfx": [
+    {
+     "clip": "land",
+     "at": 0.3,
+     "gain": 0.35
+    },
+    {
+     "clip": "laugh",
+     "at": 0.6,
+     "gain": 0.2
+    }
+   ]
+  },
+  {
+   "id": "S46",
+   "ch": 4,
+   "size": "pan",
+   "vo": "So why fly here at all? Rovers on Mars just drive.",
+   "dir": "curious; stress 'why fly'",
+   "set": "void",
+   "setp": {
+    "glow": "orange"
+   },
+   "cam": [
+    [
+     0.32,
+     0.5,
+     1.3
+    ],
+    [
+     0.7,
+     0.455,
+     1.3
+    ]
+   ],
+   "pip": {
+    "x": 0.39,
+    "pose": "stand",
+    "expr": "neutral",
+    "rim": "rimR",
+    "to": "think"
+   },
+   "text": [
+    {
+     "kind": "label",
+     "slot": "br",
+     "color": "cream",
+     "text": "WHY NOT A ROVER?"
+    }
+   ],
+   "sfx": [
+    {
+     "clip": "rover_roll",
+     "at": 0.2,
+     "gain": 0.3
+    }
+   ]
+  },
+  {
+   "id": "S47",
+   "ch": 4,
+   "size": "med",
+   "vo": "Here's the twist. On Titan, flying is the easy way.",
+   "dir": "reveal; stress 'easy'",
+   "set": "titansky",
+   "setp": {
+    "alt": 0.4,
+    "speed": 0.6,
+    "t": 0.5,
+    "glow": "gold"
+   },
+   "cam": [
+    [
+     0.505,
+     0.55,
+     1.25
+    ],
+    [
+     0.5,
+     0.463,
+     1.4
+    ]
+   ],
+   "pip": {
+    "x": 0.25,
+    "pose": "float",
+    "expr": "smug",
+    "rim": "rimL",
+    "to": "float"
+   },
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "color": "gold",
+     "text": "THE TWIST"
+    }
+   ],
+   "sfx": [
+    {
+     "clip": "glitch",
+     "at": 0.2,
+     "gain": 0.25
+    },
+    {
+     "clip": "sparkle",
+     "at": 0.1,
+     "gain": 0.3
+    }
+   ]
+  },
+  {
+   "id": "S48",
+   "ch": 4,
+   "size": "close",
+   "vo": "The air is thick. Really thick.",
+   "dir": "heavy; stress 'really'",
+   "set": "compare",
+   "setp": {
+    "grow": 0.2,
+    "t": 0.2,
+    "glow": "gold"
+   },
+   "cam": [
+    [
+     0.375,
+     0.6,
+     1.7
+    ],
+    [
+     0.45,
+     0.603,
+     1.55
+    ]
+   ],
+   "pip": {
+    "x": 0.594,
+    "pose": "stand",
+    "expr": "shock",
+    "rim": "rimR",
+    "to": "stand"
+   },
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "color": "orange",
+     "text": "THICK AIR"
+    }
+   ],
+   "sfx": [
+    {
+     "clip": "drone_hit",
+     "at": 0.1,
+     "gain": 0.3
+    }
+   ]
+  },
+  {
+   "id": "S49",
+   "ch": 4,
+   "size": "wide",
+   "vo": "The pressure at the ground is about sixty percent higher than Earth's.",
+   "dir": "clear; stress 'sixty'",
+   "set": "void",
+   "setp": {
+    "glow": "gold"
+   },
+   "cam": [
+    [
+     0.464,
+     0.5,
+     1.0
+    ],
+    [
+     0.5,
+     0.548,
+     1.1
+    ]
+   ],
+   "pip": {
+    "x": 0.22,
+    "pose": "stand",
+    "expr": "neutral",
+    "rim": "rimL",
+    "to": "point"
+   },
+   "props": [
+    {
+     "k": "bar",
+     "x": 0.55,
+     "y": 0.5,
+     "s": 1.2,
+     "z": "back",
+     "p": {
+      "frac": 0.8,
+      "label": "TITAN",
+      "color": "gold"
+     }
+    }
+   ],
+   "text": [
+    {
+     "kind": "pill",
+     "slot": "tr",
+     "color": "gold",
+     "label": "PRESSURE",
+     "value": "+60% VS EARTH"
+    }
+   ],
+   "sfx": [
+    {
+     "clip": "counter_tick",
+     "at": 0.1,
+     "gain": 0.25
+    }
+   ]
+  },
+  {
+   "id": "S50",
+   "ch": 4,
+   "size": "insert",
+   "vo": "It feels like swimming fifteen meters under the sea.",
+   "dir": "vivid; stress 'fifteen meters'",
+   "set": "void",
+   "setp": {
+    "glow": "cyan"
+   },
+   "cam": [
+    [
+     0.606,
+     0.45,
+     2.0
+    ],
+    [
+     0.55,
+     0.461,
+     1.8
+    ]
+   ],
+   "pip": {
+    "x": 0.431,
+    "pose": "float",
+    "expr": "oops",
+    "rim": "rimR",
+    "to": "shrug"
+   },
+   "props": [
+    {
+     "k": "diver",
+     "x": 0.64,
+     "y": 0.5,
+     "s": 1.2,
+     "z": "back"
+    }
+   ],
+   "text": [
+    {
+     "kind": "chip",
+     "slot": "top",
+     "color": "cyan",
+     "text": "15 M UNDERWATER"
+    }
+   ],
+   "sfx": [
+    {
+     "clip": "water_pour",
+     "at": 0.2,
+     "gain": 0.25
+    }
+   ]
+  },
+  {
+   "id": "S51",
+   "ch": 4,
+   "size": "tilt",
+   "vo": "And Titan's air reaches ten times higher than Earth's.",
+   "dir": "building; stress 'ten times'",
+   "set": "compare",
+   "setp": {
+    "grow": 1.0,
+    "t": 0.6,
+    "glow": "gold"
+   },
+   "cam": [
+    [
+     0.46,
+     0.8,
+     1.3
+    ],
+    [
+     0.5,
+     0.238,
+     1.3
+    ]
+   ],
+   "pip": {
+    "x": 0.3,
+    "pose": "stand",
+    "expr": "happy",
+    "rim": "rimL",
+    "to": "pointUp"
+   },
+   "text": [
+    {
+     "kind": "chip",
+     "slot": "tr",
+     "color": "gold",
+     "text": "10x TALLER AIR"
+    }
+   ],
+   "sfx": [
+    {
+     "clip": "space_swell",
+     "at": 0.1,
+     "gain": 0.3
+    }
+   ]
+  },
+  {
+   "id": "S52",
+   "ch": 4,
+   "size": "pullout",
+   "vo": "Up to about six hundred kilometers into space.",
+   "dir": "awed; stress 'six hundred'",
+   "set": "approach",
+   "setp": {
+    "zoom": 0.5,
+    "t": 0.4,
+    "glow": "orange"
+   },
+   "cam": [
+    [
+     0.542,
+     0.5,
+     1.6
+    ],
+    [
+     0.5,
+     0.481,
+     1.0
+    ]
+   ],
+   "pip": {
+    "x": 0.305,
+    "pose": "float",
+    "expr": "cool",
+    "rim": "rimR",
+    "to": "float"
+   },
+   "text": [
+    {
+     "kind": "pill",
+     "slot": "tr",
+     "color": "gold",
+     "label": "HAZE UP TO",
+     "value": "~600 KM"
+    }
+   ],
+   "sfx": [
+    {
+     "clip": "ding",
+     "at": 0.1,
+     "gain": 0.3
+    }
+   ]
+  },
+  {
+   "id": "S53",
+   "ch": 4,
+   "size": "high",
+   "vo": "Thick, calm air, plus low gravity.",
+   "dir": "steady build; stress 'low gravity'",
+   "set": "titansky",
+   "setp": {
+    "alt": 0.8,
+    "speed": 0.2,
+    "t": 0.3,
+    "glow": "gold"
+   },
+   "cam": [
+    [
+     0.453,
+     0.3,
+     1.1
+    ],
+    [
+     0.5,
+     0.403,
+     1.25
+    ]
+   ],
+   "pip": {
+    "x": 0.35,
+    "pose": "stand",
+    "expr": "happy",
+    "rim": "rimL",
+    "to": "jump"
+   },
+   "text": [
+    {
+     "kind": "label",
+     "slot": "br",
+     "color": "cream",
+     "text": "THICK AIR + LOW GRAVITY"
+    }
+   ],
+   "sfx": [
+    {
+     "clip": "pop",
+     "at": 0.1,
+     "gain": 0.3
+    }
+   ]
+  },
+  {
+   "id": "S54",
+   "ch": 4,
+   "size": "wide",
+   "vo": "NASA says that makes flying the ideal way to get around.",
+   "dir": "payoff, confident; stress 'ideal'",
+   "set": "titansky",
+   "setp": {
+    "alt": 0.6,
+    "speed": 0.7,
+    "t": 0.7,
+    "glow": "gold"
+   },
+   "cam": [
+    [
+     0.483,
+     0.5,
+     1.0
+    ],
+    [
+     0.5,
+     0.522,
+     1.1
+    ]
+   ],
+   "pip": {
+    "x": 0.25,
+    "pose": "float",
+    "expr": "smug",
+    "rim": "rimR",
+    "to": "float"
+   },
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "color": "gold",
+     "text": "FLYING: IDEAL"
+    }
+   ],
+   "sfx": [
+    {
+     "clip": "rotor_spin",
+     "at": 0.1,
+     "gain": 0.3
+    },
+    {
+     "clip": "title_boom",
+     "at": 0.2,
+     "gain": 0.3
+    }
+   ]
+  },
+  {
+   "id": "S55",
+   "ch": 4,
+   "size": "low",
+   "vo": "A rover would crawl over rough, sandy ground.",
+   "dir": "slow, comic drag; stress 'crawl'",
+   "set": "dunes",
+   "setp": {
+    "t": 0.3,
+    "glow": "gold"
+   },
+   "cam": [
+    [
+     0.498,
+     0.75,
+     1.2
+    ],
+    [
+     0.5,
+     0.747,
+     1.35
+    ]
+   ],
+   "pip": {
+    "x": 0.3,
+    "pose": "stand",
+    "expr": "tired",
+    "rim": "rimL",
+    "to": "shrug"
+   },
+   "text": [
+    {
+     "kind": "label",
+     "slot": "br",
+     "color": "cream",
+     "text": "ROVER: SLOW CRAWL"
+    }
+   ],
+   "sfx": [
+    {
+     "clip": "rover_roll",
+     "at": 0.1,
+     "gain": 0.3
+    }
+   ]
+  },
+  {
+   "id": "S56",
+   "ch": 4,
+   "size": "pan",
+   "vo": "Dragonfly just hops over it.",
+   "dir": "quick, smug; stress 'hops'",
+   "set": "titansky",
+   "setp": {
+    "alt": 0.3,
+    "speed": 0.9,
+    "t": 0.9,
+    "glow": "gold"
+   },
+   "cam": [
+    [
+     0.33,
+     0.5,
+     1.3
+    ],
+    [
+     0.7,
+     0.487,
+     1.3
+    ]
+   ],
+   "pip": {
+    "x": 0.39,
+    "pose": "stand",
+    "expr": "cool",
+    "rim": "rimR",
+    "to": "cheer"
+   },
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "color": "gold",
+     "text": "HOP."
+    }
+   ],
+   "sfx": [
+    {
+     "clip": "fall_whoosh",
+     "at": 0.1,
+     "gain": 0.3
+    },
+    {
+     "clip": "rotor_spin",
+     "at": 0.1,
+     "gain": 0.3
+    }
+   ]
+  },
+  {
+   "id": "S57",
+   "ch": 4,
+   "size": "med",
+   "vo": "It weighs about eight hundred seventy-five kilograms.",
+   "dir": "measured; stress 'eight seventy-five'",
+   "set": "void",
+   "setp": {
+    "glow": "gold"
+   },
+   "cam": [
+    [
+     0.487,
+     0.55,
+     1.25
+    ],
+    [
+     0.5,
+     0.452,
+     1.4
+    ]
+   ],
+   "pip": {
+    "x": 0.22,
+    "pose": "stand",
+    "expr": "neutral",
+    "rim": "rimL",
+    "to": "point"
+   },
+   "props": [
+    {
+     "k": "counter",
+     "x": 0.55,
+     "y": 0.45,
+     "s": 0.9,
+     "z": "back",
+     "p": {
+      "from": 0,
+      "to": 875,
+      "label": "KILOGRAMS",
+      "color": "gold"
+     }
+    }
+   ],
+   "text": [
+    {
+     "kind": "pill",
+     "slot": "tr",
+     "color": "gold",
+     "label": "MASS",
+     "value": "875 KG"
+    }
+   ],
+   "sfx": [
+    {
+     "clip": "counter_tick",
+     "at": 0.1,
+     "gain": 0.25
+    }
+   ]
+  },
+  {
+   "id": "S58",
+   "ch": 4,
+   "size": "pullout",
+   "vo": "About the size of a car, with eight sets of blades.",
+   "dir": "clear; stress 'eight'",
+   "set": "void",
+   "setp": {
+    "glow": "cyan"
+   },
+   "cam": [
+    [
+     0.532,
+     0.5,
+     1.6
+    ],
+    [
+     0.5,
+     0.46,
+     1.0
+    ]
+   ],
+   "pip": {
+    "x": 0.295,
+    "pose": "front",
+    "expr": "happy",
+    "rim": "rimR",
+    "to": "shrug"
+   },
+   "props": [
+    {
+     "k": "car",
+     "x": 0.52,
+     "y": 0.55,
+     "s": 1.0,
+     "z": "back"
+    },
+    {
+     "k": "dfly",
+     "x": 0.76,
+     "y": 0.45,
+     "s": 0.9,
+     "z": "back",
+     "p": {
+      "spin": true
+     }
+    }
+   ],
+   "text": [
+    {
+     "kind": "label",
+     "slot": "br",
+     "color": "cream",
+     "text": "CAR-SIZED, 8 ROTORS"
+    }
+   ],
+   "sfx": [
+    {
+     "clip": "rotor_spin",
+     "at": 0.1,
+     "gain": 0.3
+    }
+   ]
+  },
+  {
+   "id": "S59",
+   "ch": 4,
+   "size": "insert",
+   "vo": "Each blade is about one point three five meters long.",
+   "dir": "measured; stress 'one point three five'",
+   "set": "camdiagram",
+   "setp": {
+    "hl": 1.0,
+    "t": 0.6,
+    "glow": "gold"
+   },
+   "cam": [
+    [
+     0.633,
+     0.45,
+     2.0
+    ],
+    [
+     0.55,
+     0.455,
+     1.8
+    ]
+   ],
+   "pip": {
+    "x": 0.75,
+    "pose": "stand",
+    "expr": "neutral",
+    "rim": "rimL",
+    "to": "think"
+   },
+   "text": [
+    {
+     "kind": "pill",
+     "slot": "tr",
+     "color": "gold",
+     "label": "BLADE",
+     "value": "1.35 M"
+    }
+   ],
+   "sfx": [
+    {
+     "clip": "pop",
+     "at": 0.1,
+     "gain": 0.3
+    }
+   ]
+  },
+  {
+   "id": "S60",
+   "ch": 4,
+   "size": "close",
+   "vo": "Remember that faint sunlight? That's why it skips solar power.",
+   "dir": "callback; stress 'faint sunlight'",
+   "set": "dunes",
+   "setp": {
+    "t": 0.8,
+    "glow": "orange"
+   },
+   "cam": [
+    [
+     0.375,
+     0.6,
+     1.7
+    ],
+    [
+     0.45,
+     0.551,
+     1.55
+    ]
+   ],
+   "pip": {
+    "x": 0.3,
+    "pose": "stand",
+    "expr": "smug",
+    "rim": "rimR",
+    "act": "lookup"
+   },
+   "props": [
+    {
+     "k": "sun",
+     "x": 0.78,
+     "y": 0.25,
+     "s": 0.6,
+     "z": "back",
+     "p": {
+      "dim": true
+     }
+    }
+   ],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "color": "orange",
+     "text": "NO SOLAR"
+    }
+   ],
+   "sfx": [
+    {
+     "clip": "power_down",
+     "at": 0.1,
+     "gain": 0.3
+    }
+   ]
+  },
+  {
+   "id": "S61",
+   "ch": 4,
+   "size": "wide",
+   "vo": "Instead, it carries a nuclear battery called an M M R T G.",
+   "dir": "explaining; stress 'nuclear battery'",
+   "set": "void",
+   "setp": {
+    "glow": "orange"
+   },
+   "cam": [
+    [
+     0.482,
+     0.5,
+     1.0
+    ],
+    [
+     0.5,
+     0.504,
+     1.1
+    ]
+   ],
+   "pip": {
+    "x": 0.28,
+    "pose": "stand",
+    "expr": "cool",
+    "rim": "rimL",
+    "to": "point"
+   },
+   "props": [
+    {
+     "k": "rtg",
+     "x": 0.62,
+     "y": 0.5,
+     "s": 1.2,
+     "z": "back"
+    }
+   ],
+   "text": [
+    {
+     "kind": "chip",
+     "slot": "tr",
+     "color": "gold",
+     "text": "POWER: MMRTG"
+    }
+   ],
+   "sfx": [
+    {
+     "clip": "power_hum",
+     "at": 0.1,
+     "gain": 0.3
+    }
+   ]
+  },
+  {
+   "id": "S62",
+   "ch": 4,
+   "size": "high",
+   "vo": "The same kind that powers Curiosity and Perseverance on Mars.",
+   "dir": "friendly; stress 'Perseverance'",
+   "set": "void",
+   "setp": {
+    "glow": "red"
+   },
+   "cam": [
+    [
+     0.477,
+     0.3,
+     1.1
+    ],
+    [
+     0.5,
+     0.364,
+     1.25
+    ]
+   ],
+   "pip": {
+    "x": 0.3,
+    "pose": "float",
+    "expr": "happy",
+    "rim": "rimR",
+    "to": "shrug"
+   },
+   "props": [
+    {
+     "k": "rtg",
+     "x": 0.7,
+     "y": 0.45,
+     "s": 0.8,
+     "z": "back"
+    }
+   ],
+   "text": [
+    {
+     "kind": "label",
+     "slot": "br",
+     "color": "cream",
+     "text": "LIKE CURIOSITY + PERSEVERANCE"
+    }
+   ],
+   "sfx": [
+    {
+     "clip": "ding",
+     "at": 0.1,
+     "gain": 0.3
+    }
+   ]
+  },
+  {
+   "id": "S63",
+   "ch": 5,
+   "size": "wide",
+   "vo": "Now the news. This month, Dragonfly got its eyes.",
+   "dir": "bright, newsy; stress 'eyes'",
+   "set": "lab",
+   "setp": {
+    "cams": 0.0,
+    "t": 0.2,
+    "glow": "cyan"
+   },
+   "cam": [
+    [
+     0.503,
+     0.5,
+     1.0
+    ],
+    [
+     0.5,
+     0.46,
+     1.1
+    ]
+   ],
+   "pip": {
+    "x": 0.22,
+    "pose": "stand",
+    "expr": "happy",
+    "rim": "rimL",
+    "to": "cheer"
+   },
+   "text": [
+    {
+     "kind": "pill",
+     "slot": "top",
+     "color": "gold",
+     "label": "NASA, 24 NOV 2026",
+     "value": "THE NEWS"
+    }
+   ],
+   "sfx": [
+    {
+     "clip": "title_boom",
+     "at": 0.1,
+     "gain": 0.3
+    }
+   ]
+  },
+  {
+   "id": "S64",
+   "ch": 5,
+   "size": "pan",
+   "vo": "Seven science cameras, built by Malin Space Science Systems.",
+   "dir": "clear; stress 'seven'",
+   "set": "lab",
+   "setp": {
+    "cams": 7.0,
+    "t": 0.5,
+    "glow": "cyan"
+   },
+   "cam": [
+    [
+     0.281,
+     0.5,
+     1.3
+    ],
+    [
+     0.7,
+     0.451,
+     1.3
+    ]
+   ],
+   "pip": {
+    "x": 0.39,
+    "pose": "stand",
+    "expr": "neutral",
+    "rim": "rimR",
+    "to": "point"
+   },
+   "props": [
+    {
+     "k": "cam",
+     "x": 0.74,
+     "y": 0.3,
+     "s": 0.8,
+     "z": "back",
+     "p": {
+      "n": 7
+     }
+    }
+   ],
+   "text": [
+    {
+     "kind": "chip",
+     "slot": "tr",
+     "color": "cream",
+     "text": "BUILT BY MALIN SPACE SCI."
+    }
+   ],
+   "sfx": [
+    {
+     "clip": "copy_click",
+     "at": 0.2,
+     "gain": 0.25
+    }
+   ]
+  },
+  {
+   "id": "S65",
+   "ch": 5,
+   "size": "close",
+   "vo": "By mid-November, all seven were installed and tested.",
+   "dir": "pleased; stress 'all seven'",
+   "set": "lab",
+   "setp": {
+    "cams": 7.0,
+    "flash": 0.4,
+    "t": 0.8,
+    "glow": "gold"
+   },
+   "cam": [
+    [
+     0.354,
+     0.6,
+     1.7
+    ],
+    [
+     0.45,
+     0.563,
+     1.55
+    ]
+   ],
+   "pip": {
+    "x": 0.3,
+    "pose": "front",
+    "expr": "happy",
+    "rim": "rimL",
+    "to": "shrug"
+   },
+   "props": [
+    {
+     "k": "flag",
+     "x": 0.78,
+     "y": 0.62,
+     "s": 0.8,
+     "z": "back"
+    }
+   ],
+   "text": [
+    {
+     "kind": "chip",
+     "slot": "tr",
+     "color": "gold",
+     "text": "INSTALLED + TESTED"
+    }
+   ],
+   "sfx": [
+    {
+     "clip": "ding",
+     "at": 0.1,
+     "gain": 0.3
+    }
+   ]
+  },
+  {
+   "id": "S66",
+   "ch": 5,
+   "size": "high",
+   "vo": "At the Johns Hopkins Applied Physics Lab, in Maryland.",
+   "dir": "matter-of-fact; stress 'Maryland'",
+   "set": "lab",
+   "setp": {
+    "cams": 3.0,
+    "t": 0.1,
+    "glow": "cyan"
+   },
+   "cam": [
+    [
+     0.457,
+     0.3,
+     1.1
+    ],
+    [
+     0.5,
+     0.403,
+     1.25
+    ]
+   ],
+   "pip": {
+    "x": 0.7,
+    "pose": "side",
+    "expr": "neutral",
+    "rim": "rimR",
+    "to": "stand"
+   },
+   "text": [
+    {
+     "kind": "chip",
+     "slot": "tr",
+     "color": "cream",
+     "text": "JOHNS HOPKINS APL"
+    }
+   ],
+   "sfx": [
+    {
+     "clip": "pop",
+     "at": 0.1,
+     "gain": 0.3
+    }
+   ]
+  },
+  {
+   "id": "S67",
+   "ch": 5,
+   "size": "med",
+   "vo": "But cameras hate the cold. Remember minus two hundred ninety?",
+   "dir": "worried callback; stress 'cold'",
+   "set": "dunes",
+   "setp": {
+    "t": 0.6,
+    "glow": "cyan"
+   },
+   "cam": [
+    [
+     0.469,
+     0.55,
+     1.25
+    ],
+    [
+     0.5,
+     0.472,
+     1.4
+    ]
+   ],
+   "pip": {
+    "x": 0.3,
+    "pose": "stand",
+    "expr": "worried",
+    "rim": "rimL",
+    "to": "stand",
+    "act": "shiver",
+    "over": "parka"
+   },
+   "props": [
+    {
+     "k": "thermo",
+     "x": 0.76,
+     "y": 0.45,
+     "s": 0.9,
+     "z": "back",
+     "p": {
+      "label": "COLD"
+     }
+    }
+   ],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "color": "cyan",
+     "text": "-290\u00b0F"
+    }
+   ],
+   "sfx": [
+    {
+     "clip": "drone_hit",
+     "at": 0.1,
+     "gain": 0.25
+    }
+   ]
+  },
+  {
+   "id": "S68",
+   "ch": 5,
+   "size": "insert",
+   "vo": "So each one peeks out through a window in a foam jacket.",
+   "dir": "clever, light; stress 'foam'",
+   "set": "camdiagram",
+   "setp": {
+    "hl": 0.0,
+    "t": 0.2,
+    "glow": "gold"
+   },
+   "cam": [
+    [
+     0.638,
+     0.45,
+     2.0
+    ],
+    [
+     0.55,
+     0.495,
+     1.8
+    ]
+   ],
+   "pip": {
+    "x": 0.75,
+    "pose": "stand",
+    "expr": "smug",
+    "rim": "rimR",
+    "to": "point"
+   },
+   "text": [
+    {
+     "kind": "chip",
+     "slot": "tr",
+     "color": "gold",
+     "text": "WINDOWS IN FOAM"
+    }
+   ],
+   "sfx": [
+    {
+     "clip": "pop",
+     "at": 0.3,
+     "gain": 0.25
+    }
+   ]
+  },
+  {
+   "id": "S69",
+   "ch": 5,
+   "size": "wide",
+   "vo": "Two cameras face forward: one wide, one sharper.",
+   "dir": "guided tour; stress 'forward'",
+   "set": "camdiagram",
+   "setp": {
+    "hl": 0.0,
+    "t": 0.6,
+    "glow": "cyan"
+   },
+   "cam": [
+    [
+     0.542,
+     0.5,
+     1.0
+    ],
+    [
+     0.5,
+     0.538,
+     1.1
+    ]
+   ],
+   "pip": {
+    "x": 0.8,
+    "pose": "stand",
+    "expr": "neutral",
+    "rim": "rimL",
+    "to": "point"
+   },
+   "text": [
+    {
+     "kind": "label",
+     "slot": "bl",
+     "color": "cream",
+     "text": "FORWARD: WIDE + SHARP"
+    }
+   ],
+   "sfx": [
+    {
+     "clip": "pop",
+     "at": 0.1,
+     "gain": 0.3
+    }
+   ]
+  },
+  {
+   "id": "S70",
+   "ch": 5,
+   "size": "pan",
+   "vo": "The wide one sees ninety degrees across.",
+   "dir": "clear; stress 'ninety'",
+   "set": "camview",
+   "setp": {
+    "tint": "true",
+    "mode": "wide",
+    "t": 0.3,
+    "glow": "gold"
+   },
+   "cam": [
+    [
+     0.267,
+     0.5,
+     1.3
+    ],
+    [
+     0.7,
+     0.499,
+     1.3
+    ]
+   ],
+   "pip": {
+    "x": 0.39,
+    "pose": "stand",
+    "expr": "cool",
+    "rim": "rimR",
+    "to": "shrug"
+   },
+   "text": [
+    {
+     "kind": "pill",
+     "slot": "tr",
+     "color": "gold",
+     "label": "WIDE VIEW",
+     "value": "90\u00b0"
+    }
+   ],
+   "sfx": [
+    {
+     "clip": "ding",
+     "at": 0.1,
+     "gain": 0.3
+    }
+   ]
+  },
+  {
+   "id": "S71",
+   "ch": 5,
+   "size": "med",
+   "vo": "Together, they see in stereo, like your two eyes.",
+   "dir": "friendly; stress 'stereo'",
+   "set": "camview",
+   "setp": {
+    "tint": "true",
+    "mode": "stereo",
+    "t": 0.6,
+    "glow": "cyan"
+   },
+   "cam": [
+    [
+     0.54,
+     0.55,
+     1.25
+    ],
+    [
+     0.5,
+     0.518,
+     1.4
+    ]
+   ],
+   "pip": {
+    "x": 0.3,
+    "pose": "front",
+    "expr": "happy",
+    "rim": "rimL",
+    "to": "front"
+   },
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "color": "cyan",
+     "text": "STEREO"
+    }
+   ],
+   "sfx": [
+    {
+     "clip": "sparkle",
+     "at": 0.2,
+     "gain": 0.25
+    }
+   ]
+  },
+  {
+   "id": "S72",
+   "ch": 5,
+   "size": "pullout",
+   "vo": "Two more face sideways, for sweeping panoramas.",
+   "dir": "wide, open; stress 'panoramas'",
+   "set": "camdiagram",
+   "setp": {
+    "hl": 1.0,
+    "t": 0.4,
+    "glow": "gold"
+   },
+   "cam": [
+    [
+     0.53,
+     0.5,
+     1.6
+    ],
+    [
+     0.5,
+     0.545,
+     1.0
+    ]
+   ],
+   "pip": {
+    "x": 0.293,
+    "pose": "float",
+    "expr": "happy",
+    "rim": "rimR",
+    "to": "float"
+   },
+   "text": [
+    {
+     "kind": "chip",
+     "slot": "tr",
+     "color": "gold",
+     "text": "SIDE PAIR: PANORAMAS"
+    }
+   ],
+   "sfx": [
+    {
+     "clip": "fall_whoosh",
+     "at": 0.1,
+     "gain": 0.2
+    }
+   ]
+  },
+  {
+   "id": "S73",
+   "ch": 5,
+   "size": "tilt",
+   "vo": "Two point straight down, at the ground.",
+   "dir": "simple; stress 'down'",
+   "set": "camdiagram",
+   "setp": {
+    "hl": 2.0,
+    "t": 0.5,
+    "glow": "cyan"
+   },
+   "cam": [
+    [
+     0.498,
+     0.8,
+     1.3
+    ],
+    [
+     0.5,
+     0.262,
+     1.3
+    ]
+   ],
+   "pip": {
+    "x": 0.78,
+    "pose": "crouch",
+    "expr": "neutral",
+    "rim": "rimL",
+    "to": "stand"
+   },
+   "text": [
+    {
+     "kind": "label",
+     "slot": "bl",
+     "color": "cream",
+     "text": "DOWN PAIR"
+    }
+   ],
+   "sfx": [
+    {
+     "clip": "pop",
+     "at": 0.1,
+     "gain": 0.3
+    }
+   ]
+  },
+  {
+   "id": "S74",
+   "ch": 5,
+   "size": "high",
+   "vo": "Their job: is this landing spot safe for the drill?",
+   "dir": "tense question; stress 'safe'",
+   "set": "dunes",
+   "setp": {
+    "scan": 1.0,
+    "t": 0.4,
+    "glow": "cyan"
+   },
+   "cam": [
+    [
+     0.486,
+     0.3,
+     1.1
+    ],
+    [
+     0.5,
+     0.413,
+     1.25
+    ]
+   ],
+   "pip": {
+    "x": 0.75,
+    "pose": "stand",
+    "expr": "worried",
+    "rim": "rimR",
+    "to": "think"
+   },
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "color": "cyan",
+     "text": "SAFE SPOT?"
+    }
+   ],
+   "sfx": [
+    {
+     "clip": "select_draw",
+     "at": 0.2,
+     "gain": 0.25
+    }
+   ]
+  },
+  {
+   "id": "S75",
+   "ch": 5,
+   "size": "close",
+   "vo": "And one microscope camera stares at the drill site.",
+   "dir": "curious; stress 'microscope'",
+   "set": "camdiagram",
+   "setp": {
+    "hl": 3.0,
+    "t": 0.3,
+    "glow": "gold"
+   },
+   "cam": [
+    [
+     0.36,
+     0.6,
+     1.7
+    ],
+    [
+     0.45,
+     0.636,
+     1.55
+    ]
+   ],
+   "pip": {
+    "x": 0.24,
+    "pose": "stand",
+    "expr": "cool",
+    "rim": "rimL",
+    "to": "point"
+   },
+   "props": [
+    {
+     "k": "magnifier",
+     "x": 0.78,
+     "y": 0.62,
+     "s": 0.8,
+     "z": "back",
+     "p": {
+      "glow": true
+     }
+    }
+   ],
+   "text": [
+    {
+     "kind": "chip",
+     "slot": "tr",
+     "color": "gold",
+     "text": "MICROSCOPIC IMAGER"
+    }
+   ],
+   "sfx": [
+    {
+     "clip": "pop",
+     "at": 0.1,
+     "gain": 0.3
+    }
+   ]
+  },
+  {
+   "id": "S76",
+   "ch": 5,
+   "size": "med",
+   "vo": "It can pick out sand grains a millimeter wide.",
+   "dir": "awed; stress 'millimeter'",
+   "set": "camview",
+   "setp": {
+    "tint": "true",
+    "mode": "micro",
+    "t": 0.5,
+    "glow": "gold"
+   },
+   "cam": [
+    [
+     0.5,
+     0.55,
+     1.2
+    ],
+    [
+     0.5,
+     0.6,
+     1.35
+    ]
+   ],
+   "pip": {
+    "x": 0.3,
+    "pose": "float",
+    "expr": "happy",
+    "rim": "rimR",
+    "to": "shrug"
+   },
+   "text": [
+    {
+     "kind": "pill",
+     "slot": "tr",
+     "color": "gold",
+     "label": "GRAINS",
+     "value": "~1 MM"
+    }
+   ],
+   "sfx": [
+    {
+     "clip": "sparkle",
+     "at": 0.1,
+     "gain": 0.3
+    }
+   ]
+  },
+  {
+   "id": "S77",
+   "ch": 5,
+   "size": "med",
+   "vo": "Plus two navigation cameras, added this summer.",
+   "dir": "quick add-on; stress 'navigation'",
+   "set": "camdiagram",
+   "setp": {
+    "hl": 4.0,
+    "t": 0.8,
+    "glow": "cyan"
+   },
+   "cam": [
+    [
+     0.464,
+     0.55,
+     1.25
+    ],
+    [
+     0.5,
+     0.492,
+     1.4
+    ]
+   ],
+   "pip": {
+    "x": 0.78,
+    "pose": "stand",
+    "expr": "neutral",
+    "rim": "rimL",
+    "to": "wave"
+   },
+   "text": [
+    {
+     "kind": "label",
+     "slot": "bl",
+     "color": "cream",
+     "text": "+2 NAV CAMERAS"
+    }
+   ],
+   "sfx": [
+    {
+     "clip": "pop",
+     "at": 0.1,
+     "gain": 0.3
+    }
+   ]
+  },
+  {
+   "id": "S78",
+   "ch": 5,
+   "size": "wide",
+   "vo": "So, scoreboard. Your phone: one camera. Dragonfly: nine.",
+   "dir": "comic scoreboard; stress 'nine'",
+   "set": "void",
+   "setp": {
+    "glow": "gold"
+   },
+   "cam": [
+    [
+     0.498,
+     0.5,
+     1.0
+    ],
+    [
+     0.5,
+     0.466,
+     1.1
+    ]
+   ],
+   "pip": {
+    "x": 0.22,
+    "pose": "front",
+    "expr": "oops",
+    "rim": "rimR",
+    "to": "shrug"
+   },
+   "props": [
+    {
+     "k": "cam",
+     "x": 0.6,
+     "y": 0.5,
+     "s": 0.8,
+     "z": "back",
+     "p": {
+      "n": 9
+     }
+    },
+    {
+     "k": "phone",
+     "x": 0.8,
+     "y": 0.55,
+     "s": 0.6,
+     "z": "back"
+    }
+   ],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "color": "gold",
+     "text": "9 VS 1"
+    }
+   ],
+   "sfx": [
+    {
+     "clip": "buzzer",
+     "at": 0.4,
+     "gain": 0.2
+    },
+    {
+     "clip": "laugh",
+     "at": 0.6,
+     "gain": 0.2
+    }
+   ]
+  },
+  {
+   "id": "S79",
+   "ch": 5,
+   "size": "low",
+   "vo": "Its camera team has a name for them.",
+   "dir": "setting up the quote; stress 'name'",
+   "set": "lab",
+   "setp": {
+    "cams": 5.0,
+    "t": 0.4,
+    "glow": "gold"
+   },
+   "cam": [
+    [
+     0.543,
+     0.75,
+     1.2
+    ],
+    [
+     0.5,
+     0.67,
+     1.35
+    ]
+   ],
+   "pip": {
+    "x": 0.72,
+    "pose": "stand",
+    "expr": "neutral",
+    "rim": "rimL",
+    "to": "think"
+   },
+   "text": [
+    {
+     "kind": "chip",
+     "slot": "tr",
+     "color": "cream",
+     "text": "MICHAEL RAVINE, MSSS"
+    }
+   ],
+   "sfx": [
+    {
+     "clip": "pop",
+     "at": 0.1,
+     "gain": 0.3
+    }
+   ]
+  },
+  {
+   "id": "S80",
+   "ch": 5,
+   "size": "pullout",
+   "vo": "Our eyes to see and explore this whole new world.",
+   "dir": "quoted, warm; stress 'whole new world'",
+   "set": "titansky",
+   "setp": {
+    "alt": 1.0,
+    "speed": 0.2,
+    "lights": 0.5,
+    "t": 0.4,
+    "glow": "gold"
+   },
+   "cam": [
+    [
+     0.519,
+     0.5,
+     1.6
+    ],
+    [
+     0.5,
+     0.469,
+     1.0
+    ]
+   ],
+   "pip": {
+    "x": 0.282,
+    "pose": "float",
+    "expr": "happy",
+    "rim": "rimR",
+    "to": "float"
+   },
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "color": "gold",
+     "text": "OUR EYES"
+    }
+   ],
+   "sfx": [
+    {
+     "clip": "space_swell",
+     "at": 0.0,
+     "gain": 0.3
+    }
+   ]
+  },
+  {
+   "id": "S81",
+   "ch": 5,
+   "size": "close",
+   "vo": "But the first test pictures came out strange.",
+   "dir": "sudden turn; stress 'strange'",
+   "set": "lab",
+   "setp": {
+    "cams": 7.0,
+    "yellow": 0.4,
+    "t": 0.6,
+    "glow": "gold"
+   },
+   "cam": [
+    [
+     0.402,
+     0.6,
+     1.7
+    ],
+    [
+     0.45,
+     0.637,
+     1.55
+    ]
+   ],
+   "pip": {
+    "x": 0.3,
+    "pose": "stand",
+    "expr": "shock",
+    "rim": "rimL",
+    "to": "stand",
+    "act": "flinch"
+   },
+   "text": [
+    {
+     "kind": "chip",
+     "slot": "tr",
+     "color": "red",
+     "text": "SOMETHING'S OFF"
+    }
+   ],
+   "sfx": [
+    {
+     "clip": "glitch",
+     "at": 0.3,
+     "gain": 0.3
+    }
+   ]
+  },
+  {
+   "id": "S82",
+   "ch": 6,
+   "size": "wide",
+   "vo": "On November ninth, they snapped the cleanroom.",
+   "dir": "story-telling; stress 'November ninth'",
+   "set": "lab",
+   "setp": {
+    "cams": 7.0,
+    "flash": 1.0,
+    "t": 0.3,
+    "glow": "cyan"
+   },
+   "cam": [
+    [
+     0.458,
+     0.5,
+     1.0
+    ],
+    [
+     0.5,
+     0.451,
+     1.1
+    ]
+   ],
+   "pip": {
+    "x": 0.22,
+    "pose": "stand",
+    "expr": "happy",
+    "rim": "rimR",
+    "to": "hold"
+   },
+   "text": [
+    {
+     "kind": "chip",
+     "slot": "tr",
+     "color": "cyan",
+     "text": "TEST SHOT, 9 NOV 2026"
+    }
+   ],
+   "sfx": [
+    {
+     "clip": "copy_click",
+     "at": 0.3,
+     "gain": 0.35
+    }
+   ]
+  },
+  {
+   "id": "S83",
+   "ch": 6,
+   "size": "med",
+   "vo": "And everything came out yellow.",
+   "dir": "deadpan reveal; stress 'yellow'",
+   "set": "lab",
+   "setp": {
+    "cams": 7.0,
+    "yellow": 1.0,
+    "t": 0.6,
+    "glow": "gold"
+   },
+   "cam": [
+    [
+     0.489,
+     0.55,
+     1.25
+    ],
+    [
+     0.5,
+     0.52,
+     1.4
+    ]
+   ],
+   "pip": {
+    "x": 0.3,
+    "pose": "front",
+    "expr": "oops",
+    "rim": "rimL",
+    "to": "shrug"
+   },
+   "text": [
+    {
+     "kind": "pill",
+     "slot": "top",
+     "color": "gold",
+     "label": "TEST SHOT",
+     "value": "YELLOW?!"
+    }
+   ],
+   "sfx": [
+    {
+     "clip": "glitch",
+     "at": 0.2,
+     "gain": 0.25
+    }
+   ]
+  },
+  {
+   "id": "S84",
+   "ch": 6,
+   "size": "pan",
+   "vo": "Not broken. These cameras just catch light differently than your eyes.",
+   "dir": "reassuring; stress 'differently'",
+   "set": "camview",
+   "setp": {
+    "tint": "yellow",
+    "mode": "wide",
+    "t": 0.4,
+    "glow": "gold"
+   },
+   "cam": [
+    [
+     0.31,
+     0.5,
+     1.3
+    ],
+    [
+     0.7,
+     0.475,
+     1.3
+    ]
+   ],
+   "pip": {
+    "x": 0.39,
+    "pose": "stand",
+    "expr": "neutral",
+    "rim": "rimR",
+    "to": "think"
+   },
+   "text": [
+    {
+     "kind": "label",
+     "slot": "br",
+     "color": "cream",
+     "text": "NOT BROKEN. JUST DIFFERENT."
+    }
+   ],
+   "sfx": [
+    {
+     "clip": "pop",
+     "at": 0.1,
+     "gain": 0.3
+    }
+   ]
+  },
+  {
+   "id": "S85",
+   "ch": 6,
+   "size": "close",
+   "vo": "So how do you see Titan in its real colours?",
+   "dir": "curious; stress 'real colours'",
+   "set": "camview",
+   "setp": {
+    "tint": "yellow",
+    "mode": "pano",
+    "t": 0.7,
+    "glow": "cyan"
+   },
+   "cam": [
+    [
+     0.405,
+     0.6,
+     1.7
+    ],
+    [
+     0.45,
+     0.601,
+     1.55
+    ]
+   ],
+   "pip": {
+    "x": 0.624,
+    "pose": "stand",
+    "expr": "worried",
+    "rim": "rimL",
+    "to": "think"
+   },
+   "text": [
+    {
+     "kind": "chip",
+     "slot": "tr",
+     "color": "cyan",
+     "text": "REAL COLOURS?"
+    }
+   ],
+   "sfx": [
+    {
+     "clip": "drone_hit",
+     "at": 0.1,
+     "gain": 0.3
+    }
+   ]
+  },
+  {
+   "id": "S86",
+   "ch": 6,
+   "size": "med",
+   "vo": "Dragonfly brings its own lights.",
+   "dir": "bright answer; stress 'own lights'",
+   "set": "night",
+   "setp": {
+    "led": "white",
+    "glow": 0.0,
+    "t": 0.2,
+    "tint": "gold"
+   },
+   "cam": [
+    [
+     0.535,
+     0.55,
+     1.25
+    ],
+    [
+     0.5,
+     0.46,
+     1.4
+    ]
+   ],
+   "pip": {
+    "x": 0.25,
+    "pose": "stand",
+    "expr": "happy",
+    "rim": "rimR",
+    "to": "cheer"
+   },
+   "props": [
+    {
+     "k": "led",
+     "x": 0.72,
+     "y": 0.3,
+     "s": 0.9,
+     "z": "back"
+    }
+   ],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "color": "gold",
+     "text": "OWN LIGHTS"
+    }
+   ],
+   "sfx": [
+    {
+     "clip": "switch_off",
+     "at": 0.2,
+     "gain": 0.3
+    }
+   ]
+  },
+  {
+   "id": "S87",
+   "ch": 6,
+   "size": "insert",
+   "vo": "An array of LEDs, from infrared all the way to ultraviolet.",
+   "dir": "clear sweep; stress 'ultraviolet'",
+   "set": "void",
+   "setp": {
+    "glow": "cyan"
+   },
+   "cam": [
+    [
+     0.567,
+     0.45,
+     2.0
+    ],
+    [
+     0.55,
+     0.457,
+     1.8
+    ]
+   ],
+   "pip": {
+    "x": 0.392,
+    "pose": "stand",
+    "expr": "cool",
+    "rim": "rimL",
+    "to": "point"
+   },
+   "props": [
+    {
+     "k": "led",
+     "x": 0.58,
+     "y": 0.48,
+     "s": 1.4,
+     "z": "back"
+    }
+   ],
+   "text": [
+    {
+     "kind": "label",
+     "slot": "br",
+     "color": "cream",
+     "text": "INFRARED TO ULTRAVIOLET"
+    }
+   ],
+   "sfx": [
+    {
+     "clip": "select_draw",
+     "at": 0.1,
+     "gain": 0.25
+    }
+   ]
+  },
+  {
+   "id": "S88",
+   "ch": 6,
+   "size": "wide",
+   "vo": "With them, scientists can see Titan the way human eyes would.",
+   "dir": "warm; stress 'human eyes'",
+   "set": "camview",
+   "setp": {
+    "tint": "true",
+    "mode": "wide",
+    "t": 0.6,
+    "glow": "gold"
+   },
+   "cam": [
+    [
+     0.533,
+     0.5,
+     1.0
+    ],
+    [
+     0.5,
+     0.473,
+     1.1
+    ]
+   ],
+   "pip": {
+    "x": 0.22,
+    "pose": "float",
+    "expr": "happy",
+    "rim": "rimR",
+    "to": "float"
+   },
+   "text": [
+    {
+     "kind": "chip",
+     "slot": "tr",
+     "color": "gold",
+     "text": "TRUE COLOUR"
+    }
+   ],
+   "sfx": [
+    {
+     "clip": "sparkle",
+     "at": 0.1,
+     "gain": 0.3
+    }
+   ]
+  },
+  {
+   "id": "S89",
+   "ch": 6,
+   "size": "low",
+   "vo": "And they'll need them.",
+   "dir": "ominous; stress 'need'",
+   "set": "night",
+   "setp": {
+    "led": "white",
+    "glow": 0.0,
+    "t": 0.5,
+    "tint": "cyan"
+   },
+   "cam": [
+    [
+     0.501,
+     0.75,
+     1.2
+    ],
+    [
+     0.5,
+     0.651,
+     1.35
+    ]
+   ],
+   "pip": {
+    "x": 0.3,
+    "pose": "stand",
+    "expr": "worried",
+    "rim": "rimL",
+    "act": "lookup"
+   },
+   "text": [
+    {
+     "kind": "label",
+     "slot": "br",
+     "color": "cream",
+     "text": "BECAUSE..."
+    }
+   ],
+   "sfx": [
+    {
+     "clip": "drone_hit",
+     "at": 0.1,
+     "gain": 0.3
+    }
+   ]
+  },
+  {
+   "id": "S90",
+   "ch": 6,
+   "size": "pullout",
+   "vo": "A Titan night lasts almost eight Earth days.",
+   "dir": "heavy; stress 'eight'",
+   "set": "night",
+   "setp": {
+    "led": "ir",
+    "glow": 0.0,
+    "t": 0.8,
+    "tint": "cyan"
+   },
+   "cam": [
+    [
+     0.487,
+     0.5,
+     1.6
+    ],
+    [
+     0.5,
+     0.462,
+     1.0
+    ]
+   ],
+   "pip": {
+    "x": 0.3,
+    "pose": "stand",
+    "expr": "tired",
+    "rim": "rimR",
+    "to": "stand",
+    "act": "shiver"
+   },
+   "props": [
+    {
+     "k": "calendar",
+     "x": 0.78,
+     "y": 0.3,
+     "s": 0.8,
+     "z": "back",
+     "p": {
+      "text": "8 DAYS"
+     }
+    }
+   ],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "color": "cyan",
+     "text": "8-DAY NIGHT"
+    }
+   ],
+   "sfx": [
+    {
+     "clip": "power_down",
+     "at": 0.1,
+     "gain": 0.3
+    }
+   ]
+  },
+  {
+   "id": "S91",
+   "ch": 6,
+   "size": "med",
+   "vo": "Eight days of dark. Your phone battery won't make it.",
+   "dir": "comic; stress 'won't'",
+   "set": "void",
+   "setp": {
+    "glow": "red"
+   },
+   "cam": [
+    [
+     0.454,
+     0.55,
+     1.25
+    ],
+    [
+     0.5,
+     0.549,
+     1.4
+    ]
+   ],
+   "pip": {
+    "x": 0.3,
+    "pose": "stand",
+    "expr": "oops",
+    "rim": "rimL",
+    "to": "hold"
+   },
+   "props": [
+    {
+     "k": "phone",
+     "x": 0.62,
+     "y": 0.5,
+     "s": 1.1,
+     "z": "back",
+     "p": {
+      "dead": true
+     }
+    }
+   ],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "color": "red",
+     "text": "0% BATTERY"
+    }
+   ],
+   "sfx": [
+    {
+     "clip": "power_down",
+     "at": 0.3,
+     "gain": 0.25
+    },
+    {
+     "clip": "laugh",
+     "at": 0.6,
+     "gain": 0.2
+    }
+   ]
+  },
+  {
+   "id": "S92",
+   "ch": 6,
+   "size": "close",
+   "vo": "But in the dark, ultraviolet light could make some organic molecules glow.",
+   "dir": "hushed wonder; stress 'glow'",
+   "set": "night",
+   "setp": {
+    "led": "uv",
+    "glow": 1.0,
+    "t": 0.4,
+    "tint": "cyan"
+   },
+   "cam": [
+    [
+     0.352,
+     0.6,
+     1.7
+    ],
+    [
+     0.45,
+     0.596,
+     1.55
+    ]
+   ],
+   "pip": {
+    "x": 0.3,
+    "pose": "crouch",
+    "expr": "happy",
+    "rim": "rimR",
+    "to": "stand"
+   },
+   "props": [
+    {
+     "k": "glowdot",
+     "x": 0.6,
+     "y": 0.75,
+     "s": 1.0,
+     "z": "back"
+    }
+   ],
+   "text": [
+    {
+     "kind": "chip",
+     "slot": "tr",
+     "color": "cyan",
+     "text": "UV: ORGANICS MAY GLOW"
+    }
+   ],
+   "sfx": [
+    {
+     "clip": "sparkle",
+     "at": 0.3,
+     "gain": 0.3
+    }
+   ]
+  },
+  {
+   "id": "S93",
+   "ch": 6,
+   "size": "tilt",
+   "vo": "Tiny clues, shining in the sand.",
+   "dir": "quiet; stress 'shining'",
+   "set": "camview",
+   "setp": {
+    "tint": "uv",
+    "mode": "micro",
+    "t": 0.5,
+    "glow": "cyan"
+   },
+   "cam": [
+    [
+     0.54,
+     0.8,
+     1.3
+    ],
+    [
+     0.5,
+     0.3,
+     1.3
+    ]
+   ],
+   "pip": {
+    "x": 0.25,
+    "pose": "float",
+    "expr": "cool",
+    "rim": "rimL",
+    "to": "shrug"
+   },
+   "text": [
+    {
+     "kind": "label",
+     "slot": "br",
+     "color": "cream",
+     "text": "TINY CLUES"
+    }
+   ],
+   "sfx": [
+    {
+     "clip": "sparkle",
+     "at": 0.1,
+     "gain": 0.3
+    }
+   ]
+  },
+  {
+   "id": "S94",
+   "ch": 6,
+   "size": "high",
+   "vo": "And about that sand. It isn't sand.",
+   "dir": "sly turn; stress 'isn't'",
+   "set": "dunes",
+   "setp": {
+    "t": 0.1,
+    "glow": "gold"
+   },
+   "cam": [
+    [
+     0.516,
+     0.3,
+     1.1
+    ],
+    [
+     0.5,
+     0.388,
+     1.25
+    ]
+   ],
+   "pip": {
+    "x": 0.72,
+    "pose": "stand",
+    "expr": "smug",
+    "rim": "rimR",
+    "to": "think"
+   },
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "color": "gold",
+     "text": "NOT SAND."
+    }
+   ],
+   "sfx": [
+    {
+     "clip": "glitch",
+     "at": 0.3,
+     "gain": 0.25
+    }
+   ]
+  },
+  {
+   "id": "S95",
+   "ch": 7,
+   "size": "low",
+   "vo": "Dragonfly lifts off. You hold on.",
+   "dir": "sudden; stress 'hold on'",
+   "set": "titansky",
+   "setp": {
+    "alt": 0.2,
+    "speed": 0.5,
+    "t": 0.1,
+    "glow": "gold"
+   },
+   "cam": [
+    [
+     0.543,
+     0.75,
+     1.2
+    ],
+    [
+     0.5,
+     0.737,
+     1.35
+    ]
+   ],
+   "pip": {
+    "x": 0.3,
+    "pose": "stand",
+    "expr": "shock",
+    "rim": "rimL",
+    "to": "stand",
+    "act": "hang"
+   },
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "color": "gold",
+     "text": "LIFT OFF"
+    }
+   ],
+   "sfx": [
+    {
+     "clip": "rotor_spin",
+     "at": 0.0,
+     "gain": 0.35
+    },
+    {
+     "clip": "fall_whoosh",
+     "at": 0.1,
+     "gain": 0.3
+    }
+   ]
+  },
+  {
+   "id": "S96",
+   "ch": 7,
+   "size": "pan",
+   "vo": "It can cover tens of miles in under an hour.",
+   "dir": "exhilarated; stress 'under an hour'",
+   "set": "titansky",
+   "setp": {
+    "alt": 0.5,
+    "speed": 1.0,
+    "t": 0.5,
+    "glow": "gold"
+   },
+   "cam": [
+    [
+     0.296,
+     0.5,
+     1.3
+    ],
+    [
+     0.7,
+     0.452,
+     1.3
+    ]
+   ],
+   "pip": {
+    "x": 0.39,
+    "pose": "float",
+    "expr": "happy",
+    "rim": "rimR",
+    "to": "float"
+   },
+   "props": [
+    {
+     "k": "clock",
+     "x": 0.78,
+     "y": 0.65,
+     "s": 0.7,
+     "z": "back",
+     "p": {
+      "from": 0,
+      "to": 1
+     }
+    }
+   ],
+   "text": [
+    {
+     "kind": "pill",
+     "slot": "tr",
+     "color": "gold",
+     "label": "TENS OF MILES",
+     "value": "< 1 HOUR"
+    }
+   ],
+   "sfx": [
+    {
+     "clip": "fall_whoosh",
+     "at": 0.1,
+     "gain": 0.3
+    }
+   ]
+  },
+  {
+   "id": "S97",
+   "ch": 7,
+   "size": "wide",
+   "vo": "Below you stretch giant, straight dunes.",
+   "dir": "wonder; stress 'giant'",
+   "set": "titansky",
+   "setp": {
+    "alt": 1.0,
+    "speed": 0.3,
+    "t": 0.6,
+    "glow": "gold"
+   },
+   "cam": [
+    [
+     0.471,
+     0.5,
+     1.0
+    ],
+    [
+     0.5,
+     0.485,
+     1.1
+    ]
+   ],
+   "pip": {
+    "x": 0.22,
+    "pose": "stand",
+    "expr": "cool",
+    "rim": "rimL",
+    "act": "lookup"
+   },
+   "text": [
+    {
+     "kind": "label",
+     "slot": "br",
+     "color": "cream",
+     "text": "GIANT STRAIGHT DUNES"
+    }
+   ],
+   "sfx": [
+    {
+     "clip": "roof_wind",
+     "at": 0.0,
+     "gain": 0.3
+    }
+   ]
+  },
+  {
+   "id": "S98",
+   "ch": 7,
+   "size": "med",
+   "vo": "They look a lot like the dunes of Namibia, on Earth.",
+   "dir": "friendly; stress 'Namibia'",
+   "set": "route",
+   "setp": {
+    "prog": 0.3,
+    "t": 0.4,
+    "glow": "gold"
+   },
+   "cam": [
+    [
+     0.503,
+     0.55,
+     1.25
+    ],
+    [
+     0.5,
+     0.47,
+     1.4
+    ]
+   ],
+   "pip": {
+    "x": 0.3,
+    "pose": "stand",
+    "expr": "neutral",
+    "rim": "rimR",
+    "to": "point"
+   },
+   "props": [
+    {
+     "k": "earth",
+     "x": 0.8,
+     "y": 0.3,
+     "s": 0.6,
+     "z": "back"
+    }
+   ],
+   "text": [
+    {
+     "kind": "chip",
+     "slot": "tr",
+     "color": "gold",
+     "text": "LIKE NAMIBIA'S DUNES"
+    }
+   ],
+   "sfx": [
+    {
+     "clip": "pop",
+     "at": 0.1,
+     "gain": 0.3
+    }
+   ]
+  },
+  {
+   "id": "S99",
+   "ch": 7,
+   "size": "close",
+   "vo": "But the grains are dark and made of hydrocarbons.",
+   "dir": "twist; stress 'hydrocarbons'",
+   "set": "camview",
+   "setp": {
+    "tint": "true",
+    "mode": "micro",
+    "t": 0.8,
+    "glow": "gold"
+   },
+   "cam": [
+    [
+     0.411,
+     0.6,
+     1.7
+    ],
+    [
+     0.45,
+     0.636,
+     1.55
+    ]
+   ],
+   "pip": {
+    "x": 0.25,
+    "pose": "stand",
+    "expr": "shock",
+    "rim": "rimL",
+    "to": "think"
+   },
+   "props": [
+    {
+     "k": "grain",
+     "x": 0.75,
+     "y": 0.62,
+     "s": 0.8,
+     "z": "back"
+    }
+   ],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "color": "orange",
+     "text": "HYDROCARBONS"
+    }
+   ],
+   "sfx": [
+    {
+     "clip": "ding",
+     "at": 0.1,
+     "gain": 0.3
+    }
+   ]
+  },
+  {
+   "id": "S100",
+   "ch": 7,
+   "size": "insert",
+   "vo": "NASA says they look something like coffee grounds.",
+   "dir": "comic reveal; stress 'coffee'",
+   "set": "void",
+   "setp": {
+    "glow": "gold"
+   },
+   "cam": [
+    [
+     0.567,
+     0.45,
+     2.0
+    ],
+    [
+     0.55,
+     0.424,
+     1.8
+    ]
+   ],
+   "pip": {
+    "x": 0.392,
+    "pose": "front",
+    "expr": "happy",
+    "rim": "rimR",
+    "to": "shrug"
+   },
+   "props": [
+    {
+     "k": "coffee",
+     "x": 0.62,
+     "y": 0.5,
+     "s": 1.2,
+     "z": "back"
+    }
+   ],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "color": "gold",
+     "text": "COFFEE GROUNDS"
+    }
+   ],
+   "sfx": [
+    {
+     "clip": "clink",
+     "at": 0.3,
+     "gain": 0.3
+    }
+   ]
+  },
+  {
+   "id": "S101",
+   "ch": 7,
+   "size": "pullout",
+   "vo": "A whole desert of coffee grounds. Don't drink it.",
+   "dir": "deadpan; stress 'don't'",
+   "set": "dunes",
+   "setp": {
+    "t": 0.4,
+    "glow": "gold"
+   },
+   "cam": [
+    [
+     0.455,
+     0.5,
+     1.6
+    ],
+    [
+     0.5,
+     0.465,
+     1.0
+    ]
+   ],
+   "pip": {
+    "x": 0.3,
+    "pose": "stand",
+    "expr": "oops",
+    "rim": "rimL",
+    "to": "hold"
+   },
+   "props": [
+    {
+     "k": "coffee",
+     "x": 0.78,
+     "y": 0.35,
+     "s": 0.6,
+     "z": "back"
+    }
+   ],
+   "text": [
+    {
+     "kind": "label",
+     "slot": "br",
+     "color": "cream",
+     "text": "DO NOT DRINK"
+    }
+   ],
+   "sfx": [
+    {
+     "clip": "gulp",
+     "at": 0.4,
+     "gain": 0.25
+    },
+    {
+     "clip": "laugh",
+     "at": 0.7,
+     "gain": 0.2
+    }
+   ]
+  },
+  {
+   "id": "S102",
+   "ch": 7,
+   "size": "tilt",
+   "vo": "Time to land. The down cameras check the ground.",
+   "dir": "focused; stress 'check'",
+   "set": "dunes",
+   "setp": {
+    "scan": 1.0,
+    "t": 0.6,
+    "glow": "cyan"
+   },
+   "cam": [
+    [
+     0.488,
+     0.8,
+     1.3
+    ],
+    [
+     0.5,
+     0.256,
+     1.3
+    ]
+   ],
+   "pip": {
+    "x": 0.75,
+    "pose": "crouch",
+    "expr": "neutral",
+    "rim": "rimR",
+    "to": "stand"
+   },
+   "text": [
+    {
+     "kind": "chip",
+     "slot": "tr",
+     "color": "cyan",
+     "text": "SCANNING THE GROUND"
+    }
+   ],
+   "sfx": [
+    {
+     "clip": "select_draw",
+     "at": 0.1,
+     "gain": 0.3
+    }
+   ]
+  },
+  {
+   "id": "S103",
+   "ch": 7,
+   "size": "wide",
+   "vo": "Flat. Safe. Down it goes.",
+   "dir": "rhythmic; stress 'down'",
+   "set": "dunes",
+   "setp": {
+    "scan": 0.3,
+    "t": 0.9,
+    "glow": "gold"
+   },
+   "cam": [
+    [
+     0.474,
+     0.5,
+     1.0
+    ],
+    [
+     0.5,
+     0.465,
+     1.1
+    ]
+   ],
+   "pip": {
+    "x": 0.24,
+    "pose": "stand",
+    "expr": "happy",
+    "rim": "rimL",
+    "to": "cheer"
+   },
+   "props": [
+    {
+     "k": "flag",
+     "x": 0.8,
+     "y": 0.3,
+     "s": 0.8,
+     "z": "back"
+    }
+   ],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "color": "gold",
+     "text": "TOUCHDOWN"
+    }
+   ],
+   "sfx": [
+    {
+     "clip": "land",
+     "at": 0.5,
+     "gain": 0.4
+    }
+   ]
+  },
+  {
+   "id": "S104",
+   "ch": 7,
+   "size": "close",
+   "vo": "Out comes the drill. Its name is Drako.",
+   "dir": "playful; stress 'Drako'",
+   "set": "dunes",
+   "setp": {
+    "drill": 0.6,
+    "t": 0.3,
+    "glow": "gold"
+   },
+   "cam": [
+    [
+     0.438,
+     0.6,
+     1.7
+    ],
+    [
+     0.45,
+     0.579,
+     1.55
+    ]
+   ],
+   "pip": {
+    "x": 0.3,
+    "pose": "stand",
+    "expr": "smug",
+    "rim": "rimR",
+    "to": "point"
+   },
+   "props": [
+    {
+     "k": "drill",
+     "x": 0.78,
+     "y": 0.6,
+     "s": 0.8,
+     "z": "back",
+     "p": {
+      "spin": true
+     }
+    }
+   ],
+   "text": [
+    {
+     "kind": "chip",
+     "slot": "tr",
+     "color": "gold",
+     "text": "DRILL: DrACO"
+    }
+   ],
+   "sfx": [
+    {
+     "clip": "window_whirr",
+     "at": 0.1,
+     "gain": 0.3
+    }
+   ]
+  },
+  {
+   "id": "S105",
+   "ch": 7,
+   "size": "med",
+   "vo": "It grabs surface samples for the lab inside the robot.",
+   "dir": "clear; stress 'lab inside'",
+   "set": "dunes",
+   "setp": {
+    "drill": 1.0,
+    "t": 0.6,
+    "glow": "cyan"
+   },
+   "cam": [
+    [
+     0.522,
+     0.55,
+     1.25
+    ],
+    [
+     0.5,
+     0.52,
+     1.4
+    ]
+   ],
+   "pip": {
+    "x": 0.3,
+    "pose": "stand",
+    "expr": "happy",
+    "rim": "rimL",
+    "to": "shrug"
+   },
+   "text": [
+    {
+     "kind": "label",
+     "slot": "br",
+     "color": "cream",
+     "text": "SAMPLES TO THE LAB INSIDE"
+    }
+   ],
+   "sfx": [
+    {
+     "clip": "paste_pop",
+     "at": 0.3,
+     "gain": 0.25
+    }
+   ]
+  },
+  {
+   "id": "S106",
+   "ch": 7,
+   "size": "insert",
+   "vo": "A seismometer listens for Titan shaking.",
+   "dir": "hushed; stress 'shaking'",
+   "set": "dunes",
+   "setp": {
+    "seismo": 1.0,
+    "t": 0.4,
+    "glow": "cyan"
+   },
+   "cam": [
+    [
+     0.635,
+     0.45,
+     2.0
+    ],
+    [
+     0.55,
+     0.409,
+     1.8
+    ]
+   ],
+   "pip": {
+    "x": 0.46,
+    "pose": "crouch",
+    "expr": "cool",
+    "rim": "rimR",
+    "to": "crouch"
+   },
+   "props": [
+    {
+     "k": "seismo",
+     "x": 0.74,
+     "y": 0.65,
+     "s": 0.9,
+     "z": "back"
+    }
+   ],
+   "text": [
+    {
+     "kind": "chip",
+     "slot": "tr",
+     "color": "cyan",
+     "text": "LISTENING FOR QUAKES"
+    }
+   ],
+   "sfx": [
+    {
+     "clip": "drone_hum",
+     "at": 0.1,
+     "gain": 0.25
+    }
+   ]
+  },
+  {
+   "id": "S107",
+   "ch": 7,
+   "size": "pan",
+   "vo": "And the microscope camera zooms in on every grain.",
+   "dir": "curious; stress 'every grain'",
+   "set": "camview",
+   "setp": {
+    "tint": "true",
+    "mode": "micro",
+    "t": 0.2,
+    "glow": "cyan"
+   },
+   "cam": [
+    [
+     0.272,
+     0.5,
+     1.3
+    ],
+    [
+     0.7,
+     0.517,
+     1.3
+    ]
+   ],
+   "pip": {
+    "x": 0.39,
+    "pose": "float",
+    "expr": "happy",
+    "rim": "rimL",
+    "to": "shrug"
+   },
+   "props": [
+    {
+     "k": "magnifier",
+     "x": 0.75,
+     "y": 0.3,
+     "s": 0.8,
+     "z": "back",
+     "p": {
+      "glow": true
+     }
+    }
+   ],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "color": "cyan",
+     "text": "ZOOM"
+    }
+   ],
+   "sfx": [
+    {
+     "clip": "pop",
+     "at": 0.1,
+     "gain": 0.3
+    }
+   ]
+  },
+  {
+   "id": "S108",
+   "ch": 7,
+   "size": "high",
+   "vo": "Then you wait. A long time.",
+   "dir": "slow, dry; stress 'long'",
+   "set": "dunes",
+   "setp": {
+    "drill": 0.0,
+    "t": 0.7,
+    "glow": "gold"
+   },
+   "cam": [
+    [
+     0.502,
+     0.3,
+     1.1
+    ],
+    [
+     0.5,
+     0.422,
+     1.25
+    ]
+   ],
+   "pip": {
+    "x": 0.3,
+    "pose": "stand",
+    "expr": "tired",
+    "rim": "rimR",
+    "to": "stand"
+   },
+   "text": [
+    {
+     "kind": "label",
+     "slot": "br",
+     "color": "cream",
+     "text": "AND NOW... WE WAIT"
+    }
+   ],
+   "sfx": [
+    {
+     "clip": "clock_back",
+     "at": 0.2,
+     "gain": 0.25
+    }
+   ]
+  },
+  {
+   "id": "S109",
+   "ch": 8,
+   "size": "wide",
+   "vo": "Dragonfly plans one flight every one or two Titan days.",
+   "dir": "explaining; stress 'one or two'",
+   "set": "void",
+   "setp": {
+    "glow": "gold"
+   },
+   "cam": [
+    [
+     0.456,
+     0.5,
+     1.0
+    ],
+    [
+     0.5,
+     0.504,
+     1.1
+    ]
+   ],
+   "pip": {
+    "x": 0.24,
+    "pose": "stand",
+    "expr": "neutral",
+    "rim": "rimL",
+    "to": "point"
+   },
+   "props": [
+    {
+     "k": "calendar",
+     "x": 0.62,
+     "y": 0.5,
+     "s": 1.0,
+     "z": "back",
+     "p": {
+      "text": "TSOL"
+     }
+    }
+   ],
+   "text": [
+    {
+     "kind": "pill",
+     "slot": "tr",
+     "color": "gold",
+     "label": "1 FLIGHT",
+     "value": "EVERY 1-2 TITAN DAYS"
+    }
+   ],
+   "sfx": [
+    {
+     "clip": "counter_tick",
+     "at": 0.1,
+     "gain": 0.25
+    }
+   ]
+  },
+  {
+   "id": "S110",
+   "ch": 8,
+   "size": "close",
+   "vo": "And one Titan day lasts about sixteen Earth days.",
+   "dir": "punch; stress 'sixteen'",
+   "set": "void",
+   "setp": {
+    "glow": "orange"
+   },
+   "cam": [
+    [
+     0.378,
+     0.6,
+     1.7
+    ],
+    [
+     0.45,
+     0.63,
+     1.55
+    ]
+   ],
+   "pip": {
+    "x": 0.3,
+    "pose": "stand",
+    "expr": "shock",
+    "rim": "rimR",
+    "to": "shrug"
+   },
+   "props": [
+    {
+     "k": "clock",
+     "x": 0.64,
+     "y": 0.5,
+     "s": 1.0,
+     "z": "back",
+     "p": {
+      "from": 0,
+      "to": 12
+     }
+    }
+   ],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "color": "orange",
+     "text": "16 EARTH DAYS"
+    }
+   ],
+   "sfx": [
+    {
+     "clip": "clock_back",
+     "at": 0.1,
+     "gain": 0.3
+    }
+   ]
+  },
+  {
+   "id": "S111",
+   "ch": 8,
+   "size": "pan",
+   "vo": "So, one flight. Then two to four weeks on the ground.",
+   "dir": "comic patience; stress 'weeks'",
+   "set": "dunes",
+   "setp": {
+    "seismo": 0.5,
+    "t": 0.2,
+    "glow": "gold"
+   },
+   "cam": [
+    [
+     0.267,
+     0.5,
+     1.3
+    ],
+    [
+     0.7,
+     0.517,
+     1.3
+    ]
+   ],
+   "pip": {
+    "x": 0.39,
+    "pose": "crouch",
+    "expr": "tired",
+    "rim": "rimL",
+    "to": "crouch"
+   },
+   "text": [
+    {
+     "kind": "label",
+     "slot": "br",
+     "color": "cream",
+     "text": "2-4 WEEKS PARKED"
+    }
+   ],
+   "sfx": [
+    {
+     "clip": "laugh",
+     "at": 0.5,
+     "gain": 0.2
+    }
+   ]
+  },
+  {
+   "id": "S112",
+   "ch": 8,
+   "size": "med",
+   "vo": "Good time to check the weather.",
+   "dir": "light; stress 'weather'",
+   "set": "seas",
+   "setp": {
+    "rain": 0.0,
+    "t": 0.2,
+    "glow": "gold"
+   },
+   "cam": [
+    [
+     0.47,
+     0.55,
+     1.25
+    ],
+    [
+     0.5,
+     0.531,
+     1.4
+    ]
+   ],
+   "pip": {
+    "x": 0.25,
+    "pose": "stand",
+    "expr": "neutral",
+    "rim": "rimR",
+    "act": "lookup"
+   },
+   "text": [
+    {
+     "kind": "chip",
+     "slot": "tr",
+     "color": "gold",
+     "text": "TITAN FORECAST"
+    }
+   ],
+   "sfx": [
+    {
+     "clip": "pop",
+     "at": 0.1,
+     "gain": 0.3
+    }
+   ]
+  },
+  {
+   "id": "S113",
+   "ch": 8,
+   "size": "wide",
+   "vo": "Titan has clouds. And rain.",
+   "dir": "surprised; stress 'rain'",
+   "set": "seas",
+   "setp": {
+    "rain": 0.6,
+    "t": 0.5,
+    "glow": "cyan"
+   },
+   "cam": [
+    [
+     0.481,
+     0.5,
+     1.0
+    ],
+    [
+     0.5,
+     0.513,
+     1.1
+    ]
+   ],
+   "pip": {
+    "x": 0.3,
+    "pose": "stand",
+    "expr": "shock",
+    "rim": "rimL",
+    "to": "stand",
+    "act": "duck"
+   },
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "color": "cyan",
+     "text": "RAIN"
+    }
+   ],
+   "sfx": [
+    {
+     "clip": "water_pour",
+     "at": 0.1,
+     "gain": 0.3
+    }
+   ]
+  },
+  {
+   "id": "S114",
+   "ch": 8,
+   "size": "close",
+   "vo": "But the rain isn't water. It's methane.",
+   "dir": "twist; stress 'methane'",
+   "set": "seas",
+   "setp": {
+    "rain": 1.0,
+    "t": 0.7,
+    "glow": "gold"
+   },
+   "cam": [
+    [
+     0.381,
+     0.6,
+     1.7
+    ],
+    [
+     0.45,
+     0.602,
+     1.55
+    ]
+   ],
+   "pip": {
+    "x": 0.6,
+    "pose": "stand",
+    "expr": "oops",
+    "rim": "rimR",
+    "to": "shrug"
+   },
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "color": "orange",
+     "text": "METHANE RAIN"
+    }
+   ],
+   "sfx": [
+    {
+     "clip": "drone_hit",
+     "at": 0.1,
+     "gain": 0.3
+    }
+   ]
+  },
+  {
+   "id": "S115",
+   "ch": 8,
+   "size": "pullout",
+   "vo": "It fills rivers, lakes and whole seas.",
+   "dir": "sweeping; stress 'seas'",
+   "set": "seas",
+   "setp": {
+    "rain": 0.3,
+    "t": 0.9,
+    "glow": "gold"
+   },
+   "cam": [
+    [
+     0.461,
+     0.5,
+     1.6
+    ],
+    [
+     0.5,
+     0.486,
+     1.0
+    ]
+   ],
+   "pip": {
+    "x": 0.224,
+    "pose": "float",
+    "expr": "happy",
+    "rim": "rimL",
+    "to": "float"
+   },
+   "text": [
+    {
+     "kind": "label",
+     "slot": "br",
+     "color": "cream",
+     "text": "RIVERS. LAKES. SEAS."
+    }
+   ],
+   "sfx": [
+    {
+     "clip": "water_pour",
+     "at": 0.2,
+     "gain": 0.25
+    }
+   ]
+  },
+  {
+   "id": "S116",
+   "ch": 8,
+   "size": "insert",
+   "vo": "Of liquid methane and ethane. Basically, liquid natural gas.",
+   "dir": "dry; stress 'natural gas'",
+   "set": "void",
+   "setp": {
+    "glow": "orange"
+   },
+   "cam": [
+    [
+     0.586,
+     0.45,
+     2.0
+    ],
+    [
+     0.55,
+     0.465,
+     1.8
+    ]
+   ],
+   "pip": {
+    "x": 0.411,
+    "pose": "stand",
+    "expr": "smug",
+    "rim": "rimR",
+    "to": "point"
+   },
+   "props": [
+    {
+     "k": "tag",
+     "x": 0.62,
+     "y": 0.48,
+     "s": 1.1,
+     "z": "back",
+     "p": {
+      "text": "CH4 + C2H6",
+      "color": "gold"
+     }
+    }
+   ],
+   "text": [
+    {
+     "kind": "chip",
+     "slot": "tr",
+     "color": "gold",
+     "text": "LIQUID NATURAL GAS"
+    }
+   ],
+   "sfx": [
+    {
+     "clip": "ding",
+     "at": 0.1,
+     "gain": 0.3
+    }
+   ]
+  },
+  {
+   "id": "S117",
+   "ch": 8,
+   "size": "high",
+   "vo": "Only Earth and Titan are known to have liquid pooling on the surface.",
+   "dir": "wonder; stress 'only'",
+   "set": "void",
+   "setp": {
+    "glow": "cyan"
+   },
+   "cam": [
+    [
+     0.54,
+     0.3,
+     1.1
+    ],
+    [
+     0.5,
+     0.379,
+     1.25
+    ]
+   ],
+   "pip": {
+    "x": 0.25,
+    "pose": "front",
+    "expr": "cool",
+    "rim": "rimL",
+    "to": "front"
+   },
+   "props": [
+    {
+     "k": "earth",
+     "x": 0.55,
+     "y": 0.5,
+     "s": 0.9,
+     "z": "back"
+    },
+    {
+     "k": "titanball",
+     "x": 0.75,
+     "y": 0.5,
+     "s": 0.9,
+     "z": "back"
+    }
+   ],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "color": "cyan",
+     "text": "ONLY 2 WORLDS"
+    }
+   ],
+   "sfx": [
+    {
+     "clip": "sparkle",
+     "at": 0.1,
+     "gain": 0.3
+    }
+   ]
+  },
+  {
+   "id": "S118",
+   "ch": 8,
+   "size": "low",
+   "vo": "But Dragonfly isn't going swimming.",
+   "dir": "comic; stress 'swimming'",
+   "set": "seas",
+   "setp": {
+    "rain": 0.0,
+    "t": 0.4,
+    "glow": "gold"
+   },
+   "cam": [
+    [
+     0.542,
+     0.75,
+     1.2
+    ],
+    [
+     0.5,
+     0.747,
+     1.35
+    ]
+   ],
+   "pip": {
+    "x": 0.3,
+    "pose": "stand",
+    "expr": "smug",
+    "rim": "rimR",
+    "to": "shrug"
+   },
+   "text": [
+    {
+     "kind": "label",
+     "slot": "br",
+     "color": "cream",
+     "text": "NO SWIMMING"
+    }
+   ],
+   "sfx": [
+    {
+     "clip": "buzzer",
+     "at": 0.3,
+     "gain": 0.2
+    }
+   ]
+  },
+  {
+   "id": "S119",
+   "ch": 8,
+   "size": "tilt",
+   "vo": "It's heading for dunes, and a crater called Selk.",
+   "dir": "direction; stress 'Selk'",
+   "set": "route",
+   "setp": {
+    "prog": 0.7,
+    "t": 0.5,
+    "glow": "gold"
+   },
+   "cam": [
+    [
+     0.471,
+     0.8,
+     1.3
+    ],
+    [
+     0.5,
+     0.247,
+     1.3
+    ]
+   ],
+   "pip": {
+    "x": 0.25,
+    "pose": "stand",
+    "expr": "happy",
+    "rim": "rimL",
+    "to": "point"
+   },
+   "text": [
+    {
+     "kind": "chip",
+     "slot": "tr",
+     "color": "gold",
+     "text": "TARGET: SELK CRATER"
+    }
+   ],
+   "sfx": [
+    {
+     "clip": "ding",
+     "at": 0.1,
+     "gain": 0.3
+    }
+   ]
+  },
+  {
+   "id": "S120",
+   "ch": 9,
+   "size": "wide",
+   "vo": "Because the real secret might be underneath.",
+   "dir": "hushed; stress 'underneath'",
+   "set": "inside",
+   "setp": {
+    "hl": 1.0,
+    "t": 0.2,
+    "glow": "cyan"
+   },
+   "cam": [
+    [
+     0.491,
+     0.5,
+     1.0
+    ],
+    [
+     0.5,
+     0.506,
+     1.1
+    ]
+   ],
+   "pip": {
+    "x": 0.2,
+    "pose": "stand",
+    "expr": "neutral",
+    "rim": "rimR",
+    "to": "think"
+   },
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "color": "cyan",
+     "text": "UNDERNEATH"
+    }
+   ],
+   "sfx": [
+    {
+     "clip": "drone_hit",
+     "at": 0.1,
+     "gain": 0.3
+    }
+   ]
+  },
+  {
+   "id": "S121",
+   "ch": 9,
+   "size": "med",
+   "vo": "Titan is thought to hide an ocean of liquid water.",
+   "dir": "awed; stress 'water'",
+   "set": "inside",
+   "setp": {
+    "hl": 2.0,
+    "t": 0.5,
+    "glow": "cyan"
+   },
+   "cam": [
+    [
+     0.517,
+     0.55,
+     1.25
+    ],
+    [
+     0.5,
+     0.502,
+     1.4
+    ]
+   ],
+   "pip": {
+    "x": 0.22,
+    "pose": "float",
+    "expr": "happy",
+    "rim": "rimL",
+    "to": "float"
+   },
+   "text": [
+    {
+     "kind": "chip",
+     "slot": "tr",
+     "color": "cyan",
+     "text": "HIDDEN WATER OCEAN"
+    }
+   ],
+   "sfx": [
+    {
+     "clip": "water_pour",
+     "at": 0.1,
+     "gain": 0.25
+    }
+   ]
+  },
+  {
+   "id": "S122",
+   "ch": 9,
+   "size": "close",
+   "vo": "About fifty-five to eighty kilometers below the icy ground.",
+   "dir": "measured; stress 'below'",
+   "set": "inside",
+   "setp": {
+    "hl": 2.0,
+    "t": 0.9,
+    "glow": "gold"
+   },
+   "cam": [
+    [
+     0.432,
+     0.6,
+     1.7
+    ],
+    [
+     0.45,
+     0.599,
+     1.55
+    ]
+   ],
+   "pip": {
+    "x": 0.22,
+    "pose": "crouch",
+    "expr": "cool",
+    "rim": "rimR",
+    "to": "stand"
+   },
+   "text": [
+    {
+     "kind": "pill",
+     "slot": "tr",
+     "color": "gold",
+     "label": "DEPTH",
+     "value": "55-80 KM"
+    }
+   ],
+   "sfx": [
+    {
+     "clip": "counter_tick",
+     "at": 0.1,
+     "gain": 0.25
+    }
+   ]
+  },
+  {
+   "id": "S123",
+   "ch": 9,
+   "size": "pullout",
+   "vo": "Cassini's gravity measurements revealed it.",
+   "dir": "clear; stress 'Cassini'",
+   "set": "approach",
+   "setp": {
+    "zoom": 0.2,
+    "t": 0.6,
+    "glow": "gold"
+   },
+   "cam": [
+    [
+     0.546,
+     0.5,
+     1.6
+    ],
+    [
+     0.5,
+     0.516,
+     1.0
+    ]
+   ],
+   "pip": {
+    "x": 0.309,
+    "pose": "stand",
+    "expr": "neutral",
+    "rim": "rimL",
+    "to": "point"
+   },
+   "props": [
+    {
+     "k": "saturn",
+     "x": 0.75,
+     "y": 0.3,
+     "s": 0.6,
+     "z": "back"
+    }
+   ],
+   "text": [
+    {
+     "kind": "label",
+     "slot": "br",
+     "color": "cream",
+     "text": "FOUND BY NASA-ESA CASSINI"
+    }
+   ],
+   "sfx": [
+    {
+     "clip": "ding",
+     "at": 0.1,
+     "gain": 0.3
+    }
+   ]
+  },
+  {
+   "id": "S124",
+   "ch": 9,
+   "size": "pan",
+   "vo": "So what is Dragonfly really hunting for?",
+   "dir": "curious; stress 'really'",
+   "set": "titansky",
+   "setp": {
+    "alt": 0.5,
+    "speed": 0.4,
+    "t": 0.8,
+    "glow": "cyan"
+   },
+   "cam": [
+    [
+     0.281,
+     0.5,
+     1.3
+    ],
+    [
+     0.7,
+     0.498,
+     1.3
+    ]
+   ],
+   "pip": {
+    "x": 0.39,
+    "pose": "stand",
+    "expr": "worried",
+    "rim": "rimR",
+    "to": "think"
+   },
+   "text": [
+    {
+     "kind": "chip",
+     "slot": "tr",
+     "color": "cyan",
+     "text": "THE REAL HUNT"
+    }
+   ],
+   "sfx": [
+    {
+     "clip": "pop",
+     "at": 0.1,
+     "gain": 0.3
+    }
+   ]
+  },
+  {
+   "id": "S125",
+   "ch": 9,
+   "size": "insert",
+   "vo": "Not life itself.",
+   "dir": "firm; stress 'not'",
+   "set": "void",
+   "setp": {
+    "glow": "red"
+   },
+   "cam": [
+    [
+     0.585,
+     0.45,
+     2.0
+    ],
+    [
+     0.55,
+     0.486,
+     1.8
+    ]
+   ],
+   "pip": {
+    "x": 0.41,
+    "pose": "front",
+    "expr": "smug",
+    "rim": "rimL",
+    "to": "shrug"
+   },
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "color": "red",
+     "text": "NOT LIFE"
+    }
+   ],
+   "sfx": [
+    {
+     "clip": "buzzer",
+     "at": 0.1,
+     "gain": 0.2
+    }
+   ]
+  },
+  {
+   "id": "S126",
+   "ch": 9,
+   "size": "high",
+   "vo": "Its lead scientist says it's the chemistry that came before biology.",
+   "dir": "quoted, warm; stress 'before'",
+   "set": "dunes",
+   "setp": {
+    "drill": 0.7,
+    "t": 0.5,
+    "glow": "gold"
+   },
+   "cam": [
+    [
+     0.53,
+     0.3,
+     1.1
+    ],
+    [
+     0.5,
+     0.407,
+     1.25
+    ]
+   ],
+   "pip": {
+    "x": 0.72,
+    "pose": "stand",
+    "expr": "cool",
+    "rim": "rimR",
+    "to": "point"
+   },
+   "text": [
+    {
+     "kind": "label",
+     "slot": "bl",
+     "color": "cream",
+     "text": "CHEMISTRY BEFORE BIOLOGY"
+    }
+   ],
+   "sfx": [
+    {
+     "clip": "sparkle",
+     "at": 0.1,
+     "gain": 0.3
+    }
+   ]
+  },
+  {
+   "id": "S127",
+   "ch": 9,
+   "size": "close",
+   "vo": "The recipe, before anything was alive.",
+   "dir": "soft; stress 'recipe'",
+   "set": "camview",
+   "setp": {
+    "tint": "true",
+    "mode": "micro",
+    "t": 0.9,
+    "glow": "gold"
+   },
+   "cam": [
+    [
+     0.387,
+     0.6,
+     1.7
+    ],
+    [
+     0.45,
+     0.645,
+     1.55
+    ]
+   ],
+   "pip": {
+    "x": 0.25,
+    "pose": "float",
+    "expr": "happy",
+    "rim": "rimL",
+    "to": "shrug"
+   },
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "color": "gold",
+     "text": "THE RECIPE"
+    }
+   ],
+   "sfx": [
+    {
+     "clip": "sparkle",
+     "at": 0.2,
+     "gain": 0.25
+    }
+   ]
+  },
+  {
+   "id": "S128",
+   "ch": 9,
+   "size": "wide",
+   "vo": "Titan is like a kitchen with the ingredients still out.",
+   "dir": "playful image; stress 'ingredients'",
+   "set": "void",
+   "setp": {
+    "glow": "gold"
+   },
+   "cam": [
+    [
+     0.473,
+     0.5,
+     1.0
+    ],
+    [
+     0.5,
+     0.481,
+     1.1
+    ]
+   ],
+   "pip": {
+    "x": 0.28,
+    "pose": "stand",
+    "expr": "smug",
+    "rim": "rimR",
+    "to": "hold"
+   },
+   "props": [
+    {
+     "k": "coffee",
+     "x": 0.6,
+     "y": 0.5,
+     "s": 0.8,
+     "z": "back"
+    },
+    {
+     "k": "grain",
+     "x": 0.78,
+     "y": 0.55,
+     "s": 0.8,
+     "z": "back"
+    }
+   ],
+   "text": [
+    {
+     "kind": "chip",
+     "slot": "tr",
+     "color": "gold",
+     "text": "INGREDIENTS: OUT"
+    }
+   ],
+   "sfx": [
+    {
+     "clip": "clink",
+     "at": 0.3,
+     "gain": 0.25
+    }
+   ]
+  },
+  {
+   "id": "S129",
+   "ch": 10,
+   "size": "wide",
+   "vo": "Over a planned mission of three point three years,",
+   "dir": "rising; stress 'three point three'",
+   "set": "route",
+   "setp": {
+    "prog": 0.4,
+    "t": 0.2,
+    "glow": "gold"
+   },
+   "cam": [
+    [
+     0.531,
+     0.5,
+     1.0
+    ],
+    [
+     0.5,
+     0.458,
+     1.1
+    ]
+   ],
+   "pip": {
+    "x": 0.22,
+    "pose": "stand",
+    "expr": "neutral",
+    "rim": "rimL",
+    "to": "point"
+   },
+   "text": [
+    {
+     "kind": "pill",
+     "slot": "tr",
+     "color": "gold",
+     "label": "MISSION",
+     "value": "3.3 YEARS"
+    }
+   ],
+   "sfx": [
+    {
+     "clip": "counter_tick",
+     "at": 0.1,
+     "gain": 0.25
+    }
+   ]
+  },
+  {
+   "id": "S130",
+   "ch": 10,
+   "size": "pan",
+   "vo": "Dragonfly could visit twenty to thirty different sites.",
+   "dir": "building; stress 'twenty to thirty'",
+   "set": "route",
+   "setp": {
+    "prog": 0.8,
+    "t": 0.6,
+    "glow": "gold"
+   },
+   "cam": [
+    [
+     0.25,
+     0.5,
+     1.3
+    ],
+    [
+     0.7,
+     0.549,
+     1.3
+    ]
+   ],
+   "pip": {
+    "x": 0.39,
+    "pose": "stand",
+    "expr": "happy",
+    "rim": "rimR",
+    "to": "cheer"
+   },
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "color": "gold",
+     "text": "20-30 SITES"
+    }
+   ],
+   "sfx": [
+    {
+     "clip": "counter_tick",
+     "at": 0.1,
+     "gain": 0.3
+    },
+    {
+     "clip": "pop",
+     "at": 0.5,
+     "gain": 0.25
+    }
+   ]
+  },
+  {
+   "id": "S131",
+   "ch": 10,
+   "size": "pullout",
+   "vo": "About seventy miles from where it first lands.",
+   "dir": "big payoff; stress 'seventy miles'",
+   "set": "route",
+   "setp": {
+    "prog": 1.0,
+    "t": 0.9,
+    "glow": "gold"
+   },
+   "cam": [
+    [
+     0.459,
+     0.5,
+     1.6
+    ],
+    [
+     0.5,
+     0.498,
+     1.0
+    ]
+   ],
+   "pip": {
+    "x": 0.24,
+    "pose": "float",
+    "expr": "cool",
+    "rim": "rimL",
+    "to": "float"
+   },
+   "props": [
+    {
+     "k": "dfly",
+     "x": 0.8,
+     "y": 0.65,
+     "s": 0.5,
+     "z": "back",
+     "p": {
+      "spin": true
+     }
+    }
+   ],
+   "text": [
+    {
+     "kind": "pill",
+     "slot": "tr",
+     "color": "gold",
+     "label": "TOTAL",
+     "value": "~70 MI (115 KM)"
+    }
+   ],
+   "sfx": [
+    {
+     "clip": "title_boom",
+     "at": 0.2,
+     "gain": 0.3
+    }
+   ]
+  },
+  {
+   "id": "S132",
+   "ch": 10,
+   "size": "high",
+   "vo": "Seventy miles, one hop at a time.",
+   "dir": "satisfied; stress 'one hop'",
+   "set": "titansky",
+   "setp": {
+    "alt": 0.7,
+    "speed": 0.6,
+    "lights": 0.3,
+    "t": 0.2,
+    "glow": "gold"
+   },
+   "cam": [
+    [
+     0.511,
+     0.3,
+     1.1
+    ],
+    [
+     0.5,
+     0.391,
+     1.25
+    ]
+   ],
+   "pip": {
+    "x": 0.28,
+    "pose": "stand",
+    "expr": "happy",
+    "rim": "rimR",
+    "to": "wave"
+   },
+   "text": [
+    {
+     "kind": "chip",
+     "slot": "top",
+     "color": "gold",
+     "text": "ONE HOP AT A TIME"
+    }
+   ],
+   "sfx": [
+    {
+     "clip": "rotor_spin",
+     "at": 0.1,
+     "gain": 0.3
+    }
+   ]
+  },
+  {
+   "id": "S133",
+   "ch": 10,
+   "size": "med",
+   "vo": "Lead scientist Zibi Turtle sums it up.",
+   "dir": "setting up the quote; stress 'sums it up'",
+   "set": "lab",
+   "setp": {
+    "cams": 7.0,
+    "t": 0.9,
+    "glow": "gold"
+   },
+   "cam": [
+    [
+     0.514,
+     0.55,
+     1.25
+    ],
+    [
+     0.5,
+     0.463,
+     1.4
+    ]
+   ],
+   "pip": {
+    "x": 0.75,
+    "pose": "side",
+    "expr": "neutral",
+    "rim": "rimL",
+    "to": "stand"
+   },
+   "text": [
+    {
+     "kind": "chip",
+     "slot": "tr",
+     "color": "cream",
+     "text": "ZIBI TURTLE, LEAD (APL)"
+    }
+   ],
+   "sfx": [
+    {
+     "clip": "pop",
+     "at": 0.1,
+     "gain": 0.3
+    }
+   ]
+  },
+  {
+   "id": "S134",
+   "ch": 10,
+   "size": "wide",
+   "vo": "We'll see Titan from perspectives we've never had before.",
+   "dir": "quoted, awed; stress 'never'",
+   "set": "camview",
+   "setp": {
+    "tint": "true",
+    "mode": "pano",
+    "t": 0.4,
+    "glow": "gold"
+   },
+   "cam": [
+    [
+     0.496,
+     0.5,
+     1.0
+    ],
+    [
+     0.5,
+     0.45,
+     1.1
+    ]
+   ],
+   "pip": {
+    "x": 0.22,
+    "pose": "float",
+    "expr": "happy",
+    "rim": "rimR",
+    "to": "float"
+   },
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "color": "gold",
+     "text": "NEVER BEFORE"
+    }
+   ],
+   "sfx": [
+    {
+     "clip": "space_swell",
+     "at": 0.0,
+     "gain": 0.35
+    }
+   ]
+  },
+  {
+   "id": "S135",
+   "ch": 10,
+   "size": "low",
+   "vo": "And you'd be riding along for every single frame.",
+   "dir": "warm; stress 'every'",
+   "set": "titansky",
+   "setp": {
+    "alt": 0.9,
+    "speed": 0.4,
+    "lights": 0.6,
+    "t": 0.8,
+    "glow": "gold"
+   },
+   "cam": [
+    [
+     0.486,
+     0.75,
+     1.2
+    ],
+    [
+     0.5,
+     0.703,
+     1.35
+    ]
+   ],
+   "pip": {
+    "x": 0.3,
+    "pose": "stand",
+    "expr": "happy",
+    "rim": "rimL",
+    "to": "cheer",
+    "act": "hang"
+   },
+   "props": [
+    {
+     "k": "cam",
+     "x": 0.78,
+     "y": 0.65,
+     "s": 0.6,
+     "z": "back",
+     "p": {
+      "n": 3,
+      "flash": true
+     }
+    }
+   ],
+   "text": [
+    {
+     "kind": "chip",
+     "slot": "tr",
+     "color": "gold",
+     "text": "EVERY FRAME"
+    }
+   ],
+   "sfx": [
+    {
+     "clip": "copy_click",
+     "at": 0.4,
+     "gain": 0.25
+    }
+   ]
+  },
+  {
+   "id": "S136",
+   "ch": 11,
+   "size": "wide",
+   "vo": "So, back to that parachute, in the orange fog.",
+   "dir": "reflective callback; stress 'parachute'",
+   "set": "descent",
+   "setp": {
+    "chute": "main",
+    "pose": 0.4,
+    "rotors": 0.2,
+    "t": 0.7,
+    "glow": "orange"
+   },
+   "cam": [
+    [
+     0.502,
+     0.5,
+     1.0
+    ],
+    [
+     0.5,
+     0.527,
+     1.1
+    ]
+   ],
+   "pip": {
+    "x": 0.28,
+    "pose": "stand",
+    "expr": "cool",
+    "rim": "rimR",
+    "to": "stand",
+    "act": "hang"
+   },
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "color": "orange",
+     "text": "BACK HERE"
+    }
+   ],
+   "sfx": [
+    {
+     "clip": "roof_wind",
+     "at": 0.0,
+     "gain": 0.3
+    }
+   ]
+  },
+  {
+   "id": "S137",
+   "ch": 11,
+   "size": "med",
+   "vo": "Now you know why the robot below you flies.",
+   "dir": "knowing; stress 'flies'",
+   "set": "descent",
+   "setp": {
+    "chute": "main",
+    "pose": 1.0,
+    "rotors": 1.0,
+    "sep": 0.5,
+    "t": 0.3,
+    "glow": "gold"
+   },
+   "cam": [
+    [
+     0.516,
+     0.55,
+     1.25
+    ],
+    [
+     0.5,
+     0.495,
+     1.4
+    ]
+   ],
+   "pip": {
+    "x": 0.3,
+    "pose": "stand",
+    "expr": "smug",
+    "rim": "rimL",
+    "to": "point"
+   },
+   "text": [
+    {
+     "kind": "label",
+     "slot": "br",
+     "color": "cream",
+     "text": "NOW YOU KNOW WHY"
+    }
+   ],
+   "sfx": [
+    {
+     "clip": "rotor_spin",
+     "at": 0.1,
+     "gain": 0.55
+    }
+   ]
+  },
+  {
+   "id": "S138",
+   "ch": 11,
+   "size": "close",
+   "vo": "Thick air. Low gravity. Nine cameras. Zero help from Earth.",
+   "dir": "rhythmic recap; stress 'zero'",
+   "set": "void",
+   "setp": {
+    "glow": "gold"
+   },
+   "cam": [
+    [
+     0.375,
+     0.6,
+     1.7
+    ],
+    [
+     0.45,
+     0.615,
+     1.55
+    ]
+   ],
+   "pip": {
+    "x": 0.25,
+    "pose": "front",
+    "expr": "happy",
+    "rim": "rimR",
+    "to": "shrug"
+   },
+   "props": [
+    {
+     "k": "dfly",
+     "x": 0.6,
+     "y": 0.5,
+     "s": 1.0,
+     "z": "back",
+     "p": {
+      "spin": true,
+      "lights": true
+     }
+    }
+   ],
+   "text": [
+    {
+     "kind": "chip",
+     "slot": "tr",
+     "color": "gold",
+     "text": "9 CAMERAS. 0 HELP."
+    }
+   ],
+   "sfx": [
+    {
+     "clip": "pop",
+     "at": 0.2,
+     "gain": 0.25
+    },
+    {
+     "clip": "laugh",
+     "at": 0.7,
+     "gain": 0.2
+    }
+   ]
+  },
+  {
+   "id": "S139",
+   "ch": 11,
+   "size": "pan",
+   "vo": "The eyes are in. Next, the rest of its instruments arrive.",
+   "dir": "forward-looking; stress 'next'",
+   "set": "lab",
+   "setp": {
+    "cams": 7.0,
+    "flash": 0.3,
+    "t": 0.6,
+    "glow": "cyan"
+   },
+   "cam": [
+    [
+     0.288,
+     0.5,
+     1.3
+    ],
+    [
+     0.7,
+     0.516,
+     1.3
+    ]
+   ],
+   "pip": {
+    "x": 0.39,
+    "pose": "stand",
+    "expr": "cool",
+    "rim": "rimL",
+    "to": "cheer"
+   },
+   "props": [
+    {
+     "k": "flag",
+     "x": 0.8,
+     "y": 0.3,
+     "s": 0.8,
+     "z": "back"
+    }
+   ],
+   "text": [
+    {
+     "kind": "pill",
+     "slot": "top",
+     "color": "gold",
+     "label": "DRAGONCAM",
+     "value": "EYES: DONE"
+    }
+   ],
+   "sfx": [
+    {
+     "clip": "ding",
+     "at": 0.1,
+     "gain": 0.3
+    }
+   ]
+  },
+  {
+   "id": "S140",
+   "ch": 11,
+   "size": "pullout",
+   "vo": "Would you ride on Dragonfly, or wait for the photos?",
+   "dir": "inviting; stress 'photos'",
+   "set": "titansky",
+   "setp": {
+    "alt": 0.4,
+    "speed": 0.5,
+    "lights": 1.0,
+    "t": 0.6,
+    "glow": "gold"
+   },
+   "cam": [
+    [
+     0.532,
+     0.5,
+     1.6
+    ],
+    [
+     0.5,
+     0.524,
+     1.0
+    ]
+   ],
+   "pip": {
+    "x": 0.295,
+    "pose": "front",
+    "expr": "smug",
+    "rim": "rimR",
+    "to": "shrug"
+   },
+   "props": [
+    {
+     "k": "phone",
+     "x": 0.8,
+     "y": 0.6,
+     "s": 0.6,
+     "z": "back"
+    }
+   ],
+   "text": [
+    {
+     "kind": "chip",
+     "slot": "tr",
+     "color": "gold",
+     "text": "RIDE OR WAIT?"
+    }
+   ],
+   "sfx": [
+    {
+     "clip": "pop",
+     "at": 0.1,
+     "gain": 0.3
+    }
+   ]
+  },
+  {
+   "id": "S141",
+   "ch": 11,
+   "size": "insert",
+   "vo": "Tell me in the comments.",
+   "dir": "friendly",
+   "set": "void",
+   "setp": {
+    "glow": "gold"
+   },
+   "cam": [
+    [
+     0.616,
+     0.45,
+     2.0
+    ],
+    [
+     0.55,
+     0.476,
+     1.8
+    ]
+   ],
+   "pip": {
+    "x": 0.441,
+    "pose": "stand",
+    "expr": "happy",
+    "rim": "rimL",
+    "to": "wave"
+   },
+   "text": [
+    {
+     "kind": "label",
+     "slot": "br",
+     "color": "cream",
+     "text": "COMMENT BELOW"
+    }
+   ],
+   "sfx": [
+    {
+     "clip": "pop",
+     "at": 0.1,
+     "gain": 0.3
+    }
+   ]
+  },
+  {
+   "id": "S142",
+   "ch": 11,
+   "size": "wide",
+   "vo": "Tomorrow: what if you swam under the ice of Europa?",
+   "dir": "teasing; stress 'Europa'",
+   "set": "void",
+   "setp": {
+    "glow": "cyan"
+   },
+   "cam": [
+    [
+     0.531,
+     0.5,
+     1.0
+    ],
+    [
+     0.5,
+     0.454,
+     1.1
+    ]
+   ],
+   "pip": {
+    "x": 0.3,
+    "pose": "sideL",
+    "expr": "smug",
+    "rim": "rimR",
+    "to": "stand"
+   },
+   "props": [
+    {
+     "k": "europa",
+     "x": 0.68,
+     "y": 0.45,
+     "s": 1.1,
+     "z": "back"
+    }
+   ],
+   "text": [
+    {
+     "kind": "chip",
+     "slot": "tr",
+     "color": "cyan",
+     "text": "TOMORROW: EUROPA"
+    }
+   ],
+   "sfx": [
+    {
+     "clip": "space_swell",
+     "at": 0.0,
+     "gain": 0.4
+    },
+    {
+     "clip": "title_boom",
+     "at": 0.1,
+     "gain": 0.55
+    }
+   ]
+  }
+ ],
+ "short": [
+  {
+   "id": "S1",
+   "ch": 0,
+   "size": "med",
+   "vo": "NASA is sending a car-sized helicopter to Saturn's moon Titan.",
+   "dir": "hard, clear, instant; stress 'Titan'",
+   "set": "titansky",
+   "setp": {
+    "alt": 0.4,
+    "speed": 0.6,
+    "t": 0.3,
+    "glow": "gold"
+   },
+   "cam": [
+    [
+     0.474,
+     0.55,
+     1.19
+    ],
+    [
+     0.5,
+     0.504,
+     1.33
+    ]
+   ],
+   "pip": {
+    "x": 0.25,
+    "pose": "point",
+    "expr": "shock",
+    "rim": "rimL"
+   },
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "color": "orange",
+     "text": "TITAN"
+    },
+    {
+     "kind": "label",
+     "slot": "mid",
+     "color": "cream",
+     "text": "FLYING ROBOT"
+    }
+   ],
+   "sfx": [
+    {
+     "clip": "rotor_spin",
+     "at": 0.0,
+     "gain": 0.35
+    },
+    {
+     "clip": "drone_hit",
+     "at": 0.0,
+     "gain": 0.3
+    }
+   ]
+  },
+  {
+   "id": "S2",
+   "ch": 0,
+   "size": "wide",
+   "vo": "It's called Dragonfly. And this month, it got its eyes.",
+   "dir": "quick, newsy; stress 'eyes'",
+   "set": "lab",
+   "setp": {
+    "cams": 4.0,
+    "t": 0.3,
+    "glow": "cyan"
+   },
+   "cam": [
+    [
+     0.507,
+     0.5,
+     0.95
+    ],
+    [
+     0.5,
+     0.493,
+     1.04
+    ]
+   ],
+   "pip": {
+    "x": 0.3,
+    "pose": "stand",
+    "expr": "happy",
+    "rim": "rimR",
+    "to": "cheer"
+   },
+   "text": [
+    {
+     "kind": "chip",
+     "slot": "tr",
+     "color": "cyan",
+     "text": "NASA, 24 NOV 2026"
+    }
+   ],
+   "sfx": [
+    {
+     "clip": "ding",
+     "at": 0.1,
+     "gain": 0.3
+    }
+   ]
+  },
+  {
+   "id": "S3",
+   "ch": 0,
+   "size": "close",
+   "vo": "Seven science cameras, installed and tested.",
+   "dir": "punchy; stress 'seven'",
+   "set": "lab",
+   "setp": {
+    "cams": 7.0,
+    "flash": 0.5,
+    "t": 0.7,
+    "glow": "gold"
+   },
+   "cam": [
+    [
+     0.402,
+     0.6,
+     1.61
+    ],
+    [
+     0.45,
+     0.631,
+     1.47
+    ]
+   ],
+   "pip": {
+    "x": 0.3,
+    "pose": "front",
+    "expr": "happy",
+    "rim": "rimL",
+    "to": "cheer"
+   },
+   "text": [
+    {
+     "kind": "pill",
+     "slot": "top",
+     "color": "gold",
+     "label": "DRAGONCAM",
+     "value": "7 CAMERAS"
+    }
+   ],
+   "sfx": [
+    {
+     "clip": "copy_click",
+     "at": 0.2,
+     "gain": 0.3
+    }
+   ]
+  },
+  {
+   "id": "S4",
+   "ch": 0,
+   "size": "med",
+   "vo": "But why fly? Mars rovers just drive.",
+   "dir": "curious; stress 'why fly'",
+   "set": "dunes",
+   "setp": {
+    "t": 0.3,
+    "glow": "gold"
+   },
+   "cam": [
+    [
+     0.521,
+     0.55,
+     1.19
+    ],
+    [
+     0.5,
+     0.534,
+     1.33
+    ]
+   ],
+   "pip": {
+    "x": 0.3,
+    "pose": "stand",
+    "expr": "neutral",
+    "rim": "rimR",
+    "to": "think"
+   },
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "color": "cyan",
+     "text": "WHY FLY?"
+    }
+   ],
+   "sfx": [
+    {
+     "clip": "rover_roll",
+     "at": 0.1,
+     "gain": 0.3
+    }
+   ]
+  },
+  {
+   "id": "S5",
+   "ch": 0,
+   "size": "pan",
+   "vo": "Here's the twist. On Titan, flying is the easy way.",
+   "dir": "sly; stress 'easy'",
+   "set": "titansky",
+   "setp": {
+    "alt": 0.2,
+    "speed": 0.9,
+    "t": 0.6,
+    "glow": "gold"
+   },
+   "cam": [
+    [
+     0.251,
+     0.5,
+     1.23
+    ],
+    [
+     0.7,
+     0.461,
+     1.23
+    ]
+   ],
+   "pip": {
+    "x": 0.3,
+    "pose": "float",
+    "expr": "smug",
+    "rim": "rimL",
+    "to": "float"
+   },
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "color": "gold",
+     "text": "THE TWIST"
+    }
+   ],
+   "sfx": [
+    {
+     "clip": "glitch",
+     "at": 0.2,
+     "gain": 0.25
+    },
+    {
+     "clip": "rotor_spin",
+     "at": 0.1,
+     "gain": 0.3
+    }
+   ]
+  },
+  {
+   "id": "S6",
+   "ch": 0,
+   "size": "wide",
+   "vo": "The air is thick: sixty percent more pressure than Earth's.",
+   "dir": "clear; stress 'sixty'",
+   "set": "compare",
+   "setp": {
+    "grow": 0.6,
+    "t": 0.4,
+    "glow": "gold"
+   },
+   "cam": [
+    [
+     0.514,
+     0.5,
+     0.95
+    ],
+    [
+     0.5,
+     0.493,
+     1.04
+    ]
+   ],
+   "pip": {
+    "x": 0.3,
+    "pose": "stand",
+    "expr": "neutral",
+    "rim": "rimR",
+    "to": "point"
+   },
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "color": "gold",
+     "text": "+60%"
+    },
+    {
+     "kind": "label",
+     "slot": "mid",
+     "color": "cream",
+     "text": "AIR PRESSURE"
+    }
+   ],
+   "sfx": [
+    {
+     "clip": "counter_tick",
+     "at": 0.1,
+     "gain": 0.25
+    }
+   ]
+  },
+  {
+   "id": "S7",
+   "ch": 0,
+   "size": "high",
+   "vo": "Thick air plus low gravity. NASA calls flying ideal here.",
+   "dir": "confident; stress 'ideal'",
+   "set": "titansky",
+   "setp": {
+    "alt": 0.8,
+    "speed": 0.5,
+    "t": 0.4,
+    "glow": "gold"
+   },
+   "cam": [
+    [
+     0.477,
+     0.3,
+     1.04
+    ],
+    [
+     0.5,
+     0.399,
+     1.19
+    ]
+   ],
+   "pip": {
+    "x": 0.3,
+    "pose": "stand",
+    "expr": "happy",
+    "rim": "rimL",
+    "to": "cheer"
+   },
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "color": "gold",
+     "text": "IDEAL"
+    }
+   ],
+   "sfx": [
+    {
+     "clip": "fall_whoosh",
+     "at": 0.1,
+     "gain": 0.3
+    }
+   ]
+  },
+  {
+   "id": "S8",
+   "ch": 0,
+   "size": "close",
+   "vo": "But it's minus two hundred ninety Fahrenheit out there.",
+   "dir": "cold shock; stress 'minus'",
+   "set": "dunes",
+   "setp": {
+    "t": 0.8,
+    "glow": "cyan"
+   },
+   "cam": [
+    [
+     0.448,
+     0.6,
+     1.61
+    ],
+    [
+     0.45,
+     0.555,
+     1.47
+    ]
+   ],
+   "pip": {
+    "x": 0.3,
+    "pose": "stand",
+    "expr": "worried",
+    "rim": "rimR",
+    "to": "stand",
+    "act": "shiver",
+    "over": "parka"
+   },
+   "props": [
+    {
+     "k": "thermo",
+     "x": 0.6,
+     "y": 0.4,
+     "s": 0.9,
+     "z": "back",
+     "p": {
+      "label": "TITAN"
+     }
+    }
+   ],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "color": "cyan",
+     "text": "-290\u00b0F"
+    }
+   ],
+   "sfx": [
+    {
+     "clip": "drone_hit",
+     "at": 0.1,
+     "gain": 0.3
+    }
+   ]
+  },
+  {
+   "id": "S9",
+   "ch": 0,
+   "size": "close",
+   "vo": "So each camera peeks out through a window in foam.",
+   "dir": "clever; stress 'foam'",
+   "set": "camdiagram",
+   "setp": {
+    "hl": 0.0,
+    "t": 0.4,
+    "glow": "gold"
+   },
+   "cam": [
+    [
+     0.45,
+     0.55,
+     1.25
+    ],
+    [
+     0.42,
+     0.55,
+     1.6
+    ]
+   ],
+   "pip": {
+    "x": 0.3,
+    "pose": "stand",
+    "expr": "cool",
+    "rim": "rimL",
+    "to": "point"
+   },
+   "text": [
+    {
+     "kind": "chip",
+     "slot": "tr",
+     "color": "gold",
+     "text": "WINDOWS IN FOAM"
+    }
+   ],
+   "sfx": [
+    {
+     "clip": "pop",
+     "at": 0.1,
+     "gain": 0.3
+    }
+   ]
+  },
+  {
+   "id": "S10",
+   "ch": 0,
+   "size": "wide",
+   "vo": "And the first test photos came out yellow.",
+   "dir": "twist; stress 'yellow'",
+   "set": "lab",
+   "setp": {
+    "cams": 7.0,
+    "yellow": 1.0,
+    "t": 0.5,
+    "glow": "gold"
+   },
+   "cam": [
+    [
+     0.457,
+     0.5,
+     0.95
+    ],
+    [
+     0.5,
+     0.493,
+     1.04
+    ]
+   ],
+   "pip": {
+    "x": 0.3,
+    "pose": "front",
+    "expr": "oops",
+    "rim": "rimR",
+    "to": "shrug"
+   },
+   "text": [
+    {
+     "kind": "pill",
+     "slot": "top",
+     "color": "gold",
+     "label": "TEST PHOTOS",
+     "value": "YELLOW?!"
+    }
+   ],
+   "sfx": [
+    {
+     "clip": "glitch",
+     "at": 0.2,
+     "gain": 0.3
+    }
+   ]
+  },
+  {
+   "id": "S11",
+   "ch": 0,
+   "size": "pullout",
+   "vo": "So it brings its own lights.",
+   "dir": "answer; stress 'own lights'",
+   "set": "night",
+   "setp": {
+    "led": "white",
+    "glow": 0.3,
+    "t": 0.4,
+    "tint": "gold"
+   },
+   "cam": [
+    [
+     0.478,
+     0.5,
+     1.52
+    ],
+    [
+     0.5,
+     0.5,
+     0.95
+    ]
+   ],
+   "pip": {
+    "x": 0.3,
+    "pose": "stand",
+    "expr": "happy",
+    "rim": "rimL",
+    "to": "cheer"
+   },
+   "props": [
+    {
+     "k": "led",
+     "x": 0.55,
+     "y": 0.3,
+     "s": 0.8,
+     "z": "back"
+    }
+   ],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "color": "gold",
+     "text": "OWN LIGHTS"
+    }
+   ],
+   "sfx": [
+    {
+     "clip": "switch_off",
+     "at": 0.2,
+     "gain": 0.3
+    }
+   ]
+  },
+  {
+   "id": "S12",
+   "ch": 0,
+   "size": "low",
+   "vo": "Launch: July twenty twenty-eight. Landing: late twenty thirty-four.",
+   "dir": "quick dates; stress 'twenty thirty-four'",
+   "set": "approach",
+   "setp": {
+    "entry": 0.8,
+    "zoom": 0.6,
+    "t": 0.5,
+    "glow": "orange"
+   },
+   "cam": [
+    [
+     0.477,
+     0.75,
+     1.14
+    ],
+    [
+     0.5,
+     0.704,
+     1.28
+    ]
+   ],
+   "pip": {
+    "x": 0.3,
+    "pose": "stand",
+    "expr": "cool",
+    "rim": "rimR",
+    "act": "lookup",
+    "to": "point"
+   },
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "color": "gold",
+     "text": "2028-2034"
+    }
+   ],
+   "sfx": [
+    {
+     "clip": "counter_tick",
+     "at": 0.1,
+     "gain": 0.25
+    }
+   ]
+  },
+  {
+   "id": "S13",
+   "ch": 0,
+   "size": "med",
+   "vo": "Full film on the channel. Tomorrow: the ocean under Europa's ice.",
+   "dir": "friendly; stress 'Europa'",
+   "set": "void",
+   "setp": {
+    "glow": "cyan"
+   },
+   "cam": [
+    [
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     0.52,
+     0.47,
+     1.3
+    ]
+   ],
+   "pip": {
+    "x": 0.3,
+    "pose": "stand",
+    "expr": "happy",
+    "rim": "rimL",
+    "to": "wave"
+   },
+   "props": [
+    {
+     "k": "europa",
+     "x": 0.55,
+     "y": 0.45,
+     "s": 1.0,
+     "z": "back"
+    }
+   ],
+   "text": [
+    {
+     "kind": "chip",
+     "slot": "tr",
+     "color": "cyan",
+     "text": "FULL FILM ON CHANNEL"
+    },
+    {
+     "kind": "label",
+     "slot": "mid",
+     "color": "cream",
+     "text": "NEXT: EUROPA"
+    }
+   ],
+   "sfx": [
+    {
+     "clip": "pop",
+     "at": 0.1,
+     "gain": 0.3
+    }
+   ]
+  },
+  {
+   "id": "S14",
+   "ch": 0,
+   "size": "med",
+   "vo": "All because, on Titan, flying beats driving.",
+   "dir": "looping back; stress 'flying'",
+   "set": "titansky",
+   "setp": {
+    "alt": 0.45,
+    "speed": 0.6,
+    "t": 0.25,
+    "glow": "gold"
+   },
+   "cam": [
+    [
+     0.49,
+     0.54,
+     1.2
+    ],
+    [
+     0.5,
+     0.52,
+     1.32
+    ]
+   ],
+   "pip": {
+    "x": 0.25,
+    "pose": "stand",
+    "expr": "shock",
+    "rim": "rimL",
+    "to": "point"
+   },
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "color": "orange",
+     "text": "TITAN"
+    },
+    {
+     "kind": "label",
+     "slot": "mid",
+     "color": "cream",
+     "text": "FLYING ROBOT"
+    }
+   ],
+   "sfx": [
+    {
+     "clip": "rotor_spin",
+     "at": 0.5,
+     "gain": 0.3
+    }
+   ]
+  }
+ ],
+ "_doc": "Written by Hark 30 Nov 2026 (ElevenLabs voice)."
+}
