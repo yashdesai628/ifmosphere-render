@@ -7775,13 +7775,15 @@
      "kind": "big",
      "slot": "top",
      "color": "orange",
-     "text": "TITAN"
+     "text": "TITAN",
+     "at": -0.5
     },
     {
      "kind": "label",
      "slot": "mid",
      "color": "cream",
-     "text": "FLYING ROBOT"
+     "text": "FLYING ROBOT",
+     "at": -0.5
     }
    ],
    "sfx": [
@@ -7954,18 +7956,18 @@
    },
    "cam": [
     [
-     0.251,
-     0.5,
-     1.23
+     0.45,
+     0.6,
+     1.15
     ],
     [
-     0.7,
-     0.461,
-     1.23
+     0.55,
+     0.6,
+     1.25
     ]
    ],
    "pip": {
-    "x": 0.3,
+    "x": 0.5,
     "pose": "float",
     "expr": "smug",
     "rim": "rimL",
