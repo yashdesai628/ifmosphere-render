@@ -24,4 +24,5 @@ import { casa, casaShort } from './casa';
 import { quasar, quasarShort } from './quasar';
 import { freedom, freedomShort } from './freedom';
 import { titan, titanShort } from './titan';
-export const EPISODES = [rewind, copyPaste, reaction, meteor, starcatcher, jump, jumpShort, lightday, lightdayShort, closermoon, closermoonShort, jupiterfall, jupiterfallShort, marsyear, marsyearShort, leonidstorm, leonidstormShort, slingshot, slingshotShort, ship42, ship42Short, dart14k, dart14kShort, euclidcomet, euclidcometShort, starmerge, starmergeShort, romanwide, romanwideShort, mercury, mercuryShort, kuiper, kuiperShort, radiosilence, radiosilenceShort, casa, casaShort, quasar, quasarShort, freedom, freedomShort, titan, titanShort];
+import { gaiabh21, gaiabh21Short } from './gaiabh21';
+export const EPISODES = [rewind, copyPaste, reaction, meteor, starcatcher, jump, jumpShort, lightday, lightdayShort, closermoon, closermoonShort, jupiterfall, jupiterfallShort, marsyear, marsyearShort, leonidstorm, leonidstormShort, slingshot, slingshotShort, ship42, ship42Short, dart14k, dart14kShort, euclidcomet, euclidcometShort, starmerge, starmergeShort, romanwide, romanwideShort, mercury, mercuryShort, kuiper, kuiperShort, radiosilence, radiosilenceShort, casa, casaShort, quasar, quasarShort, freedom, freedomShort, titan, titanShort, gaiabh21, gaiabh21Short];
