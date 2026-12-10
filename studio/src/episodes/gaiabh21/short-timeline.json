@@ -1,0 +1,325 @@
+{
+ "slug": "gaiabh21",
+ "title": "WHAT IF YOU FELL INTO THE CLOSEST BLACK HOLE?",
+ "fps": 30,
+ "total": 1240,
+ "segments": [
+  {
+   "shot": "S1",
+   "a": 0,
+   "b": 106,
+   "t0": 0,
+   "t1": 106,
+   "line": "The closest black hole is six hundred fifty light-years away."
+  },
+  {
+   "shot": "S2",
+   "a": 106,
+   "b": 139,
+   "t0": 0,
+   "t1": 33,
+   "line": "And it's silent."
+  },
+  {
+   "shot": "S3",
+   "a": 139,
+   "b": 196,
+   "t0": 0,
+   "t1": 57,
+   "line": "Not quiet. Silent."
+  },
+  {
+   "shot": "S4",
+   "a": 196,
+   "b": 263,
+   "t0": 0,
+   "t1": 67,
+   "line": "It doesn't glow. It doesn't eat."
+  },
+  {
+   "shot": "S5",
+   "a": 263,
+   "b": 297,
+   "t0": 0,
+   "t1": 34,
+   "line": "It just waits."
+  },
+  {
+   "shot": "S6",
+   "a": 297,
+   "b": 347,
+   "t0": 0,
+   "t1": 50,
+   "line": "Gaia found it by a wobble."
+  },
+  {
+   "shot": "S7",
+   "a": 347,
+   "b": 430,
+   "t0": 0,
+   "t1": 83,
+   "line": "A dead star, circling nothing, wobbling."
+  },
+  {
+   "shot": "S8",
+   "a": 430,
+   "b": 486,
+   "t0": 0,
+   "t1": 56,
+   "line": "The nothing weighs ten suns."
+  },
+  {
+   "shot": "S9",
+   "a": 486,
+   "b": 574,
+   "t0": 0,
+   "t1": 88,
+   "line": "Ten suns, squeezed into sixty kilometres."
+  },
+  {
+   "shot": "S10",
+   "a": 574,
+   "b": 635,
+   "t0": 0,
+   "t1": 61,
+   "line": "Its companion is a white dwarf."
+  },
+  {
+   "shot": "S11",
+   "a": 635,
+   "b": 707,
+   "t0": 0,
+   "t1": 72,
+   "line": "A burnt-out core, the size of Earth."
+  },
+  {
+   "shot": "S12",
+   "a": 707,
+   "b": 768,
+   "t0": 0,
+   "t1": 61,
+   "line": "The first pair like it ever found."
+  },
+  {
+   "shot": "S13",
+   "a": 768,
+   "b": 826,
+   "t0": 0,
+   "t1": 58,
+   "line": "Dormant means it feeds on nothing."
+  },
+  {
+   "shot": "S14",
+   "a": 826,
+   "b": 870,
+   "t0": 0,
+   "t1": 44,
+   "line": "So how did we find it?"
+  },
+  {
+   "shot": "S15",
+   "a": 870,
+   "b": 909,
+   "t0": 0,
+   "t1": 39,
+   "line": "We watched the wobble."
+  },
+  {
+   "shot": "S16",
+   "a": 909,
+   "b": 1020,
+   "t0": 0,
+   "t1": 111,
+   "line": "Twenty-three new black holes. One map. One week."
+  },
+  {
+   "shot": "S17",
+   "a": 1020,
+   "b": 1121,
+   "t0": 0,
+   "t1": 101,
+   "line": "It doesn't glow. It doesn't eat. It just waits."
+  },
+  {
+   "shot": "S18",
+   "a": 1121,
+   "b": 1240,
+   "t0": 0,
+   "t1": 119,
+   "line": "Full film on the channel. Tomorrow: the Geminids."
+  }
+ ],
+ "shots": [
+  {
+   "id": "S1",
+   "size": "medium",
+   "key": 66,
+   "len": 106,
+   "first": 0,
+   "line": "The closest black hole is six hundred fifty light-years away.",
+   "note": "ch0"
+  },
+  {
+   "id": "S2",
+   "size": "close",
+   "key": 20,
+   "len": 33,
+   "first": 106,
+   "line": "And it's silent.",
+   "note": "ch0"
+  },
+  {
+   "id": "S3",
+   "size": "wide",
+   "key": 35,
+   "len": 57,
+   "first": 139,
+   "line": "Not quiet. Silent.",
+   "note": "ch0"
+  },
+  {
+   "id": "S4",
+   "size": "medium",
+   "key": 42,
+   "len": 67,
+   "first": 196,
+   "line": "It doesn't glow. It doesn't eat.",
+   "note": "ch0"
+  },
+  {
+   "id": "S5",
+   "size": "close",
+   "key": 21,
+   "len": 34,
+   "first": 263,
+   "line": "It just waits.",
+   "note": "ch0"
+  },
+  {
+   "id": "S6",
+   "size": "insert",
+   "key": 31,
+   "len": 50,
+   "first": 297,
+   "line": "Gaia found it by a wobble.",
+   "note": "ch0"
+  },
+  {
+   "id": "S7",
+   "size": "medium",
+   "key": 51,
+   "len": 83,
+   "first": 347,
+   "line": "A dead star, circling nothing, wobbling.",
+   "note": "ch0"
+  },
+  {
+   "id": "S8",
+   "size": "wide",
+   "key": 35,
+   "len": 56,
+   "first": 430,
+   "line": "The nothing weighs ten suns.",
+   "note": "ch0"
+  },
+  {
+   "id": "S9",
+   "size": "close",
+   "key": 55,
+   "len": 88,
+   "first": 486,
+   "line": "Ten suns, squeezed into sixty kilometres.",
+   "note": "ch0"
+  },
+  {
+   "id": "S10",
+   "size": "medium",
+   "key": 38,
+   "len": 61,
+   "first": 574,
+   "line": "Its companion is a white dwarf.",
+   "note": "ch0"
+  },
+  {
+   "id": "S11",
+   "size": "medium",
+   "key": 45,
+   "len": 72,
+   "first": 635,
+   "line": "A burnt-out core, the size of Earth.",
+   "note": "ch0"
+  },
+  {
+   "id": "S12",
+   "size": "close",
+   "key": 38,
+   "len": 61,
+   "first": 707,
+   "line": "The first pair like it ever found.",
+   "note": "ch0"
+  },
+  {
+   "id": "S13",
+   "size": "wide",
+   "key": 36,
+   "len": 58,
+   "first": 768,
+   "line": "Dormant means it feeds on nothing.",
+   "note": "ch0"
+  },
+  {
+   "id": "S14",
+   "size": "medium",
+   "key": 27,
+   "len": 44,
+   "first": 826,
+   "line": "So how did we find it?",
+   "note": "ch0"
+  },
+  {
+   "id": "S15",
+   "size": "close",
+   "key": 24,
+   "len": 39,
+   "first": 870,
+   "line": "We watched the wobble.",
+   "note": "ch0"
+  },
+  {
+   "id": "S16",
+   "size": "insert",
+   "key": 69,
+   "len": 111,
+   "first": 909,
+   "line": "Twenty-three new black holes. One map. One week.",
+   "note": "ch0"
+  },
+  {
+   "id": "S17",
+   "size": "medium",
+   "key": 63,
+   "len": 101,
+   "first": 1020,
+   "line": "It doesn't glow. It doesn't eat. It just waits.",
+   "note": "ch0"
+  },
+  {
+   "id": "S18",
+   "size": "wide",
+   "key": 74,
+   "len": 119,
+   "first": 1121,
+   "line": "Full film on the channel. Tomorrow: the Geminids.",
+   "note": "ch0"
+  }
+ ],
+ "fx": [],
+ "audio": {
+  "voice": "gaiabh21/short-voice.wav",
+  "sfx": "gaiabh21/short-sfx.wav",
+  "music": "gaiabh21/short-music.wav",
+  "voiceVol": 1,
+  "sfxVol": 1,
+  "musicVol": 1
+ }
+}
