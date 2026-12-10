@@ -1,0 +1,2703 @@
+{
+ "slug": "gaiabh21",
+ "title": "WHAT IF YOU FELL INTO THE CLOSEST BLACK HOLE?",
+ "fps": 30,
+ "total": 12381,
+ "segments": [
+  {
+   "shot": "S1",
+   "a": 0,
+   "b": 34,
+   "t0": 0,
+   "t1": 34,
+   "line": "You're falling."
+  },
+  {
+   "shot": "S2",
+   "a": 34,
+   "b": 122,
+   "t0": 0,
+   "t1": 88,
+   "line": "And the thing you're falling into is completely silent."
+  },
+  {
+   "shot": "S3",
+   "a": 122,
+   "b": 212,
+   "t0": 0,
+   "t1": 90,
+   "line": "No roar. No glow. No warning."
+  },
+  {
+   "shot": "S4",
+   "a": 212,
+   "b": 284,
+   "t0": 0,
+   "t1": 72,
+   "line": "Just black. Bigger than black."
+  },
+  {
+   "shot": "S5",
+   "a": 284,
+   "b": 398,
+   "t0": 0,
+   "t1": 114,
+   "line": "Six hundred fifty light-years from Earth, a black hole is waiting."
+  },
+  {
+   "shot": "S6",
+   "a": 398,
+   "b": 469,
+   "t0": 0,
+   "t1": 71,
+   "line": "It doesn't eat. It doesn't shine."
+  },
+  {
+   "shot": "S7",
+   "a": 469,
+   "b": 504,
+   "t0": 0,
+   "t1": 35,
+   "line": "It just waits."
+  },
+  {
+   "shot": "S8",
+   "a": 504,
+   "b": 632,
+   "t0": 0,
+   "t1": 128,
+   "line": "This is Gaia B H twenty-one. The closest black hole ever found."
+  },
+  {
+   "shot": "S9",
+   "a": 632,
+   "b": 723,
+   "t0": 0,
+   "t1": 91,
+   "line": "Ten suns, squeezed into sixty kilometres."
+  },
+  {
+   "shot": "S10",
+   "a": 723,
+   "b": 799,
+   "t0": 0,
+   "t1": 76,
+   "line": "And nobody knew it was there until last week."
+  },
+  {
+   "shot": "S11",
+   "a": 799,
+   "b": 859,
+   "t0": 0,
+   "t1": 60,
+   "line": "Because it never gave itself away."
+  },
+  {
+   "shot": "S12",
+   "a": 859,
+   "b": 942,
+   "t0": 0,
+   "t1": 83,
+   "line": "The only clue was a wobble."
+  },
+  {
+   "shot": "S13",
+   "a": 942,
+   "b": 991,
+   "t0": 0,
+   "t1": 49,
+   "line": "Here's the rule of this fall."
+  },
+  {
+   "shot": "S14",
+   "a": 991,
+   "b": 1057,
+   "t0": 0,
+   "t1": 66,
+   "line": "You fall in, you don't come back."
+  },
+  {
+   "shot": "S15",
+   "a": 1057,
+   "b": 1132,
+   "t0": 0,
+   "t1": 75,
+   "line": "Light can't escape. Nothing can."
+  },
+  {
+   "shot": "S16",
+   "a": 1132,
+   "b": 1199,
+   "t0": 0,
+   "t1": 67,
+   "line": "That's the deal with every black hole."
+  },
+  {
+   "shot": "S17",
+   "a": 1199,
+   "b": 1257,
+   "t0": 0,
+   "t1": 58,
+   "line": "But this one has a second rule."
+  },
+  {
+   "shot": "S18",
+   "a": 1257,
+   "b": 1290,
+   "t0": 0,
+   "t1": 33,
+   "line": "It is dormant."
+  },
+  {
+   "shot": "S19",
+   "a": 1290,
+   "b": 1345,
+   "t0": 0,
+   "t1": 55,
+   "line": "Dormant means it isn't feeding."
+  },
+  {
+   "shot": "S20",
+   "a": 1345,
+   "b": 1433,
+   "t0": 0,
+   "t1": 88,
+   "line": "No gas falling in. No disc of fire."
+  },
+  {
+   "shot": "S21",
+   "a": 1433,
+   "b": 1471,
+   "t0": 0,
+   "t1": 38,
+   "line": "No light at all."
+  },
+  {
+   "shot": "S22",
+   "a": 1471,
+   "b": 1548,
+   "t0": 0,
+   "t1": 77,
+   "line": "So how do you find something that gives off nothing?"
+  },
+  {
+   "shot": "S23",
+   "a": 1548,
+   "b": 1593,
+   "t0": 0,
+   "t1": 45,
+   "line": "You watch what it pulls."
+  },
+  {
+   "shot": "S24",
+   "a": 1593,
+   "b": 1680,
+   "t0": 0,
+   "t1": 87,
+   "line": "And you wait for a star to wobble."
+  },
+  {
+   "shot": "S25",
+   "a": 1680,
+   "b": 1732,
+   "t0": 0,
+   "t1": 52,
+   "line": "The map came from Gaia."
+  },
+  {
+   "shot": "S26",
+   "a": 1732,
+   "b": 1838,
+   "t0": 0,
+   "t1": 106,
+   "line": "A telescope that spent eleven years measuring the sky."
+  },
+  {
+   "shot": "S27",
+   "a": 1838,
+   "b": 1915,
+   "t0": 0,
+   "t1": 77,
+   "line": "Not taking pictures. Measuring."
+  },
+  {
+   "shot": "S28",
+   "a": 1915,
+   "b": 2033,
+   "t0": 0,
+   "t1": 118,
+   "line": "Where every star is. Where it's going. How fast."
+  },
+  {
+   "shot": "S29",
+   "a": 2033,
+   "b": 2103,
+   "t0": 0,
+   "t1": 70,
+   "line": "Two point eight billion objects."
+  },
+  {
+   "shot": "S30",
+   "a": 2103,
+   "b": 2181,
+   "t0": 0,
+   "t1": 78,
+   "line": "One point five trillion measurements."
+  },
+  {
+   "shot": "S31",
+   "a": 2181,
+   "b": 2276,
+   "t0": 0,
+   "t1": 95,
+   "line": "Sixty-six months of data, in one release."
+  },
+  {
+   "shot": "S32",
+   "a": 2276,
+   "b": 2362,
+   "t0": 0,
+   "t1": 86,
+   "line": "Second of December, twenty twenty-six."
+  },
+  {
+   "shot": "S33",
+   "a": 2362,
+   "b": 2428,
+   "t0": 0,
+   "t1": 66,
+   "line": "The biggest star map ever made."
+  },
+  {
+   "shot": "S34",
+   "a": 2428,
+   "b": 2488,
+   "t0": 0,
+   "t1": 60,
+   "line": "And it was only half the survey."
+  },
+  {
+   "shot": "S35",
+   "a": 2488,
+   "b": 2563,
+   "t0": 0,
+   "t1": 75,
+   "line": "Gaia finished looking in twenty twenty-five."
+  },
+  {
+   "shot": "S36",
+   "a": 2563,
+   "b": 2644,
+   "t0": 0,
+   "t1": 81,
+   "line": "The second half of the data is still coming."
+  },
+  {
+   "shot": "S37",
+   "a": 2644,
+   "b": 2715,
+   "t0": 0,
+   "t1": 71,
+   "line": "By twenty thirty, the map doubles."
+  },
+  {
+   "shot": "S38",
+   "a": 2715,
+   "b": 2834,
+   "t0": 0,
+   "t1": 119,
+   "line": "And something was hiding in the half we already had."
+  },
+  {
+   "shot": "S39",
+   "a": 2834,
+   "b": 2923,
+   "t0": 0,
+   "t1": 89,
+   "line": "A star, wobbling, for no visible reason."
+  },
+  {
+   "shot": "S40",
+   "a": 2923,
+   "b": 3006,
+   "t0": 0,
+   "t1": 83,
+   "line": "Back and forth. Back and forth."
+  },
+  {
+   "shot": "S41",
+   "a": 3006,
+   "b": 3059,
+   "t0": 0,
+   "t1": 53,
+   "line": "Something heavy is pulling it."
+  },
+  {
+   "shot": "S42",
+   "a": 3059,
+   "b": 3104,
+   "t0": 0,
+   "t1": 45,
+   "line": "Something you can't see."
+  },
+  {
+   "shot": "S43",
+   "a": 3104,
+   "b": 3189,
+   "t0": 0,
+   "t1": 85,
+   "line": "Gaia can measure a wobble smaller than a hair."
+  },
+  {
+   "shot": "S44",
+   "a": 3189,
+   "b": 3235,
+   "t0": 0,
+   "t1": 46,
+   "line": "Across light-years."
+  },
+  {
+   "shot": "S45",
+   "a": 3235,
+   "b": 3285,
+   "t0": 0,
+   "t1": 50,
+   "line": "So it followed the wobble."
+  },
+  {
+   "shot": "S46",
+   "a": 3285,
+   "b": 3332,
+   "t0": 0,
+   "t1": 47,
+   "line": "And found a black hole."
+  },
+  {
+   "shot": "S47",
+   "a": 3332,
+   "b": 3390,
+   "t0": 0,
+   "t1": 58,
+   "line": "Not one. Twenty-three."
+  },
+  {
+   "shot": "S48",
+   "a": 3390,
+   "b": 3462,
+   "t0": 0,
+   "t1": 72,
+   "line": "Twenty-three new dormant black holes."
+  },
+  {
+   "shot": "S49",
+   "a": 3462,
+   "b": 3531,
+   "t0": 0,
+   "t1": 69,
+   "line": "Every one heavier than five suns."
+  },
+  {
+   "shot": "S50",
+   "a": 3531,
+   "b": 3610,
+   "t0": 0,
+   "t1": 79,
+   "line": "Before this, Gaia had found three."
+  },
+  {
+   "shot": "S51",
+   "a": 3610,
+   "b": 3676,
+   "t0": 0,
+   "t1": 66,
+   "line": "Now the total is twenty-six."
+  },
+  {
+   "shot": "S52",
+   "a": 3676,
+   "b": 3774,
+   "t0": 0,
+   "t1": 98,
+   "line": "And the nearest one changed everything."
+  },
+  {
+   "shot": "S53",
+   "a": 3774,
+   "b": 3842,
+   "t0": 0,
+   "t1": 68,
+   "line": "Six hundred fifty light-years away."
+  },
+  {
+   "shot": "S54",
+   "a": 3842,
+   "b": 3921,
+   "t0": 0,
+   "t1": 79,
+   "line": "That's the closest black hole ever found."
+  },
+  {
+   "shot": "S55",
+   "a": 3921,
+   "b": 3968,
+   "t0": 0,
+   "t1": 47,
+   "line": "Ten suns of mass."
+  },
+  {
+   "shot": "S56",
+   "a": 3968,
+   "b": 4038,
+   "t0": 0,
+   "t1": 70,
+   "line": "Squeezed into sixty kilometres."
+  },
+  {
+   "shot": "S57",
+   "a": 4038,
+   "b": 4126,
+   "t0": 0,
+   "t1": 88,
+   "line": "Sixty kilometres. A day's walk."
+  },
+  {
+   "shot": "S58",
+   "a": 4126,
+   "b": 4231,
+   "t0": 0,
+   "t1": 105,
+   "line": "Its edge is a ball you could drive across in under an hour."
+  },
+  {
+   "shot": "S59",
+   "a": 4231,
+   "b": 4282,
+   "t0": 0,
+   "t1": 51,
+   "line": "And it weighs ten times our Sun."
+  },
+  {
+   "shot": "S60",
+   "a": 4282,
+   "b": 4382,
+   "t0": 0,
+   "t1": 100,
+   "line": "Light from there takes six hundred fifty years to reach us."
+  },
+  {
+   "shot": "S61",
+   "a": 4382,
+   "b": 4475,
+   "t0": 0,
+   "t1": 93,
+   "line": "So we see it as it was six hundred fifty years ago."
+  },
+  {
+   "shot": "S62",
+   "a": 4475,
+   "b": 4542,
+   "t0": 0,
+   "t1": 67,
+   "line": "Its companion is a white dwarf."
+  },
+  {
+   "shot": "S63",
+   "a": 4542,
+   "b": 4648,
+   "t0": 0,
+   "t1": 106,
+   "line": "A dead star. Earth-sized. Burnt out."
+  },
+  {
+   "shot": "S64",
+   "a": 4648,
+   "b": 4779,
+   "t0": 0,
+   "t1": 131,
+   "line": "First time ever: a white dwarf beside a black hole, for certain."
+  },
+  {
+   "shot": "S65",
+   "a": 4779,
+   "b": 4888,
+   "t0": 0,
+   "t1": 109,
+   "line": "The dwarf circles the dark. The dark says nothing."
+  },
+  {
+   "shot": "S66",
+   "a": 4888,
+   "b": 4968,
+   "t0": 0,
+   "t1": 80,
+   "line": "Pip checks his phone. No signal."
+  },
+  {
+   "shot": "S67",
+   "a": 4968,
+   "b": 5100,
+   "t0": 0,
+   "t1": 132,
+   "line": "Of course. You're six hundred fifty light-years from the nearest mast."
+  },
+  {
+   "shot": "S68",
+   "a": 5100,
+   "b": 5174,
+   "t0": 0,
+   "t1": 74,
+   "line": "But don't worry. It's dormant. It isn't coming for you."
+  },
+  {
+   "shot": "S68",
+   "a": 5174,
+   "b": 5249,
+   "t0": 74,
+   "t1": 149,
+   "line": "But don't worry. It's dormant. It isn't coming for you."
+  },
+  {
+   "shot": "S69",
+   "a": 5249,
+   "b": 5317,
+   "t0": 0,
+   "t1": 68,
+   "line": "But the record for heavy just fell too."
+  },
+  {
+   "shot": "S70",
+   "a": 5317,
+   "b": 5371,
+   "t0": 0,
+   "t1": 54,
+   "line": "Meet Gaia B H fifteen."
+  },
+  {
+   "shot": "S71",
+   "a": 5371,
+   "b": 5417,
+   "t0": 0,
+   "t1": 46,
+   "line": "Thirty-seven suns."
+  },
+  {
+   "shot": "S72",
+   "a": 5417,
+   "b": 5472,
+   "t0": 0,
+   "t1": 55,
+   "line": "Nine thousand light-years away."
+  },
+  {
+   "shot": "S73",
+   "a": 5472,
+   "b": 5564,
+   "t0": 0,
+   "t1": 92,
+   "line": "The heaviest black hole of its kind in our galaxy."
+  },
+  {
+   "shot": "S74",
+   "a": 5564,
+   "b": 5644,
+   "t0": 0,
+   "t1": 80,
+   "line": "The old record was Gaia B H three."
+  },
+  {
+   "shot": "S75",
+   "a": 5644,
+   "b": 5755,
+   "t0": 0,
+   "t1": 111,
+   "line": "Thirty-three suns. Famous. Two years ago."
+  },
+  {
+   "shot": "S76",
+   "a": 5755,
+   "b": 5838,
+   "t0": 0,
+   "t1": 83,
+   "line": "Well. It isn't thirty-three any more."
+  },
+  {
+   "shot": "S77",
+   "a": 5838,
+   "b": 5911,
+   "t0": 0,
+   "t1": 73,
+   "line": "The new data slimmed it down to thirty-one."
+  },
+  {
+   "shot": "S78",
+   "a": 5911,
+   "b": 6046,
+   "t0": 0,
+   "t1": 135,
+   "line": "So B H three loses its crown, and its waistline, in one week."
+  },
+  {
+   "shot": "S79",
+   "a": 6046,
+   "b": 6102,
+   "t0": 0,
+   "t1": 56,
+   "line": "Thirty-seven beats thirty-one."
+  },
+  {
+   "shot": "S80",
+   "a": 6102,
+   "b": 6194,
+   "t0": 0,
+   "t1": 92,
+   "line": "And both of them are silent too."
+  },
+  {
+   "shot": "S81",
+   "a": 6194,
+   "b": 6282,
+   "t0": 0,
+   "t1": 88,
+   "line": "But one of the new ones breaks the rules entirely."
+  },
+  {
+   "shot": "S82",
+   "a": 6282,
+   "b": 6349,
+   "t0": 0,
+   "t1": 67,
+   "line": "Its name is Gaia B H four."
+  },
+  {
+   "shot": "S83",
+   "a": 6349,
+   "b": 6435,
+   "t0": 0,
+   "t1": 86,
+   "line": "It goes around once every one point eight eight days."
+  },
+  {
+   "shot": "S84",
+   "a": 6435,
+   "b": 6505,
+   "t0": 0,
+   "t1": 70,
+   "line": "Fast. Very fast."
+  },
+  {
+   "shot": "S85",
+   "a": 6505,
+   "b": 6570,
+   "t0": 0,
+   "t1": 65,
+   "line": "And it seems to glow in X-rays."
+  },
+  {
+   "shot": "S86",
+   "a": 6570,
+   "b": 6634,
+   "t0": 0,
+   "t1": 64,
+   "line": "Dormant black holes don't glow."
+  },
+  {
+   "shot": "S87",
+   "a": 6634,
+   "b": 6689,
+   "t0": 0,
+   "t1": 55,
+   "line": "That's the whole point of dormant."
+  },
+  {
+   "shot": "S88",
+   "a": 6689,
+   "b": 6770,
+   "t0": 0,
+   "t1": 81,
+   "line": "Its star is too far away to feed it anything."
+  },
+  {
+   "shot": "S89",
+   "a": 6770,
+   "b": 6872,
+   "t0": 0,
+   "t1": 102,
+   "line": "No gas. No transfer. No meal."
+  },
+  {
+   "shot": "S90",
+   "a": 6872,
+   "b": 6935,
+   "t0": 0,
+   "t1": 63,
+   "line": "So where are the X-rays coming from?"
+  },
+  {
+   "shot": "S91",
+   "a": 6935,
+   "b": 6972,
+   "t0": 0,
+   "t1": 37,
+   "line": "Nobody knows."
+  },
+  {
+   "shot": "S92",
+   "a": 6972,
+   "b": 7090,
+   "t0": 0,
+   "t1": 118,
+   "line": "That's not a line in a press release. That's the actual answer."
+  },
+  {
+   "shot": "S93",
+   "a": 7090,
+   "b": 7213,
+   "t0": 0,
+   "t1": 123,
+   "line": "A black hole breaking its own rules. And no one can say why."
+  },
+  {
+   "shot": "S94",
+   "a": 7213,
+   "b": 7327,
+   "t0": 0,
+   "t1": 114,
+   "line": "Which brings us back to you. Still falling."
+  },
+  {
+   "shot": "S95",
+   "a": 7327,
+   "b": 7418,
+   "t0": 0,
+   "t1": 91,
+   "line": "So. What does falling in actually feel like?"
+  },
+  {
+   "shot": "S96",
+   "a": 7418,
+   "b": 7469,
+   "t0": 0,
+   "t1": 51,
+   "line": "First, the stretch."
+  },
+  {
+   "shot": "S97",
+   "a": 7469,
+   "b": 7541,
+   "t0": 0,
+   "t1": 72,
+   "line": "Gravity pulls your feet harder than your head."
+  },
+  {
+   "shot": "S98",
+   "a": 7541,
+   "b": 7631,
+   "t0": 0,
+   "t1": 90,
+   "line": "You get longer. Thinner. Spaghetti."
+  },
+  {
+   "shot": "S99",
+   "a": 7631,
+   "b": 7733,
+   "t0": 0,
+   "t1": 102,
+   "line": "That's not a joke. That's the word astronomers use."
+  },
+  {
+   "shot": "S100",
+   "a": 7733,
+   "b": 7786,
+   "t0": 0,
+   "t1": 53,
+   "line": "Then, time slows down."
+  },
+  {
+   "shot": "S101",
+   "a": 7786,
+   "b": 7859,
+   "t0": 0,
+   "t1": 73,
+   "line": "Your clock ticks slower than the clock back home."
+  },
+  {
+   "shot": "S102",
+   "a": 7859,
+   "b": 7936,
+   "t0": 0,
+   "t1": 77,
+   "line": "To the universe, you freeze at the edge."
+  },
+  {
+   "shot": "S103",
+   "a": 7936,
+   "b": 7997,
+   "t0": 0,
+   "t1": 61,
+   "line": "To you, you just keep falling."
+  },
+  {
+   "shot": "S104",
+   "a": 7997,
+   "b": 8077,
+   "t0": 0,
+   "t1": 80,
+   "line": "The edge is sixty kilometres across."
+  },
+  {
+   "shot": "S105",
+   "a": 8077,
+   "b": 8145,
+   "t0": 0,
+   "t1": 68,
+   "line": "Remember that number? Sixty."
+  },
+  {
+   "shot": "S106",
+   "a": 8145,
+   "b": 8235,
+   "t0": 0,
+   "t1": 90,
+   "line": "Ten suns, in a ball you could walk across in a day."
+  },
+  {
+   "shot": "S107",
+   "a": 8235,
+   "b": 8337,
+   "t0": 0,
+   "t1": 102,
+   "line": "Pip looks down. Pip looks up. Same black."
+  },
+  {
+   "shot": "S108",
+   "a": 8337,
+   "b": 8418,
+   "t0": 0,
+   "t1": 81,
+   "line": "There is no up any more. There's only in."
+  },
+  {
+   "shot": "S109",
+   "a": 8418,
+   "b": 8470,
+   "t0": 0,
+   "t1": 52,
+   "line": "And here's the strangest part."
+  },
+  {
+   "shot": "S110",
+   "a": 8470,
+   "b": 8562,
+   "t0": 0,
+   "t1": 92,
+   "line": "You wouldn't feel yourself cross it."
+  },
+  {
+   "shot": "S111",
+   "a": 8562,
+   "b": 8620,
+   "t0": 0,
+   "t1": 58,
+   "line": "And you are not falling alone."
+  },
+  {
+   "shot": "S112",
+   "a": 8620,
+   "b": 8670,
+   "t0": 0,
+   "t1": 50,
+   "line": "Remember the white dwarf?"
+  },
+  {
+   "shot": "S113",
+   "a": 8670,
+   "b": 8743,
+   "t0": 0,
+   "t1": 73,
+   "line": "A dead star, the size of Earth."
+  },
+  {
+   "shot": "S114",
+   "a": 8743,
+   "b": 8836,
+   "t0": 0,
+   "t1": 93,
+   "line": "It circles the black hole, round and round."
+  },
+  {
+   "shot": "S115",
+   "a": 8836,
+   "b": 8884,
+   "t0": 0,
+   "t1": 48,
+   "line": "It is not being eaten."
+  },
+  {
+   "shot": "S116",
+   "a": 8884,
+   "b": 8928,
+   "t0": 0,
+   "t1": 44,
+   "line": "It is not falling in."
+  },
+  {
+   "shot": "S117",
+   "a": 8928,
+   "b": 8969,
+   "t0": 0,
+   "t1": 41,
+   "line": "It is the witness."
+  },
+  {
+   "shot": "S118",
+   "a": 8969,
+   "b": 9037,
+   "t0": 0,
+   "t1": 68,
+   "line": "The first white dwarf ever found, for certain, beside a black hole."
+  },
+  {
+   "shot": "S118",
+   "a": 9037,
+   "b": 9106,
+   "t0": 68,
+   "t1": 137,
+   "line": "The first white dwarf ever found, for certain, beside a black hole."
+  },
+  {
+   "shot": "S119",
+   "a": 9106,
+   "b": 9175,
+   "t0": 0,
+   "t1": 69,
+   "line": "Its wobble is what gave the dark away."
+  },
+  {
+   "shot": "S120",
+   "a": 9175,
+   "b": 9296,
+   "t0": 0,
+   "t1": 121,
+   "line": "Without that dead star, B H twenty-one would still be invisible."
+  },
+  {
+   "shot": "S121",
+   "a": 9296,
+   "b": 9418,
+   "t0": 0,
+   "t1": 122,
+   "line": "The quietest black hole in the sky, betrayed by a corpse."
+  },
+  {
+   "shot": "S122",
+   "a": 9418,
+   "b": 9547,
+   "t0": 0,
+   "t1": 129,
+   "line": "Pip waves. The dwarf does not wave back."
+  },
+  {
+   "shot": "S123",
+   "a": 9547,
+   "b": 9632,
+   "t0": 0,
+   "t1": 85,
+   "line": "And B H twenty-one is not the end of the list."
+  },
+  {
+   "shot": "S124",
+   "a": 9632,
+   "b": 9709,
+   "t0": 0,
+   "t1": 77,
+   "line": "There are a hundred and eleven more suspects."
+  },
+  {
+   "shot": "S125",
+   "a": 9709,
+   "b": 9783,
+   "t0": 0,
+   "t1": 74,
+   "line": "Candidates. Waiting to be checked."
+  },
+  {
+   "shot": "S126",
+   "a": 9783,
+   "b": 9892,
+   "t0": 0,
+   "t1": 109,
+   "line": "Plus around nine thousand six hundred possible new planets."
+  },
+  {
+   "shot": "S127",
+   "a": 9892,
+   "b": 9947,
+   "t0": 0,
+   "t1": 55,
+   "line": "Nine thousand six hundred."
+  },
+  {
+   "shot": "S128",
+   "a": 9947,
+   "b": 10023,
+   "t0": 0,
+   "t1": 76,
+   "line": "From one release. Half a survey."
+  },
+  {
+   "shot": "S129",
+   "a": 10023,
+   "b": 10141,
+   "t0": 0,
+   "t1": 118,
+   "line": "Gaia also counted two hundred eighty million variable stars."
+  },
+  {
+   "shot": "S130",
+   "a": 10141,
+   "b": 10215,
+   "t0": 0,
+   "t1": 74,
+   "line": "And thirty-three million pairs of stars."
+  },
+  {
+   "shot": "S131",
+   "a": 10215,
+   "b": 10318,
+   "t0": 0,
+   "t1": 103,
+   "line": "And four hundred thousand objects in our own solar system."
+  },
+  {
+   "shot": "S132",
+   "a": 10318,
+   "b": 10376,
+   "t0": 0,
+   "t1": 58,
+   "line": "The map isn't a map any more."
+  },
+  {
+   "shot": "S133",
+   "a": 10376,
+   "b": 10428,
+   "t0": 0,
+   "t1": 52,
+   "line": "It's a census of everything."
+  },
+  {
+   "shot": "S134",
+   "a": 10428,
+   "b": 10523,
+   "t0": 0,
+   "t1": 95,
+   "line": "And the second half is still coming."
+  },
+  {
+   "shot": "S135",
+   "a": 10523,
+   "b": 10572,
+   "t0": 0,
+   "t1": 49,
+   "line": "So what does this change?"
+  },
+  {
+   "shot": "S136",
+   "a": 10572,
+   "b": 10674,
+   "t0": 0,
+   "t1": 102,
+   "line": "Before Gaia, we knew of three dormant black holes."
+  },
+  {
+   "shot": "S137",
+   "a": 10674,
+   "b": 10730,
+   "t0": 0,
+   "t1": 56,
+   "line": "Now we know of twenty-six."
+  },
+  {
+   "shot": "S138",
+   "a": 10730,
+   "b": 10824,
+   "t0": 0,
+   "t1": 94,
+   "line": "That's almost nine times as many, in one week."
+  },
+  {
+   "shot": "S139",
+   "a": 10824,
+   "b": 10937,
+   "t0": 0,
+   "t1": 113,
+   "line": "If one map, half-finished, hides twenty-three black holes..."
+  },
+  {
+   "shot": "S140",
+   "a": 10937,
+   "b": 11010,
+   "t0": 0,
+   "t1": 73,
+   "line": "How many are hiding in the half we haven't seen?"
+  },
+  {
+   "shot": "S141",
+   "a": 11010,
+   "b": 11107,
+   "t0": 0,
+   "t1": 97,
+   "line": "How many are hiding in the dark between the stars we mapped?"
+  },
+  {
+   "shot": "S142",
+   "a": 11107,
+   "b": 11183,
+   "t0": 0,
+   "t1": 76,
+   "line": "The Milky Way is bigger than our count of it."
+  },
+  {
+   "shot": "S143",
+   "a": 11183,
+   "b": 11253,
+   "t0": 0,
+   "t1": 70,
+   "line": "And quieter. And stranger."
+  },
+  {
+   "shot": "S144",
+   "a": 11253,
+   "b": 11321,
+   "t0": 0,
+   "t1": 68,
+   "line": "The nearest black hole isn't loud."
+  },
+  {
+   "shot": "S145",
+   "a": 11321,
+   "b": 11354,
+   "t0": 0,
+   "t1": 33,
+   "line": "It's silent."
+  },
+  {
+   "shot": "S146",
+   "a": 11354,
+   "b": 11454,
+   "t0": 0,
+   "t1": 100,
+   "line": "And it was hiding next to a dead star."
+  },
+  {
+   "shot": "S147",
+   "a": 11454,
+   "b": 11512,
+   "t0": 0,
+   "t1": 58,
+   "line": "Which brings us back to the fall."
+  },
+  {
+   "shot": "S148",
+   "a": 11512,
+   "b": 11610,
+   "t0": 0,
+   "t1": 98,
+   "line": "You're still falling. The black is still silent."
+  },
+  {
+   "shot": "S149",
+   "a": 11610,
+   "b": 11662,
+   "t0": 0,
+   "t1": 52,
+   "line": "But now you know what it is."
+  },
+  {
+   "shot": "S150",
+   "a": 11662,
+   "b": 11737,
+   "t0": 0,
+   "t1": 75,
+   "line": "Ten suns. Sixty kilometres. Six hundred fifty light-years."
+  },
+  {
+   "shot": "S150",
+   "a": 11737,
+   "b": 11812,
+   "t0": 75,
+   "t1": 150,
+   "line": "Ten suns. Sixty kilometres. Six hundred fifty light-years."
+  },
+  {
+   "shot": "S151",
+   "a": 11812,
+   "b": 11900,
+   "t0": 0,
+   "t1": 88,
+   "line": "A dead star, wobbling, giving it away."
+  },
+  {
+   "shot": "S152",
+   "a": 11900,
+   "b": 11973,
+   "t0": 0,
+   "t1": 73,
+   "line": "The nearest black hole isn't a monster."
+  },
+  {
+   "shot": "S153",
+   "a": 11973,
+   "b": 12009,
+   "t0": 0,
+   "t1": 36,
+   "line": "It's a secret."
+  },
+  {
+   "shot": "S154",
+   "a": 12009,
+   "b": 12128,
+   "t0": 0,
+   "t1": 119,
+   "line": "So — would you fall in, or stay six hundred fifty light-years away?"
+  },
+  {
+   "shot": "S155",
+   "a": 12128,
+   "b": 12214,
+   "t0": 0,
+   "t1": 86,
+   "line": "Tell me in the comments. Which would you pick?"
+  },
+  {
+   "shot": "S156",
+   "a": 12214,
+   "b": 12297,
+   "t0": 0,
+   "t1": 83,
+   "line": "Tomorrow: the Geminids. The year's best meteor shower peaks."
+  },
+  {
+   "shot": "S156",
+   "a": 12297,
+   "b": 12381,
+   "t0": 83,
+   "t1": 167,
+   "line": "Tomorrow: the Geminids. The year's best meteor shower peaks."
+  }
+ ],
+ "shots": [
+  {
+   "id": "S1",
+   "size": "medium",
+   "key": 21,
+   "len": 34,
+   "first": 0,
+   "line": "You're falling.",
+   "note": "ch0"
+  },
+  {
+   "id": "S2",
+   "size": "close",
+   "key": 55,
+   "len": 88,
+   "first": 34,
+   "line": "And the thing you're falling into is completely silent.",
+   "note": "ch0"
+  },
+  {
+   "id": "S3",
+   "size": "wide",
+   "key": 56,
+   "len": 90,
+   "first": 122,
+   "line": "No roar. No glow. No warning.",
+   "note": "ch0"
+  },
+  {
+   "id": "S4",
+   "size": "medium",
+   "key": 45,
+   "len": 72,
+   "first": 212,
+   "line": "Just black. Bigger than black.",
+   "note": "ch0"
+  },
+  {
+   "id": "S5",
+   "size": "close",
+   "key": 71,
+   "len": 114,
+   "first": 284,
+   "line": "Six hundred fifty light-years from Earth, a black hole is waiting.",
+   "note": "ch0"
+  },
+  {
+   "id": "S6",
+   "size": "insert",
+   "key": 44,
+   "len": 71,
+   "first": 398,
+   "line": "It doesn't eat. It doesn't shine.",
+   "note": "ch0"
+  },
+  {
+   "id": "S7",
+   "size": "medium",
+   "key": 22,
+   "len": 35,
+   "first": 469,
+   "line": "It just waits.",
+   "note": "ch0"
+  },
+  {
+   "id": "S8",
+   "size": "wide",
+   "key": 79,
+   "len": 128,
+   "first": 504,
+   "line": "This is Gaia B H twenty-one. The closest black hole ever found.",
+   "note": "ch0"
+  },
+  {
+   "id": "S9",
+   "size": "close",
+   "key": 56,
+   "len": 91,
+   "first": 632,
+   "line": "Ten suns, squeezed into sixty kilometres.",
+   "note": "ch0"
+  },
+  {
+   "id": "S10",
+   "size": "medium",
+   "key": 47,
+   "len": 76,
+   "first": 723,
+   "line": "And nobody knew it was there until last week.",
+   "note": "ch0"
+  },
+  {
+   "id": "S11",
+   "size": "medium",
+   "key": 37,
+   "len": 60,
+   "first": 799,
+   "line": "Because it never gave itself away.",
+   "note": "ch0"
+  },
+  {
+   "id": "S12",
+   "size": "close",
+   "key": 51,
+   "len": 83,
+   "first": 859,
+   "line": "The only clue was a wobble.",
+   "note": "ch0"
+  },
+  {
+   "id": "S13",
+   "size": "wide",
+   "key": 30,
+   "len": 49,
+   "first": 942,
+   "line": "Here's the rule of this fall.",
+   "note": "ch1"
+  },
+  {
+   "id": "S14",
+   "size": "medium",
+   "key": 41,
+   "len": 66,
+   "first": 991,
+   "line": "You fall in, you don't come back.",
+   "note": "ch1"
+  },
+  {
+   "id": "S15",
+   "size": "close",
+   "key": 46,
+   "len": 75,
+   "first": 1057,
+   "line": "Light can't escape. Nothing can.",
+   "note": "ch1"
+  },
+  {
+   "id": "S16",
+   "size": "insert",
+   "key": 42,
+   "len": 67,
+   "first": 1132,
+   "line": "That's the deal with every black hole.",
+   "note": "ch1"
+  },
+  {
+   "id": "S17",
+   "size": "medium",
+   "key": 36,
+   "len": 58,
+   "first": 1199,
+   "line": "But this one has a second rule.",
+   "note": "ch1"
+  },
+  {
+   "id": "S18",
+   "size": "wide",
+   "key": 20,
+   "len": 33,
+   "first": 1257,
+   "line": "It is dormant.",
+   "note": "ch1"
+  },
+  {
+   "id": "S19",
+   "size": "close",
+   "key": 34,
+   "len": 55,
+   "first": 1290,
+   "line": "Dormant means it isn't feeding.",
+   "note": "ch1"
+  },
+  {
+   "id": "S20",
+   "size": "medium",
+   "key": 55,
+   "len": 88,
+   "first": 1345,
+   "line": "No gas falling in. No disc of fire.",
+   "note": "ch1"
+  },
+  {
+   "id": "S21",
+   "size": "medium",
+   "key": 24,
+   "len": 38,
+   "first": 1433,
+   "line": "No light at all.",
+   "note": "ch1"
+  },
+  {
+   "id": "S22",
+   "size": "close",
+   "key": 48,
+   "len": 77,
+   "first": 1471,
+   "line": "So how do you find something that gives off nothing?",
+   "note": "ch1"
+  },
+  {
+   "id": "S23",
+   "size": "wide",
+   "key": 28,
+   "len": 45,
+   "first": 1548,
+   "line": "You watch what it pulls.",
+   "note": "ch1"
+  },
+  {
+   "id": "S24",
+   "size": "medium",
+   "key": 54,
+   "len": 87,
+   "first": 1593,
+   "line": "And you wait for a star to wobble.",
+   "note": "ch1"
+  },
+  {
+   "id": "S25",
+   "size": "close",
+   "key": 32,
+   "len": 52,
+   "first": 1680,
+   "line": "The map came from Gaia.",
+   "note": "ch2"
+  },
+  {
+   "id": "S26",
+   "size": "insert",
+   "key": 66,
+   "len": 106,
+   "first": 1732,
+   "line": "A telescope that spent eleven years measuring the sky.",
+   "note": "ch2"
+  },
+  {
+   "id": "S27",
+   "size": "medium",
+   "key": 48,
+   "len": 77,
+   "first": 1838,
+   "line": "Not taking pictures. Measuring.",
+   "note": "ch2"
+  },
+  {
+   "id": "S28",
+   "size": "wide",
+   "key": 73,
+   "len": 118,
+   "first": 1915,
+   "line": "Where every star is. Where it's going. How fast.",
+   "note": "ch2"
+  },
+  {
+   "id": "S29",
+   "size": "close",
+   "key": 43,
+   "len": 70,
+   "first": 2033,
+   "line": "Two point eight billion objects.",
+   "note": "ch2"
+  },
+  {
+   "id": "S30",
+   "size": "medium",
+   "key": 48,
+   "len": 78,
+   "first": 2103,
+   "line": "One point five trillion measurements.",
+   "note": "ch2"
+  },
+  {
+   "id": "S31",
+   "size": "medium",
+   "key": 59,
+   "len": 95,
+   "first": 2181,
+   "line": "Sixty-six months of data, in one release.",
+   "note": "ch2"
+  },
+  {
+   "id": "S32",
+   "size": "close",
+   "key": 53,
+   "len": 86,
+   "first": 2276,
+   "line": "Second of December, twenty twenty-six.",
+   "note": "ch2"
+  },
+  {
+   "id": "S33",
+   "size": "wide",
+   "key": 41,
+   "len": 66,
+   "first": 2362,
+   "line": "The biggest star map ever made.",
+   "note": "ch2"
+  },
+  {
+   "id": "S34",
+   "size": "medium",
+   "key": 37,
+   "len": 60,
+   "first": 2428,
+   "line": "And it was only half the survey.",
+   "note": "ch2"
+  },
+  {
+   "id": "S35",
+   "size": "close",
+   "key": 46,
+   "len": 75,
+   "first": 2488,
+   "line": "Gaia finished looking in twenty twenty-five.",
+   "note": "ch2"
+  },
+  {
+   "id": "S36",
+   "size": "insert",
+   "key": 50,
+   "len": 81,
+   "first": 2563,
+   "line": "The second half of the data is still coming.",
+   "note": "ch2"
+  },
+  {
+   "id": "S37",
+   "size": "medium",
+   "key": 44,
+   "len": 71,
+   "first": 2644,
+   "line": "By twenty thirty, the map doubles.",
+   "note": "ch2"
+  },
+  {
+   "id": "S38",
+   "size": "wide",
+   "key": 74,
+   "len": 119,
+   "first": 2715,
+   "line": "And something was hiding in the half we already had.",
+   "note": "ch2"
+  },
+  {
+   "id": "S39",
+   "size": "close",
+   "key": 55,
+   "len": 89,
+   "first": 2834,
+   "line": "A star, wobbling, for no visible reason.",
+   "note": "ch3"
+  },
+  {
+   "id": "S40",
+   "size": "medium",
+   "key": 51,
+   "len": 83,
+   "first": 2923,
+   "line": "Back and forth. Back and forth.",
+   "note": "ch3"
+  },
+  {
+   "id": "S41",
+   "size": "medium",
+   "key": 33,
+   "len": 53,
+   "first": 3006,
+   "line": "Something heavy is pulling it.",
+   "note": "ch3"
+  },
+  {
+   "id": "S42",
+   "size": "close",
+   "key": 28,
+   "len": 45,
+   "first": 3059,
+   "line": "Something you can't see.",
+   "note": "ch3"
+  },
+  {
+   "id": "S43",
+   "size": "wide",
+   "key": 53,
+   "len": 85,
+   "first": 3104,
+   "line": "Gaia can measure a wobble smaller than a hair.",
+   "note": "ch3"
+  },
+  {
+   "id": "S44",
+   "size": "medium",
+   "key": 29,
+   "len": 46,
+   "first": 3189,
+   "line": "Across light-years.",
+   "note": "ch3"
+  },
+  {
+   "id": "S45",
+   "size": "close",
+   "key": 31,
+   "len": 50,
+   "first": 3235,
+   "line": "So it followed the wobble.",
+   "note": "ch3"
+  },
+  {
+   "id": "S46",
+   "size": "insert",
+   "key": 29,
+   "len": 47,
+   "first": 3285,
+   "line": "And found a black hole.",
+   "note": "ch3"
+  },
+  {
+   "id": "S47",
+   "size": "medium",
+   "key": 36,
+   "len": 58,
+   "first": 3332,
+   "line": "Not one. Twenty-three.",
+   "note": "ch3"
+  },
+  {
+   "id": "S48",
+   "size": "wide",
+   "key": 45,
+   "len": 72,
+   "first": 3390,
+   "line": "Twenty-three new dormant black holes.",
+   "note": "ch3"
+  },
+  {
+   "id": "S49",
+   "size": "close",
+   "key": 43,
+   "len": 69,
+   "first": 3462,
+   "line": "Every one heavier than five suns.",
+   "note": "ch3"
+  },
+  {
+   "id": "S50",
+   "size": "medium",
+   "key": 49,
+   "len": 79,
+   "first": 3531,
+   "line": "Before this, Gaia had found three.",
+   "note": "ch3"
+  },
+  {
+   "id": "S51",
+   "size": "medium",
+   "key": 41,
+   "len": 66,
+   "first": 3610,
+   "line": "Now the total is twenty-six.",
+   "note": "ch3"
+  },
+  {
+   "id": "S52",
+   "size": "close",
+   "key": 61,
+   "len": 98,
+   "first": 3676,
+   "line": "And the nearest one changed everything.",
+   "note": "ch3"
+  },
+  {
+   "id": "S53",
+   "size": "wide",
+   "key": 42,
+   "len": 68,
+   "first": 3774,
+   "line": "Six hundred fifty light-years away.",
+   "note": "ch4"
+  },
+  {
+   "id": "S54",
+   "size": "medium",
+   "key": 49,
+   "len": 79,
+   "first": 3842,
+   "line": "That's the closest black hole ever found.",
+   "note": "ch4"
+  },
+  {
+   "id": "S55",
+   "size": "close",
+   "key": 29,
+   "len": 47,
+   "first": 3921,
+   "line": "Ten suns of mass.",
+   "note": "ch4"
+  },
+  {
+   "id": "S56",
+   "size": "insert",
+   "key": 43,
+   "len": 70,
+   "first": 3968,
+   "line": "Squeezed into sixty kilometres.",
+   "note": "ch4"
+  },
+  {
+   "id": "S57",
+   "size": "medium",
+   "key": 55,
+   "len": 88,
+   "first": 4038,
+   "line": "Sixty kilometres. A day's walk.",
+   "note": "ch4"
+  },
+  {
+   "id": "S58",
+   "size": "wide",
+   "key": 65,
+   "len": 105,
+   "first": 4126,
+   "line": "Its edge is a ball you could drive across in under an hour.",
+   "note": "ch4"
+  },
+  {
+   "id": "S59",
+   "size": "close",
+   "key": 32,
+   "len": 51,
+   "first": 4231,
+   "line": "And it weighs ten times our Sun.",
+   "note": "ch4"
+  },
+  {
+   "id": "S60",
+   "size": "medium",
+   "key": 62,
+   "len": 100,
+   "first": 4282,
+   "line": "Light from there takes six hundred fifty years to reach us.",
+   "note": "ch4"
+  },
+  {
+   "id": "S61",
+   "size": "medium",
+   "key": 58,
+   "len": 93,
+   "first": 4382,
+   "line": "So we see it as it was six hundred fifty years ago.",
+   "note": "ch4"
+  },
+  {
+   "id": "S62",
+   "size": "close",
+   "key": 42,
+   "len": 67,
+   "first": 4475,
+   "line": "Its companion is a white dwarf.",
+   "note": "ch4"
+  },
+  {
+   "id": "S63",
+   "size": "wide",
+   "key": 66,
+   "len": 106,
+   "first": 4542,
+   "line": "A dead star. Earth-sized. Burnt out.",
+   "note": "ch4"
+  },
+  {
+   "id": "S64",
+   "size": "medium",
+   "key": 81,
+   "len": 131,
+   "first": 4648,
+   "line": "First time ever: a white dwarf beside a black hole, for certain.",
+   "note": "ch4"
+  },
+  {
+   "id": "S65",
+   "size": "close",
+   "key": 68,
+   "len": 109,
+   "first": 4779,
+   "line": "The dwarf circles the dark. The dark says nothing.",
+   "note": "ch4"
+  },
+  {
+   "id": "S66",
+   "size": "insert",
+   "key": 50,
+   "len": 80,
+   "first": 4888,
+   "line": "Pip checks his phone. No signal.",
+   "note": "ch4"
+  },
+  {
+   "id": "S67",
+   "size": "medium",
+   "key": 82,
+   "len": 132,
+   "first": 4968,
+   "line": "Of course. You're six hundred fifty light-years from the nearest mast.",
+   "note": "ch4"
+  },
+  {
+   "id": "S68",
+   "size": "wide",
+   "key": 92,
+   "len": 149,
+   "first": 5100,
+   "line": "But don't worry. It's dormant. It isn't coming for you.",
+   "note": "ch4"
+  },
+  {
+   "id": "S69",
+   "size": "close",
+   "key": 42,
+   "len": 68,
+   "first": 5249,
+   "line": "But the record for heavy just fell too.",
+   "note": "ch5"
+  },
+  {
+   "id": "S70",
+   "size": "medium",
+   "key": 33,
+   "len": 54,
+   "first": 5317,
+   "line": "Meet Gaia B H fifteen.",
+   "note": "ch5"
+  },
+  {
+   "id": "S71",
+   "size": "medium",
+   "key": 29,
+   "len": 46,
+   "first": 5371,
+   "line": "Thirty-seven suns.",
+   "note": "ch5"
+  },
+  {
+   "id": "S72",
+   "size": "close",
+   "key": 34,
+   "len": 55,
+   "first": 5417,
+   "line": "Nine thousand light-years away.",
+   "note": "ch5"
+  },
+  {
+   "id": "S73",
+   "size": "wide",
+   "key": 57,
+   "len": 92,
+   "first": 5472,
+   "line": "The heaviest black hole of its kind in our galaxy.",
+   "note": "ch5"
+  },
+  {
+   "id": "S74",
+   "size": "medium",
+   "key": 50,
+   "len": 80,
+   "first": 5564,
+   "line": "The old record was Gaia B H three.",
+   "note": "ch5"
+  },
+  {
+   "id": "S75",
+   "size": "close",
+   "key": 69,
+   "len": 111,
+   "first": 5644,
+   "line": "Thirty-three suns. Famous. Two years ago.",
+   "note": "ch5"
+  },
+  {
+   "id": "S76",
+   "size": "insert",
+   "key": 51,
+   "len": 83,
+   "first": 5755,
+   "line": "Well. It isn't thirty-three any more.",
+   "note": "ch5"
+  },
+  {
+   "id": "S77",
+   "size": "medium",
+   "key": 45,
+   "len": 73,
+   "first": 5838,
+   "line": "The new data slimmed it down to thirty-one.",
+   "note": "ch5"
+  },
+  {
+   "id": "S78",
+   "size": "wide",
+   "key": 84,
+   "len": 135,
+   "first": 5911,
+   "line": "So B H three loses its crown, and its waistline, in one week.",
+   "note": "ch5"
+  },
+  {
+   "id": "S79",
+   "size": "close",
+   "key": 35,
+   "len": 56,
+   "first": 6046,
+   "line": "Thirty-seven beats thirty-one.",
+   "note": "ch5"
+  },
+  {
+   "id": "S80",
+   "size": "medium",
+   "key": 57,
+   "len": 92,
+   "first": 6102,
+   "line": "And both of them are silent too.",
+   "note": "ch5"
+  },
+  {
+   "id": "S81",
+   "size": "medium",
+   "key": 55,
+   "len": 88,
+   "first": 6194,
+   "line": "But one of the new ones breaks the rules entirely.",
+   "note": "ch6"
+  },
+  {
+   "id": "S82",
+   "size": "close",
+   "key": 42,
+   "len": 67,
+   "first": 6282,
+   "line": "Its name is Gaia B H four.",
+   "note": "ch6"
+  },
+  {
+   "id": "S83",
+   "size": "wide",
+   "key": 53,
+   "len": 86,
+   "first": 6349,
+   "line": "It goes around once every one point eight eight days.",
+   "note": "ch6"
+  },
+  {
+   "id": "S84",
+   "size": "medium",
+   "key": 43,
+   "len": 70,
+   "first": 6435,
+   "line": "Fast. Very fast.",
+   "note": "ch6"
+  },
+  {
+   "id": "S85",
+   "size": "close",
+   "key": 40,
+   "len": 65,
+   "first": 6505,
+   "line": "And it seems to glow in X-rays.",
+   "note": "ch6"
+  },
+  {
+   "id": "S86",
+   "size": "insert",
+   "key": 40,
+   "len": 64,
+   "first": 6570,
+   "line": "Dormant black holes don't glow.",
+   "note": "ch6"
+  },
+  {
+   "id": "S87",
+   "size": "medium",
+   "key": 34,
+   "len": 55,
+   "first": 6634,
+   "line": "That's the whole point of dormant.",
+   "note": "ch6"
+  },
+  {
+   "id": "S88",
+   "size": "wide",
+   "key": 50,
+   "len": 81,
+   "first": 6689,
+   "line": "Its star is too far away to feed it anything.",
+   "note": "ch6"
+  },
+  {
+   "id": "S89",
+   "size": "close",
+   "key": 63,
+   "len": 102,
+   "first": 6770,
+   "line": "No gas. No transfer. No meal.",
+   "note": "ch6"
+  },
+  {
+   "id": "S90",
+   "size": "medium",
+   "key": 39,
+   "len": 63,
+   "first": 6872,
+   "line": "So where are the X-rays coming from?",
+   "note": "ch6"
+  },
+  {
+   "id": "S91",
+   "size": "medium",
+   "key": 23,
+   "len": 37,
+   "first": 6935,
+   "line": "Nobody knows.",
+   "note": "ch6"
+  },
+  {
+   "id": "S92",
+   "size": "close",
+   "key": 73,
+   "len": 118,
+   "first": 6972,
+   "line": "That's not a line in a press release. That's the actual answer.",
+   "note": "ch6"
+  },
+  {
+   "id": "S93",
+   "size": "wide",
+   "key": 76,
+   "len": 123,
+   "first": 7090,
+   "line": "A black hole breaking its own rules. And no one can say why.",
+   "note": "ch6"
+  },
+  {
+   "id": "S94",
+   "size": "medium",
+   "key": 71,
+   "len": 114,
+   "first": 7213,
+   "line": "Which brings us back to you. Still falling.",
+   "note": "ch6"
+  },
+  {
+   "id": "S95",
+   "size": "close",
+   "key": 56,
+   "len": 91,
+   "first": 7327,
+   "line": "So. What does falling in actually feel like?",
+   "note": "ch7"
+  },
+  {
+   "id": "S96",
+   "size": "insert",
+   "key": 32,
+   "len": 51,
+   "first": 7418,
+   "line": "First, the stretch.",
+   "note": "ch7"
+  },
+  {
+   "id": "S97",
+   "size": "medium",
+   "key": 45,
+   "len": 72,
+   "first": 7469,
+   "line": "Gravity pulls your feet harder than your head.",
+   "note": "ch7"
+  },
+  {
+   "id": "S98",
+   "size": "wide",
+   "key": 56,
+   "len": 90,
+   "first": 7541,
+   "line": "You get longer. Thinner. Spaghetti.",
+   "note": "ch7"
+  },
+  {
+   "id": "S99",
+   "size": "close",
+   "key": 63,
+   "len": 102,
+   "first": 7631,
+   "line": "That's not a joke. That's the word astronomers use.",
+   "note": "ch7"
+  },
+  {
+   "id": "S100",
+   "size": "medium",
+   "key": 33,
+   "len": 53,
+   "first": 7733,
+   "line": "Then, time slows down.",
+   "note": "ch7"
+  },
+  {
+   "id": "S101",
+   "size": "medium",
+   "key": 45,
+   "len": 73,
+   "first": 7786,
+   "line": "Your clock ticks slower than the clock back home.",
+   "note": "ch7"
+  },
+  {
+   "id": "S102",
+   "size": "close",
+   "key": 48,
+   "len": 77,
+   "first": 7859,
+   "line": "To the universe, you freeze at the edge.",
+   "note": "ch7"
+  },
+  {
+   "id": "S103",
+   "size": "wide",
+   "key": 38,
+   "len": 61,
+   "first": 7936,
+   "line": "To you, you just keep falling.",
+   "note": "ch7"
+  },
+  {
+   "id": "S104",
+   "size": "medium",
+   "key": 50,
+   "len": 80,
+   "first": 7997,
+   "line": "The edge is sixty kilometres across.",
+   "note": "ch7"
+  },
+  {
+   "id": "S105",
+   "size": "close",
+   "key": 42,
+   "len": 68,
+   "first": 8077,
+   "line": "Remember that number? Sixty.",
+   "note": "ch7"
+  },
+  {
+   "id": "S106",
+   "size": "insert",
+   "key": 56,
+   "len": 90,
+   "first": 8145,
+   "line": "Ten suns, in a ball you could walk across in a day.",
+   "note": "ch7"
+  },
+  {
+   "id": "S107",
+   "size": "medium",
+   "key": 63,
+   "len": 102,
+   "first": 8235,
+   "line": "Pip looks down. Pip looks up. Same black.",
+   "note": "ch7"
+  },
+  {
+   "id": "S108",
+   "size": "wide",
+   "key": 50,
+   "len": 81,
+   "first": 8337,
+   "line": "There is no up any more. There's only in.",
+   "note": "ch7"
+  },
+  {
+   "id": "S109",
+   "size": "close",
+   "key": 32,
+   "len": 52,
+   "first": 8418,
+   "line": "And here's the strangest part.",
+   "note": "ch7"
+  },
+  {
+   "id": "S110",
+   "size": "medium",
+   "key": 57,
+   "len": 92,
+   "first": 8470,
+   "line": "You wouldn't feel yourself cross it.",
+   "note": "ch7"
+  },
+  {
+   "id": "S111",
+   "size": "medium",
+   "key": 36,
+   "len": 58,
+   "first": 8562,
+   "line": "And you are not falling alone.",
+   "note": "ch8"
+  },
+  {
+   "id": "S112",
+   "size": "close",
+   "key": 31,
+   "len": 50,
+   "first": 8620,
+   "line": "Remember the white dwarf?",
+   "note": "ch8"
+  },
+  {
+   "id": "S113",
+   "size": "wide",
+   "key": 45,
+   "len": 73,
+   "first": 8670,
+   "line": "A dead star, the size of Earth.",
+   "note": "ch8"
+  },
+  {
+   "id": "S114",
+   "size": "medium",
+   "key": 58,
+   "len": 93,
+   "first": 8743,
+   "line": "It circles the black hole, round and round.",
+   "note": "ch8"
+  },
+  {
+   "id": "S115",
+   "size": "close",
+   "key": 30,
+   "len": 48,
+   "first": 8836,
+   "line": "It is not being eaten.",
+   "note": "ch8"
+  },
+  {
+   "id": "S116",
+   "size": "insert",
+   "key": 27,
+   "len": 44,
+   "first": 8884,
+   "line": "It is not falling in.",
+   "note": "ch8"
+  },
+  {
+   "id": "S117",
+   "size": "medium",
+   "key": 25,
+   "len": 41,
+   "first": 8928,
+   "line": "It is the witness.",
+   "note": "ch8"
+  },
+  {
+   "id": "S118",
+   "size": "wide",
+   "key": 85,
+   "len": 137,
+   "first": 8969,
+   "line": "The first white dwarf ever found, for certain, beside a black hole.",
+   "note": "ch8"
+  },
+  {
+   "id": "S119",
+   "size": "close",
+   "key": 43,
+   "len": 69,
+   "first": 9106,
+   "line": "Its wobble is what gave the dark away.",
+   "note": "ch8"
+  },
+  {
+   "id": "S120",
+   "size": "medium",
+   "key": 75,
+   "len": 121,
+   "first": 9175,
+   "line": "Without that dead star, B H twenty-one would still be invisible.",
+   "note": "ch8"
+  },
+  {
+   "id": "S121",
+   "size": "medium",
+   "key": 76,
+   "len": 122,
+   "first": 9296,
+   "line": "The quietest black hole in the sky, betrayed by a corpse.",
+   "note": "ch8"
+  },
+  {
+   "id": "S122",
+   "size": "close",
+   "key": 80,
+   "len": 129,
+   "first": 9418,
+   "line": "Pip waves. The dwarf does not wave back.",
+   "note": "ch8"
+  },
+  {
+   "id": "S123",
+   "size": "wide",
+   "key": 53,
+   "len": 85,
+   "first": 9547,
+   "line": "And B H twenty-one is not the end of the list.",
+   "note": "ch9"
+  },
+  {
+   "id": "S124",
+   "size": "medium",
+   "key": 48,
+   "len": 77,
+   "first": 9632,
+   "line": "There are a hundred and eleven more suspects.",
+   "note": "ch9"
+  },
+  {
+   "id": "S125",
+   "size": "close",
+   "key": 46,
+   "len": 74,
+   "first": 9709,
+   "line": "Candidates. Waiting to be checked.",
+   "note": "ch9"
+  },
+  {
+   "id": "S126",
+   "size": "insert",
+   "key": 68,
+   "len": 109,
+   "first": 9783,
+   "line": "Plus around nine thousand six hundred possible new planets.",
+   "note": "ch9"
+  },
+  {
+   "id": "S127",
+   "size": "medium",
+   "key": 34,
+   "len": 55,
+   "first": 9892,
+   "line": "Nine thousand six hundred.",
+   "note": "ch9"
+  },
+  {
+   "id": "S128",
+   "size": "wide",
+   "key": 47,
+   "len": 76,
+   "first": 9947,
+   "line": "From one release. Half a survey.",
+   "note": "ch9"
+  },
+  {
+   "id": "S129",
+   "size": "close",
+   "key": 73,
+   "len": 118,
+   "first": 10023,
+   "line": "Gaia also counted two hundred eighty million variable stars.",
+   "note": "ch9"
+  },
+  {
+   "id": "S130",
+   "size": "medium",
+   "key": 46,
+   "len": 74,
+   "first": 10141,
+   "line": "And thirty-three million pairs of stars.",
+   "note": "ch9"
+  },
+  {
+   "id": "S131",
+   "size": "medium",
+   "key": 64,
+   "len": 103,
+   "first": 10215,
+   "line": "And four hundred thousand objects in our own solar system.",
+   "note": "ch9"
+  },
+  {
+   "id": "S132",
+   "size": "close",
+   "key": 36,
+   "len": 58,
+   "first": 10318,
+   "line": "The map isn't a map any more.",
+   "note": "ch9"
+  },
+  {
+   "id": "S133",
+   "size": "wide",
+   "key": 32,
+   "len": 52,
+   "first": 10376,
+   "line": "It's a census of everything.",
+   "note": "ch9"
+  },
+  {
+   "id": "S134",
+   "size": "medium",
+   "key": 59,
+   "len": 95,
+   "first": 10428,
+   "line": "And the second half is still coming.",
+   "note": "ch9"
+  },
+  {
+   "id": "S135",
+   "size": "close",
+   "key": 30,
+   "len": 49,
+   "first": 10523,
+   "line": "So what does this change?",
+   "note": "ch10"
+  },
+  {
+   "id": "S136",
+   "size": "insert",
+   "key": 63,
+   "len": 102,
+   "first": 10572,
+   "line": "Before Gaia, we knew of three dormant black holes.",
+   "note": "ch10"
+  },
+  {
+   "id": "S137",
+   "size": "medium",
+   "key": 35,
+   "len": 56,
+   "first": 10674,
+   "line": "Now we know of twenty-six.",
+   "note": "ch10"
+  },
+  {
+   "id": "S138",
+   "size": "wide",
+   "key": 58,
+   "len": 94,
+   "first": 10730,
+   "line": "That's almost nine times as many, in one week.",
+   "note": "ch10"
+  },
+  {
+   "id": "S139",
+   "size": "close",
+   "key": 70,
+   "len": 113,
+   "first": 10824,
+   "line": "If one map, half-finished, hides twenty-three black holes...",
+   "note": "ch10"
+  },
+  {
+   "id": "S140",
+   "size": "medium",
+   "key": 45,
+   "len": 73,
+   "first": 10937,
+   "line": "How many are hiding in the half we haven't seen?",
+   "note": "ch10"
+  },
+  {
+   "id": "S141",
+   "size": "medium",
+   "key": 60,
+   "len": 97,
+   "first": 11010,
+   "line": "How many are hiding in the dark between the stars we mapped?",
+   "note": "ch10"
+  },
+  {
+   "id": "S142",
+   "size": "close",
+   "key": 47,
+   "len": 76,
+   "first": 11107,
+   "line": "The Milky Way is bigger than our count of it.",
+   "note": "ch10"
+  },
+  {
+   "id": "S143",
+   "size": "wide",
+   "key": 43,
+   "len": 70,
+   "first": 11183,
+   "line": "And quieter. And stranger.",
+   "note": "ch10"
+  },
+  {
+   "id": "S144",
+   "size": "medium",
+   "key": 42,
+   "len": 68,
+   "first": 11253,
+   "line": "The nearest black hole isn't loud.",
+   "note": "ch10"
+  },
+  {
+   "id": "S145",
+   "size": "close",
+   "key": 20,
+   "len": 33,
+   "first": 11321,
+   "line": "It's silent.",
+   "note": "ch10"
+  },
+  {
+   "id": "S146",
+   "size": "insert",
+   "key": 62,
+   "len": 100,
+   "first": 11354,
+   "line": "And it was hiding next to a dead star.",
+   "note": "ch10"
+  },
+  {
+   "id": "S147",
+   "size": "medium",
+   "key": 36,
+   "len": 58,
+   "first": 11454,
+   "line": "Which brings us back to the fall.",
+   "note": "ch11"
+  },
+  {
+   "id": "S148",
+   "size": "wide",
+   "key": 61,
+   "len": 98,
+   "first": 11512,
+   "line": "You're still falling. The black is still silent.",
+   "note": "ch11"
+  },
+  {
+   "id": "S149",
+   "size": "close",
+   "key": 32,
+   "len": 52,
+   "first": 11610,
+   "line": "But now you know what it is.",
+   "note": "ch11"
+  },
+  {
+   "id": "S150",
+   "size": "medium",
+   "key": 93,
+   "len": 150,
+   "first": 11662,
+   "line": "Ten suns. Sixty kilometres. Six hundred fifty light-years.",
+   "note": "ch11"
+  },
+  {
+   "id": "S151",
+   "size": "medium",
+   "key": 55,
+   "len": 88,
+   "first": 11812,
+   "line": "A dead star, wobbling, giving it away.",
+   "note": "ch11"
+  },
+  {
+   "id": "S152",
+   "size": "close",
+   "key": 45,
+   "len": 73,
+   "first": 11900,
+   "line": "The nearest black hole isn't a monster.",
+   "note": "ch11"
+  },
+  {
+   "id": "S153",
+   "size": "wide",
+   "key": 22,
+   "len": 36,
+   "first": 11973,
+   "line": "It's a secret.",
+   "note": "ch11"
+  },
+  {
+   "id": "S154",
+   "size": "medium",
+   "key": 74,
+   "len": 119,
+   "first": 12009,
+   "line": "So — would you fall in, or stay six hundred fifty light-years away?",
+   "note": "ch11"
+  },
+  {
+   "id": "S155",
+   "size": "close",
+   "key": 53,
+   "len": 86,
+   "first": 12128,
+   "line": "Tell me in the comments. Which would you pick?",
+   "note": "ch11"
+  },
+  {
+   "id": "S156",
+   "size": "insert",
+   "key": 104,
+   "len": 167,
+   "first": 12214,
+   "line": "Tomorrow: the Geminids. The year's best meteor shower peaks.",
+   "note": "ch11"
+  }
+ ],
+ "fx": [],
+ "audio": {
+  "voice": "gaiabh21/voice.wav",
+  "sfx": "gaiabh21/sfx.wav",
+  "music": "gaiabh21/music.wav",
+  "voiceVol": 1,
+  "sfxVol": 1,
+  "musicVol": 1
+ }
+}
