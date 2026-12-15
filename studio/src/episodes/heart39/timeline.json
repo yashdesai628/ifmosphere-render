@@ -1,0 +1,2433 @@
+{
+ "slug": "heart39",
+ "title": "WHAT IF YOU SAW 39 SECRETS IN ONE HEARTBEAT?",
+ "fps": 30,
+ "total": 9831,
+ "segments": [
+  {
+   "shot": "S1",
+   "a": 0,
+   "b": 45,
+   "t0": 0,
+   "t1": 45,
+   "line": "Your heart is twisting."
+  },
+  {
+   "shot": "S2",
+   "a": 45,
+   "b": 111,
+   "t0": 0,
+   "t1": 66,
+   "line": "Right now. Inside your chest."
+  },
+  {
+   "shot": "S3",
+   "a": 111,
+   "b": 176,
+   "t0": 0,
+   "t1": 65,
+   "line": "Not just squeezing. Twisting."
+  },
+  {
+   "shot": "S4",
+   "a": 176,
+   "b": 264,
+   "t0": 0,
+   "t1": 88,
+   "line": "And that twist is hiding thirty-nine secrets."
+  },
+  {
+   "shot": "S5",
+   "a": 264,
+   "b": 323,
+   "t0": 0,
+   "t1": 59,
+   "line": "Secrets written in your D N A."
+  },
+  {
+   "shot": "S6",
+   "a": 323,
+   "b": 401,
+   "t0": 0,
+   "t1": 78,
+   "line": "Nobody could see them. Until yesterday."
+  },
+  {
+   "shot": "S7",
+   "a": 401,
+   "b": 481,
+   "t0": 0,
+   "t1": 80,
+   "line": "Because nobody had filmed a heartbeat properly."
+  },
+  {
+   "shot": "S8",
+   "a": 481,
+   "b": 556,
+   "t0": 0,
+   "t1": 75,
+   "line": "So scientists borrowed a trick from Hollywood."
+  },
+  {
+   "shot": "S9",
+   "a": 556,
+   "b": 623,
+   "t0": 0,
+   "t1": 67,
+   "line": "They turned heart scans into movies."
+  },
+  {
+   "shot": "S10",
+   "a": 623,
+   "b": 721,
+   "t0": 0,
+   "t1": 98,
+   "line": "Seventy-eight thousand hearts. Beating in three D."
+  },
+  {
+   "shot": "S11",
+   "a": 721,
+   "b": 775,
+   "t0": 0,
+   "t1": 54,
+   "line": "And one beat gave the game away."
+  },
+  {
+   "shot": "S12",
+   "a": 775,
+   "b": 847,
+   "t0": 0,
+   "t1": 72,
+   "line": "What did it say about you?"
+  },
+  {
+   "shot": "S13",
+   "a": 847,
+   "b": 889,
+   "t0": 0,
+   "t1": 42,
+   "line": "Here is the old rule."
+  },
+  {
+   "shot": "S14",
+   "a": 889,
+   "b": 947,
+   "t0": 0,
+   "t1": 58,
+   "line": "A heart scan gives you one number."
+  },
+  {
+   "shot": "S15",
+   "a": 947,
+   "b": 999,
+   "t0": 0,
+   "t1": 52,
+   "line": "How much blood gets pumped out."
+  },
+  {
+   "shot": "S16",
+   "a": 999,
+   "b": 1063,
+   "t0": 0,
+   "t1": 64,
+   "line": "Doctors call it ejection fraction."
+  },
+  {
+   "shot": "S17",
+   "a": 1063,
+   "b": 1151,
+   "t0": 0,
+   "t1": 88,
+   "line": "One number. One squeeze. Done."
+  },
+  {
+   "shot": "S18",
+   "a": 1151,
+   "b": 1216,
+   "t0": 0,
+   "t1": 65,
+   "line": "But a heartbeat is not one squeeze."
+  },
+  {
+   "shot": "S19",
+   "a": 1216,
+   "b": 1322,
+   "t0": 0,
+   "t1": 106,
+   "line": "It contracts. It relaxes. It twists."
+  },
+  {
+   "shot": "S20",
+   "a": 1322,
+   "b": 1369,
+   "t0": 0,
+   "t1": 47,
+   "line": "Like wringing out a towel."
+  },
+  {
+   "shot": "S21",
+   "a": 1369,
+   "b": 1421,
+   "t0": 0,
+   "t1": 52,
+   "line": "The twist was always there."
+  },
+  {
+   "shot": "S22",
+   "a": 1421,
+   "b": 1487,
+   "t0": 0,
+   "t1": 66,
+   "line": "The single number just could not see it."
+  },
+  {
+   "shot": "S23",
+   "a": 1487,
+   "b": 1539,
+   "t0": 0,
+   "t1": 52,
+   "line": "So the rule had to change."
+  },
+  {
+   "shot": "S24",
+   "a": 1539,
+   "b": 1655,
+   "t0": 0,
+   "t1": 116,
+   "line": "Stop measuring the pump. Film the dance."
+  },
+  {
+   "shot": "S25",
+   "a": 1655,
+   "b": 1724,
+   "t0": 0,
+   "t1": 69,
+   "line": "The trick came from film studios."
+  },
+  {
+   "shot": "S26",
+   "a": 1724,
+   "b": 1793,
+   "t0": 0,
+   "t1": 69,
+   "line": "Actors wear suits covered in dots."
+  },
+  {
+   "shot": "S27",
+   "a": 1793,
+   "b": 1860,
+   "t0": 0,
+   "t1": 67,
+   "line": "Cameras track every dot as they move."
+  },
+  {
+   "shot": "S28",
+   "a": 1860,
+   "b": 1930,
+   "t0": 0,
+   "t1": 70,
+   "line": "That is how movie monsters come alive."
+  },
+  {
+   "shot": "S29",
+   "a": 1930,
+   "b": 1988,
+   "t0": 0,
+   "t1": 58,
+   "line": "Now put those dots on a heart."
+  },
+  {
+   "shot": "S30",
+   "a": 1988,
+   "b": 2086,
+   "t0": 0,
+   "t1": 98,
+   "line": "One thousand two hundred points. On one heart."
+  },
+  {
+   "shot": "S31",
+   "a": 2086,
+   "b": 2174,
+   "t0": 0,
+   "t1": 88,
+   "line": "Fifty images. In a single heartbeat."
+  },
+  {
+   "shot": "S32",
+   "a": 2174,
+   "b": 2252,
+   "t0": 0,
+   "t1": 78,
+   "line": "Every point tracked. Every frame."
+  },
+  {
+   "shot": "S33",
+   "a": 2252,
+   "b": 2317,
+   "t0": 0,
+   "t1": 65,
+   "line": "A flat scan became a moving model."
+  },
+  {
+   "shot": "S34",
+   "a": 2317,
+   "b": 2376,
+   "t0": 0,
+   "t1": 59,
+   "line": "You could watch the chamber twist."
+  },
+  {
+   "shot": "S35",
+   "a": 2376,
+   "b": 2456,
+   "t0": 0,
+   "t1": 80,
+   "line": "Pip checks his chest. Still beating."
+  },
+  {
+   "shot": "S36",
+   "a": 2456,
+   "b": 2556,
+   "t0": 0,
+   "t1": 100,
+   "line": "Good. Yours is doing it too."
+  },
+  {
+   "shot": "S37",
+   "a": 2556,
+   "b": 2621,
+   "t0": 0,
+   "t1": 65,
+   "line": "Then they did it at impossible scale."
+  },
+  {
+   "shot": "S38",
+   "a": 2621,
+   "b": 2717,
+   "t0": 0,
+   "t1": 96,
+   "line": "Seventy-eight thousand, one hundred thirteen people."
+  },
+  {
+   "shot": "S39",
+   "a": 2717,
+   "b": 2766,
+   "t0": 0,
+   "t1": 49,
+   "line": "Every one with a heart scan."
+  },
+  {
+   "shot": "S40",
+   "a": 2766,
+   "b": 2818,
+   "t0": 0,
+   "t1": 52,
+   "line": "Every one with genetic data."
+  },
+  {
+   "shot": "S41",
+   "a": 2818,
+   "b": 2892,
+   "t0": 0,
+   "t1": 74,
+   "line": "The largest study of heartbeats ever done."
+  },
+  {
+   "shot": "S42",
+   "a": 2892,
+   "b": 2937,
+   "t0": 0,
+   "t1": 45,
+   "line": "Count the tracked points."
+  },
+  {
+   "shot": "S43",
+   "a": 2937,
+   "b": 2997,
+   "t0": 0,
+   "t1": 60,
+   "line": "Nearly four point seven billion."
+  },
+  {
+   "shot": "S44",
+   "a": 2997,
+   "b": 3052,
+   "t0": 0,
+   "t1": 55,
+   "line": "Billion. With a B."
+  },
+  {
+   "shot": "S45",
+   "a": 3052,
+   "b": 3106,
+   "t0": 0,
+   "t1": 54,
+   "line": "No human could watch all that."
+  },
+  {
+   "shot": "S46",
+   "a": 3106,
+   "b": 3165,
+   "t0": 0,
+   "t1": 59,
+   "line": "So an A I watched it instead."
+  },
+  {
+   "shot": "S47",
+   "a": 3165,
+   "b": 3224,
+   "t0": 0,
+   "t1": 59,
+   "line": "And it started spotting patterns."
+  },
+  {
+   "shot": "S48",
+   "a": 3224,
+   "b": 3308,
+   "t0": 0,
+   "t1": 84,
+   "line": "Patterns your eyes would miss."
+  },
+  {
+   "shot": "S49",
+   "a": 3308,
+   "b": 3358,
+   "t0": 0,
+   "t1": 50,
+   "line": "Here is what the movies showed."
+  },
+  {
+   "shot": "S50",
+   "a": 3358,
+   "b": 3429,
+   "t0": 0,
+   "t1": 71,
+   "line": "No two heartbeats twist the same way."
+  },
+  {
+   "shot": "S51",
+   "a": 3429,
+   "b": 3517,
+   "t0": 0,
+   "t1": 88,
+   "line": "Some squeeze harder. Some relax slower."
+  },
+  {
+   "shot": "S52",
+   "a": 3517,
+   "b": 3604,
+   "t0": 0,
+   "t1": 87,
+   "line": "Tiny differences. Invisible by eye."
+  },
+  {
+   "shot": "S53",
+   "a": 3604,
+   "b": 3657,
+   "t0": 0,
+   "t1": 53,
+   "line": "But the A I could measure them."
+  },
+  {
+   "shot": "S54",
+   "a": 3657,
+   "b": 3722,
+   "t0": 0,
+   "t1": 65,
+   "line": "And those tiny differences mattered."
+  },
+  {
+   "shot": "S55",
+   "a": 3722,
+   "b": 3780,
+   "t0": 0,
+   "t1": 58,
+   "line": "They linked to future heart trouble."
+  },
+  {
+   "shot": "S56",
+   "a": 3780,
+   "b": 3892,
+   "t0": 0,
+   "t1": 112,
+   "line": "Heart attacks. Strokes. Over five years."
+  },
+  {
+   "shot": "S57",
+   "a": 3892,
+   "b": 3967,
+   "t0": 0,
+   "t1": 75,
+   "line": "Not a crystal ball. A pattern."
+  },
+  {
+   "shot": "S58",
+   "a": 3967,
+   "b": 4040,
+   "t0": 0,
+   "t1": 73,
+   "line": "A whisper, years before a shout."
+  },
+  {
+   "shot": "S59",
+   "a": 4040,
+   "b": 4104,
+   "t0": 0,
+   "t1": 64,
+   "line": "But that was only the first secret."
+  },
+  {
+   "shot": "S60",
+   "a": 4104,
+   "b": 4190,
+   "t0": 0,
+   "t1": 86,
+   "line": "The twist had names to give up."
+  },
+  {
+   "shot": "S61",
+   "a": 4190,
+   "b": 4250,
+   "t0": 0,
+   "t1": 60,
+   "line": "They matched each movie to D N A."
+  },
+  {
+   "shot": "S62",
+   "a": 4250,
+   "b": 4325,
+   "t0": 0,
+   "t1": 75,
+   "line": "Beat by beat. Person by person."
+  },
+  {
+   "shot": "S63",
+   "a": 4325,
+   "b": 4388,
+   "t0": 0,
+   "t1": 63,
+   "line": "And thirty-nine regions lit up."
+  },
+  {
+   "shot": "S64",
+   "a": 4388,
+   "b": 4456,
+   "t0": 0,
+   "t1": 68,
+   "line": "Thirty-nine parts of your genetic code."
+  },
+  {
+   "shot": "S65",
+   "a": 4456,
+   "b": 4516,
+   "t0": 0,
+   "t1": 60,
+   "line": "Never before linked to heart movement."
+  },
+  {
+   "shot": "S66",
+   "a": 4516,
+   "b": 4585,
+   "t0": 0,
+   "t1": 69,
+   "line": "The old single number missed most of them."
+  },
+  {
+   "shot": "S67",
+   "a": 4585,
+   "b": 4652,
+   "t0": 0,
+   "t1": 67,
+   "line": "About two thirds would have stayed hidden."
+  },
+  {
+   "shot": "S68",
+   "a": 4652,
+   "b": 4723,
+   "t0": 0,
+   "t1": 71,
+   "line": "Filming the twist doubled the discoveries."
+  },
+  {
+   "shot": "S69",
+   "a": 4723,
+   "b": 4795,
+   "t0": 0,
+   "t1": 72,
+   "line": "Double. Just by watching properly."
+  },
+  {
+   "shot": "S70",
+   "a": 4795,
+   "b": 4849,
+   "t0": 0,
+   "t1": 54,
+   "line": "So where were these genes working?"
+  },
+  {
+   "shot": "S71",
+   "a": 4849,
+   "b": 4909,
+   "t0": 0,
+   "t1": 60,
+   "line": "In the heart muscle, obviously."
+  },
+  {
+   "shot": "S72",
+   "a": 4909,
+   "b": 4997,
+   "t0": 0,
+   "t1": 88,
+   "line": "Obviously is about to lose."
+  },
+  {
+   "shot": "S73",
+   "a": 4997,
+   "b": 5070,
+   "t0": 0,
+   "t1": 73,
+   "line": "Many of the genes were not in muscle at all."
+  },
+  {
+   "shot": "S74",
+   "a": 5070,
+   "b": 5126,
+   "t0": 0,
+   "t1": 56,
+   "line": "They were active in nerve cells."
+  },
+  {
+   "shot": "S75",
+   "a": 5126,
+   "b": 5201,
+   "t0": 0,
+   "t1": 75,
+   "line": "In immune cells. Your defenders."
+  },
+  {
+   "shot": "S76",
+   "a": 5201,
+   "b": 5285,
+   "t0": 0,
+   "t1": 84,
+   "line": "In fibroblasts. The scar makers."
+  },
+  {
+   "shot": "S77",
+   "a": 5285,
+   "b": 5369,
+   "t0": 0,
+   "t1": 84,
+   "line": "Cells around the heart. Not the pump itself."
+  },
+  {
+   "shot": "S78",
+   "a": 5369,
+   "b": 5431,
+   "t0": 0,
+   "t1": 62,
+   "line": "The scientists were surprised too."
+  },
+  {
+   "shot": "S79",
+   "a": 5431,
+   "b": 5503,
+   "t0": 0,
+   "t1": 72,
+   "line": "Your heartbeat has a whole team behind it."
+  },
+  {
+   "shot": "S80",
+   "a": 5503,
+   "b": 5551,
+   "t0": 0,
+   "t1": 48,
+   "line": "Muscle does the squeezing."
+  },
+  {
+   "shot": "S81",
+   "a": 5551,
+   "b": 5602,
+   "t0": 0,
+   "t1": 51,
+   "line": "But the team shapes the dance."
+  },
+  {
+   "shot": "S82",
+   "a": 5602,
+   "b": 5663,
+   "t0": 0,
+   "t1": 61,
+   "line": "Miss the team, miss the story."
+  },
+  {
+   "shot": "S83",
+   "a": 5663,
+   "b": 5715,
+   "t0": 0,
+   "t1": 52,
+   "line": "That is why one number failed."
+  },
+  {
+   "shot": "S84",
+   "a": 5715,
+   "b": 5791,
+   "t0": 0,
+   "t1": 76,
+   "line": "It was watching one player."
+  },
+  {
+   "shot": "S85",
+   "a": 5791,
+   "b": 5847,
+   "t0": 0,
+   "t1": 56,
+   "line": "Then the movies got personal."
+  },
+  {
+   "shot": "S86",
+   "a": 5847,
+   "b": 5911,
+   "t0": 0,
+   "t1": 64,
+   "line": "The twist linked to how people live."
+  },
+  {
+   "shot": "S87",
+   "a": 5911,
+   "b": 5989,
+   "t0": 0,
+   "t1": 78,
+   "line": "In smokers, hearts relaxed less well."
+  },
+  {
+   "shot": "S88",
+   "a": 5989,
+   "b": 6043,
+   "t0": 0,
+   "t1": 54,
+   "line": "Same with higher air pollution."
+  },
+  {
+   "shot": "S89",
+   "a": 6043,
+   "b": 6105,
+   "t0": 0,
+   "t1": 62,
+   "line": "Coffee showed up in the patterns."
+  },
+  {
+   "shot": "S90",
+   "a": 6105,
+   "b": 6155,
+   "t0": 0,
+   "t1": 50,
+   "line": "Alcohol showed up too."
+  },
+  {
+   "shot": "S91",
+   "a": 6155,
+   "b": 6214,
+   "t0": 0,
+   "t1": 59,
+   "line": "Even hours on a mobile phone."
+  },
+  {
+   "shot": "S92",
+   "a": 6214,
+   "b": 6293,
+   "t0": 0,
+   "t1": 79,
+   "line": "Pip puts his phone down. Slowly."
+  },
+  {
+   "shot": "S93",
+   "a": 6293,
+   "b": 6356,
+   "t0": 0,
+   "t1": 63,
+   "line": "Wait. Before you panic."
+  },
+  {
+   "shot": "S94",
+   "a": 6356,
+   "b": 6425,
+   "t0": 0,
+   "t1": 69,
+   "line": "These are links, not proof of cause."
+  },
+  {
+   "shot": "S95",
+   "a": 6425,
+   "b": 6507,
+   "t0": 0,
+   "t1": 82,
+   "line": "Phone hours likely stand in for other habits."
+  },
+  {
+   "shot": "S96",
+   "a": 6507,
+   "b": 6628,
+   "t0": 0,
+   "t1": 121,
+   "line": "Your life leaves fingerprints. That is all."
+  },
+  {
+   "shot": "S97",
+   "a": 6628,
+   "b": 6677,
+   "t0": 0,
+   "t1": 49,
+   "line": "Back to the serious part."
+  },
+  {
+   "shot": "S98",
+   "a": 6677,
+   "b": 6738,
+   "t0": 0,
+   "t1": 61,
+   "line": "The patterns linked to real events."
+  },
+  {
+   "shot": "S99",
+   "a": 6738,
+   "b": 6827,
+   "t0": 0,
+   "t1": 89,
+   "line": "Major heart events. Within five years."
+  },
+  {
+   "shot": "S100",
+   "a": 6827,
+   "b": 6877,
+   "t0": 0,
+   "t1": 50,
+   "line": "That is why doctors care."
+  },
+  {
+   "shot": "S101",
+   "a": 6877,
+   "b": 6953,
+   "t0": 0,
+   "t1": 76,
+   "line": "A routine scan already holds this movie."
+  },
+  {
+   "shot": "S102",
+   "a": 6953,
+   "b": 7024,
+   "t0": 0,
+   "t1": 71,
+   "line": "Hospitals already take these pictures."
+  },
+  {
+   "shot": "S103",
+   "a": 7024,
+   "b": 7090,
+   "t0": 0,
+   "t1": 66,
+   "line": "The treasure was sitting in the archive."
+  },
+  {
+   "shot": "S104",
+   "a": 7090,
+   "b": 7168,
+   "t0": 0,
+   "t1": 78,
+   "line": "One day, this could flag risk earlier."
+  },
+  {
+   "shot": "S105",
+   "a": 7168,
+   "b": 7257,
+   "t0": 0,
+   "t1": 89,
+   "line": "Earlier than symptoms. Earlier than trouble."
+  },
+  {
+   "shot": "S106",
+   "a": 7257,
+   "b": 7330,
+   "t0": 0,
+   "t1": 73,
+   "line": "Not today. Not a test you can book."
+  },
+  {
+   "shot": "S107",
+   "a": 7330,
+   "b": 7397,
+   "t0": 0,
+   "t1": 67,
+   "line": "A hope, with evidence behind it."
+  },
+  {
+   "shot": "S108",
+   "a": 7397,
+   "b": 7478,
+   "t0": 0,
+   "t1": 81,
+   "line": "And the evidence got checked."
+  },
+  {
+   "shot": "S109",
+   "a": 7478,
+   "b": 7536,
+   "t0": 0,
+   "t1": 58,
+   "line": "Big claims need big checks."
+  },
+  {
+   "shot": "S110",
+   "a": 7536,
+   "b": 7605,
+   "t0": 0,
+   "t1": 69,
+   "line": "So they tested the D N A links again."
+  },
+  {
+   "shot": "S111",
+   "a": 7605,
+   "b": 7673,
+   "t0": 0,
+   "t1": 68,
+   "line": "Three independent genetic resources."
+  },
+  {
+   "shot": "S112",
+   "a": 7673,
+   "b": 7752,
+   "t0": 0,
+   "t1": 79,
+   "line": "Including studies in America and Finland."
+  },
+  {
+   "shot": "S113",
+   "a": 7752,
+   "b": 7834,
+   "t0": 0,
+   "t1": 82,
+   "line": "Different people. Different ancestries."
+  },
+  {
+   "shot": "S114",
+   "a": 7834,
+   "b": 7880,
+   "t0": 0,
+   "t1": 46,
+   "line": "The signals held up."
+  },
+  {
+   "shot": "S115",
+   "a": 7880,
+   "b": 7944,
+   "t0": 0,
+   "t1": 64,
+   "line": "Now drug makers are looking closely."
+  },
+  {
+   "shot": "S116",
+   "a": 7944,
+   "b": 8045,
+   "t0": 0,
+   "t1": 101,
+   "line": "Thirty-nine regions. Thirty-nine starting points."
+  },
+  {
+   "shot": "S117",
+   "a": 8045,
+   "b": 8113,
+   "t0": 0,
+   "t1": 68,
+   "line": "Each one a possible future treatment."
+  },
+  {
+   "shot": "S118",
+   "a": 8113,
+   "b": 8177,
+   "t0": 0,
+   "t1": 64,
+   "line": "Possible. Not promised."
+  },
+  {
+   "shot": "S119",
+   "a": 8177,
+   "b": 8232,
+   "t0": 0,
+   "t1": 55,
+   "line": "Science is careful like that."
+  },
+  {
+   "shot": "S120",
+   "a": 8232,
+   "b": 8311,
+   "t0": 0,
+   "t1": 79,
+   "line": "But the door is open now."
+  },
+  {
+   "shot": "S121",
+   "a": 8311,
+   "b": 8358,
+   "t0": 0,
+   "t1": 47,
+   "line": "So what does this change?"
+  },
+  {
+   "shot": "S122",
+   "a": 8358,
+   "b": 8418,
+   "t0": 0,
+   "t1": 60,
+   "line": "Your heartbeat is not a metronome."
+  },
+  {
+   "shot": "S123",
+   "a": 8418,
+   "b": 8489,
+   "t0": 0,
+   "t1": 71,
+   "line": "It is a signature. Yours alone."
+  },
+  {
+   "shot": "S124",
+   "a": 8489,
+   "b": 8570,
+   "t0": 0,
+   "t1": 81,
+   "line": "Written by genes. Shaped by life."
+  },
+  {
+   "shot": "S125",
+   "a": 8570,
+   "b": 8623,
+   "t0": 0,
+   "t1": 53,
+   "line": "Played by a team of cells."
+  },
+  {
+   "shot": "S126",
+   "a": 8623,
+   "b": 8680,
+   "t0": 0,
+   "t1": 57,
+   "line": "For years we read one number."
+  },
+  {
+   "shot": "S127",
+   "a": 8680,
+   "b": 8735,
+   "t0": 0,
+   "t1": 55,
+   "line": "Now we can watch the whole dance."
+  },
+  {
+   "shot": "S128",
+   "a": 8735,
+   "b": 8792,
+   "t0": 0,
+   "t1": 57,
+   "line": "Seventy-eight thousand dances."
+  },
+  {
+   "shot": "S129",
+   "a": 8792,
+   "b": 8854,
+   "t0": 0,
+   "t1": 62,
+   "line": "Four point seven billion points."
+  },
+  {
+   "shot": "S130",
+   "a": 8854,
+   "b": 8926,
+   "t0": 0,
+   "t1": 72,
+   "line": "Thirty-nine secrets, finally named."
+  },
+  {
+   "shot": "S131",
+   "a": 8926,
+   "b": 8977,
+   "t0": 0,
+   "t1": 51,
+   "line": "And your heart knew all along."
+  },
+  {
+   "shot": "S132",
+   "a": 8977,
+   "b": 9089,
+   "t0": 0,
+   "t1": 112,
+   "line": "It was twisting the answer. Every beat."
+  },
+  {
+   "shot": "S133",
+   "a": 9089,
+   "b": 9148,
+   "t0": 0,
+   "t1": 59,
+   "line": "Which brings us back to your chest."
+  },
+  {
+   "shot": "S134",
+   "a": 9148,
+   "b": 9237,
+   "t0": 0,
+   "t1": 89,
+   "line": "Still twisting. Still keeping secrets."
+  },
+  {
+   "shot": "S135",
+   "a": 9237,
+   "b": 9295,
+   "t0": 0,
+   "t1": 58,
+   "line": "But now you know they can be read."
+  },
+  {
+   "shot": "S136",
+   "a": 9295,
+   "b": 9415,
+   "t0": 0,
+   "t1": 120,
+   "line": "One beat. Fifty frames. Thirty-nine secrets."
+  },
+  {
+   "shot": "S137",
+   "a": 9415,
+   "b": 9480,
+   "t0": 0,
+   "t1": 65,
+   "line": "A movie your body makes for free."
+  },
+  {
+   "shot": "S138",
+   "a": 9480,
+   "b": 9544,
+   "t0": 0,
+   "t1": 64,
+   "line": "So, would you watch your own heartbeat?"
+  },
+  {
+   "shot": "S139",
+   "a": 9544,
+   "b": 9592,
+   "t0": 0,
+   "t1": 48,
+   "line": "Or would you rather not know?"
+  },
+  {
+   "shot": "S140",
+   "a": 9592,
+   "b": 9681,
+   "t0": 0,
+   "t1": 89,
+   "line": "Tell me in the comments. Watch, or skip?"
+  },
+  {
+   "shot": "S141",
+   "a": 9681,
+   "b": 9770,
+   "t0": 0,
+   "t1": 89,
+   "line": "Tomorrow: we catch something falling from space."
+  },
+  {
+   "shot": "S142",
+   "a": 9770,
+   "b": 9831,
+   "t0": 0,
+   "t1": 61,
+   "line": "Twice."
+  }
+ ],
+ "shots": [
+  {
+   "id": "S1",
+   "size": "medium",
+   "key": 28,
+   "len": 45,
+   "first": 0,
+   "line": "Your heart is twisting.",
+   "note": "ch0"
+  },
+  {
+   "id": "S2",
+   "size": "close",
+   "key": 41,
+   "len": 66,
+   "first": 45,
+   "line": "Right now. Inside your chest.",
+   "note": "ch0"
+  },
+  {
+   "id": "S3",
+   "size": "wide",
+   "key": 40,
+   "len": 65,
+   "first": 111,
+   "line": "Not just squeezing. Twisting.",
+   "note": "ch0"
+  },
+  {
+   "id": "S4",
+   "size": "medium",
+   "key": 55,
+   "len": 88,
+   "first": 176,
+   "line": "And that twist is hiding thirty-nine secrets.",
+   "note": "ch0"
+  },
+  {
+   "id": "S5",
+   "size": "close",
+   "key": 37,
+   "len": 59,
+   "first": 264,
+   "line": "Secrets written in your D N A.",
+   "note": "ch0"
+  },
+  {
+   "id": "S6",
+   "size": "insert",
+   "key": 48,
+   "len": 78,
+   "first": 323,
+   "line": "Nobody could see them. Until yesterday.",
+   "note": "ch0"
+  },
+  {
+   "id": "S7",
+   "size": "medium",
+   "key": 50,
+   "len": 80,
+   "first": 401,
+   "line": "Because nobody had filmed a heartbeat properly.",
+   "note": "ch0"
+  },
+  {
+   "id": "S8",
+   "size": "wide",
+   "key": 46,
+   "len": 75,
+   "first": 481,
+   "line": "So scientists borrowed a trick from Hollywood.",
+   "note": "ch0"
+  },
+  {
+   "id": "S9",
+   "size": "close",
+   "key": 42,
+   "len": 67,
+   "first": 556,
+   "line": "They turned heart scans into movies.",
+   "note": "ch0"
+  },
+  {
+   "id": "S10",
+   "size": "medium",
+   "key": 61,
+   "len": 98,
+   "first": 623,
+   "line": "Seventy-eight thousand hearts. Beating in three D.",
+   "note": "ch0"
+  },
+  {
+   "id": "S11",
+   "size": "medium",
+   "key": 33,
+   "len": 54,
+   "first": 721,
+   "line": "And one beat gave the game away.",
+   "note": "ch0"
+  },
+  {
+   "id": "S12",
+   "size": "close",
+   "key": 45,
+   "len": 72,
+   "first": 775,
+   "line": "What did it say about you?",
+   "note": "ch0"
+  },
+  {
+   "id": "S13",
+   "size": "wide",
+   "key": 26,
+   "len": 42,
+   "first": 847,
+   "line": "Here is the old rule.",
+   "note": "ch1"
+  },
+  {
+   "id": "S14",
+   "size": "medium",
+   "key": 36,
+   "len": 58,
+   "first": 889,
+   "line": "A heart scan gives you one number.",
+   "note": "ch1"
+  },
+  {
+   "id": "S15",
+   "size": "close",
+   "key": 32,
+   "len": 52,
+   "first": 947,
+   "line": "How much blood gets pumped out.",
+   "note": "ch1"
+  },
+  {
+   "id": "S16",
+   "size": "insert",
+   "key": 40,
+   "len": 64,
+   "first": 999,
+   "line": "Doctors call it ejection fraction.",
+   "note": "ch1"
+  },
+  {
+   "id": "S17",
+   "size": "medium",
+   "key": 55,
+   "len": 88,
+   "first": 1063,
+   "line": "One number. One squeeze. Done.",
+   "note": "ch1"
+  },
+  {
+   "id": "S18",
+   "size": "wide",
+   "key": 40,
+   "len": 65,
+   "first": 1151,
+   "line": "But a heartbeat is not one squeeze.",
+   "note": "ch1"
+  },
+  {
+   "id": "S19",
+   "size": "close",
+   "key": 66,
+   "len": 106,
+   "first": 1216,
+   "line": "It contracts. It relaxes. It twists.",
+   "note": "ch1"
+  },
+  {
+   "id": "S20",
+   "size": "medium",
+   "key": 29,
+   "len": 47,
+   "first": 1322,
+   "line": "Like wringing out a towel.",
+   "note": "ch1"
+  },
+  {
+   "id": "S21",
+   "size": "medium",
+   "key": 32,
+   "len": 52,
+   "first": 1369,
+   "line": "The twist was always there.",
+   "note": "ch1"
+  },
+  {
+   "id": "S22",
+   "size": "close",
+   "key": 41,
+   "len": 66,
+   "first": 1421,
+   "line": "The single number just could not see it.",
+   "note": "ch1"
+  },
+  {
+   "id": "S23",
+   "size": "wide",
+   "key": 32,
+   "len": 52,
+   "first": 1487,
+   "line": "So the rule had to change.",
+   "note": "ch1"
+  },
+  {
+   "id": "S24",
+   "size": "medium",
+   "key": 72,
+   "len": 116,
+   "first": 1539,
+   "line": "Stop measuring the pump. Film the dance.",
+   "note": "ch1"
+  },
+  {
+   "id": "S25",
+   "size": "close",
+   "key": 43,
+   "len": 69,
+   "first": 1655,
+   "line": "The trick came from film studios.",
+   "note": "ch2"
+  },
+  {
+   "id": "S26",
+   "size": "insert",
+   "key": 43,
+   "len": 69,
+   "first": 1724,
+   "line": "Actors wear suits covered in dots.",
+   "note": "ch2"
+  },
+  {
+   "id": "S27",
+   "size": "medium",
+   "key": 42,
+   "len": 67,
+   "first": 1793,
+   "line": "Cameras track every dot as they move.",
+   "note": "ch2"
+  },
+  {
+   "id": "S28",
+   "size": "wide",
+   "key": 43,
+   "len": 70,
+   "first": 1860,
+   "line": "That is how movie monsters come alive.",
+   "note": "ch2"
+  },
+  {
+   "id": "S29",
+   "size": "close",
+   "key": 36,
+   "len": 58,
+   "first": 1930,
+   "line": "Now put those dots on a heart.",
+   "note": "ch2"
+  },
+  {
+   "id": "S30",
+   "size": "medium",
+   "key": 61,
+   "len": 98,
+   "first": 1988,
+   "line": "One thousand two hundred points. On one heart.",
+   "note": "ch2"
+  },
+  {
+   "id": "S31",
+   "size": "medium",
+   "key": 55,
+   "len": 88,
+   "first": 2086,
+   "line": "Fifty images. In a single heartbeat.",
+   "note": "ch2"
+  },
+  {
+   "id": "S32",
+   "size": "close",
+   "key": 48,
+   "len": 78,
+   "first": 2174,
+   "line": "Every point tracked. Every frame.",
+   "note": "ch2"
+  },
+  {
+   "id": "S33",
+   "size": "wide",
+   "key": 40,
+   "len": 65,
+   "first": 2252,
+   "line": "A flat scan became a moving model.",
+   "note": "ch2"
+  },
+  {
+   "id": "S34",
+   "size": "medium",
+   "key": 37,
+   "len": 59,
+   "first": 2317,
+   "line": "You could watch the chamber twist.",
+   "note": "ch2"
+  },
+  {
+   "id": "S35",
+   "size": "close",
+   "key": 50,
+   "len": 80,
+   "first": 2376,
+   "line": "Pip checks his chest. Still beating.",
+   "note": "ch2"
+  },
+  {
+   "id": "S36",
+   "size": "insert",
+   "key": 62,
+   "len": 100,
+   "first": 2456,
+   "line": "Good. Yours is doing it too.",
+   "note": "ch2"
+  },
+  {
+   "id": "S37",
+   "size": "medium",
+   "key": 40,
+   "len": 65,
+   "first": 2556,
+   "line": "Then they did it at impossible scale.",
+   "note": "ch3"
+  },
+  {
+   "id": "S38",
+   "size": "wide",
+   "key": 60,
+   "len": 96,
+   "first": 2621,
+   "line": "Seventy-eight thousand, one hundred thirteen people.",
+   "note": "ch3"
+  },
+  {
+   "id": "S39",
+   "size": "close",
+   "key": 30,
+   "len": 49,
+   "first": 2717,
+   "line": "Every one with a heart scan.",
+   "note": "ch3"
+  },
+  {
+   "id": "S40",
+   "size": "medium",
+   "key": 32,
+   "len": 52,
+   "first": 2766,
+   "line": "Every one with genetic data.",
+   "note": "ch3"
+  },
+  {
+   "id": "S41",
+   "size": "medium",
+   "key": 46,
+   "len": 74,
+   "first": 2818,
+   "line": "The largest study of heartbeats ever done.",
+   "note": "ch3"
+  },
+  {
+   "id": "S42",
+   "size": "close",
+   "key": 28,
+   "len": 45,
+   "first": 2892,
+   "line": "Count the tracked points.",
+   "note": "ch3"
+  },
+  {
+   "id": "S43",
+   "size": "wide",
+   "key": 37,
+   "len": 60,
+   "first": 2937,
+   "line": "Nearly four point seven billion.",
+   "note": "ch3"
+  },
+  {
+   "id": "S44",
+   "size": "medium",
+   "key": 34,
+   "len": 55,
+   "first": 2997,
+   "line": "Billion. With a B.",
+   "note": "ch3"
+  },
+  {
+   "id": "S45",
+   "size": "close",
+   "key": 33,
+   "len": 54,
+   "first": 3052,
+   "line": "No human could watch all that.",
+   "note": "ch3"
+  },
+  {
+   "id": "S46",
+   "size": "insert",
+   "key": 37,
+   "len": 59,
+   "first": 3106,
+   "line": "So an A I watched it instead.",
+   "note": "ch3"
+  },
+  {
+   "id": "S47",
+   "size": "medium",
+   "key": 37,
+   "len": 59,
+   "first": 3165,
+   "line": "And it started spotting patterns.",
+   "note": "ch3"
+  },
+  {
+   "id": "S48",
+   "size": "wide",
+   "key": 52,
+   "len": 84,
+   "first": 3224,
+   "line": "Patterns your eyes would miss.",
+   "note": "ch3"
+  },
+  {
+   "id": "S49",
+   "size": "close",
+   "key": 31,
+   "len": 50,
+   "first": 3308,
+   "line": "Here is what the movies showed.",
+   "note": "ch4"
+  },
+  {
+   "id": "S50",
+   "size": "medium",
+   "key": 44,
+   "len": 71,
+   "first": 3358,
+   "line": "No two heartbeats twist the same way.",
+   "note": "ch4"
+  },
+  {
+   "id": "S51",
+   "size": "medium",
+   "key": 55,
+   "len": 88,
+   "first": 3429,
+   "line": "Some squeeze harder. Some relax slower.",
+   "note": "ch4"
+  },
+  {
+   "id": "S52",
+   "size": "close",
+   "key": 54,
+   "len": 87,
+   "first": 3517,
+   "line": "Tiny differences. Invisible by eye.",
+   "note": "ch4"
+  },
+  {
+   "id": "S53",
+   "size": "wide",
+   "key": 33,
+   "len": 53,
+   "first": 3604,
+   "line": "But the A I could measure them.",
+   "note": "ch4"
+  },
+  {
+   "id": "S54",
+   "size": "medium",
+   "key": 40,
+   "len": 65,
+   "first": 3657,
+   "line": "And those tiny differences mattered.",
+   "note": "ch4"
+  },
+  {
+   "id": "S55",
+   "size": "close",
+   "key": 36,
+   "len": 58,
+   "first": 3722,
+   "line": "They linked to future heart trouble.",
+   "note": "ch4"
+  },
+  {
+   "id": "S56",
+   "size": "insert",
+   "key": 69,
+   "len": 112,
+   "first": 3780,
+   "line": "Heart attacks. Strokes. Over five years.",
+   "note": "ch4"
+  },
+  {
+   "id": "S57",
+   "size": "medium",
+   "key": 46,
+   "len": 75,
+   "first": 3892,
+   "line": "Not a crystal ball. A pattern.",
+   "note": "ch4"
+  },
+  {
+   "id": "S58",
+   "size": "wide",
+   "key": 45,
+   "len": 73,
+   "first": 3967,
+   "line": "A whisper, years before a shout.",
+   "note": "ch4"
+  },
+  {
+   "id": "S59",
+   "size": "close",
+   "key": 40,
+   "len": 64,
+   "first": 4040,
+   "line": "But that was only the first secret.",
+   "note": "ch4"
+  },
+  {
+   "id": "S60",
+   "size": "medium",
+   "key": 53,
+   "len": 86,
+   "first": 4104,
+   "line": "The twist had names to give up.",
+   "note": "ch4"
+  },
+  {
+   "id": "S61",
+   "size": "medium",
+   "key": 37,
+   "len": 60,
+   "first": 4190,
+   "line": "They matched each movie to D N A.",
+   "note": "ch5"
+  },
+  {
+   "id": "S62",
+   "size": "close",
+   "key": 46,
+   "len": 75,
+   "first": 4250,
+   "line": "Beat by beat. Person by person.",
+   "note": "ch5"
+  },
+  {
+   "id": "S63",
+   "size": "wide",
+   "key": 39,
+   "len": 63,
+   "first": 4325,
+   "line": "And thirty-nine regions lit up.",
+   "note": "ch5"
+  },
+  {
+   "id": "S64",
+   "size": "medium",
+   "key": 42,
+   "len": 68,
+   "first": 4388,
+   "line": "Thirty-nine parts of your genetic code.",
+   "note": "ch5"
+  },
+  {
+   "id": "S65",
+   "size": "close",
+   "key": 37,
+   "len": 60,
+   "first": 4456,
+   "line": "Never before linked to heart movement.",
+   "note": "ch5"
+  },
+  {
+   "id": "S66",
+   "size": "insert",
+   "key": 43,
+   "len": 69,
+   "first": 4516,
+   "line": "The old single number missed most of them.",
+   "note": "ch5"
+  },
+  {
+   "id": "S67",
+   "size": "medium",
+   "key": 42,
+   "len": 67,
+   "first": 4585,
+   "line": "About two thirds would have stayed hidden.",
+   "note": "ch5"
+  },
+  {
+   "id": "S68",
+   "size": "wide",
+   "key": 44,
+   "len": 71,
+   "first": 4652,
+   "line": "Filming the twist doubled the discoveries.",
+   "note": "ch5"
+  },
+  {
+   "id": "S69",
+   "size": "close",
+   "key": 45,
+   "len": 72,
+   "first": 4723,
+   "line": "Double. Just by watching properly.",
+   "note": "ch5"
+  },
+  {
+   "id": "S70",
+   "size": "medium",
+   "key": 33,
+   "len": 54,
+   "first": 4795,
+   "line": "So where were these genes working?",
+   "note": "ch5"
+  },
+  {
+   "id": "S71",
+   "size": "medium",
+   "key": 37,
+   "len": 60,
+   "first": 4849,
+   "line": "In the heart muscle, obviously.",
+   "note": "ch5"
+  },
+  {
+   "id": "S72",
+   "size": "close",
+   "key": 55,
+   "len": 88,
+   "first": 4909,
+   "line": "Obviously is about to lose.",
+   "note": "ch5"
+  },
+  {
+   "id": "S73",
+   "size": "wide",
+   "key": 45,
+   "len": 73,
+   "first": 4997,
+   "line": "Many of the genes were not in muscle at all.",
+   "note": "ch6"
+  },
+  {
+   "id": "S74",
+   "size": "medium",
+   "key": 35,
+   "len": 56,
+   "first": 5070,
+   "line": "They were active in nerve cells.",
+   "note": "ch6"
+  },
+  {
+   "id": "S75",
+   "size": "close",
+   "key": 46,
+   "len": 75,
+   "first": 5126,
+   "line": "In immune cells. Your defenders.",
+   "note": "ch6"
+  },
+  {
+   "id": "S76",
+   "size": "insert",
+   "key": 52,
+   "len": 84,
+   "first": 5201,
+   "line": "In fibroblasts. The scar makers.",
+   "note": "ch6"
+  },
+  {
+   "id": "S77",
+   "size": "medium",
+   "key": 52,
+   "len": 84,
+   "first": 5285,
+   "line": "Cells around the heart. Not the pump itself.",
+   "note": "ch6"
+  },
+  {
+   "id": "S78",
+   "size": "wide",
+   "key": 38,
+   "len": 62,
+   "first": 5369,
+   "line": "The scientists were surprised too.",
+   "note": "ch6"
+  },
+  {
+   "id": "S79",
+   "size": "close",
+   "key": 45,
+   "len": 72,
+   "first": 5431,
+   "line": "Your heartbeat has a whole team behind it.",
+   "note": "ch6"
+  },
+  {
+   "id": "S80",
+   "size": "medium",
+   "key": 30,
+   "len": 48,
+   "first": 5503,
+   "line": "Muscle does the squeezing.",
+   "note": "ch6"
+  },
+  {
+   "id": "S81",
+   "size": "medium",
+   "key": 32,
+   "len": 51,
+   "first": 5551,
+   "line": "But the team shapes the dance.",
+   "note": "ch6"
+  },
+  {
+   "id": "S82",
+   "size": "close",
+   "key": 38,
+   "len": 61,
+   "first": 5602,
+   "line": "Miss the team, miss the story.",
+   "note": "ch6"
+  },
+  {
+   "id": "S83",
+   "size": "wide",
+   "key": 32,
+   "len": 52,
+   "first": 5663,
+   "line": "That is why one number failed.",
+   "note": "ch6"
+  },
+  {
+   "id": "S84",
+   "size": "medium",
+   "key": 47,
+   "len": 76,
+   "first": 5715,
+   "line": "It was watching one player.",
+   "note": "ch6"
+  },
+  {
+   "id": "S85",
+   "size": "close",
+   "key": 35,
+   "len": 56,
+   "first": 5791,
+   "line": "Then the movies got personal.",
+   "note": "ch7"
+  },
+  {
+   "id": "S86",
+   "size": "insert",
+   "key": 40,
+   "len": 64,
+   "first": 5847,
+   "line": "The twist linked to how people live.",
+   "note": "ch7"
+  },
+  {
+   "id": "S87",
+   "size": "medium",
+   "key": 48,
+   "len": 78,
+   "first": 5911,
+   "line": "In smokers, hearts relaxed less well.",
+   "note": "ch7"
+  },
+  {
+   "id": "S88",
+   "size": "wide",
+   "key": 33,
+   "len": 54,
+   "first": 5989,
+   "line": "Same with higher air pollution.",
+   "note": "ch7"
+  },
+  {
+   "id": "S89",
+   "size": "close",
+   "key": 38,
+   "len": 62,
+   "first": 6043,
+   "line": "Coffee showed up in the patterns.",
+   "note": "ch7"
+  },
+  {
+   "id": "S90",
+   "size": "medium",
+   "key": 31,
+   "len": 50,
+   "first": 6105,
+   "line": "Alcohol showed up too.",
+   "note": "ch7"
+  },
+  {
+   "id": "S91",
+   "size": "medium",
+   "key": 37,
+   "len": 59,
+   "first": 6155,
+   "line": "Even hours on a mobile phone.",
+   "note": "ch7"
+  },
+  {
+   "id": "S92",
+   "size": "close",
+   "key": 49,
+   "len": 79,
+   "first": 6214,
+   "line": "Pip puts his phone down. Slowly.",
+   "note": "ch7"
+  },
+  {
+   "id": "S93",
+   "size": "wide",
+   "key": 39,
+   "len": 63,
+   "first": 6293,
+   "line": "Wait. Before you panic.",
+   "note": "ch7"
+  },
+  {
+   "id": "S94",
+   "size": "medium",
+   "key": 43,
+   "len": 69,
+   "first": 6356,
+   "line": "These are links, not proof of cause.",
+   "note": "ch7"
+  },
+  {
+   "id": "S95",
+   "size": "close",
+   "key": 51,
+   "len": 82,
+   "first": 6425,
+   "line": "Phone hours likely stand in for other habits.",
+   "note": "ch7"
+  },
+  {
+   "id": "S96",
+   "size": "insert",
+   "key": 75,
+   "len": 121,
+   "first": 6507,
+   "line": "Your life leaves fingerprints. That is all.",
+   "note": "ch7"
+  },
+  {
+   "id": "S97",
+   "size": "medium",
+   "key": 30,
+   "len": 49,
+   "first": 6628,
+   "line": "Back to the serious part.",
+   "note": "ch8"
+  },
+  {
+   "id": "S98",
+   "size": "wide",
+   "key": 38,
+   "len": 61,
+   "first": 6677,
+   "line": "The patterns linked to real events.",
+   "note": "ch8"
+  },
+  {
+   "id": "S99",
+   "size": "close",
+   "key": 55,
+   "len": 89,
+   "first": 6738,
+   "line": "Major heart events. Within five years.",
+   "note": "ch8"
+  },
+  {
+   "id": "S100",
+   "size": "medium",
+   "key": 31,
+   "len": 50,
+   "first": 6827,
+   "line": "That is why doctors care.",
+   "note": "ch8"
+  },
+  {
+   "id": "S101",
+   "size": "medium",
+   "key": 47,
+   "len": 76,
+   "first": 6877,
+   "line": "A routine scan already holds this movie.",
+   "note": "ch8"
+  },
+  {
+   "id": "S102",
+   "size": "close",
+   "key": 44,
+   "len": 71,
+   "first": 6953,
+   "line": "Hospitals already take these pictures.",
+   "note": "ch8"
+  },
+  {
+   "id": "S103",
+   "size": "wide",
+   "key": 41,
+   "len": 66,
+   "first": 7024,
+   "line": "The treasure was sitting in the archive.",
+   "note": "ch8"
+  },
+  {
+   "id": "S104",
+   "size": "medium",
+   "key": 48,
+   "len": 78,
+   "first": 7090,
+   "line": "One day, this could flag risk earlier.",
+   "note": "ch8"
+  },
+  {
+   "id": "S105",
+   "size": "close",
+   "key": 55,
+   "len": 89,
+   "first": 7168,
+   "line": "Earlier than symptoms. Earlier than trouble.",
+   "note": "ch8"
+  },
+  {
+   "id": "S106",
+   "size": "insert",
+   "key": 45,
+   "len": 73,
+   "first": 7257,
+   "line": "Not today. Not a test you can book.",
+   "note": "ch8"
+  },
+  {
+   "id": "S107",
+   "size": "medium",
+   "key": 42,
+   "len": 67,
+   "first": 7330,
+   "line": "A hope, with evidence behind it.",
+   "note": "ch8"
+  },
+  {
+   "id": "S108",
+   "size": "wide",
+   "key": 50,
+   "len": 81,
+   "first": 7397,
+   "line": "And the evidence got checked.",
+   "note": "ch8"
+  },
+  {
+   "id": "S109",
+   "size": "close",
+   "key": 36,
+   "len": 58,
+   "first": 7478,
+   "line": "Big claims need big checks.",
+   "note": "ch9"
+  },
+  {
+   "id": "S110",
+   "size": "medium",
+   "key": 43,
+   "len": 69,
+   "first": 7536,
+   "line": "So they tested the D N A links again.",
+   "note": "ch9"
+  },
+  {
+   "id": "S111",
+   "size": "medium",
+   "key": 42,
+   "len": 68,
+   "first": 7605,
+   "line": "Three independent genetic resources.",
+   "note": "ch9"
+  },
+  {
+   "id": "S112",
+   "size": "close",
+   "key": 49,
+   "len": 79,
+   "first": 7673,
+   "line": "Including studies in America and Finland.",
+   "note": "ch9"
+  },
+  {
+   "id": "S113",
+   "size": "wide",
+   "key": 51,
+   "len": 82,
+   "first": 7752,
+   "line": "Different people. Different ancestries.",
+   "note": "ch9"
+  },
+  {
+   "id": "S114",
+   "size": "medium",
+   "key": 29,
+   "len": 46,
+   "first": 7834,
+   "line": "The signals held up.",
+   "note": "ch9"
+  },
+  {
+   "id": "S115",
+   "size": "close",
+   "key": 40,
+   "len": 64,
+   "first": 7880,
+   "line": "Now drug makers are looking closely.",
+   "note": "ch9"
+  },
+  {
+   "id": "S116",
+   "size": "insert",
+   "key": 63,
+   "len": 101,
+   "first": 7944,
+   "line": "Thirty-nine regions. Thirty-nine starting points.",
+   "note": "ch9"
+  },
+  {
+   "id": "S117",
+   "size": "medium",
+   "key": 42,
+   "len": 68,
+   "first": 8045,
+   "line": "Each one a possible future treatment.",
+   "note": "ch9"
+  },
+  {
+   "id": "S118",
+   "size": "wide",
+   "key": 40,
+   "len": 64,
+   "first": 8113,
+   "line": "Possible. Not promised.",
+   "note": "ch9"
+  },
+  {
+   "id": "S119",
+   "size": "close",
+   "key": 34,
+   "len": 55,
+   "first": 8177,
+   "line": "Science is careful like that.",
+   "note": "ch9"
+  },
+  {
+   "id": "S120",
+   "size": "medium",
+   "key": 49,
+   "len": 79,
+   "first": 8232,
+   "line": "But the door is open now.",
+   "note": "ch9"
+  },
+  {
+   "id": "S121",
+   "size": "medium",
+   "key": 29,
+   "len": 47,
+   "first": 8311,
+   "line": "So what does this change?",
+   "note": "ch10"
+  },
+  {
+   "id": "S122",
+   "size": "close",
+   "key": 37,
+   "len": 60,
+   "first": 8358,
+   "line": "Your heartbeat is not a metronome.",
+   "note": "ch10"
+  },
+  {
+   "id": "S123",
+   "size": "wide",
+   "key": 44,
+   "len": 71,
+   "first": 8418,
+   "line": "It is a signature. Yours alone.",
+   "note": "ch10"
+  },
+  {
+   "id": "S124",
+   "size": "medium",
+   "key": 50,
+   "len": 81,
+   "first": 8489,
+   "line": "Written by genes. Shaped by life.",
+   "note": "ch10"
+  },
+  {
+   "id": "S125",
+   "size": "close",
+   "key": 33,
+   "len": 53,
+   "first": 8570,
+   "line": "Played by a team of cells.",
+   "note": "ch10"
+  },
+  {
+   "id": "S126",
+   "size": "insert",
+   "key": 35,
+   "len": 57,
+   "first": 8623,
+   "line": "For years we read one number.",
+   "note": "ch10"
+  },
+  {
+   "id": "S127",
+   "size": "medium",
+   "key": 34,
+   "len": 55,
+   "first": 8680,
+   "line": "Now we can watch the whole dance.",
+   "note": "ch10"
+  },
+  {
+   "id": "S128",
+   "size": "wide",
+   "key": 35,
+   "len": 57,
+   "first": 8735,
+   "line": "Seventy-eight thousand dances.",
+   "note": "ch10"
+  },
+  {
+   "id": "S129",
+   "size": "close",
+   "key": 38,
+   "len": 62,
+   "first": 8792,
+   "line": "Four point seven billion points.",
+   "note": "ch10"
+  },
+  {
+   "id": "S130",
+   "size": "medium",
+   "key": 45,
+   "len": 72,
+   "first": 8854,
+   "line": "Thirty-nine secrets, finally named.",
+   "note": "ch10"
+  },
+  {
+   "id": "S131",
+   "size": "medium",
+   "key": 32,
+   "len": 51,
+   "first": 8926,
+   "line": "And your heart knew all along.",
+   "note": "ch10"
+  },
+  {
+   "id": "S132",
+   "size": "close",
+   "key": 69,
+   "len": 112,
+   "first": 8977,
+   "line": "It was twisting the answer. Every beat.",
+   "note": "ch10"
+  },
+  {
+   "id": "S133",
+   "size": "wide",
+   "key": 37,
+   "len": 59,
+   "first": 9089,
+   "line": "Which brings us back to your chest.",
+   "note": "ch11"
+  },
+  {
+   "id": "S134",
+   "size": "medium",
+   "key": 55,
+   "len": 89,
+   "first": 9148,
+   "line": "Still twisting. Still keeping secrets.",
+   "note": "ch11"
+  },
+  {
+   "id": "S135",
+   "size": "close",
+   "key": 36,
+   "len": 58,
+   "first": 9237,
+   "line": "But now you know they can be read.",
+   "note": "ch11"
+  },
+  {
+   "id": "S136",
+   "size": "insert",
+   "key": 74,
+   "len": 120,
+   "first": 9295,
+   "line": "One beat. Fifty frames. Thirty-nine secrets.",
+   "note": "ch11"
+  },
+  {
+   "id": "S137",
+   "size": "medium",
+   "key": 40,
+   "len": 65,
+   "first": 9415,
+   "line": "A movie your body makes for free.",
+   "note": "ch11"
+  },
+  {
+   "id": "S138",
+   "size": "wide",
+   "key": 40,
+   "len": 64,
+   "first": 9480,
+   "line": "So, would you watch your own heartbeat?",
+   "note": "ch11"
+  },
+  {
+   "id": "S139",
+   "size": "close",
+   "key": 30,
+   "len": 48,
+   "first": 9544,
+   "line": "Or would you rather not know?",
+   "note": "ch11"
+  },
+  {
+   "id": "S140",
+   "size": "medium",
+   "key": 55,
+   "len": 89,
+   "first": 9592,
+   "line": "Tell me in the comments. Watch, or skip?",
+   "note": "ch11"
+  },
+  {
+   "id": "S141",
+   "size": "medium",
+   "key": 55,
+   "len": 89,
+   "first": 9681,
+   "line": "Tomorrow: we catch something falling from space.",
+   "note": "ch11"
+  },
+  {
+   "id": "S142",
+   "size": "close",
+   "key": 38,
+   "len": 61,
+   "first": 9770,
+   "line": "Twice.",
+   "note": "ch11"
+  }
+ ],
+ "fx": [],
+ "audio": {
+  "voice": "heart39/voice.wav",
+  "sfx": "heart39/sfx.wav",
+  "music": "heart39/music.wav",
+  "voiceVol": 1,
+  "sfxVol": 1,
+  "musicVol": 1
+ }
+}
