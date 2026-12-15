@@ -1,0 +1,308 @@
+{
+ "slug": "heart39",
+ "title": "WHAT IF YOU SAW 39 SECRETS IN ONE HEARTBEAT?",
+ "fps": 30,
+ "total": 1202,
+ "segments": [
+  {
+   "shot": "S1",
+   "a": 0,
+   "b": 58,
+   "t0": 0,
+   "t1": 58,
+   "line": "Your heart is twisting right now."
+  },
+  {
+   "shot": "S2",
+   "a": 58,
+   "b": 127,
+   "t0": 0,
+   "t1": 69,
+   "line": "And the twist hides thirty-nine secrets."
+  },
+  {
+   "shot": "S3",
+   "a": 127,
+   "b": 211,
+   "t0": 0,
+   "t1": 84,
+   "line": "Scientists filmed seventy-eight thousand hearts."
+  },
+  {
+   "shot": "S4",
+   "a": 211,
+   "b": 288,
+   "t0": 0,
+   "t1": 77,
+   "line": "Hollywood style. Dots on every heartbeat."
+  },
+  {
+   "shot": "S5",
+   "a": 288,
+   "b": 358,
+   "t0": 0,
+   "t1": 70,
+   "line": "One thousand two hundred points per heart."
+  },
+  {
+   "shot": "S6",
+   "a": 358,
+   "b": 415,
+   "t0": 0,
+   "t1": 57,
+   "line": "Fifty frames in a single beat."
+  },
+  {
+   "shot": "S7",
+   "a": 415,
+   "b": 487,
+   "t0": 0,
+   "t1": 72,
+   "line": "Nearly four point seven billion points."
+  },
+  {
+   "shot": "S8",
+   "a": 487,
+   "b": 528,
+   "t0": 0,
+   "t1": 41,
+   "line": "An A I watched them all."
+  },
+  {
+   "shot": "S9",
+   "a": 528,
+   "b": 597,
+   "t0": 0,
+   "t1": 69,
+   "line": "The old heart number missed most secrets."
+  },
+  {
+   "shot": "S10",
+   "a": 597,
+   "b": 652,
+   "t0": 0,
+   "t1": 55,
+   "line": "About two thirds stayed hidden."
+  },
+  {
+   "shot": "S11",
+   "a": 652,
+   "b": 708,
+   "t0": 0,
+   "t1": 56,
+   "line": "And the genes were not in the muscle."
+  },
+  {
+   "shot": "S12",
+   "a": 708,
+   "b": 813,
+   "t0": 0,
+   "t1": 105,
+   "line": "Nerve cells. Immune cells. Scar makers."
+  },
+  {
+   "shot": "S13",
+   "a": 813,
+   "b": 865,
+   "t0": 0,
+   "t1": 52,
+   "line": "Your heartbeat has a whole team."
+  },
+  {
+   "shot": "S14",
+   "a": 865,
+   "b": 943,
+   "t0": 0,
+   "t1": 78,
+   "line": "Coffee and phone hours left fingerprints too."
+  },
+  {
+   "shot": "S15",
+   "a": 943,
+   "b": 1014,
+   "t0": 0,
+   "t1": 71,
+   "line": "Links, not proof. But still."
+  },
+  {
+   "shot": "S16",
+   "a": 1014,
+   "b": 1086,
+   "t0": 0,
+   "t1": 72,
+   "line": "One beat. Thirty-nine secrets."
+  },
+  {
+   "shot": "S17",
+   "a": 1086,
+   "b": 1202,
+   "t0": 0,
+   "t1": 116,
+   "line": "Full film on the channel. Tomorrow, we catch space."
+  }
+ ],
+ "shots": [
+  {
+   "id": "S1",
+   "size": "medium",
+   "key": 36,
+   "len": 58,
+   "first": 0,
+   "line": "Your heart is twisting right now.",
+   "note": "ch0"
+  },
+  {
+   "id": "S2",
+   "size": "close",
+   "key": 43,
+   "len": 69,
+   "first": 58,
+   "line": "And the twist hides thirty-nine secrets.",
+   "note": "ch0"
+  },
+  {
+   "id": "S3",
+   "size": "wide",
+   "key": 52,
+   "len": 84,
+   "first": 127,
+   "line": "Scientists filmed seventy-eight thousand hearts.",
+   "note": "ch0"
+  },
+  {
+   "id": "S4",
+   "size": "medium",
+   "key": 48,
+   "len": 77,
+   "first": 211,
+   "line": "Hollywood style. Dots on every heartbeat.",
+   "note": "ch0"
+  },
+  {
+   "id": "S5",
+   "size": "close",
+   "key": 43,
+   "len": 70,
+   "first": 288,
+   "line": "One thousand two hundred points per heart.",
+   "note": "ch0"
+  },
+  {
+   "id": "S6",
+   "size": "insert",
+   "key": 35,
+   "len": 57,
+   "first": 358,
+   "line": "Fifty frames in a single beat.",
+   "note": "ch0"
+  },
+  {
+   "id": "S7",
+   "size": "medium",
+   "key": 45,
+   "len": 72,
+   "first": 415,
+   "line": "Nearly four point seven billion points.",
+   "note": "ch0"
+  },
+  {
+   "id": "S8",
+   "size": "wide",
+   "key": 25,
+   "len": 41,
+   "first": 487,
+   "line": "An A I watched them all.",
+   "note": "ch0"
+  },
+  {
+   "id": "S9",
+   "size": "close",
+   "key": 43,
+   "len": 69,
+   "first": 528,
+   "line": "The old heart number missed most secrets.",
+   "note": "ch0"
+  },
+  {
+   "id": "S10",
+   "size": "medium",
+   "key": 34,
+   "len": 55,
+   "first": 597,
+   "line": "About two thirds stayed hidden.",
+   "note": "ch0"
+  },
+  {
+   "id": "S11",
+   "size": "medium",
+   "key": 35,
+   "len": 56,
+   "first": 652,
+   "line": "And the genes were not in the muscle.",
+   "note": "ch0"
+  },
+  {
+   "id": "S12",
+   "size": "close",
+   "key": 65,
+   "len": 105,
+   "first": 708,
+   "line": "Nerve cells. Immune cells. Scar makers.",
+   "note": "ch0"
+  },
+  {
+   "id": "S13",
+   "size": "wide",
+   "key": 32,
+   "len": 52,
+   "first": 813,
+   "line": "Your heartbeat has a whole team.",
+   "note": "ch0"
+  },
+  {
+   "id": "S14",
+   "size": "medium",
+   "key": 48,
+   "len": 78,
+   "first": 865,
+   "line": "Coffee and phone hours left fingerprints too.",
+   "note": "ch0"
+  },
+  {
+   "id": "S15",
+   "size": "close",
+   "key": 44,
+   "len": 71,
+   "first": 943,
+   "line": "Links, not proof. But still.",
+   "note": "ch0"
+  },
+  {
+   "id": "S16",
+   "size": "insert",
+   "key": 45,
+   "len": 72,
+   "first": 1014,
+   "line": "One beat. Thirty-nine secrets.",
+   "note": "ch0"
+  },
+  {
+   "id": "S17",
+   "size": "medium",
+   "key": 72,
+   "len": 116,
+   "first": 1086,
+   "line": "Full film on the channel. Tomorrow, we catch space.",
+   "note": "ch0"
+  }
+ ],
+ "fx": [],
+ "audio": {
+  "voice": "heart39/short-voice.wav",
+  "sfx": "heart39/short-sfx.wav",
+  "music": "heart39/short-music.wav",
+  "voiceVol": 1,
+  "sfxVol": 1,
+  "musicVol": 1
+ }
+}
