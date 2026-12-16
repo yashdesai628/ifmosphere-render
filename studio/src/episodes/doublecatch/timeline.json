@@ -1,0 +1,2450 @@
+{
+ "slug": "doublecatch",
+ "title": "WHAT IF YOU CAUGHT 2 ROCKETS IN 22 HOURS?",
+ "fps": 30,
+ "total": 11071,
+ "segments": [
+  {
+   "shot": "S1",
+   "a": 0,
+   "b": 60,
+   "t0": 0,
+   "t1": 60,
+   "line": "A rocket is falling straight at you."
+  },
+  {
+   "shot": "S2",
+   "a": 60,
+   "b": 138,
+   "t0": 0,
+   "t1": 78,
+   "line": "No landing legs. No parachute."
+  },
+  {
+   "shot": "S3",
+   "a": 138,
+   "b": 193,
+   "t0": 0,
+   "t1": 55,
+   "line": "Just two giant steel arms."
+  },
+  {
+   "shot": "S4",
+   "a": 193,
+   "b": 243,
+   "t0": 0,
+   "t1": 50,
+   "line": "And you have to catch it twice."
+  },
+  {
+   "shot": "S5",
+   "a": 243,
+   "b": 345,
+   "t0": 0,
+   "t1": 102,
+   "line": "First catch: six and a half minutes after liftoff."
+  },
+  {
+   "shot": "S6",
+   "a": 345,
+   "b": 420,
+   "t0": 0,
+   "t1": 75,
+   "line": "Second catch: twenty-two hours later."
+  },
+  {
+   "shot": "S7",
+   "a": 420,
+   "b": 529,
+   "t0": 0,
+   "t1": 109,
+   "line": "Same tower. Same arms. Two different rockets."
+  },
+  {
+   "shot": "S8",
+   "a": 529,
+   "b": 593,
+   "t0": 0,
+   "t1": 64,
+   "line": "Nobody has ever caught both halves."
+  },
+  {
+   "shot": "S9",
+   "a": 593,
+   "b": 684,
+   "t0": 0,
+   "t1": 91,
+   "line": "On the twentieth of December, Space X tries."
+  },
+  {
+   "shot": "S10",
+   "a": 684,
+   "b": 758,
+   "t0": 0,
+   "t1": 74,
+   "line": "Flight sixteen. The double catch."
+  },
+  {
+   "shot": "S11",
+   "a": 758,
+   "b": 820,
+   "t0": 0,
+   "t1": 62,
+   "line": "Miss once, and history waits."
+  },
+  {
+   "shot": "S12",
+   "a": 820,
+   "b": 911,
+   "t0": 0,
+   "t1": 91,
+   "line": "So, could your hands stay steady?"
+  },
+  {
+   "shot": "S13",
+   "a": 911,
+   "b": 971,
+   "t0": 0,
+   "t1": 60,
+   "line": "Here is the old rule of rockets."
+  },
+  {
+   "shot": "S14",
+   "a": 971,
+   "b": 1068,
+   "t0": 0,
+   "t1": 97,
+   "line": "You build it. You fly it. You throw it away."
+  },
+  {
+   "shot": "S15",
+   "a": 1068,
+   "b": 1128,
+   "t0": 0,
+   "t1": 60,
+   "line": "The booster falls into the ocean."
+  },
+  {
+   "shot": "S16",
+   "a": 1128,
+   "b": 1207,
+   "t0": 0,
+   "t1": 79,
+   "line": "The ship burns up, or splashes down."
+  },
+  {
+   "shot": "S17",
+   "a": 1207,
+   "b": 1283,
+   "t0": 0,
+   "t1": 76,
+   "line": "Every flight starts with brand new hardware."
+  },
+  {
+   "shot": "S18",
+   "a": 1283,
+   "b": 1365,
+   "t0": 0,
+   "t1": 82,
+   "line": "Imagine throwing away your plane after one trip."
+  },
+  {
+   "shot": "S19",
+   "a": 1365,
+   "b": 1438,
+   "t0": 0,
+   "t1": 73,
+   "line": "Pip checks his wallet. It hurts."
+  },
+  {
+   "shot": "S20",
+   "a": 1438,
+   "b": 1506,
+   "t0": 0,
+   "t1": 68,
+   "line": "But Starship was built to break that rule."
+  },
+  {
+   "shot": "S21",
+   "a": 1506,
+   "b": 1594,
+   "t0": 0,
+   "t1": 88,
+   "line": "No legs to land on. No ocean to fall in."
+  },
+  {
+   "shot": "S22",
+   "a": 1594,
+   "b": 1666,
+   "t0": 0,
+   "t1": 72,
+   "line": "The launch tower itself does the catching."
+  },
+  {
+   "shot": "S23",
+   "a": 1666,
+   "b": 1729,
+   "t0": 0,
+   "t1": 63,
+   "line": "Fans call the arms chopsticks."
+  },
+  {
+   "shot": "S24",
+   "a": 1729,
+   "b": 1847,
+   "t0": 0,
+   "t1": 118,
+   "line": "Yes. Really. Chopsticks."
+  },
+  {
+   "shot": "S25",
+   "a": 1847,
+   "b": 1910,
+   "t0": 0,
+   "t1": 63,
+   "line": "First, meet the two halves."
+  },
+  {
+   "shot": "S26",
+   "a": 1910,
+   "b": 1995,
+   "t0": 0,
+   "t1": 85,
+   "line": "Below: Super Heavy, the booster."
+  },
+  {
+   "shot": "S27",
+   "a": 1995,
+   "b": 2083,
+   "t0": 0,
+   "t1": 88,
+   "line": "Above: Starship, the ship itself."
+  },
+  {
+   "shot": "S28",
+   "a": 2083,
+   "b": 2157,
+   "t0": 0,
+   "t1": 74,
+   "line": "Together, they are one giant stack."
+  },
+  {
+   "shot": "S29",
+   "a": 2157,
+   "b": 2229,
+   "t0": 0,
+   "t1": 72,
+   "line": "The booster does the first hard push."
+  },
+  {
+   "shot": "S30",
+   "a": 2229,
+   "b": 2301,
+   "t0": 0,
+   "t1": 72,
+   "line": "About two minutes in, the halves separate."
+  },
+  {
+   "shot": "S31",
+   "a": 2301,
+   "b": 2373,
+   "t0": 0,
+   "t1": 72,
+   "line": "The ship lights its engines and climbs on."
+  },
+  {
+   "shot": "S32",
+   "a": 2373,
+   "b": 2441,
+   "t0": 0,
+   "t1": 68,
+   "line": "The booster flips around, mid-air."
+  },
+  {
+   "shot": "S33",
+   "a": 2441,
+   "b": 2505,
+   "t0": 0,
+   "t1": 64,
+   "line": "And it flies back to where it started."
+  },
+  {
+   "shot": "S34",
+   "a": 2505,
+   "b": 2593,
+   "t0": 0,
+   "t1": 88,
+   "line": "Not to a runway. Not to a ship at sea."
+  },
+  {
+   "shot": "S35",
+   "a": 2593,
+   "b": 2659,
+   "t0": 0,
+   "t1": 66,
+   "line": "Back to the very tower that launched it."
+  },
+  {
+   "shot": "S36",
+   "a": 2659,
+   "b": 2734,
+   "t0": 0,
+   "t1": 75,
+   "line": "That is catch number one."
+  },
+  {
+   "shot": "S37",
+   "a": 2734,
+   "b": 2786,
+   "t0": 0,
+   "t1": 52,
+   "line": "Watch the clock on catch one."
+  },
+  {
+   "shot": "S38",
+   "a": 2786,
+   "b": 2892,
+   "t0": 0,
+   "t1": 106,
+   "line": "Liftoff. Then separation. Then boostback."
+  },
+  {
+   "shot": "S39",
+   "a": 2892,
+   "b": 2964,
+   "t0": 0,
+   "t1": 72,
+   "line": "Boostback is the burn that turns it home."
+  },
+  {
+   "shot": "S40",
+   "a": 2964,
+   "b": 3052,
+   "t0": 0,
+   "t1": 88,
+   "line": "Then it coasts, falling, steering with fins."
+  },
+  {
+   "shot": "S41",
+   "a": 3052,
+   "b": 3113,
+   "t0": 0,
+   "t1": 61,
+   "line": "Engines relight for the landing burn."
+  },
+  {
+   "shot": "S42",
+   "a": 3113,
+   "b": 3197,
+   "t0": 0,
+   "t1": 84,
+   "line": "It slows beside the tower. Hovers."
+  },
+  {
+   "shot": "S43",
+   "a": 3197,
+   "b": 3281,
+   "t0": 0,
+   "t1": 84,
+   "line": "The arms close. The rocket settles in."
+  },
+  {
+   "shot": "S44",
+   "a": 3281,
+   "b": 3370,
+   "t0": 0,
+   "t1": 89,
+   "line": "Six minutes, twenty-nine seconds after liftoff."
+  },
+  {
+   "shot": "S45",
+   "a": 3370,
+   "b": 3442,
+   "t0": 0,
+   "t1": 72,
+   "line": "That trick has worked three times before."
+  },
+  {
+   "shot": "S46",
+   "a": 3442,
+   "b": 3524,
+   "t0": 0,
+   "t1": 82,
+   "line": "Three earlier boosters, caught by the tower."
+  },
+  {
+   "shot": "S47",
+   "a": 3524,
+   "b": 3585,
+   "t0": 0,
+   "t1": 61,
+   "line": "Two of them flew again afterwards."
+  },
+  {
+   "shot": "S48",
+   "a": 3585,
+   "b": 3689,
+   "t0": 0,
+   "t1": 104,
+   "line": "So catch one is hard. But proven."
+  },
+  {
+   "shot": "S49",
+   "a": 3689,
+   "b": 3755,
+   "t0": 0,
+   "t1": 66,
+   "line": "But last month, it went wrong."
+  },
+  {
+   "shot": "S50",
+   "a": 3755,
+   "b": 3836,
+   "t0": 0,
+   "t1": 81,
+   "line": "Flight fifteen tried the double catch first."
+  },
+  {
+   "shot": "S51",
+   "a": 3836,
+   "b": 3907,
+   "t0": 0,
+   "t1": 71,
+   "line": "The booster turned for home as planned."
+  },
+  {
+   "shot": "S52",
+   "a": 3907,
+   "b": 3976,
+   "t0": 0,
+   "t1": 69,
+   "line": "Then its boostback burn ended early."
+  },
+  {
+   "shot": "S53",
+   "a": 3976,
+   "b": 4067,
+   "t0": 0,
+   "t1": 91,
+   "line": "The reason was almost boring. Low fuel."
+  },
+  {
+   "shot": "S54",
+   "a": 4067,
+   "b": 4148,
+   "t0": 0,
+   "t1": 81,
+   "line": "Not broken arms. Not a missed grab."
+  },
+  {
+   "shot": "S55",
+   "a": 4148,
+   "b": 4219,
+   "t0": 0,
+   "t1": 71,
+   "line": "The rocket itself called off the catch."
+  },
+  {
+   "shot": "S56",
+   "a": 4219,
+   "b": 4303,
+   "t0": 0,
+   "t1": 84,
+   "line": "Automatic abort. Divert to the ocean."
+  },
+  {
+   "shot": "S57",
+   "a": 4303,
+   "b": 4400,
+   "t0": 0,
+   "t1": 97,
+   "line": "It came down safely, offshore, alone."
+  },
+  {
+   "shot": "S58",
+   "a": 4400,
+   "b": 4479,
+   "t0": 0,
+   "t1": 79,
+   "line": "But the ship? The ship made history."
+  },
+  {
+   "shot": "S59",
+   "a": 4479,
+   "b": 4557,
+   "t0": 0,
+   "t1": 78,
+   "line": "Twenty-two hours later, the tower caught it."
+  },
+  {
+   "shot": "S60",
+   "a": 4557,
+   "b": 4644,
+   "t0": 0,
+   "t1": 87,
+   "line": "First ship ever caught from orbit."
+  },
+  {
+   "shot": "S61",
+   "a": 4644,
+   "b": 4724,
+   "t0": 0,
+   "t1": 80,
+   "line": "So one half was caught. One half swam."
+  },
+  {
+   "shot": "S62",
+   "a": 4724,
+   "b": 4785,
+   "t0": 0,
+   "t1": 61,
+   "line": "Flight sixteen is the rematch."
+  },
+  {
+   "shot": "S63",
+   "a": 4785,
+   "b": 4856,
+   "t0": 0,
+   "t1": 71,
+   "line": "Space X studied the flights before it."
+  },
+  {
+   "shot": "S64",
+   "a": 4856,
+   "b": 4922,
+   "t0": 0,
+   "t1": 66,
+   "line": "They changed how the mission is designed."
+  },
+  {
+   "shot": "S65",
+   "a": 4922,
+   "b": 4985,
+   "t0": 0,
+   "t1": 63,
+   "line": "And they kept more fuel in reserve."
+  },
+  {
+   "shot": "S66",
+   "a": 4985,
+   "b": 5046,
+   "t0": 0,
+   "t1": 61,
+   "line": "Extra propellant for the turn home."
+  },
+  {
+   "shot": "S67",
+   "a": 5046,
+   "b": 5112,
+   "t0": 0,
+   "t1": 66,
+   "line": "Extra propellant for the landing burn."
+  },
+  {
+   "shot": "S68",
+   "a": 5112,
+   "b": 5198,
+   "t0": 0,
+   "t1": 86,
+   "line": "Boring fix. Life-or-death difference."
+  },
+  {
+   "shot": "S69",
+   "a": 5198,
+   "b": 5276,
+   "t0": 0,
+   "t1": 78,
+   "line": "Because a catch starts long before the arms."
+  },
+  {
+   "shot": "S70",
+   "a": 5276,
+   "b": 5342,
+   "t0": 0,
+   "t1": 66,
+   "line": "It starts with enough fuel to come back."
+  },
+  {
+   "shot": "S71",
+   "a": 5342,
+   "b": 5434,
+   "t0": 0,
+   "t1": 92,
+   "line": "Pip nods. He also runs low sometimes."
+  },
+  {
+   "shot": "S72",
+   "a": 5434,
+   "b": 5556,
+   "t0": 0,
+   "t1": 122,
+   "line": "Unlike Pip, the booster gets a second chance."
+  },
+  {
+   "shot": "S73",
+   "a": 5556,
+   "b": 5631,
+   "t0": 0,
+   "t1": 75,
+   "line": "Meanwhile, the ship has a job to do."
+  },
+  {
+   "shot": "S74",
+   "a": 5631,
+   "b": 5712,
+   "t0": 0,
+   "t1": 81,
+   "line": "It carries twenty-four Starlink satellites."
+  },
+  {
+   "shot": "S75",
+   "a": 5712,
+   "b": 5809,
+   "t0": 0,
+   "t1": 97,
+   "line": "New V three satellites, bigger and stronger."
+  },
+  {
+   "shot": "S76",
+   "a": 5809,
+   "b": 5880,
+   "t0": 0,
+   "t1": 71,
+   "line": "Each one adds a terabit of capacity."
+  },
+  {
+   "shot": "S77",
+   "a": 5880,
+   "b": 5959,
+   "t0": 0,
+   "t1": 79,
+   "line": "That is a flood of internet, per satellite."
+  },
+  {
+   "shot": "S78",
+   "a": 5959,
+   "b": 6023,
+   "t0": 0,
+   "t1": 64,
+   "line": "They unfold their antennas in orbit."
+  },
+  {
+   "shot": "S79",
+   "a": 6023,
+   "b": 6075,
+   "t0": 0,
+   "t1": 52,
+   "line": "They spread their solar wings."
+  },
+  {
+   "shot": "S80",
+   "a": 6075,
+   "b": 6142,
+   "t0": 0,
+   "t1": 67,
+   "line": "Then they phone home to the constellation."
+  },
+  {
+   "shot": "S81",
+   "a": 6142,
+   "b": 6218,
+   "t0": 0,
+   "t1": 76,
+   "line": "Three satellites carry special cameras."
+  },
+  {
+   "shot": "S82",
+   "a": 6218,
+   "b": 6299,
+   "t0": 0,
+   "t1": 81,
+   "line": "Their job: photograph the ship's heatshield."
+  },
+  {
+   "shot": "S83",
+   "a": 6299,
+   "b": 6379,
+   "t0": 0,
+   "t1": 80,
+   "line": "Checking the skin that must survive re-entry."
+  },
+  {
+   "shot": "S84",
+   "a": 6379,
+   "b": 6483,
+   "t0": 0,
+   "t1": 104,
+   "line": "Even the cargo is helping with catch two."
+  },
+  {
+   "shot": "S85",
+   "a": 6483,
+   "b": 6540,
+   "t0": 0,
+   "t1": 57,
+   "line": "Catch two is the terrifying one."
+  },
+  {
+   "shot": "S86",
+   "a": 6540,
+   "b": 6608,
+   "t0": 0,
+   "t1": 68,
+   "line": "The ship falls back from orbit itself."
+  },
+  {
+   "shot": "S87",
+   "a": 6608,
+   "b": 6694,
+   "t0": 0,
+   "t1": 86,
+   "line": "Air slams into its heatshield. It glows."
+  },
+  {
+   "shot": "S88",
+   "a": 6694,
+   "b": 6758,
+   "t0": 0,
+   "t1": 64,
+   "line": "Thousands of tiles take the fire."
+  },
+  {
+   "shot": "S89",
+   "a": 6758,
+   "b": 6835,
+   "t0": 0,
+   "t1": 77,
+   "line": "This flight, the tiles hold on tighter."
+  },
+  {
+   "shot": "S90",
+   "a": 6835,
+   "b": 6912,
+   "t0": 0,
+   "t1": 77,
+   "line": "More retention. Fewer tiles lost."
+  },
+  {
+   "shot": "S91",
+   "a": 6912,
+   "b": 6975,
+   "t0": 0,
+   "t1": 63,
+   "line": "New curved tiles guard the gaps."
+  },
+  {
+   "shot": "S92",
+   "a": 6975,
+   "b": 7043,
+   "t0": 0,
+   "t1": 68,
+   "line": "Less heat sneaking between the tiles."
+  },
+  {
+   "shot": "S93",
+   "a": 7043,
+   "b": 7119,
+   "t0": 0,
+   "t1": 76,
+   "line": "Small experiments ride along, learning."
+  },
+  {
+   "shot": "S94",
+   "a": 7119,
+   "b": 7191,
+   "t0": 0,
+   "t1": 72,
+   "line": "All building toward a reusable heatshield."
+  },
+  {
+   "shot": "S95",
+   "a": 7191,
+   "b": 7256,
+   "t0": 0,
+   "t1": 65,
+   "line": "But there is a rule before it comes home."
+  },
+  {
+   "shot": "S96",
+   "a": 7256,
+   "b": 7361,
+   "t0": 0,
+   "t1": 105,
+   "line": "Every critical system must check out healthy."
+  },
+  {
+   "shot": "S97",
+   "a": 7361,
+   "b": 7426,
+   "t0": 0,
+   "t1": 65,
+   "line": "Now, the date. Circle it."
+  },
+  {
+   "shot": "S98",
+   "a": 7426,
+   "b": 7495,
+   "t0": 0,
+   "t1": 69,
+   "line": "Sunday, the twentieth of December."
+  },
+  {
+   "shot": "S99",
+   "a": 7495,
+   "b": 7568,
+   "t0": 0,
+   "t1": 73,
+   "line": "A seventy-five minute launch window."
+  },
+  {
+   "shot": "S100",
+   "a": 7568,
+   "b": 7659,
+   "t0": 0,
+   "t1": 91,
+   "line": "It opens at three in the afternoon, Texas time."
+  },
+  {
+   "shot": "S101",
+   "a": 7659,
+   "b": 7739,
+   "t0": 0,
+   "t1": 80,
+   "line": "Miss that day? Try the twenty-first."
+  },
+  {
+   "shot": "S102",
+   "a": 7739,
+   "b": 7809,
+   "t0": 0,
+   "t1": 70,
+   "line": "Miss again? The twenty-second."
+  },
+  {
+   "shot": "S103",
+   "a": 7809,
+   "b": 7890,
+   "t0": 0,
+   "t1": 81,
+   "line": "Then stand down until the fourth of January."
+  },
+  {
+   "shot": "S104",
+   "a": 7890,
+   "b": 7974,
+   "t0": 0,
+   "t1": 84,
+   "line": "A new licence for both catches was reported."
+  },
+  {
+   "shot": "S105",
+   "a": 7974,
+   "b": 8036,
+   "t0": 0,
+   "t1": 62,
+   "line": "But rocket schedules love to move."
+  },
+  {
+   "shot": "S106",
+   "a": 8036,
+   "b": 8129,
+   "t0": 0,
+   "t1": 93,
+   "line": "Space X says so itself. Dynamic."
+  },
+  {
+   "shot": "S107",
+   "a": 8129,
+   "b": 8215,
+   "t0": 0,
+   "t1": 86,
+   "line": "If it launches on time, set two alarms."
+  },
+  {
+   "shot": "S108",
+   "a": 8215,
+   "b": 8329,
+   "t0": 0,
+   "t1": 114,
+   "line": "One for six minutes. One for tomorrow."
+  },
+  {
+   "shot": "S109",
+   "a": 8329,
+   "b": 8393,
+   "t0": 0,
+   "t1": 64,
+   "line": "So why does catching both matter?"
+  },
+  {
+   "shot": "S110",
+   "a": 8393,
+   "b": 8464,
+   "t0": 0,
+   "t1": 71,
+   "line": "Catch one half, you save half a rocket."
+  },
+  {
+   "shot": "S111",
+   "a": 8464,
+   "b": 8540,
+   "t0": 0,
+   "t1": 76,
+   "line": "Catch both, you save the whole system."
+  },
+  {
+   "shot": "S112",
+   "a": 8540,
+   "b": 8606,
+   "t0": 0,
+   "t1": 66,
+   "line": "Space X calls it full recovery."
+  },
+  {
+   "shot": "S113",
+   "a": 8606,
+   "b": 8693,
+   "t0": 0,
+   "t1": 87,
+   "line": "First full recovery of an orbital launch system."
+  },
+  {
+   "shot": "S114",
+   "a": 8693,
+   "b": 8775,
+   "t0": 0,
+   "t1": 82,
+   "line": "No half thrown away. No half in the sea."
+  },
+  {
+   "shot": "S115",
+   "a": 8775,
+   "b": 8871,
+   "t0": 0,
+   "t1": 96,
+   "line": "Inspect it. Refuel it. Fly it again."
+  },
+  {
+   "shot": "S116",
+   "a": 8871,
+   "b": 8940,
+   "t0": 0,
+   "t1": 69,
+   "line": "That is how rockets become aeroplanes."
+  },
+  {
+   "shot": "S117",
+   "a": 8940,
+   "b": 9020,
+   "t0": 0,
+   "t1": 80,
+   "line": "Not one heroic flight. A routine."
+  },
+  {
+   "shot": "S118",
+   "a": 9020,
+   "b": 9117,
+   "t0": 0,
+   "t1": 97,
+   "line": "Cheap enough. Often enough. To go far."
+  },
+  {
+   "shot": "S119",
+   "a": 9117,
+   "b": 9227,
+   "t0": 0,
+   "t1": 110,
+   "line": "The Moon. Mars. Places ships must return from."
+  },
+  {
+   "shot": "S120",
+   "a": 9227,
+   "b": 9324,
+   "t0": 0,
+   "t1": 97,
+   "line": "It all starts with catching what falls."
+  },
+  {
+   "shot": "S121",
+   "a": 9324,
+   "b": 9377,
+   "t0": 0,
+   "t1": 53,
+   "line": "But do not celebrate early."
+  },
+  {
+   "shot": "S122",
+   "a": 9377,
+   "b": 9457,
+   "t0": 0,
+   "t1": 80,
+   "line": "A catch is a decision, not just arms."
+  },
+  {
+   "shot": "S123",
+   "a": 9457,
+   "b": 9545,
+   "t0": 0,
+   "t1": 88,
+   "line": "Low fuel? The booster diverts itself."
+  },
+  {
+   "shot": "S124",
+   "a": 9545,
+   "b": 9622,
+   "t0": 0,
+   "t1": 77,
+   "line": "Sick systems? The ship stays away."
+  },
+  {
+   "shot": "S125",
+   "a": 9622,
+   "b": 9694,
+   "t0": 0,
+   "t1": 72,
+   "line": "The tower only grabs what is healthy."
+  },
+  {
+   "shot": "S126",
+   "a": 9694,
+   "b": 9768,
+   "t0": 0,
+   "t1": 74,
+   "line": "That caution is the point, not a flaw."
+  },
+  {
+   "shot": "S127",
+   "a": 9768,
+   "b": 9843,
+   "t0": 0,
+   "t1": 75,
+   "line": "Flight fifteen proved the abort works."
+  },
+  {
+   "shot": "S128",
+   "a": 9843,
+   "b": 9913,
+   "t0": 0,
+   "t1": 70,
+   "line": "It also proved the ship catch works."
+  },
+  {
+   "shot": "S129",
+   "a": 9913,
+   "b": 10002,
+   "t0": 0,
+   "t1": 89,
+   "line": "What is unproven is doing both, one flight."
+  },
+  {
+   "shot": "S130",
+   "a": 10002,
+   "b": 10066,
+   "t0": 0,
+   "t1": 64,
+   "line": "Six minutes apart from a day apart."
+  },
+  {
+   "shot": "S131",
+   "a": 10066,
+   "b": 10168,
+   "t0": 0,
+   "t1": 102,
+   "line": "Two falls. Two grabs. Zero ocean."
+  },
+  {
+   "shot": "S132",
+   "a": 10168,
+   "b": 10243,
+   "t0": 0,
+   "t1": 75,
+   "line": "That is the whole gamble."
+  },
+  {
+   "shot": "S133",
+   "a": 10243,
+   "b": 10290,
+   "t0": 0,
+   "t1": 47,
+   "line": "Which brings us back to you."
+  },
+  {
+   "shot": "S134",
+   "a": 10290,
+   "b": 10351,
+   "t0": 0,
+   "t1": 61,
+   "line": "A rocket is falling straight at you."
+  },
+  {
+   "shot": "S135",
+   "a": 10351,
+   "b": 10467,
+   "t0": 0,
+   "t1": 116,
+   "line": "No legs. No parachute. Two steel arms."
+  },
+  {
+   "shot": "S136",
+   "a": 10467,
+   "b": 10524,
+   "t0": 0,
+   "t1": 57,
+   "line": "Catch it once, and you are good."
+  },
+  {
+   "shot": "S137",
+   "a": 10524,
+   "b": 10595,
+   "t0": 0,
+   "t1": 71,
+   "line": "Catch it twice, and history moves."
+  },
+  {
+   "shot": "S138",
+   "a": 10595,
+   "b": 10711,
+   "t0": 0,
+   "t1": 116,
+   "line": "Six minutes. Twenty-two hours. Two rockets."
+  },
+  {
+   "shot": "S139",
+   "a": 10711,
+   "b": 10763,
+   "t0": 0,
+   "t1": 52,
+   "line": "Would you stand under those arms?"
+  },
+  {
+   "shot": "S140",
+   "a": 10763,
+   "b": 10832,
+   "t0": 0,
+   "t1": 69,
+   "line": "Or watch safely from very far away?"
+  },
+  {
+   "shot": "S141",
+   "a": 10832,
+   "b": 10929,
+   "t0": 0,
+   "t1": 97,
+   "line": "Tell me in the comments. Under, or far?"
+  },
+  {
+   "shot": "S142",
+   "a": 10929,
+   "b": 11014,
+   "t0": 0,
+   "t1": 85,
+   "line": "Tomorrow: your blood whispers eighty clues."
+  },
+  {
+   "shot": "S143",
+   "a": 11014,
+   "b": 11071,
+   "t0": 0,
+   "t1": 57,
+   "line": "Eighty."
+  }
+ ],
+ "shots": [
+  {
+   "id": "S1",
+   "size": "medium",
+   "key": 37,
+   "len": 60,
+   "first": 0,
+   "line": "A rocket is falling straight at you.",
+   "note": "ch0"
+  },
+  {
+   "id": "S2",
+   "size": "close",
+   "key": 48,
+   "len": 78,
+   "first": 60,
+   "line": "No landing legs. No parachute.",
+   "note": "ch0"
+  },
+  {
+   "id": "S3",
+   "size": "wide",
+   "key": 34,
+   "len": 55,
+   "first": 138,
+   "line": "Just two giant steel arms.",
+   "note": "ch0"
+  },
+  {
+   "id": "S4",
+   "size": "medium",
+   "key": 31,
+   "len": 50,
+   "first": 193,
+   "line": "And you have to catch it twice.",
+   "note": "ch0"
+  },
+  {
+   "id": "S5",
+   "size": "close",
+   "key": 63,
+   "len": 102,
+   "first": 243,
+   "line": "First catch: six and a half minutes after liftoff.",
+   "note": "ch0"
+  },
+  {
+   "id": "S6",
+   "size": "insert",
+   "key": 46,
+   "len": 75,
+   "first": 345,
+   "line": "Second catch: twenty-two hours later.",
+   "note": "ch0"
+  },
+  {
+   "id": "S7",
+   "size": "medium",
+   "key": 68,
+   "len": 109,
+   "first": 420,
+   "line": "Same tower. Same arms. Two different rockets.",
+   "note": "ch0"
+  },
+  {
+   "id": "S8",
+   "size": "wide",
+   "key": 40,
+   "len": 64,
+   "first": 529,
+   "line": "Nobody has ever caught both halves.",
+   "note": "ch0"
+  },
+  {
+   "id": "S9",
+   "size": "close",
+   "key": 56,
+   "len": 91,
+   "first": 593,
+   "line": "On the twentieth of December, Space X tries.",
+   "note": "ch0"
+  },
+  {
+   "id": "S10",
+   "size": "medium",
+   "key": 46,
+   "len": 74,
+   "first": 684,
+   "line": "Flight sixteen. The double catch.",
+   "note": "ch0"
+  },
+  {
+   "id": "S11",
+   "size": "medium",
+   "key": 38,
+   "len": 62,
+   "first": 758,
+   "line": "Miss once, and history waits.",
+   "note": "ch0"
+  },
+  {
+   "id": "S12",
+   "size": "close",
+   "key": 56,
+   "len": 91,
+   "first": 820,
+   "line": "So, could your hands stay steady?",
+   "note": "ch0"
+  },
+  {
+   "id": "S13",
+   "size": "wide",
+   "key": 37,
+   "len": 60,
+   "first": 911,
+   "line": "Here is the old rule of rockets.",
+   "note": "ch1"
+  },
+  {
+   "id": "S14",
+   "size": "medium",
+   "key": 60,
+   "len": 97,
+   "first": 971,
+   "line": "You build it. You fly it. You throw it away.",
+   "note": "ch1"
+  },
+  {
+   "id": "S15",
+   "size": "close",
+   "key": 37,
+   "len": 60,
+   "first": 1068,
+   "line": "The booster falls into the ocean.",
+   "note": "ch1"
+  },
+  {
+   "id": "S16",
+   "size": "insert",
+   "key": 49,
+   "len": 79,
+   "first": 1128,
+   "line": "The ship burns up, or splashes down.",
+   "note": "ch1"
+  },
+  {
+   "id": "S17",
+   "size": "medium",
+   "key": 47,
+   "len": 76,
+   "first": 1207,
+   "line": "Every flight starts with brand new hardware.",
+   "note": "ch1"
+  },
+  {
+   "id": "S18",
+   "size": "wide",
+   "key": 51,
+   "len": 82,
+   "first": 1283,
+   "line": "Imagine throwing away your plane after one trip.",
+   "note": "ch1"
+  },
+  {
+   "id": "S19",
+   "size": "close",
+   "key": 45,
+   "len": 73,
+   "first": 1365,
+   "line": "Pip checks his wallet. It hurts.",
+   "note": "ch1"
+  },
+  {
+   "id": "S20",
+   "size": "medium",
+   "key": 42,
+   "len": 68,
+   "first": 1438,
+   "line": "But Starship was built to break that rule.",
+   "note": "ch1"
+  },
+  {
+   "id": "S21",
+   "size": "medium",
+   "key": 55,
+   "len": 88,
+   "first": 1506,
+   "line": "No legs to land on. No ocean to fall in.",
+   "note": "ch1"
+  },
+  {
+   "id": "S22",
+   "size": "close",
+   "key": 45,
+   "len": 72,
+   "first": 1594,
+   "line": "The launch tower itself does the catching.",
+   "note": "ch1"
+  },
+  {
+   "id": "S23",
+   "size": "wide",
+   "key": 39,
+   "len": 63,
+   "first": 1666,
+   "line": "Fans call the arms chopsticks.",
+   "note": "ch1"
+  },
+  {
+   "id": "S24",
+   "size": "medium",
+   "key": 73,
+   "len": 118,
+   "first": 1729,
+   "line": "Yes. Really. Chopsticks.",
+   "note": "ch1"
+  },
+  {
+   "id": "S25",
+   "size": "close",
+   "key": 39,
+   "len": 63,
+   "first": 1847,
+   "line": "First, meet the two halves.",
+   "note": "ch2"
+  },
+  {
+   "id": "S26",
+   "size": "insert",
+   "key": 53,
+   "len": 85,
+   "first": 1910,
+   "line": "Below: Super Heavy, the booster.",
+   "note": "ch2"
+  },
+  {
+   "id": "S27",
+   "size": "medium",
+   "key": 55,
+   "len": 88,
+   "first": 1995,
+   "line": "Above: Starship, the ship itself.",
+   "note": "ch2"
+  },
+  {
+   "id": "S28",
+   "size": "wide",
+   "key": 46,
+   "len": 74,
+   "first": 2083,
+   "line": "Together, they are one giant stack.",
+   "note": "ch2"
+  },
+  {
+   "id": "S29",
+   "size": "close",
+   "key": 45,
+   "len": 72,
+   "first": 2157,
+   "line": "The booster does the first hard push.",
+   "note": "ch2"
+  },
+  {
+   "id": "S30",
+   "size": "medium",
+   "key": 45,
+   "len": 72,
+   "first": 2229,
+   "line": "About two minutes in, the halves separate.",
+   "note": "ch2"
+  },
+  {
+   "id": "S31",
+   "size": "medium",
+   "key": 45,
+   "len": 72,
+   "first": 2301,
+   "line": "The ship lights its engines and climbs on.",
+   "note": "ch2"
+  },
+  {
+   "id": "S32",
+   "size": "close",
+   "key": 42,
+   "len": 68,
+   "first": 2373,
+   "line": "The booster flips around, mid-air.",
+   "note": "ch2"
+  },
+  {
+   "id": "S33",
+   "size": "wide",
+   "key": 40,
+   "len": 64,
+   "first": 2441,
+   "line": "And it flies back to where it started.",
+   "note": "ch2"
+  },
+  {
+   "id": "S34",
+   "size": "medium",
+   "key": 55,
+   "len": 88,
+   "first": 2505,
+   "line": "Not to a runway. Not to a ship at sea.",
+   "note": "ch2"
+  },
+  {
+   "id": "S35",
+   "size": "close",
+   "key": 41,
+   "len": 66,
+   "first": 2593,
+   "line": "Back to the very tower that launched it.",
+   "note": "ch2"
+  },
+  {
+   "id": "S36",
+   "size": "insert",
+   "key": 46,
+   "len": 75,
+   "first": 2659,
+   "line": "That is catch number one.",
+   "note": "ch2"
+  },
+  {
+   "id": "S37",
+   "size": "medium",
+   "key": 32,
+   "len": 52,
+   "first": 2734,
+   "line": "Watch the clock on catch one.",
+   "note": "ch3"
+  },
+  {
+   "id": "S38",
+   "size": "wide",
+   "key": 66,
+   "len": 106,
+   "first": 2786,
+   "line": "Liftoff. Then separation. Then boostback.",
+   "note": "ch3"
+  },
+  {
+   "id": "S39",
+   "size": "close",
+   "key": 45,
+   "len": 72,
+   "first": 2892,
+   "line": "Boostback is the burn that turns it home.",
+   "note": "ch3"
+  },
+  {
+   "id": "S40",
+   "size": "medium",
+   "key": 55,
+   "len": 88,
+   "first": 2964,
+   "line": "Then it coasts, falling, steering with fins.",
+   "note": "ch3"
+  },
+  {
+   "id": "S41",
+   "size": "medium",
+   "key": 38,
+   "len": 61,
+   "first": 3052,
+   "line": "Engines relight for the landing burn.",
+   "note": "ch3"
+  },
+  {
+   "id": "S42",
+   "size": "close",
+   "key": 52,
+   "len": 84,
+   "first": 3113,
+   "line": "It slows beside the tower. Hovers.",
+   "note": "ch3"
+  },
+  {
+   "id": "S43",
+   "size": "wide",
+   "key": 52,
+   "len": 84,
+   "first": 3197,
+   "line": "The arms close. The rocket settles in.",
+   "note": "ch3"
+  },
+  {
+   "id": "S44",
+   "size": "medium",
+   "key": 55,
+   "len": 89,
+   "first": 3281,
+   "line": "Six minutes, twenty-nine seconds after liftoff.",
+   "note": "ch3"
+  },
+  {
+   "id": "S45",
+   "size": "close",
+   "key": 45,
+   "len": 72,
+   "first": 3370,
+   "line": "That trick has worked three times before.",
+   "note": "ch3"
+  },
+  {
+   "id": "S46",
+   "size": "insert",
+   "key": 51,
+   "len": 82,
+   "first": 3442,
+   "line": "Three earlier boosters, caught by the tower.",
+   "note": "ch3"
+  },
+  {
+   "id": "S47",
+   "size": "medium",
+   "key": 38,
+   "len": 61,
+   "first": 3524,
+   "line": "Two of them flew again afterwards.",
+   "note": "ch3"
+  },
+  {
+   "id": "S48",
+   "size": "wide",
+   "key": 64,
+   "len": 104,
+   "first": 3585,
+   "line": "So catch one is hard. But proven.",
+   "note": "ch3"
+  },
+  {
+   "id": "S49",
+   "size": "close",
+   "key": 41,
+   "len": 66,
+   "first": 3689,
+   "line": "But last month, it went wrong.",
+   "note": "ch4"
+  },
+  {
+   "id": "S50",
+   "size": "medium",
+   "key": 50,
+   "len": 81,
+   "first": 3755,
+   "line": "Flight fifteen tried the double catch first.",
+   "note": "ch4"
+  },
+  {
+   "id": "S51",
+   "size": "medium",
+   "key": 44,
+   "len": 71,
+   "first": 3836,
+   "line": "The booster turned for home as planned.",
+   "note": "ch4"
+  },
+  {
+   "id": "S52",
+   "size": "close",
+   "key": 43,
+   "len": 69,
+   "first": 3907,
+   "line": "Then its boostback burn ended early.",
+   "note": "ch4"
+  },
+  {
+   "id": "S53",
+   "size": "wide",
+   "key": 56,
+   "len": 91,
+   "first": 3976,
+   "line": "The reason was almost boring. Low fuel.",
+   "note": "ch4"
+  },
+  {
+   "id": "S54",
+   "size": "medium",
+   "key": 50,
+   "len": 81,
+   "first": 4067,
+   "line": "Not broken arms. Not a missed grab.",
+   "note": "ch4"
+  },
+  {
+   "id": "S55",
+   "size": "close",
+   "key": 44,
+   "len": 71,
+   "first": 4148,
+   "line": "The rocket itself called off the catch.",
+   "note": "ch4"
+  },
+  {
+   "id": "S56",
+   "size": "insert",
+   "key": 52,
+   "len": 84,
+   "first": 4219,
+   "line": "Automatic abort. Divert to the ocean.",
+   "note": "ch4"
+  },
+  {
+   "id": "S57",
+   "size": "medium",
+   "key": 60,
+   "len": 97,
+   "first": 4303,
+   "line": "It came down safely, offshore, alone.",
+   "note": "ch4"
+  },
+  {
+   "id": "S58",
+   "size": "wide",
+   "key": 49,
+   "len": 79,
+   "first": 4400,
+   "line": "But the ship? The ship made history.",
+   "note": "ch4"
+  },
+  {
+   "id": "S59",
+   "size": "close",
+   "key": 48,
+   "len": 78,
+   "first": 4479,
+   "line": "Twenty-two hours later, the tower caught it.",
+   "note": "ch4"
+  },
+  {
+   "id": "S60",
+   "size": "medium",
+   "key": 54,
+   "len": 87,
+   "first": 4557,
+   "line": "First ship ever caught from orbit.",
+   "note": "ch4"
+  },
+  {
+   "id": "S61",
+   "size": "medium",
+   "key": 50,
+   "len": 80,
+   "first": 4644,
+   "line": "So one half was caught. One half swam.",
+   "note": "ch5"
+  },
+  {
+   "id": "S62",
+   "size": "close",
+   "key": 38,
+   "len": 61,
+   "first": 4724,
+   "line": "Flight sixteen is the rematch.",
+   "note": "ch5"
+  },
+  {
+   "id": "S63",
+   "size": "wide",
+   "key": 44,
+   "len": 71,
+   "first": 4785,
+   "line": "Space X studied the flights before it.",
+   "note": "ch5"
+  },
+  {
+   "id": "S64",
+   "size": "medium",
+   "key": 41,
+   "len": 66,
+   "first": 4856,
+   "line": "They changed how the mission is designed.",
+   "note": "ch5"
+  },
+  {
+   "id": "S65",
+   "size": "close",
+   "key": 39,
+   "len": 63,
+   "first": 4922,
+   "line": "And they kept more fuel in reserve.",
+   "note": "ch5"
+  },
+  {
+   "id": "S66",
+   "size": "insert",
+   "key": 38,
+   "len": 61,
+   "first": 4985,
+   "line": "Extra propellant for the turn home.",
+   "note": "ch5"
+  },
+  {
+   "id": "S67",
+   "size": "medium",
+   "key": 41,
+   "len": 66,
+   "first": 5046,
+   "line": "Extra propellant for the landing burn.",
+   "note": "ch5"
+  },
+  {
+   "id": "S68",
+   "size": "wide",
+   "key": 53,
+   "len": 86,
+   "first": 5112,
+   "line": "Boring fix. Life-or-death difference.",
+   "note": "ch5"
+  },
+  {
+   "id": "S69",
+   "size": "close",
+   "key": 48,
+   "len": 78,
+   "first": 5198,
+   "line": "Because a catch starts long before the arms.",
+   "note": "ch5"
+  },
+  {
+   "id": "S70",
+   "size": "medium",
+   "key": 41,
+   "len": 66,
+   "first": 5276,
+   "line": "It starts with enough fuel to come back.",
+   "note": "ch5"
+  },
+  {
+   "id": "S71",
+   "size": "medium",
+   "key": 57,
+   "len": 92,
+   "first": 5342,
+   "line": "Pip nods. He also runs low sometimes.",
+   "note": "ch5"
+  },
+  {
+   "id": "S72",
+   "size": "close",
+   "key": 76,
+   "len": 122,
+   "first": 5434,
+   "line": "Unlike Pip, the booster gets a second chance.",
+   "note": "ch5"
+  },
+  {
+   "id": "S73",
+   "size": "wide",
+   "key": 46,
+   "len": 75,
+   "first": 5556,
+   "line": "Meanwhile, the ship has a job to do.",
+   "note": "ch6"
+  },
+  {
+   "id": "S74",
+   "size": "medium",
+   "key": 50,
+   "len": 81,
+   "first": 5631,
+   "line": "It carries twenty-four Starlink satellites.",
+   "note": "ch6"
+  },
+  {
+   "id": "S75",
+   "size": "close",
+   "key": 60,
+   "len": 97,
+   "first": 5712,
+   "line": "New V three satellites, bigger and stronger.",
+   "note": "ch6"
+  },
+  {
+   "id": "S76",
+   "size": "insert",
+   "key": 44,
+   "len": 71,
+   "first": 5809,
+   "line": "Each one adds a terabit of capacity.",
+   "note": "ch6"
+  },
+  {
+   "id": "S77",
+   "size": "medium",
+   "key": 49,
+   "len": 79,
+   "first": 5880,
+   "line": "That is a flood of internet, per satellite.",
+   "note": "ch6"
+  },
+  {
+   "id": "S78",
+   "size": "wide",
+   "key": 40,
+   "len": 64,
+   "first": 5959,
+   "line": "They unfold their antennas in orbit.",
+   "note": "ch6"
+  },
+  {
+   "id": "S79",
+   "size": "close",
+   "key": 32,
+   "len": 52,
+   "first": 6023,
+   "line": "They spread their solar wings.",
+   "note": "ch6"
+  },
+  {
+   "id": "S80",
+   "size": "medium",
+   "key": 42,
+   "len": 67,
+   "first": 6075,
+   "line": "Then they phone home to the constellation.",
+   "note": "ch6"
+  },
+  {
+   "id": "S81",
+   "size": "medium",
+   "key": 47,
+   "len": 76,
+   "first": 6142,
+   "line": "Three satellites carry special cameras.",
+   "note": "ch6"
+  },
+  {
+   "id": "S82",
+   "size": "close",
+   "key": 50,
+   "len": 81,
+   "first": 6218,
+   "line": "Their job: photograph the ship's heatshield.",
+   "note": "ch6"
+  },
+  {
+   "id": "S83",
+   "size": "wide",
+   "key": 50,
+   "len": 80,
+   "first": 6299,
+   "line": "Checking the skin that must survive re-entry.",
+   "note": "ch6"
+  },
+  {
+   "id": "S84",
+   "size": "medium",
+   "key": 64,
+   "len": 104,
+   "first": 6379,
+   "line": "Even the cargo is helping with catch two.",
+   "note": "ch6"
+  },
+  {
+   "id": "S85",
+   "size": "close",
+   "key": 35,
+   "len": 57,
+   "first": 6483,
+   "line": "Catch two is the terrifying one.",
+   "note": "ch7"
+  },
+  {
+   "id": "S86",
+   "size": "insert",
+   "key": 42,
+   "len": 68,
+   "first": 6540,
+   "line": "The ship falls back from orbit itself.",
+   "note": "ch7"
+  },
+  {
+   "id": "S87",
+   "size": "medium",
+   "key": 53,
+   "len": 86,
+   "first": 6608,
+   "line": "Air slams into its heatshield. It glows.",
+   "note": "ch7"
+  },
+  {
+   "id": "S88",
+   "size": "wide",
+   "key": 40,
+   "len": 64,
+   "first": 6694,
+   "line": "Thousands of tiles take the fire.",
+   "note": "ch7"
+  },
+  {
+   "id": "S89",
+   "size": "close",
+   "key": 48,
+   "len": 77,
+   "first": 6758,
+   "line": "This flight, the tiles hold on tighter.",
+   "note": "ch7"
+  },
+  {
+   "id": "S90",
+   "size": "medium",
+   "key": 48,
+   "len": 77,
+   "first": 6835,
+   "line": "More retention. Fewer tiles lost.",
+   "note": "ch7"
+  },
+  {
+   "id": "S91",
+   "size": "medium",
+   "key": 39,
+   "len": 63,
+   "first": 6912,
+   "line": "New curved tiles guard the gaps.",
+   "note": "ch7"
+  },
+  {
+   "id": "S92",
+   "size": "close",
+   "key": 42,
+   "len": 68,
+   "first": 6975,
+   "line": "Less heat sneaking between the tiles.",
+   "note": "ch7"
+  },
+  {
+   "id": "S93",
+   "size": "wide",
+   "key": 47,
+   "len": 76,
+   "first": 7043,
+   "line": "Small experiments ride along, learning.",
+   "note": "ch7"
+  },
+  {
+   "id": "S94",
+   "size": "medium",
+   "key": 45,
+   "len": 72,
+   "first": 7119,
+   "line": "All building toward a reusable heatshield.",
+   "note": "ch7"
+  },
+  {
+   "id": "S95",
+   "size": "close",
+   "key": 40,
+   "len": 65,
+   "first": 7191,
+   "line": "But there is a rule before it comes home.",
+   "note": "ch7"
+  },
+  {
+   "id": "S96",
+   "size": "insert",
+   "key": 65,
+   "len": 105,
+   "first": 7256,
+   "line": "Every critical system must check out healthy.",
+   "note": "ch7"
+  },
+  {
+   "id": "S97",
+   "size": "medium",
+   "key": 40,
+   "len": 65,
+   "first": 7361,
+   "line": "Now, the date. Circle it.",
+   "note": "ch8"
+  },
+  {
+   "id": "S98",
+   "size": "wide",
+   "key": 43,
+   "len": 69,
+   "first": 7426,
+   "line": "Sunday, the twentieth of December.",
+   "note": "ch8"
+  },
+  {
+   "id": "S99",
+   "size": "close",
+   "key": 45,
+   "len": 73,
+   "first": 7495,
+   "line": "A seventy-five minute launch window.",
+   "note": "ch8"
+  },
+  {
+   "id": "S100",
+   "size": "medium",
+   "key": 56,
+   "len": 91,
+   "first": 7568,
+   "line": "It opens at three in the afternoon, Texas time.",
+   "note": "ch8"
+  },
+  {
+   "id": "S101",
+   "size": "medium",
+   "key": 50,
+   "len": 80,
+   "first": 7659,
+   "line": "Miss that day? Try the twenty-first.",
+   "note": "ch8"
+  },
+  {
+   "id": "S102",
+   "size": "close",
+   "key": 43,
+   "len": 70,
+   "first": 7739,
+   "line": "Miss again? The twenty-second.",
+   "note": "ch8"
+  },
+  {
+   "id": "S103",
+   "size": "wide",
+   "key": 50,
+   "len": 81,
+   "first": 7809,
+   "line": "Then stand down until the fourth of January.",
+   "note": "ch8"
+  },
+  {
+   "id": "S104",
+   "size": "medium",
+   "key": 52,
+   "len": 84,
+   "first": 7890,
+   "line": "A new licence for both catches was reported.",
+   "note": "ch8"
+  },
+  {
+   "id": "S105",
+   "size": "close",
+   "key": 38,
+   "len": 62,
+   "first": 7974,
+   "line": "But rocket schedules love to move.",
+   "note": "ch8"
+  },
+  {
+   "id": "S106",
+   "size": "insert",
+   "key": 58,
+   "len": 93,
+   "first": 8036,
+   "line": "Space X says so itself. Dynamic.",
+   "note": "ch8"
+  },
+  {
+   "id": "S107",
+   "size": "medium",
+   "key": 53,
+   "len": 86,
+   "first": 8129,
+   "line": "If it launches on time, set two alarms.",
+   "note": "ch8"
+  },
+  {
+   "id": "S108",
+   "size": "wide",
+   "key": 71,
+   "len": 114,
+   "first": 8215,
+   "line": "One for six minutes. One for tomorrow.",
+   "note": "ch8"
+  },
+  {
+   "id": "S109",
+   "size": "close",
+   "key": 40,
+   "len": 64,
+   "first": 8329,
+   "line": "So why does catching both matter?",
+   "note": "ch9"
+  },
+  {
+   "id": "S110",
+   "size": "medium",
+   "key": 44,
+   "len": 71,
+   "first": 8393,
+   "line": "Catch one half, you save half a rocket.",
+   "note": "ch9"
+  },
+  {
+   "id": "S111",
+   "size": "medium",
+   "key": 47,
+   "len": 76,
+   "first": 8464,
+   "line": "Catch both, you save the whole system.",
+   "note": "ch9"
+  },
+  {
+   "id": "S112",
+   "size": "close",
+   "key": 41,
+   "len": 66,
+   "first": 8540,
+   "line": "Space X calls it full recovery.",
+   "note": "ch9"
+  },
+  {
+   "id": "S113",
+   "size": "wide",
+   "key": 54,
+   "len": 87,
+   "first": 8606,
+   "line": "First full recovery of an orbital launch system.",
+   "note": "ch9"
+  },
+  {
+   "id": "S114",
+   "size": "medium",
+   "key": 51,
+   "len": 82,
+   "first": 8693,
+   "line": "No half thrown away. No half in the sea.",
+   "note": "ch9"
+  },
+  {
+   "id": "S115",
+   "size": "close",
+   "key": 60,
+   "len": 96,
+   "first": 8775,
+   "line": "Inspect it. Refuel it. Fly it again.",
+   "note": "ch9"
+  },
+  {
+   "id": "S116",
+   "size": "insert",
+   "key": 43,
+   "len": 69,
+   "first": 8871,
+   "line": "That is how rockets become aeroplanes.",
+   "note": "ch9"
+  },
+  {
+   "id": "S117",
+   "size": "medium",
+   "key": 50,
+   "len": 80,
+   "first": 8940,
+   "line": "Not one heroic flight. A routine.",
+   "note": "ch9"
+  },
+  {
+   "id": "S118",
+   "size": "wide",
+   "key": 60,
+   "len": 97,
+   "first": 9020,
+   "line": "Cheap enough. Often enough. To go far.",
+   "note": "ch9"
+  },
+  {
+   "id": "S119",
+   "size": "close",
+   "key": 68,
+   "len": 110,
+   "first": 9117,
+   "line": "The Moon. Mars. Places ships must return from.",
+   "note": "ch9"
+  },
+  {
+   "id": "S120",
+   "size": "medium",
+   "key": 60,
+   "len": 97,
+   "first": 9227,
+   "line": "It all starts with catching what falls.",
+   "note": "ch9"
+  },
+  {
+   "id": "S121",
+   "size": "medium",
+   "key": 33,
+   "len": 53,
+   "first": 9324,
+   "line": "But do not celebrate early.",
+   "note": "ch10"
+  },
+  {
+   "id": "S122",
+   "size": "close",
+   "key": 50,
+   "len": 80,
+   "first": 9377,
+   "line": "A catch is a decision, not just arms.",
+   "note": "ch10"
+  },
+  {
+   "id": "S123",
+   "size": "wide",
+   "key": 55,
+   "len": 88,
+   "first": 9457,
+   "line": "Low fuel? The booster diverts itself.",
+   "note": "ch10"
+  },
+  {
+   "id": "S124",
+   "size": "medium",
+   "key": 48,
+   "len": 77,
+   "first": 9545,
+   "line": "Sick systems? The ship stays away.",
+   "note": "ch10"
+  },
+  {
+   "id": "S125",
+   "size": "close",
+   "key": 45,
+   "len": 72,
+   "first": 9622,
+   "line": "The tower only grabs what is healthy.",
+   "note": "ch10"
+  },
+  {
+   "id": "S126",
+   "size": "insert",
+   "key": 46,
+   "len": 74,
+   "first": 9694,
+   "line": "That caution is the point, not a flaw.",
+   "note": "ch10"
+  },
+  {
+   "id": "S127",
+   "size": "medium",
+   "key": 46,
+   "len": 75,
+   "first": 9768,
+   "line": "Flight fifteen proved the abort works.",
+   "note": "ch10"
+  },
+  {
+   "id": "S128",
+   "size": "wide",
+   "key": 43,
+   "len": 70,
+   "first": 9843,
+   "line": "It also proved the ship catch works.",
+   "note": "ch10"
+  },
+  {
+   "id": "S129",
+   "size": "close",
+   "key": 55,
+   "len": 89,
+   "first": 9913,
+   "line": "What is unproven is doing both, one flight.",
+   "note": "ch10"
+  },
+  {
+   "id": "S130",
+   "size": "medium",
+   "key": 40,
+   "len": 64,
+   "first": 10002,
+   "line": "Six minutes apart from a day apart.",
+   "note": "ch10"
+  },
+  {
+   "id": "S131",
+   "size": "medium",
+   "key": 63,
+   "len": 102,
+   "first": 10066,
+   "line": "Two falls. Two grabs. Zero ocean.",
+   "note": "ch10"
+  },
+  {
+   "id": "S132",
+   "size": "close",
+   "key": 46,
+   "len": 75,
+   "first": 10168,
+   "line": "That is the whole gamble.",
+   "note": "ch10"
+  },
+  {
+   "id": "S133",
+   "size": "wide",
+   "key": 29,
+   "len": 47,
+   "first": 10243,
+   "line": "Which brings us back to you.",
+   "note": "ch11"
+  },
+  {
+   "id": "S134",
+   "size": "medium",
+   "key": 38,
+   "len": 61,
+   "first": 10290,
+   "line": "A rocket is falling straight at you.",
+   "note": "ch11"
+  },
+  {
+   "id": "S135",
+   "size": "close",
+   "key": 72,
+   "len": 116,
+   "first": 10351,
+   "line": "No legs. No parachute. Two steel arms.",
+   "note": "ch11"
+  },
+  {
+   "id": "S136",
+   "size": "insert",
+   "key": 35,
+   "len": 57,
+   "first": 10467,
+   "line": "Catch it once, and you are good.",
+   "note": "ch11"
+  },
+  {
+   "id": "S137",
+   "size": "medium",
+   "key": 44,
+   "len": 71,
+   "first": 10524,
+   "line": "Catch it twice, and history moves.",
+   "note": "ch11"
+  },
+  {
+   "id": "S138",
+   "size": "wide",
+   "key": 72,
+   "len": 116,
+   "first": 10595,
+   "line": "Six minutes. Twenty-two hours. Two rockets.",
+   "note": "ch11"
+  },
+  {
+   "id": "S139",
+   "size": "close",
+   "key": 32,
+   "len": 52,
+   "first": 10711,
+   "line": "Would you stand under those arms?",
+   "note": "ch11"
+  },
+  {
+   "id": "S140",
+   "size": "medium",
+   "key": 43,
+   "len": 69,
+   "first": 10763,
+   "line": "Or watch safely from very far away?",
+   "note": "ch11"
+  },
+  {
+   "id": "S141",
+   "size": "medium",
+   "key": 60,
+   "len": 97,
+   "first": 10832,
+   "line": "Tell me in the comments. Under, or far?",
+   "note": "ch11"
+  },
+  {
+   "id": "S142",
+   "size": "close",
+   "key": 53,
+   "len": 85,
+   "first": 10929,
+   "line": "Tomorrow: your blood whispers eighty clues.",
+   "note": "ch11"
+  },
+  {
+   "id": "S143",
+   "size": "wide",
+   "key": 35,
+   "len": 57,
+   "first": 11014,
+   "line": "Eighty.",
+   "note": "ch11"
+  }
+ ],
+ "fx": [],
+ "audio": {
+  "voice": "doublecatch/voice.wav",
+  "sfx": "doublecatch/sfx.wav",
+  "music": "doublecatch/music.wav",
+  "voiceVol": 1,
+  "sfxVol": 1,
+  "musicVol": 1
+ }
+}
