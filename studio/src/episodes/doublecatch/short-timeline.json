@@ -1,0 +1,274 @@
+{
+ "slug": "doublecatch",
+ "title": "WHAT IF YOU CAUGHT 2 ROCKETS IN 22 HOURS?",
+ "fps": 30,
+ "total": 1059,
+ "segments": [
+  {
+   "shot": "S1",
+   "a": 0,
+   "b": 58,
+   "t0": 0,
+   "t1": 58,
+   "line": "A rocket is falling straight at you."
+  },
+  {
+   "shot": "S2",
+   "a": 58,
+   "b": 164,
+   "t0": 0,
+   "t1": 106,
+   "line": "No legs. No parachute. Two steel arms."
+  },
+  {
+   "shot": "S3",
+   "a": 164,
+   "b": 212,
+   "t0": 0,
+   "t1": 48,
+   "line": "And you must catch it twice."
+  },
+  {
+   "shot": "S4",
+   "a": 212,
+   "b": 285,
+   "t0": 0,
+   "t1": 73,
+   "line": "Catch one: six minutes after liftoff."
+  },
+  {
+   "shot": "S5",
+   "a": 285,
+   "b": 356,
+   "t0": 0,
+   "t1": 71,
+   "line": "The booster flies home to its own tower."
+  },
+  {
+   "shot": "S6",
+   "a": 356,
+   "b": 423,
+   "t0": 0,
+   "t1": 67,
+   "line": "Catch two: twenty-two hours later."
+  },
+  {
+   "shot": "S7",
+   "a": 423,
+   "b": 500,
+   "t0": 0,
+   "t1": 77,
+   "line": "The ship falls from orbit. Same arms."
+  },
+  {
+   "shot": "S8",
+   "a": 500,
+   "b": 572,
+   "t0": 0,
+   "t1": 72,
+   "line": "Last time, low fuel ruined catch one."
+  },
+  {
+   "shot": "S9",
+   "a": 572,
+   "b": 625,
+   "t0": 0,
+   "t1": 53,
+   "line": "But the ship catch made history."
+  },
+  {
+   "shot": "S10",
+   "a": 625,
+   "b": 690,
+   "t0": 0,
+   "t1": 65,
+   "line": "Now: more fuel held in reserve."
+  },
+  {
+   "shot": "S11",
+   "a": 690,
+   "b": 757,
+   "t0": 0,
+   "t1": 67,
+   "line": "Twenty-four satellites ride along too."
+  },
+  {
+   "shot": "S12",
+   "a": 757,
+   "b": 822,
+   "t0": 0,
+   "t1": 65,
+   "line": "Both halves caught means full recovery."
+  },
+  {
+   "shot": "S13",
+   "a": 822,
+   "b": 882,
+   "t0": 0,
+   "t1": 60,
+   "line": "First time ever, if it works."
+  },
+  {
+   "shot": "S14",
+   "a": 882,
+   "b": 965,
+   "t0": 0,
+   "t1": 83,
+   "line": "Twentieth of December. Set two alarms."
+  },
+  {
+   "shot": "S15",
+   "a": 965,
+   "b": 1059,
+   "t0": 0,
+   "t1": 94,
+   "line": "Full film on the channel. Catch twice."
+  }
+ ],
+ "shots": [
+  {
+   "id": "S1",
+   "size": "medium",
+   "key": 36,
+   "len": 58,
+   "first": 0,
+   "line": "A rocket is falling straight at you.",
+   "note": "ch0"
+  },
+  {
+   "id": "S2",
+   "size": "close",
+   "key": 66,
+   "len": 106,
+   "first": 58,
+   "line": "No legs. No parachute. Two steel arms.",
+   "note": "ch0"
+  },
+  {
+   "id": "S3",
+   "size": "wide",
+   "key": 30,
+   "len": 48,
+   "first": 164,
+   "line": "And you must catch it twice.",
+   "note": "ch0"
+  },
+  {
+   "id": "S4",
+   "size": "medium",
+   "key": 45,
+   "len": 73,
+   "first": 212,
+   "line": "Catch one: six minutes after liftoff.",
+   "note": "ch0"
+  },
+  {
+   "id": "S5",
+   "size": "close",
+   "key": 44,
+   "len": 71,
+   "first": 285,
+   "line": "The booster flies home to its own tower.",
+   "note": "ch0"
+  },
+  {
+   "id": "S6",
+   "size": "insert",
+   "key": 42,
+   "len": 67,
+   "first": 356,
+   "line": "Catch two: twenty-two hours later.",
+   "note": "ch0"
+  },
+  {
+   "id": "S7",
+   "size": "medium",
+   "key": 48,
+   "len": 77,
+   "first": 423,
+   "line": "The ship falls from orbit. Same arms.",
+   "note": "ch0"
+  },
+  {
+   "id": "S8",
+   "size": "wide",
+   "key": 45,
+   "len": 72,
+   "first": 500,
+   "line": "Last time, low fuel ruined catch one.",
+   "note": "ch0"
+  },
+  {
+   "id": "S9",
+   "size": "close",
+   "key": 33,
+   "len": 53,
+   "first": 572,
+   "line": "But the ship catch made history.",
+   "note": "ch0"
+  },
+  {
+   "id": "S10",
+   "size": "medium",
+   "key": 40,
+   "len": 65,
+   "first": 625,
+   "line": "Now: more fuel held in reserve.",
+   "note": "ch0"
+  },
+  {
+   "id": "S11",
+   "size": "medium",
+   "key": 42,
+   "len": 67,
+   "first": 690,
+   "line": "Twenty-four satellites ride along too.",
+   "note": "ch0"
+  },
+  {
+   "id": "S12",
+   "size": "close",
+   "key": 40,
+   "len": 65,
+   "first": 757,
+   "line": "Both halves caught means full recovery.",
+   "note": "ch0"
+  },
+  {
+   "id": "S13",
+   "size": "wide",
+   "key": 37,
+   "len": 60,
+   "first": 822,
+   "line": "First time ever, if it works.",
+   "note": "ch0"
+  },
+  {
+   "id": "S14",
+   "size": "medium",
+   "key": 51,
+   "len": 83,
+   "first": 882,
+   "line": "Twentieth of December. Set two alarms.",
+   "note": "ch0"
+  },
+  {
+   "id": "S15",
+   "size": "close",
+   "key": 58,
+   "len": 94,
+   "first": 965,
+   "line": "Full film on the channel. Catch twice.",
+   "note": "ch0"
+  }
+ ],
+ "fx": [],
+ "audio": {
+  "voice": "doublecatch/short-voice.wav",
+  "sfx": "doublecatch/short-sfx.wav",
+  "music": "doublecatch/short-music.wav",
+  "voiceVol": 1,
+  "sfxVol": 1,
+  "musicVol": 1
+ }
+}
