@@ -1,0 +1,2450 @@
+{
+ "slug": "blood80",
+ "title": "WHAT IF YOUR BLOOD WHISPERED 80 CLUES?",
+ "fps": 30,
+ "total": 11685,
+ "segments": [
+  {
+   "shot": "S1",
+   "a": 0,
+   "b": 88,
+   "t0": 0,
+   "t1": 88,
+   "line": "Your blood is whispering. Eighty clues."
+  },
+  {
+   "shot": "S2",
+   "a": 88,
+   "b": 184,
+   "t0": 0,
+   "t1": 96,
+   "line": "Not in words. In tiny scraps of code."
+  },
+  {
+   "shot": "S3",
+   "a": 184,
+   "b": 257,
+   "t0": 0,
+   "t1": 73,
+   "line": "Scraps your cells were meant to throw away."
+  },
+  {
+   "shot": "S4",
+   "a": 257,
+   "b": 321,
+   "t0": 0,
+   "t1": 64,
+   "line": "But scientists just learned to listen."
+  },
+  {
+   "shot": "S5",
+   "a": 321,
+   "b": 388,
+   "t0": 0,
+   "t1": 67,
+   "line": "And the whisper may reveal a clock."
+  },
+  {
+   "shot": "S6",
+   "a": 388,
+   "b": 461,
+   "t0": 0,
+   "t1": 73,
+   "line": "How fast a cruel disease will move."
+  },
+  {
+   "shot": "S7",
+   "a": 461,
+   "b": 566,
+   "t0": 0,
+   "t1": 105,
+   "line": "Fast. Or slow. Nobody could say."
+  },
+  {
+   "shot": "S8",
+   "a": 566,
+   "b": 631,
+   "t0": 0,
+   "t1": 65,
+   "line": "Now eighty clues are answering back."
+  },
+  {
+   "shot": "S9",
+   "a": 631,
+   "b": 713,
+   "t0": 0,
+   "t1": 82,
+   "line": "This is a real study. December."
+  },
+  {
+   "shot": "S10",
+   "a": 713,
+   "b": 777,
+   "t0": 0,
+   "t1": 64,
+   "line": "Published in Nature Neuroscience."
+  },
+  {
+   "shot": "S11",
+   "a": 777,
+   "b": 862,
+   "t0": 0,
+   "t1": 85,
+   "line": "No crystal ball. No fortune telling."
+  },
+  {
+   "shot": "S12",
+   "a": 862,
+   "b": 974,
+   "t0": 0,
+   "t1": 112,
+   "line": "Just blood, refusing to stay silent."
+  },
+  {
+   "shot": "S13",
+   "a": 974,
+   "b": 1057,
+   "t0": 0,
+   "t1": 83,
+   "line": "First, the disease behind the whisper."
+  },
+  {
+   "shot": "S14",
+   "a": 1057,
+   "b": 1166,
+   "t0": 0,
+   "t1": 109,
+   "line": "A L S. A form of motor neuron disease."
+  },
+  {
+   "shot": "S15",
+   "a": 1166,
+   "b": 1231,
+   "t0": 0,
+   "t1": 65,
+   "line": "It steals the nerves that move you."
+  },
+  {
+   "shot": "S16",
+   "a": 1231,
+   "b": 1354,
+   "t0": 0,
+   "t1": 123,
+   "line": "Movement. Speech. Swallowing. Breathing."
+  },
+  {
+   "shot": "S17",
+   "a": 1354,
+   "b": 1432,
+   "t0": 0,
+   "t1": 78,
+   "line": "One by one, those signals fade."
+  },
+  {
+   "shot": "S18",
+   "a": 1432,
+   "b": 1493,
+   "t0": 0,
+   "t1": 61,
+   "line": "But here is the terrifying part."
+  },
+  {
+   "shot": "S19",
+   "a": 1493,
+   "b": 1561,
+   "t0": 0,
+   "t1": 68,
+   "line": "Nobody knows how fast it will go."
+  },
+  {
+   "shot": "S20",
+   "a": 1561,
+   "b": 1637,
+   "t0": 0,
+   "t1": 76,
+   "line": "Some people survive under two years."
+  },
+  {
+   "shot": "S21",
+   "a": 1637,
+   "b": 1704,
+   "t0": 0,
+   "t1": 67,
+   "line": "Others live a decade, or more."
+  },
+  {
+   "shot": "S22",
+   "a": 1704,
+   "b": 1811,
+   "t0": 0,
+   "t1": 107,
+   "line": "Same diagnosis. Wildly different clocks."
+  },
+  {
+   "shot": "S23",
+   "a": 1811,
+   "b": 1897,
+   "t0": 0,
+   "t1": 86,
+   "line": "Families cannot plan around a question mark."
+  },
+  {
+   "shot": "S24",
+   "a": 1897,
+   "b": 2004,
+   "t0": 0,
+   "t1": 107,
+   "line": "Doctors cannot time care around fog."
+  },
+  {
+   "shot": "S25",
+   "a": 2004,
+   "b": 2064,
+   "t0": 0,
+   "t1": 60,
+   "line": "So where would a clue even hide?"
+  },
+  {
+   "shot": "S26",
+   "a": 2064,
+   "b": 2148,
+   "t0": 0,
+   "t1": 84,
+   "line": "Inside your genes, there is an editing room."
+  },
+  {
+   "shot": "S27",
+   "a": 2148,
+   "b": 2239,
+   "t0": 0,
+   "t1": 91,
+   "line": "Your cells copy instructions into R N A."
+  },
+  {
+   "shot": "S28",
+   "a": 2239,
+   "b": 2316,
+   "t0": 0,
+   "t1": 77,
+   "line": "Then editors cut out the spare pieces."
+  },
+  {
+   "shot": "S29",
+   "a": 2316,
+   "b": 2392,
+   "t0": 0,
+   "t1": 76,
+   "line": "Those cut pieces are called introns."
+  },
+  {
+   "shot": "S30",
+   "a": 2392,
+   "b": 2489,
+   "t0": 0,
+   "t1": 97,
+   "line": "Normally, they are removed. Discarded."
+  },
+  {
+   "shot": "S31",
+   "a": 2489,
+   "b": 2560,
+   "t0": 0,
+   "t1": 71,
+   "line": "Like scenes left on a cutting room floor."
+  },
+  {
+   "shot": "S32",
+   "a": 2560,
+   "b": 2645,
+   "t0": 0,
+   "t1": 85,
+   "line": "For years, everyone watched the final film."
+  },
+  {
+   "shot": "S33",
+   "a": 2645,
+   "b": 2711,
+   "t0": 0,
+   "t1": 66,
+   "line": "Almost nobody checked the floor."
+  },
+  {
+   "shot": "S34",
+   "a": 2711,
+   "b": 2795,
+   "t0": 0,
+   "t1": 84,
+   "line": "But some discarded scenes contain repeats."
+  },
+  {
+   "shot": "S35",
+   "a": 2795,
+   "b": 2884,
+   "t0": 0,
+   "t1": 89,
+   "line": "Short stretches of code, repeated again."
+  },
+  {
+   "shot": "S36",
+   "a": 2884,
+   "b": 3007,
+   "t0": 0,
+   "t1": 123,
+   "line": "Scientists call them repeat containing introns."
+  },
+  {
+   "shot": "S37",
+   "a": 3007,
+   "b": 3090,
+   "t0": 0,
+   "t1": 83,
+   "line": "Now, one repeat was already famous."
+  },
+  {
+   "shot": "S38",
+   "a": 3090,
+   "b": 3188,
+   "t0": 0,
+   "t1": 98,
+   "line": "One abnormally expanded repeat, in one gene."
+  },
+  {
+   "shot": "S39",
+   "a": 3188,
+   "b": 3281,
+   "t0": 0,
+   "t1": 93,
+   "line": "It is the commonest genetic cause of A L S."
+  },
+  {
+   "shot": "S40",
+   "a": 3281,
+   "b": 3362,
+   "t0": 0,
+   "t1": 81,
+   "line": "So everyone stared at that one giant repeat."
+  },
+  {
+   "shot": "S41",
+   "a": 3362,
+   "b": 3451,
+   "t0": 0,
+   "t1": 89,
+   "line": "But thousands of other introns hold repeats too."
+  },
+  {
+   "shot": "S42",
+   "a": 3451,
+   "b": 3562,
+   "t0": 0,
+   "t1": 111,
+   "line": "Ordinary repeats. Normal length. Overlooked."
+  },
+  {
+   "shot": "S43",
+   "a": 3562,
+   "b": 3629,
+   "t0": 0,
+   "t1": 67,
+   "line": "What if the ordinary ones were whispering?"
+  },
+  {
+   "shot": "S44",
+   "a": 3629,
+   "b": 3683,
+   "t0": 0,
+   "t1": 54,
+   "line": "What if the junk was the message?"
+  },
+  {
+   "shot": "S45",
+   "a": 3683,
+   "b": 3751,
+   "t0": 0,
+   "t1": 68,
+   "line": "That question launched a huge hunt."
+  },
+  {
+   "shot": "S46",
+   "a": 3751,
+   "b": 3855,
+   "t0": 0,
+   "t1": 104,
+   "line": "Led from Singapore, with collaborators worldwide."
+  },
+  {
+   "shot": "S47",
+   "a": 3855,
+   "b": 3955,
+   "t0": 0,
+   "t1": 100,
+   "line": "Professor Rickie Patani. Doctor Koustav Pal."
+  },
+  {
+   "shot": "S48",
+   "a": 3955,
+   "b": 4054,
+   "t0": 0,
+   "t1": 99,
+   "line": "They went looking in the discarded scenes."
+  },
+  {
+   "shot": "S49",
+   "a": 4054,
+   "b": 4118,
+   "t0": 0,
+   "t1": 64,
+   "line": "And they did not look in one place."
+  },
+  {
+   "shot": "S50",
+   "a": 4118,
+   "b": 4193,
+   "t0": 0,
+   "t1": 75,
+   "line": "They grew motor neurons from stem cells."
+  },
+  {
+   "shot": "S51",
+   "a": 4193,
+   "b": 4279,
+   "t0": 0,
+   "t1": 86,
+   "line": "Models from eight hundred twenty-eight patients."
+  },
+  {
+   "shot": "S52",
+   "a": 4279,
+   "b": 4361,
+   "t0": 0,
+   "t1": 82,
+   "line": "Then postmortem brain and spinal tissue."
+  },
+  {
+   "shot": "S53",
+   "a": 4361,
+   "b": 4451,
+   "t0": 0,
+   "t1": 90,
+   "line": "One thousand, two hundred fifty-six cases."
+  },
+  {
+   "shot": "S54",
+   "a": 4451,
+   "b": 4548,
+   "t0": 0,
+   "t1": 97,
+   "line": "Two worlds. Dish, and human tissue."
+  },
+  {
+   "shot": "S55",
+   "a": 4548,
+   "b": 4613,
+   "t0": 0,
+   "t1": 65,
+   "line": "Would the same whispers appear in both?"
+  },
+  {
+   "shot": "S56",
+   "a": 4613,
+   "b": 4667,
+   "t0": 0,
+   "t1": 54,
+   "line": "Around two thirds of them did."
+  },
+  {
+   "shot": "S57",
+   "a": 4667,
+   "b": 4767,
+   "t0": 0,
+   "t1": 100,
+   "line": "Abnormal in inherited and sporadic A L S."
+  },
+  {
+   "shot": "S58",
+   "a": 4767,
+   "b": 4833,
+   "t0": 0,
+   "t1": 66,
+   "line": "Not one rare corner of the disease."
+  },
+  {
+   "shot": "S59",
+   "a": 4833,
+   "b": 4912,
+   "t0": 0,
+   "t1": 79,
+   "line": "A pattern, repeating across people."
+  },
+  {
+   "shot": "S60",
+   "a": 4912,
+   "b": 5010,
+   "t0": 0,
+   "t1": 98,
+   "line": "Then came the number. Eighty."
+  },
+  {
+   "shot": "S61",
+   "a": 5010,
+   "b": 5116,
+   "t0": 0,
+   "t1": 106,
+   "line": "Eighty repeat containing introns. One signature."
+  },
+  {
+   "shot": "S62",
+   "a": 5116,
+   "b": 5196,
+   "t0": 0,
+   "t1": 80,
+   "line": "Together, they separated two groups."
+  },
+  {
+   "shot": "S63",
+   "a": 5196,
+   "b": 5268,
+   "t0": 0,
+   "t1": 72,
+   "line": "Patients whose disease moved faster."
+  },
+  {
+   "shot": "S64",
+   "a": 5268,
+   "b": 5344,
+   "t0": 0,
+   "t1": 76,
+   "line": "And patients whose disease moved slower."
+  },
+  {
+   "shot": "S65",
+   "a": 5344,
+   "b": 5416,
+   "t0": 0,
+   "t1": 72,
+   "line": "But that was tissue and lab cells."
+  },
+  {
+   "shot": "S66",
+   "a": 5416,
+   "b": 5474,
+   "t0": 0,
+   "t1": 58,
+   "line": "Could a simple blood sample hear it?"
+  },
+  {
+   "shot": "S67",
+   "a": 5474,
+   "b": 5540,
+   "t0": 0,
+   "t1": 66,
+   "line": "So they tested an independent group."
+  },
+  {
+   "shot": "S68",
+   "a": 5540,
+   "b": 5622,
+   "t0": 0,
+   "t1": 82,
+   "line": "Blood from two hundred twenty-six patients."
+  },
+  {
+   "shot": "S69",
+   "a": 5622,
+   "b": 5688,
+   "t0": 0,
+   "t1": 66,
+   "line": "People the signature had never seen."
+  },
+  {
+   "shot": "S70",
+   "a": 5688,
+   "b": 5747,
+   "t0": 0,
+   "t1": 59,
+   "line": "And the whisper held up in blood."
+  },
+  {
+   "shot": "S71",
+   "a": 5747,
+   "b": 5810,
+   "t0": 0,
+   "t1": 63,
+   "line": "The discarded scenes were travelling."
+  },
+  {
+   "shot": "S72",
+   "a": 5810,
+   "b": 5914,
+   "t0": 0,
+   "t1": 104,
+   "line": "From spinal cord, to a blood tube."
+  },
+  {
+   "shot": "S73",
+   "a": 5914,
+   "b": 6012,
+   "t0": 0,
+   "t1": 98,
+   "line": "Wait. It gets stranger, and smaller."
+  },
+  {
+   "shot": "S74",
+   "a": 6012,
+   "b": 6103,
+   "t0": 0,
+   "t1": 91,
+   "line": "These introns also spawn micro R N As."
+  },
+  {
+   "shot": "S75",
+   "a": 6103,
+   "b": 6191,
+   "t0": 0,
+   "t1": 88,
+   "line": "Tiny molecules that tune gene activity."
+  },
+  {
+   "shot": "S76",
+   "a": 6191,
+   "b": 6267,
+   "t0": 0,
+   "t1": 76,
+   "line": "The team examined blood plasma next."
+  },
+  {
+   "shot": "S77",
+   "a": 6267,
+   "b": 6344,
+   "t0": 0,
+   "t1": 77,
+   "line": "Two hundred forty-four patients this time."
+  },
+  {
+   "shot": "S78",
+   "a": 6344,
+   "b": 6431,
+   "t0": 0,
+   "t1": 87,
+   "line": "Again, fast and slow separated."
+  },
+  {
+   "shot": "S79",
+   "a": 6431,
+   "b": 6495,
+   "t0": 0,
+   "t1": 64,
+   "line": "And here is why doctors sat up."
+  },
+  {
+   "shot": "S80",
+   "a": 6495,
+   "b": 6566,
+   "t0": 0,
+   "t1": 71,
+   "line": "Blood already had a damage marker."
+  },
+  {
+   "shot": "S81",
+   "a": 6566,
+   "b": 6673,
+   "t0": 0,
+   "t1": 107,
+   "line": "Neurofilament light chain. A nerve damage signal."
+  },
+  {
+   "shot": "S82",
+   "a": 6673,
+   "b": 6762,
+   "t0": 0,
+   "t1": 89,
+   "line": "Useful, but it mostly says damage happened."
+  },
+  {
+   "shot": "S83",
+   "a": 6762,
+   "b": 6840,
+   "t0": 0,
+   "t1": 78,
+   "line": "The intron clues added something beyond it."
+  },
+  {
+   "shot": "S84",
+   "a": 6840,
+   "b": 6959,
+   "t0": 0,
+   "t1": 119,
+   "line": "Not just damage. A hint of pace."
+  },
+  {
+   "shot": "S85",
+   "a": 6959,
+   "b": 7037,
+   "t0": 0,
+   "t1": 78,
+   "line": "Then the pattern reached backwards in time."
+  },
+  {
+   "shot": "S86",
+   "a": 7037,
+   "b": 7118,
+   "t0": 0,
+   "t1": 81,
+   "line": "Higher intron abundance in the spinal cord."
+  },
+  {
+   "shot": "S87",
+   "a": 7118,
+   "b": 7204,
+   "t0": 0,
+   "t1": 86,
+   "line": "Those patients developed symptoms earlier."
+  },
+  {
+   "shot": "S88",
+   "a": 7204,
+   "b": 7288,
+   "t0": 0,
+   "t1": 84,
+   "line": "About nine years earlier, on average."
+  },
+  {
+   "shot": "S89",
+   "a": 7288,
+   "b": 7374,
+   "t0": 0,
+   "t1": 86,
+   "line": "Nine years. From discarded code."
+  },
+  {
+   "shot": "S90",
+   "a": 7374,
+   "b": 7486,
+   "t0": 0,
+   "t1": 112,
+   "line": "And stronger intron activity meant faster progression."
+  },
+  {
+   "shot": "S91",
+   "a": 7486,
+   "b": 7554,
+   "t0": 0,
+   "t1": 68,
+   "line": "Relative to the genes they came from."
+  },
+  {
+   "shot": "S92",
+   "a": 7554,
+   "b": 7627,
+   "t0": 0,
+   "t1": 73,
+   "line": "So the whisper carried two messages."
+  },
+  {
+   "shot": "S93",
+   "a": 7627,
+   "b": 7671,
+   "t0": 0,
+   "t1": 44,
+   "line": "When it may have started."
+  },
+  {
+   "shot": "S94",
+   "a": 7671,
+   "b": 7724,
+   "t0": 0,
+   "t1": 53,
+   "line": "And how fast it may run."
+  },
+  {
+   "shot": "S95",
+   "a": 7724,
+   "b": 7784,
+   "t0": 0,
+   "t1": 60,
+   "line": "But why would cut-out code do that?"
+  },
+  {
+   "shot": "S96",
+   "a": 7784,
+   "b": 7882,
+   "t0": 0,
+   "t1": 98,
+   "line": "The answer loops back on itself."
+  },
+  {
+   "shot": "S97",
+   "a": 7882,
+   "b": 7958,
+   "t0": 0,
+   "t1": 76,
+   "line": "Literally. They are called R loops."
+  },
+  {
+   "shot": "S98",
+   "a": 7958,
+   "b": 8045,
+   "t0": 0,
+   "t1": 87,
+   "line": "R N A sticks back onto its own D N A."
+  },
+  {
+   "shot": "S99",
+   "a": 8045,
+   "b": 8124,
+   "t0": 0,
+   "t1": 79,
+   "line": "Like a copy fusing to the original page."
+  },
+  {
+   "shot": "S100",
+   "a": 8124,
+   "b": 8194,
+   "t0": 0,
+   "t1": 70,
+   "line": "These introns are prone to forming them."
+  },
+  {
+   "shot": "S101",
+   "a": 8194,
+   "b": 8294,
+   "t0": 0,
+   "t1": 100,
+   "line": "Sixty-five percent carry loop forming sequences."
+  },
+  {
+   "shot": "S102",
+   "a": 8294,
+   "b": 8386,
+   "t0": 0,
+   "t1": 92,
+   "line": "Other introns? Only nineteen percent."
+  },
+  {
+   "shot": "S103",
+   "a": 8386,
+   "b": 8459,
+   "t0": 0,
+   "t1": 73,
+   "line": "A huge gap, hiding in the junk."
+  },
+  {
+   "shot": "S104",
+   "a": 8459,
+   "b": 8523,
+   "t0": 0,
+   "t1": 64,
+   "line": "Too many R loops can jam the cell."
+  },
+  {
+   "shot": "S105",
+   "a": 8523,
+   "b": 8592,
+   "t0": 0,
+   "t1": 69,
+   "line": "They may even help damage D N A."
+  },
+  {
+   "shot": "S106",
+   "a": 8592,
+   "b": 8680,
+   "t0": 0,
+   "t1": 88,
+   "line": "And in patient blood cells, hybrids rose."
+  },
+  {
+   "shot": "S107",
+   "a": 8680,
+   "b": 8777,
+   "t0": 0,
+   "t1": 97,
+   "line": "R N A stuck to D N A, at repeat regions."
+  },
+  {
+   "shot": "S108",
+   "a": 8777,
+   "b": 8868,
+   "t0": 0,
+   "t1": 91,
+   "line": "The whisper had a physical knot."
+  },
+  {
+   "shot": "S109",
+   "a": 8868,
+   "b": 8926,
+   "t0": 0,
+   "t1": 58,
+   "line": "So who is supposed to untie it?"
+  },
+  {
+   "shot": "S110",
+   "a": 8926,
+   "b": 8999,
+   "t0": 0,
+   "t1": 73,
+   "line": "A protein called S F P Q."
+  },
+  {
+   "shot": "S111",
+   "a": 8999,
+   "b": 9060,
+   "t0": 0,
+   "t1": 61,
+   "line": "Think of it as a guard in the editing room."
+  },
+  {
+   "shot": "S112",
+   "a": 9060,
+   "b": 9131,
+   "t0": 0,
+   "t1": 71,
+   "line": "Keeping those repeat introns in check."
+  },
+  {
+   "shot": "S113",
+   "a": 9131,
+   "b": 9233,
+   "t0": 0,
+   "t1": 102,
+   "line": "Researchers lowered S F P Q in lab neurons."
+  },
+  {
+   "shot": "S114",
+   "a": 9233,
+   "b": 9337,
+   "t0": 0,
+   "t1": 104,
+   "line": "About twenty-five percent of abnormal introns changed."
+  },
+  {
+   "shot": "S115",
+   "a": 9337,
+   "b": 9411,
+   "t0": 0,
+   "t1": 74,
+   "line": "One guard, a quarter of the whisper."
+  },
+  {
+   "shot": "S116",
+   "a": 9411,
+   "b": 9491,
+   "t0": 0,
+   "t1": 80,
+   "line": "Then they depleted two famous suspects."
+  },
+  {
+   "shot": "S117",
+   "a": 9491,
+   "b": 9579,
+   "t0": 0,
+   "t1": 88,
+   "line": "T D P forty-three. And F U S."
+  },
+  {
+   "shot": "S118",
+   "a": 9579,
+   "b": 9643,
+   "t0": 0,
+   "t1": 64,
+   "line": "Both heavily linked to A L S."
+  },
+  {
+   "shot": "S119",
+   "a": 9643,
+   "b": 9718,
+   "t0": 0,
+   "t1": 75,
+   "line": "Their removal changed under one percent."
+  },
+  {
+   "shot": "S120",
+   "a": 9718,
+   "b": 9815,
+   "t0": 0,
+   "t1": 97,
+   "line": "The famous guards barely moved it."
+  },
+  {
+   "shot": "S121",
+   "a": 9815,
+   "b": 9909,
+   "t0": 0,
+   "t1": 94,
+   "line": "When S F P Q falls, repeats switch on."
+  },
+  {
+   "shot": "S122",
+   "a": 9909,
+   "b": 9974,
+   "t0": 0,
+   "t1": 65,
+   "line": "Especially the loop prone ones."
+  },
+  {
+   "shot": "S123",
+   "a": 9974,
+   "b": 10057,
+   "t0": 0,
+   "t1": 83,
+   "line": "Ordinary repeats, becoming disruptive."
+  },
+  {
+   "shot": "S124",
+   "a": 10057,
+   "b": 10140,
+   "t0": 0,
+   "t1": 83,
+   "line": "Not expanded. Just badly guarded."
+  },
+  {
+   "shot": "S125",
+   "a": 10140,
+   "b": 10234,
+   "t0": 0,
+   "t1": 94,
+   "line": "Now, the honest part. Listen closely."
+  },
+  {
+   "shot": "S126",
+   "a": 10234,
+   "b": 10306,
+   "t0": 0,
+   "t1": 72,
+   "line": "This is not a blood test you can order."
+  },
+  {
+   "shot": "S127",
+   "a": 10306,
+   "b": 10395,
+   "t0": 0,
+   "t1": 89,
+   "line": "Not yet. It needs bigger validation."
+  },
+  {
+   "shot": "S128",
+   "a": 10395,
+   "b": 10475,
+   "t0": 0,
+   "t1": 80,
+   "line": "Larger groups, followed into the future."
+  },
+  {
+   "shot": "S129",
+   "a": 10475,
+   "b": 10552,
+   "t0": 0,
+   "t1": 77,
+   "line": "If it holds, care could be tailored."
+  },
+  {
+   "shot": "S130",
+   "a": 10552,
+   "b": 10630,
+   "t0": 0,
+   "t1": 78,
+   "line": "Families could plan with clearer eyes."
+  },
+  {
+   "shot": "S131",
+   "a": 10630,
+   "b": 10710,
+   "t0": 0,
+   "t1": 80,
+   "line": "Trials could group patients by pace."
+  },
+  {
+   "shot": "S132",
+   "a": 10710,
+   "b": 10820,
+   "t0": 0,
+   "t1": 110,
+   "line": "And restoring the guard becomes a target."
+  },
+  {
+   "shot": "S133",
+   "a": 10820,
+   "b": 10880,
+   "t0": 0,
+   "t1": 60,
+   "line": "Which brings us back to your blood."
+  },
+  {
+   "shot": "S134",
+   "a": 10880,
+   "b": 10976,
+   "t0": 0,
+   "t1": 96,
+   "line": "It was never just red. It was carrying mail."
+  },
+  {
+   "shot": "S135",
+   "a": 10976,
+   "b": 11085,
+   "t0": 0,
+   "t1": 109,
+   "line": "Cut-out scenes. Repeats. Eighty clues."
+  },
+  {
+   "shot": "S136",
+   "a": 11085,
+   "b": 11160,
+   "t0": 0,
+   "t1": 75,
+   "line": "Whispering how fast a clock may tick."
+  },
+  {
+   "shot": "S137",
+   "a": 11160,
+   "b": 11209,
+   "t0": 0,
+   "t1": 49,
+   "line": "Would you want to hear that whisper?"
+  },
+  {
+   "shot": "S138",
+   "a": 11209,
+   "b": 11258,
+   "t0": 0,
+   "t1": 49,
+   "line": "Or is not knowing kinder?"
+  },
+  {
+   "shot": "S139",
+   "a": 11258,
+   "b": 11351,
+   "t0": 0,
+   "t1": 93,
+   "line": "Tell me in the comments. Hear it, or not?"
+  },
+  {
+   "shot": "S140",
+   "a": 11351,
+   "b": 11445,
+   "t0": 0,
+   "t1": 94,
+   "line": "Tomorrow: the emptiest galaxy ever found."
+  },
+  {
+   "shot": "S141",
+   "a": 11445,
+   "b": 11529,
+   "t0": 0,
+   "t1": 84,
+   "line": "Almost nothing. For a billion years."
+  },
+  {
+   "shot": "S142",
+   "a": 11529,
+   "b": 11613,
+   "t0": 0,
+   "t1": 84,
+   "line": "Eighty clues today. Emptiness tomorrow."
+  },
+  {
+   "shot": "S143",
+   "a": 11613,
+   "b": 11685,
+   "t0": 0,
+   "t1": 72,
+   "line": "Listen closely."
+  }
+ ],
+ "shots": [
+  {
+   "id": "S1",
+   "size": "medium",
+   "key": 55,
+   "len": 88,
+   "first": 0,
+   "line": "Your blood is whispering. Eighty clues.",
+   "note": "ch0"
+  },
+  {
+   "id": "S2",
+   "size": "close",
+   "key": 60,
+   "len": 96,
+   "first": 88,
+   "line": "Not in words. In tiny scraps of code.",
+   "note": "ch0"
+  },
+  {
+   "id": "S3",
+   "size": "wide",
+   "key": 45,
+   "len": 73,
+   "first": 184,
+   "line": "Scraps your cells were meant to throw away.",
+   "note": "ch0"
+  },
+  {
+   "id": "S4",
+   "size": "medium",
+   "key": 40,
+   "len": 64,
+   "first": 257,
+   "line": "But scientists just learned to listen.",
+   "note": "ch0"
+  },
+  {
+   "id": "S5",
+   "size": "close",
+   "key": 42,
+   "len": 67,
+   "first": 321,
+   "line": "And the whisper may reveal a clock.",
+   "note": "ch0"
+  },
+  {
+   "id": "S6",
+   "size": "insert",
+   "key": 45,
+   "len": 73,
+   "first": 388,
+   "line": "How fast a cruel disease will move.",
+   "note": "ch0"
+  },
+  {
+   "id": "S7",
+   "size": "medium",
+   "key": 65,
+   "len": 105,
+   "first": 461,
+   "line": "Fast. Or slow. Nobody could say.",
+   "note": "ch0"
+  },
+  {
+   "id": "S8",
+   "size": "wide",
+   "key": 40,
+   "len": 65,
+   "first": 566,
+   "line": "Now eighty clues are answering back.",
+   "note": "ch0"
+  },
+  {
+   "id": "S9",
+   "size": "close",
+   "key": 51,
+   "len": 82,
+   "first": 631,
+   "line": "This is a real study. December.",
+   "note": "ch0"
+  },
+  {
+   "id": "S10",
+   "size": "medium",
+   "key": 40,
+   "len": 64,
+   "first": 713,
+   "line": "Published in Nature Neuroscience.",
+   "note": "ch0"
+  },
+  {
+   "id": "S11",
+   "size": "medium",
+   "key": 53,
+   "len": 85,
+   "first": 777,
+   "line": "No crystal ball. No fortune telling.",
+   "note": "ch0"
+  },
+  {
+   "id": "S12",
+   "size": "close",
+   "key": 69,
+   "len": 112,
+   "first": 862,
+   "line": "Just blood, refusing to stay silent.",
+   "note": "ch0"
+  },
+  {
+   "id": "S13",
+   "size": "wide",
+   "key": 51,
+   "len": 83,
+   "first": 974,
+   "line": "First, the disease behind the whisper.",
+   "note": "ch1"
+  },
+  {
+   "id": "S14",
+   "size": "medium",
+   "key": 68,
+   "len": 109,
+   "first": 1057,
+   "line": "A L S. A form of motor neuron disease.",
+   "note": "ch1"
+  },
+  {
+   "id": "S15",
+   "size": "close",
+   "key": 40,
+   "len": 65,
+   "first": 1166,
+   "line": "It steals the nerves that move you.",
+   "note": "ch1"
+  },
+  {
+   "id": "S16",
+   "size": "insert",
+   "key": 76,
+   "len": 123,
+   "first": 1231,
+   "line": "Movement. Speech. Swallowing. Breathing.",
+   "note": "ch1"
+  },
+  {
+   "id": "S17",
+   "size": "medium",
+   "key": 48,
+   "len": 78,
+   "first": 1354,
+   "line": "One by one, those signals fade.",
+   "note": "ch1"
+  },
+  {
+   "id": "S18",
+   "size": "wide",
+   "key": 38,
+   "len": 61,
+   "first": 1432,
+   "line": "But here is the terrifying part.",
+   "note": "ch1"
+  },
+  {
+   "id": "S19",
+   "size": "close",
+   "key": 42,
+   "len": 68,
+   "first": 1493,
+   "line": "Nobody knows how fast it will go.",
+   "note": "ch1"
+  },
+  {
+   "id": "S20",
+   "size": "medium",
+   "key": 47,
+   "len": 76,
+   "first": 1561,
+   "line": "Some people survive under two years.",
+   "note": "ch1"
+  },
+  {
+   "id": "S21",
+   "size": "medium",
+   "key": 42,
+   "len": 67,
+   "first": 1637,
+   "line": "Others live a decade, or more.",
+   "note": "ch1"
+  },
+  {
+   "id": "S22",
+   "size": "close",
+   "key": 66,
+   "len": 107,
+   "first": 1704,
+   "line": "Same diagnosis. Wildly different clocks.",
+   "note": "ch1"
+  },
+  {
+   "id": "S23",
+   "size": "wide",
+   "key": 53,
+   "len": 86,
+   "first": 1811,
+   "line": "Families cannot plan around a question mark.",
+   "note": "ch1"
+  },
+  {
+   "id": "S24",
+   "size": "medium",
+   "key": 66,
+   "len": 107,
+   "first": 1897,
+   "line": "Doctors cannot time care around fog.",
+   "note": "ch1"
+  },
+  {
+   "id": "S25",
+   "size": "close",
+   "key": 37,
+   "len": 60,
+   "first": 2004,
+   "line": "So where would a clue even hide?",
+   "note": "ch2"
+  },
+  {
+   "id": "S26",
+   "size": "insert",
+   "key": 52,
+   "len": 84,
+   "first": 2064,
+   "line": "Inside your genes, there is an editing room.",
+   "note": "ch2"
+  },
+  {
+   "id": "S27",
+   "size": "medium",
+   "key": 56,
+   "len": 91,
+   "first": 2148,
+   "line": "Your cells copy instructions into R N A.",
+   "note": "ch2"
+  },
+  {
+   "id": "S28",
+   "size": "wide",
+   "key": 48,
+   "len": 77,
+   "first": 2239,
+   "line": "Then editors cut out the spare pieces.",
+   "note": "ch2"
+  },
+  {
+   "id": "S29",
+   "size": "close",
+   "key": 47,
+   "len": 76,
+   "first": 2316,
+   "line": "Those cut pieces are called introns.",
+   "note": "ch2"
+  },
+  {
+   "id": "S30",
+   "size": "medium",
+   "key": 60,
+   "len": 97,
+   "first": 2392,
+   "line": "Normally, they are removed. Discarded.",
+   "note": "ch2"
+  },
+  {
+   "id": "S31",
+   "size": "medium",
+   "key": 44,
+   "len": 71,
+   "first": 2489,
+   "line": "Like scenes left on a cutting room floor.",
+   "note": "ch2"
+  },
+  {
+   "id": "S32",
+   "size": "close",
+   "key": 53,
+   "len": 85,
+   "first": 2560,
+   "line": "For years, everyone watched the final film.",
+   "note": "ch2"
+  },
+  {
+   "id": "S33",
+   "size": "wide",
+   "key": 41,
+   "len": 66,
+   "first": 2645,
+   "line": "Almost nobody checked the floor.",
+   "note": "ch2"
+  },
+  {
+   "id": "S34",
+   "size": "medium",
+   "key": 52,
+   "len": 84,
+   "first": 2711,
+   "line": "But some discarded scenes contain repeats.",
+   "note": "ch2"
+  },
+  {
+   "id": "S35",
+   "size": "close",
+   "key": 55,
+   "len": 89,
+   "first": 2795,
+   "line": "Short stretches of code, repeated again.",
+   "note": "ch2"
+  },
+  {
+   "id": "S36",
+   "size": "insert",
+   "key": 76,
+   "len": 123,
+   "first": 2884,
+   "line": "Scientists call them repeat containing introns.",
+   "note": "ch2"
+  },
+  {
+   "id": "S37",
+   "size": "medium",
+   "key": 51,
+   "len": 83,
+   "first": 3007,
+   "line": "Now, one repeat was already famous.",
+   "note": "ch3"
+  },
+  {
+   "id": "S38",
+   "size": "wide",
+   "key": 61,
+   "len": 98,
+   "first": 3090,
+   "line": "One abnormally expanded repeat, in one gene.",
+   "note": "ch3"
+  },
+  {
+   "id": "S39",
+   "size": "close",
+   "key": 58,
+   "len": 93,
+   "first": 3188,
+   "line": "It is the commonest genetic cause of A L S.",
+   "note": "ch3"
+  },
+  {
+   "id": "S40",
+   "size": "medium",
+   "key": 50,
+   "len": 81,
+   "first": 3281,
+   "line": "So everyone stared at that one giant repeat.",
+   "note": "ch3"
+  },
+  {
+   "id": "S41",
+   "size": "medium",
+   "key": 55,
+   "len": 89,
+   "first": 3362,
+   "line": "But thousands of other introns hold repeats too.",
+   "note": "ch3"
+  },
+  {
+   "id": "S42",
+   "size": "close",
+   "key": 69,
+   "len": 111,
+   "first": 3451,
+   "line": "Ordinary repeats. Normal length. Overlooked.",
+   "note": "ch3"
+  },
+  {
+   "id": "S43",
+   "size": "wide",
+   "key": 42,
+   "len": 67,
+   "first": 3562,
+   "line": "What if the ordinary ones were whispering?",
+   "note": "ch3"
+  },
+  {
+   "id": "S44",
+   "size": "medium",
+   "key": 33,
+   "len": 54,
+   "first": 3629,
+   "line": "What if the junk was the message?",
+   "note": "ch3"
+  },
+  {
+   "id": "S45",
+   "size": "close",
+   "key": 42,
+   "len": 68,
+   "first": 3683,
+   "line": "That question launched a huge hunt.",
+   "note": "ch3"
+  },
+  {
+   "id": "S46",
+   "size": "insert",
+   "key": 64,
+   "len": 104,
+   "first": 3751,
+   "line": "Led from Singapore, with collaborators worldwide.",
+   "note": "ch3"
+  },
+  {
+   "id": "S47",
+   "size": "medium",
+   "key": 62,
+   "len": 100,
+   "first": 3855,
+   "line": "Professor Rickie Patani. Doctor Koustav Pal.",
+   "note": "ch3"
+  },
+  {
+   "id": "S48",
+   "size": "wide",
+   "key": 61,
+   "len": 99,
+   "first": 3955,
+   "line": "They went looking in the discarded scenes.",
+   "note": "ch3"
+  },
+  {
+   "id": "S49",
+   "size": "close",
+   "key": 40,
+   "len": 64,
+   "first": 4054,
+   "line": "And they did not look in one place.",
+   "note": "ch4"
+  },
+  {
+   "id": "S50",
+   "size": "medium",
+   "key": 46,
+   "len": 75,
+   "first": 4118,
+   "line": "They grew motor neurons from stem cells.",
+   "note": "ch4"
+  },
+  {
+   "id": "S51",
+   "size": "medium",
+   "key": 53,
+   "len": 86,
+   "first": 4193,
+   "line": "Models from eight hundred twenty-eight patients.",
+   "note": "ch4"
+  },
+  {
+   "id": "S52",
+   "size": "close",
+   "key": 51,
+   "len": 82,
+   "first": 4279,
+   "line": "Then postmortem brain and spinal tissue.",
+   "note": "ch4"
+  },
+  {
+   "id": "S53",
+   "size": "wide",
+   "key": 56,
+   "len": 90,
+   "first": 4361,
+   "line": "One thousand, two hundred fifty-six cases.",
+   "note": "ch4"
+  },
+  {
+   "id": "S54",
+   "size": "medium",
+   "key": 60,
+   "len": 97,
+   "first": 4451,
+   "line": "Two worlds. Dish, and human tissue.",
+   "note": "ch4"
+  },
+  {
+   "id": "S55",
+   "size": "close",
+   "key": 40,
+   "len": 65,
+   "first": 4548,
+   "line": "Would the same whispers appear in both?",
+   "note": "ch4"
+  },
+  {
+   "id": "S56",
+   "size": "insert",
+   "key": 33,
+   "len": 54,
+   "first": 4613,
+   "line": "Around two thirds of them did.",
+   "note": "ch4"
+  },
+  {
+   "id": "S57",
+   "size": "medium",
+   "key": 62,
+   "len": 100,
+   "first": 4667,
+   "line": "Abnormal in inherited and sporadic A L S.",
+   "note": "ch4"
+  },
+  {
+   "id": "S58",
+   "size": "wide",
+   "key": 41,
+   "len": 66,
+   "first": 4767,
+   "line": "Not one rare corner of the disease.",
+   "note": "ch4"
+  },
+  {
+   "id": "S59",
+   "size": "close",
+   "key": 49,
+   "len": 79,
+   "first": 4833,
+   "line": "A pattern, repeating across people.",
+   "note": "ch4"
+  },
+  {
+   "id": "S60",
+   "size": "medium",
+   "key": 61,
+   "len": 98,
+   "first": 4912,
+   "line": "Then came the number. Eighty.",
+   "note": "ch4"
+  },
+  {
+   "id": "S61",
+   "size": "medium",
+   "key": 66,
+   "len": 106,
+   "first": 5010,
+   "line": "Eighty repeat containing introns. One signature.",
+   "note": "ch5"
+  },
+  {
+   "id": "S62",
+   "size": "close",
+   "key": 50,
+   "len": 80,
+   "first": 5116,
+   "line": "Together, they separated two groups.",
+   "note": "ch5"
+  },
+  {
+   "id": "S63",
+   "size": "wide",
+   "key": 45,
+   "len": 72,
+   "first": 5196,
+   "line": "Patients whose disease moved faster.",
+   "note": "ch5"
+  },
+  {
+   "id": "S64",
+   "size": "medium",
+   "key": 47,
+   "len": 76,
+   "first": 5268,
+   "line": "And patients whose disease moved slower.",
+   "note": "ch5"
+  },
+  {
+   "id": "S65",
+   "size": "close",
+   "key": 45,
+   "len": 72,
+   "first": 5344,
+   "line": "But that was tissue and lab cells.",
+   "note": "ch5"
+  },
+  {
+   "id": "S66",
+   "size": "insert",
+   "key": 36,
+   "len": 58,
+   "first": 5416,
+   "line": "Could a simple blood sample hear it?",
+   "note": "ch5"
+  },
+  {
+   "id": "S67",
+   "size": "medium",
+   "key": 41,
+   "len": 66,
+   "first": 5474,
+   "line": "So they tested an independent group.",
+   "note": "ch5"
+  },
+  {
+   "id": "S68",
+   "size": "wide",
+   "key": 51,
+   "len": 82,
+   "first": 5540,
+   "line": "Blood from two hundred twenty-six patients.",
+   "note": "ch5"
+  },
+  {
+   "id": "S69",
+   "size": "close",
+   "key": 41,
+   "len": 66,
+   "first": 5622,
+   "line": "People the signature had never seen.",
+   "note": "ch5"
+  },
+  {
+   "id": "S70",
+   "size": "medium",
+   "key": 37,
+   "len": 59,
+   "first": 5688,
+   "line": "And the whisper held up in blood.",
+   "note": "ch5"
+  },
+  {
+   "id": "S71",
+   "size": "medium",
+   "key": 39,
+   "len": 63,
+   "first": 5747,
+   "line": "The discarded scenes were travelling.",
+   "note": "ch5"
+  },
+  {
+   "id": "S72",
+   "size": "close",
+   "key": 64,
+   "len": 104,
+   "first": 5810,
+   "line": "From spinal cord, to a blood tube.",
+   "note": "ch5"
+  },
+  {
+   "id": "S73",
+   "size": "wide",
+   "key": 61,
+   "len": 98,
+   "first": 5914,
+   "line": "Wait. It gets stranger, and smaller.",
+   "note": "ch6"
+  },
+  {
+   "id": "S74",
+   "size": "medium",
+   "key": 56,
+   "len": 91,
+   "first": 6012,
+   "line": "These introns also spawn micro R N As.",
+   "note": "ch6"
+  },
+  {
+   "id": "S75",
+   "size": "close",
+   "key": 55,
+   "len": 88,
+   "first": 6103,
+   "line": "Tiny molecules that tune gene activity.",
+   "note": "ch6"
+  },
+  {
+   "id": "S76",
+   "size": "insert",
+   "key": 47,
+   "len": 76,
+   "first": 6191,
+   "line": "The team examined blood plasma next.",
+   "note": "ch6"
+  },
+  {
+   "id": "S77",
+   "size": "medium",
+   "key": 48,
+   "len": 77,
+   "first": 6267,
+   "line": "Two hundred forty-four patients this time.",
+   "note": "ch6"
+  },
+  {
+   "id": "S78",
+   "size": "wide",
+   "key": 54,
+   "len": 87,
+   "first": 6344,
+   "line": "Again, fast and slow separated.",
+   "note": "ch6"
+  },
+  {
+   "id": "S79",
+   "size": "close",
+   "key": 40,
+   "len": 64,
+   "first": 6431,
+   "line": "And here is why doctors sat up.",
+   "note": "ch6"
+  },
+  {
+   "id": "S80",
+   "size": "medium",
+   "key": 44,
+   "len": 71,
+   "first": 6495,
+   "line": "Blood already had a damage marker.",
+   "note": "ch6"
+  },
+  {
+   "id": "S81",
+   "size": "medium",
+   "key": 66,
+   "len": 107,
+   "first": 6566,
+   "line": "Neurofilament light chain. A nerve damage signal.",
+   "note": "ch6"
+  },
+  {
+   "id": "S82",
+   "size": "close",
+   "key": 55,
+   "len": 89,
+   "first": 6673,
+   "line": "Useful, but it mostly says damage happened.",
+   "note": "ch6"
+  },
+  {
+   "id": "S83",
+   "size": "wide",
+   "key": 48,
+   "len": 78,
+   "first": 6762,
+   "line": "The intron clues added something beyond it.",
+   "note": "ch6"
+  },
+  {
+   "id": "S84",
+   "size": "medium",
+   "key": 74,
+   "len": 119,
+   "first": 6840,
+   "line": "Not just damage. A hint of pace.",
+   "note": "ch6"
+  },
+  {
+   "id": "S85",
+   "size": "close",
+   "key": 48,
+   "len": 78,
+   "first": 6959,
+   "line": "Then the pattern reached backwards in time.",
+   "note": "ch7"
+  },
+  {
+   "id": "S86",
+   "size": "insert",
+   "key": 50,
+   "len": 81,
+   "first": 7037,
+   "line": "Higher intron abundance in the spinal cord.",
+   "note": "ch7"
+  },
+  {
+   "id": "S87",
+   "size": "medium",
+   "key": 53,
+   "len": 86,
+   "first": 7118,
+   "line": "Those patients developed symptoms earlier.",
+   "note": "ch7"
+  },
+  {
+   "id": "S88",
+   "size": "wide",
+   "key": 52,
+   "len": 84,
+   "first": 7204,
+   "line": "About nine years earlier, on average.",
+   "note": "ch7"
+  },
+  {
+   "id": "S89",
+   "size": "close",
+   "key": 53,
+   "len": 86,
+   "first": 7288,
+   "line": "Nine years. From discarded code.",
+   "note": "ch7"
+  },
+  {
+   "id": "S90",
+   "size": "medium",
+   "key": 69,
+   "len": 112,
+   "first": 7374,
+   "line": "And stronger intron activity meant faster progression.",
+   "note": "ch7"
+  },
+  {
+   "id": "S91",
+   "size": "medium",
+   "key": 42,
+   "len": 68,
+   "first": 7486,
+   "line": "Relative to the genes they came from.",
+   "note": "ch7"
+  },
+  {
+   "id": "S92",
+   "size": "close",
+   "key": 45,
+   "len": 73,
+   "first": 7554,
+   "line": "So the whisper carried two messages.",
+   "note": "ch7"
+  },
+  {
+   "id": "S93",
+   "size": "wide",
+   "key": 27,
+   "len": 44,
+   "first": 7627,
+   "line": "When it may have started.",
+   "note": "ch7"
+  },
+  {
+   "id": "S94",
+   "size": "medium",
+   "key": 33,
+   "len": 53,
+   "first": 7671,
+   "line": "And how fast it may run.",
+   "note": "ch7"
+  },
+  {
+   "id": "S95",
+   "size": "close",
+   "key": 37,
+   "len": 60,
+   "first": 7724,
+   "line": "But why would cut-out code do that?",
+   "note": "ch7"
+  },
+  {
+   "id": "S96",
+   "size": "insert",
+   "key": 61,
+   "len": 98,
+   "first": 7784,
+   "line": "The answer loops back on itself.",
+   "note": "ch7"
+  },
+  {
+   "id": "S97",
+   "size": "medium",
+   "key": 47,
+   "len": 76,
+   "first": 7882,
+   "line": "Literally. They are called R loops.",
+   "note": "ch8"
+  },
+  {
+   "id": "S98",
+   "size": "wide",
+   "key": 54,
+   "len": 87,
+   "first": 7958,
+   "line": "R N A sticks back onto its own D N A.",
+   "note": "ch8"
+  },
+  {
+   "id": "S99",
+   "size": "close",
+   "key": 49,
+   "len": 79,
+   "first": 8045,
+   "line": "Like a copy fusing to the original page.",
+   "note": "ch8"
+  },
+  {
+   "id": "S100",
+   "size": "medium",
+   "key": 43,
+   "len": 70,
+   "first": 8124,
+   "line": "These introns are prone to forming them.",
+   "note": "ch8"
+  },
+  {
+   "id": "S101",
+   "size": "medium",
+   "key": 62,
+   "len": 100,
+   "first": 8194,
+   "line": "Sixty-five percent carry loop forming sequences.",
+   "note": "ch8"
+  },
+  {
+   "id": "S102",
+   "size": "close",
+   "key": 57,
+   "len": 92,
+   "first": 8294,
+   "line": "Other introns? Only nineteen percent.",
+   "note": "ch8"
+  },
+  {
+   "id": "S103",
+   "size": "wide",
+   "key": 45,
+   "len": 73,
+   "first": 8386,
+   "line": "A huge gap, hiding in the junk.",
+   "note": "ch8"
+  },
+  {
+   "id": "S104",
+   "size": "medium",
+   "key": 40,
+   "len": 64,
+   "first": 8459,
+   "line": "Too many R loops can jam the cell.",
+   "note": "ch8"
+  },
+  {
+   "id": "S105",
+   "size": "close",
+   "key": 43,
+   "len": 69,
+   "first": 8523,
+   "line": "They may even help damage D N A.",
+   "note": "ch8"
+  },
+  {
+   "id": "S106",
+   "size": "insert",
+   "key": 55,
+   "len": 88,
+   "first": 8592,
+   "line": "And in patient blood cells, hybrids rose.",
+   "note": "ch8"
+  },
+  {
+   "id": "S107",
+   "size": "medium",
+   "key": 60,
+   "len": 97,
+   "first": 8680,
+   "line": "R N A stuck to D N A, at repeat regions.",
+   "note": "ch8"
+  },
+  {
+   "id": "S108",
+   "size": "wide",
+   "key": 56,
+   "len": 91,
+   "first": 8777,
+   "line": "The whisper had a physical knot.",
+   "note": "ch8"
+  },
+  {
+   "id": "S109",
+   "size": "close",
+   "key": 36,
+   "len": 58,
+   "first": 8868,
+   "line": "So who is supposed to untie it?",
+   "note": "ch9"
+  },
+  {
+   "id": "S110",
+   "size": "medium",
+   "key": 45,
+   "len": 73,
+   "first": 8926,
+   "line": "A protein called S F P Q.",
+   "note": "ch9"
+  },
+  {
+   "id": "S111",
+   "size": "medium",
+   "key": 38,
+   "len": 61,
+   "first": 8999,
+   "line": "Think of it as a guard in the editing room.",
+   "note": "ch9"
+  },
+  {
+   "id": "S112",
+   "size": "close",
+   "key": 44,
+   "len": 71,
+   "first": 9060,
+   "line": "Keeping those repeat introns in check.",
+   "note": "ch9"
+  },
+  {
+   "id": "S113",
+   "size": "wide",
+   "key": 63,
+   "len": 102,
+   "first": 9131,
+   "line": "Researchers lowered S F P Q in lab neurons.",
+   "note": "ch9"
+  },
+  {
+   "id": "S114",
+   "size": "medium",
+   "key": 64,
+   "len": 104,
+   "first": 9233,
+   "line": "About twenty-five percent of abnormal introns changed.",
+   "note": "ch9"
+  },
+  {
+   "id": "S115",
+   "size": "close",
+   "key": 46,
+   "len": 74,
+   "first": 9337,
+   "line": "One guard, a quarter of the whisper.",
+   "note": "ch9"
+  },
+  {
+   "id": "S116",
+   "size": "insert",
+   "key": 50,
+   "len": 80,
+   "first": 9411,
+   "line": "Then they depleted two famous suspects.",
+   "note": "ch9"
+  },
+  {
+   "id": "S117",
+   "size": "medium",
+   "key": 55,
+   "len": 88,
+   "first": 9491,
+   "line": "T D P forty-three. And F U S.",
+   "note": "ch9"
+  },
+  {
+   "id": "S118",
+   "size": "wide",
+   "key": 40,
+   "len": 64,
+   "first": 9579,
+   "line": "Both heavily linked to A L S.",
+   "note": "ch9"
+  },
+  {
+   "id": "S119",
+   "size": "close",
+   "key": 46,
+   "len": 75,
+   "first": 9643,
+   "line": "Their removal changed under one percent.",
+   "note": "ch9"
+  },
+  {
+   "id": "S120",
+   "size": "medium",
+   "key": 60,
+   "len": 97,
+   "first": 9718,
+   "line": "The famous guards barely moved it.",
+   "note": "ch9"
+  },
+  {
+   "id": "S121",
+   "size": "medium",
+   "key": 58,
+   "len": 94,
+   "first": 9815,
+   "line": "When S F P Q falls, repeats switch on.",
+   "note": "ch10"
+  },
+  {
+   "id": "S122",
+   "size": "close",
+   "key": 40,
+   "len": 65,
+   "first": 9909,
+   "line": "Especially the loop prone ones.",
+   "note": "ch10"
+  },
+  {
+   "id": "S123",
+   "size": "wide",
+   "key": 51,
+   "len": 83,
+   "first": 9974,
+   "line": "Ordinary repeats, becoming disruptive.",
+   "note": "ch10"
+  },
+  {
+   "id": "S124",
+   "size": "medium",
+   "key": 51,
+   "len": 83,
+   "first": 10057,
+   "line": "Not expanded. Just badly guarded.",
+   "note": "ch10"
+  },
+  {
+   "id": "S125",
+   "size": "close",
+   "key": 58,
+   "len": 94,
+   "first": 10140,
+   "line": "Now, the honest part. Listen closely.",
+   "note": "ch10"
+  },
+  {
+   "id": "S126",
+   "size": "insert",
+   "key": 45,
+   "len": 72,
+   "first": 10234,
+   "line": "This is not a blood test you can order.",
+   "note": "ch10"
+  },
+  {
+   "id": "S127",
+   "size": "medium",
+   "key": 55,
+   "len": 89,
+   "first": 10306,
+   "line": "Not yet. It needs bigger validation.",
+   "note": "ch10"
+  },
+  {
+   "id": "S128",
+   "size": "wide",
+   "key": 50,
+   "len": 80,
+   "first": 10395,
+   "line": "Larger groups, followed into the future.",
+   "note": "ch10"
+  },
+  {
+   "id": "S129",
+   "size": "close",
+   "key": 48,
+   "len": 77,
+   "first": 10475,
+   "line": "If it holds, care could be tailored.",
+   "note": "ch10"
+  },
+  {
+   "id": "S130",
+   "size": "medium",
+   "key": 48,
+   "len": 78,
+   "first": 10552,
+   "line": "Families could plan with clearer eyes.",
+   "note": "ch10"
+  },
+  {
+   "id": "S131",
+   "size": "medium",
+   "key": 50,
+   "len": 80,
+   "first": 10630,
+   "line": "Trials could group patients by pace.",
+   "note": "ch10"
+  },
+  {
+   "id": "S132",
+   "size": "close",
+   "key": 68,
+   "len": 110,
+   "first": 10710,
+   "line": "And restoring the guard becomes a target.",
+   "note": "ch10"
+  },
+  {
+   "id": "S133",
+   "size": "wide",
+   "key": 37,
+   "len": 60,
+   "first": 10820,
+   "line": "Which brings us back to your blood.",
+   "note": "ch11"
+  },
+  {
+   "id": "S134",
+   "size": "medium",
+   "key": 60,
+   "len": 96,
+   "first": 10880,
+   "line": "It was never just red. It was carrying mail.",
+   "note": "ch11"
+  },
+  {
+   "id": "S135",
+   "size": "close",
+   "key": 68,
+   "len": 109,
+   "first": 10976,
+   "line": "Cut-out scenes. Repeats. Eighty clues.",
+   "note": "ch11"
+  },
+  {
+   "id": "S136",
+   "size": "insert",
+   "key": 46,
+   "len": 75,
+   "first": 11085,
+   "line": "Whispering how fast a clock may tick.",
+   "note": "ch11"
+  },
+  {
+   "id": "S137",
+   "size": "medium",
+   "key": 30,
+   "len": 49,
+   "first": 11160,
+   "line": "Would you want to hear that whisper?",
+   "note": "ch11"
+  },
+  {
+   "id": "S138",
+   "size": "wide",
+   "key": 30,
+   "len": 49,
+   "first": 11209,
+   "line": "Or is not knowing kinder?",
+   "note": "ch11"
+  },
+  {
+   "id": "S139",
+   "size": "close",
+   "key": 58,
+   "len": 93,
+   "first": 11258,
+   "line": "Tell me in the comments. Hear it, or not?",
+   "note": "ch11"
+  },
+  {
+   "id": "S140",
+   "size": "medium",
+   "key": 58,
+   "len": 94,
+   "first": 11351,
+   "line": "Tomorrow: the emptiest galaxy ever found.",
+   "note": "ch11"
+  },
+  {
+   "id": "S141",
+   "size": "medium",
+   "key": 52,
+   "len": 84,
+   "first": 11445,
+   "line": "Almost nothing. For a billion years.",
+   "note": "ch11"
+  },
+  {
+   "id": "S142",
+   "size": "close",
+   "key": 52,
+   "len": 84,
+   "first": 11529,
+   "line": "Eighty clues today. Emptiness tomorrow.",
+   "note": "ch11"
+  },
+  {
+   "id": "S143",
+   "size": "wide",
+   "key": 45,
+   "len": 72,
+   "first": 11613,
+   "line": "Listen closely.",
+   "note": "ch11"
+  }
+ ],
+ "fx": [],
+ "audio": {
+  "voice": "blood80/voice.wav",
+  "sfx": "blood80/sfx.wav",
+  "music": "blood80/music.wav",
+  "voiceVol": 1,
+  "sfxVol": 1,
+  "musicVol": 1
+ }
+}
