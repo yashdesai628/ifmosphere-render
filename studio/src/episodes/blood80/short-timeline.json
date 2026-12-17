@@ -1,0 +1,274 @@
+{
+ "slug": "blood80",
+ "title": "WHAT IF YOUR BLOOD WHISPERED 80 CLUES?",
+ "fps": 30,
+ "total": 1140,
+ "segments": [
+  {
+   "shot": "S1",
+   "a": 0,
+   "b": 81,
+   "t0": 0,
+   "t1": 81,
+   "line": "Your blood is whispering. Eighty clues."
+  },
+  {
+   "shot": "S2",
+   "a": 81,
+   "b": 143,
+   "t0": 0,
+   "t1": 62,
+   "line": "Scraps your cells meant to throw away."
+  },
+  {
+   "shot": "S3",
+   "a": 143,
+   "b": 223,
+   "t0": 0,
+   "t1": 80,
+   "line": "In A L S, nobody knows the speed."
+  },
+  {
+   "shot": "S4",
+   "a": 223,
+   "b": 305,
+   "t0": 0,
+   "t1": 82,
+   "line": "Under two years. Or a decade plus."
+  },
+  {
+   "shot": "S5",
+   "a": 305,
+   "b": 373,
+   "t0": 0,
+   "t1": 68,
+   "line": "Scientists checked the discarded code."
+  },
+  {
+   "shot": "S6",
+   "a": 373,
+   "b": 436,
+   "t0": 0,
+   "t1": 63,
+   "line": "Eight hundred twenty-eight lab models."
+  },
+  {
+   "shot": "S7",
+   "a": 436,
+   "b": 521,
+   "t0": 0,
+   "t1": 85,
+   "line": "One thousand, two hundred fifty-six tissues."
+  },
+  {
+   "shot": "S8",
+   "a": 521,
+   "b": 597,
+   "t0": 0,
+   "t1": 76,
+   "line": "Eighty introns separated fast from slow."
+  },
+  {
+   "shot": "S9",
+   "a": 597,
+   "b": 683,
+   "t0": 0,
+   "t1": 86,
+   "line": "Then blood from two hundred twenty-six patients."
+  },
+  {
+   "shot": "S10",
+   "a": 683,
+   "b": 736,
+   "t0": 0,
+   "t1": 53,
+   "line": "The whisper held up in blood."
+  },
+  {
+   "shot": "S11",
+   "a": 736,
+   "b": 836,
+   "t0": 0,
+   "t1": 100,
+   "line": "A guard protein, S F P Q, keeps them quiet."
+  },
+  {
+   "shot": "S12",
+   "a": 836,
+   "b": 906,
+   "t0": 0,
+   "t1": 70,
+   "line": "Lose the guard, repeats switch on."
+  },
+  {
+   "shot": "S13",
+   "a": 906,
+   "b": 994,
+   "t0": 0,
+   "t1": 88,
+   "line": "Not a test yet. Validation comes next."
+  },
+  {
+   "shot": "S14",
+   "a": 994,
+   "b": 1038,
+   "t0": 0,
+   "t1": 44,
+   "line": "Would you want to hear your eighty?"
+  },
+  {
+   "shot": "S15",
+   "a": 1038,
+   "b": 1140,
+   "t0": 0,
+   "t1": 102,
+   "line": "Full film on the channel. Listen closely."
+  }
+ ],
+ "shots": [
+  {
+   "id": "S1",
+   "size": "medium",
+   "key": 50,
+   "len": 81,
+   "first": 0,
+   "line": "Your blood is whispering. Eighty clues.",
+   "note": "ch0"
+  },
+  {
+   "id": "S2",
+   "size": "close",
+   "key": 38,
+   "len": 62,
+   "first": 81,
+   "line": "Scraps your cells meant to throw away.",
+   "note": "ch0"
+  },
+  {
+   "id": "S3",
+   "size": "wide",
+   "key": 50,
+   "len": 80,
+   "first": 143,
+   "line": "In A L S, nobody knows the speed.",
+   "note": "ch0"
+  },
+  {
+   "id": "S4",
+   "size": "medium",
+   "key": 51,
+   "len": 82,
+   "first": 223,
+   "line": "Under two years. Or a decade plus.",
+   "note": "ch0"
+  },
+  {
+   "id": "S5",
+   "size": "close",
+   "key": 42,
+   "len": 68,
+   "first": 305,
+   "line": "Scientists checked the discarded code.",
+   "note": "ch0"
+  },
+  {
+   "id": "S6",
+   "size": "insert",
+   "key": 39,
+   "len": 63,
+   "first": 373,
+   "line": "Eight hundred twenty-eight lab models.",
+   "note": "ch0"
+  },
+  {
+   "id": "S7",
+   "size": "medium",
+   "key": 53,
+   "len": 85,
+   "first": 436,
+   "line": "One thousand, two hundred fifty-six tissues.",
+   "note": "ch0"
+  },
+  {
+   "id": "S8",
+   "size": "wide",
+   "key": 47,
+   "len": 76,
+   "first": 521,
+   "line": "Eighty introns separated fast from slow.",
+   "note": "ch0"
+  },
+  {
+   "id": "S9",
+   "size": "close",
+   "key": 53,
+   "len": 86,
+   "first": 597,
+   "line": "Then blood from two hundred twenty-six patients.",
+   "note": "ch0"
+  },
+  {
+   "id": "S10",
+   "size": "medium",
+   "key": 33,
+   "len": 53,
+   "first": 683,
+   "line": "The whisper held up in blood.",
+   "note": "ch0"
+  },
+  {
+   "id": "S11",
+   "size": "medium",
+   "key": 62,
+   "len": 100,
+   "first": 736,
+   "line": "A guard protein, S F P Q, keeps them quiet.",
+   "note": "ch0"
+  },
+  {
+   "id": "S12",
+   "size": "close",
+   "key": 43,
+   "len": 70,
+   "first": 836,
+   "line": "Lose the guard, repeats switch on.",
+   "note": "ch0"
+  },
+  {
+   "id": "S13",
+   "size": "wide",
+   "key": 55,
+   "len": 88,
+   "first": 906,
+   "line": "Not a test yet. Validation comes next.",
+   "note": "ch0"
+  },
+  {
+   "id": "S14",
+   "size": "medium",
+   "key": 27,
+   "len": 44,
+   "first": 994,
+   "line": "Would you want to hear your eighty?",
+   "note": "ch0"
+  },
+  {
+   "id": "S15",
+   "size": "close",
+   "key": 63,
+   "len": 102,
+   "first": 1038,
+   "line": "Full film on the channel. Listen closely.",
+   "note": "ch0"
+  }
+ ],
+ "fx": [],
+ "audio": {
+  "voice": "blood80/short-voice.wav",
+  "sfx": "blood80/short-sfx.wav",
+  "music": "blood80/short-music.wav",
+  "voiceVol": 1,
+  "sfxVol": 1,
+  "musicVol": 1
+ }
+}
