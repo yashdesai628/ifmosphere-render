@@ -1,0 +1,2475 @@
+{
+ "slug": "galaxy10k",
+ "title": "WHAT IF YOUR GALAXY HAD ONLY 10,000 STARS?",
+ "fps": 30,
+ "total": 11967,
+ "segments": [
+  {
+   "shot": "S1",
+   "a": 0,
+   "b": 91,
+   "t0": 0,
+   "t1": 91,
+   "line": "Your galaxy has hundreds of billions of stars."
+  },
+  {
+   "shot": "S2",
+   "a": 91,
+   "b": 176,
+   "t0": 0,
+   "t1": 85,
+   "line": "This one has ten thousand. Maybe fewer."
+  },
+  {
+   "shot": "S3",
+   "a": 176,
+   "b": 272,
+   "t0": 0,
+   "t1": 96,
+   "line": "Ten thousand stars. That is the whole galaxy."
+  },
+  {
+   "shot": "S4",
+   "a": 272,
+   "b": 323,
+   "t0": 0,
+   "t1": 51,
+   "line": "And almost nothing else in it."
+  },
+  {
+   "shot": "S5",
+   "a": 323,
+   "b": 403,
+   "t0": 0,
+   "t1": 80,
+   "line": "Carbon there is eleven thousand times rarer."
+  },
+  {
+   "shot": "S6",
+   "a": 403,
+   "b": 465,
+   "t0": 0,
+   "t1": 62,
+   "line": "Rarer than in our own Solar System."
+  },
+  {
+   "shot": "S7",
+   "a": 465,
+   "b": 554,
+   "t0": 0,
+   "t1": 89,
+   "line": "Astronomers call it the emptiest galaxy found."
+  },
+  {
+   "shot": "S8",
+   "a": 554,
+   "b": 618,
+   "t0": 0,
+   "t1": 64,
+   "line": "But empty is not quite the word."
+  },
+  {
+   "shot": "S9",
+   "a": 618,
+   "b": 693,
+   "t0": 0,
+   "t1": 75,
+   "line": "It is pure. Dangerously pure."
+  },
+  {
+   "shot": "S10",
+   "a": 693,
+   "b": 766,
+   "t0": 0,
+   "t1": 73,
+   "line": "So pure, it cannot make a Sun."
+  },
+  {
+   "shot": "S11",
+   "a": 766,
+   "b": 840,
+   "t0": 0,
+   "t1": 74,
+   "line": "This is real. Published this week."
+  },
+  {
+   "shot": "S12",
+   "a": 840,
+   "b": 951,
+   "t0": 0,
+   "t1": 111,
+   "line": "In Nature. And it should not exist."
+  },
+  {
+   "shot": "S13",
+   "a": 951,
+   "b": 1041,
+   "t0": 0,
+   "t1": 90,
+   "line": "First, look at home. The Milky Way."
+  },
+  {
+   "shot": "S14",
+   "a": 1041,
+   "b": 1118,
+   "t0": 0,
+   "t1": 77,
+   "line": "One hundred to four hundred billion stars."
+  },
+  {
+   "shot": "S15",
+   "a": 1118,
+   "b": 1208,
+   "t0": 0,
+   "t1": 90,
+   "line": "Crowded. Bright. Chemically rich."
+  },
+  {
+   "shot": "S16",
+   "a": 1208,
+   "b": 1260,
+   "t0": 0,
+   "t1": 52,
+   "line": "You have heard we are stardust."
+  },
+  {
+   "shot": "S17",
+   "a": 1260,
+   "b": 1338,
+   "t0": 0,
+   "t1": 78,
+   "line": "It sounds poetic. It is literal."
+  },
+  {
+   "shot": "S18",
+   "a": 1338,
+   "b": 1419,
+   "t0": 0,
+   "t1": 81,
+   "line": "The carbon in your body was forged in stars."
+  },
+  {
+   "shot": "S19",
+   "a": 1419,
+   "b": 1509,
+   "t0": 0,
+   "t1": 90,
+   "line": "The oxygen you breathe. The iron in blood."
+  },
+  {
+   "shot": "S20",
+   "a": 1509,
+   "b": 1582,
+   "t0": 0,
+   "t1": 73,
+   "line": "All of it cooked inside ancient stars."
+  },
+  {
+   "shot": "S21",
+   "a": 1582,
+   "b": 1660,
+   "t0": 0,
+   "t1": 78,
+   "line": "Then blasted out when those stars exploded."
+  },
+  {
+   "shot": "S22",
+   "a": 1660,
+   "b": 1729,
+   "t0": 0,
+   "t1": 69,
+   "line": "Astronomers call all of it metals."
+  },
+  {
+   "shot": "S23",
+   "a": 1729,
+   "b": 1854,
+   "t0": 0,
+   "t1": 125,
+   "line": "Carbon, oxygen, iron. Everything heavier than helium."
+  },
+  {
+   "shot": "S24",
+   "a": 1854,
+   "b": 1961,
+   "t0": 0,
+   "t1": 107,
+   "line": "Now imagine a galaxy with almost none."
+  },
+  {
+   "shot": "S25",
+   "a": 1961,
+   "b": 2033,
+   "t0": 0,
+   "t1": 72,
+   "line": "Rewind to before any stars existed."
+  },
+  {
+   "shot": "S26",
+   "a": 2033,
+   "b": 2116,
+   "t0": 0,
+   "t1": 83,
+   "line": "The early universe had two ingredients."
+  },
+  {
+   "shot": "S27",
+   "a": 2116,
+   "b": 2204,
+   "t0": 0,
+   "t1": 88,
+   "line": "Hydrogen. And helium. That was it."
+  },
+  {
+   "shot": "S28",
+   "a": 2204,
+   "b": 2307,
+   "t0": 0,
+   "t1": 103,
+   "line": "No carbon. No oxygen. No iron."
+  },
+  {
+   "shot": "S29",
+   "a": 2307,
+   "b": 2406,
+   "t0": 0,
+   "t1": 99,
+   "line": "No planets. No rocks. No you."
+  },
+  {
+   "shot": "S30",
+   "a": 2406,
+   "b": 2478,
+   "t0": 0,
+   "t1": 72,
+   "line": "Just gas, drifting in the dark."
+  },
+  {
+   "shot": "S31",
+   "a": 2478,
+   "b": 2555,
+   "t0": 0,
+   "t1": 77,
+   "line": "The first stars formed from that gas."
+  },
+  {
+   "shot": "S32",
+   "a": 2555,
+   "b": 2623,
+   "t0": 0,
+   "t1": 68,
+   "line": "Less than a tenth of a billion years in."
+  },
+  {
+   "shot": "S33",
+   "a": 2623,
+   "b": 2703,
+   "t0": 0,
+   "t1": 80,
+   "line": "They fused hydrogen into heavier elements."
+  },
+  {
+   "shot": "S34",
+   "a": 2703,
+   "b": 2774,
+   "t0": 0,
+   "t1": 71,
+   "line": "Then they died, and seeded space."
+  },
+  {
+   "shot": "S35",
+   "a": 2774,
+   "b": 2870,
+   "t0": 0,
+   "t1": 96,
+   "line": "Generation after generation, space got richer."
+  },
+  {
+   "shot": "S36",
+   "a": 2870,
+   "b": 2976,
+   "t0": 0,
+   "t1": 106,
+   "line": "Which makes this galaxy a time capsule."
+  },
+  {
+   "shot": "S37",
+   "a": 2976,
+   "b": 3039,
+   "t0": 0,
+   "t1": 63,
+   "line": "But why do metals matter so much?"
+  },
+  {
+   "shot": "S38",
+   "a": 3039,
+   "b": 3126,
+   "t0": 0,
+   "t1": 87,
+   "line": "Picture a gas cloud collapsing into a star."
+  },
+  {
+   "shot": "S39",
+   "a": 3126,
+   "b": 3193,
+   "t0": 0,
+   "t1": 67,
+   "line": "As it squeezes, it heats up."
+  },
+  {
+   "shot": "S40",
+   "a": 3193,
+   "b": 3286,
+   "t0": 0,
+   "t1": 93,
+   "line": "Hot gas pushes back. Collapse stalls."
+  },
+  {
+   "shot": "S41",
+   "a": 3286,
+   "b": 3355,
+   "t0": 0,
+   "t1": 69,
+   "line": "To keep shrinking, it must shed heat."
+  },
+  {
+   "shot": "S42",
+   "a": 3355,
+   "b": 3429,
+   "t0": 0,
+   "t1": 74,
+   "line": "Carbon and oxygen are the radiator."
+  },
+  {
+   "shot": "S43",
+   "a": 3429,
+   "b": 3510,
+   "t0": 0,
+   "t1": 81,
+   "line": "Their electrons get excited by collisions."
+  },
+  {
+   "shot": "S44",
+   "a": 3510,
+   "b": 3575,
+   "t0": 0,
+   "t1": 65,
+   "line": "Then they radiate that energy away."
+  },
+  {
+   "shot": "S45",
+   "a": 3575,
+   "b": 3662,
+   "t0": 0,
+   "t1": 87,
+   "line": "Cool gas can fragment into smaller clumps."
+  },
+  {
+   "shot": "S46",
+   "a": 3662,
+   "b": 3754,
+   "t0": 0,
+   "t1": 92,
+   "line": "Small clumps become small, long-lived stars."
+  },
+  {
+   "shot": "S47",
+   "a": 3754,
+   "b": 3833,
+   "t0": 0,
+   "t1": 79,
+   "line": "Like our Sun. Like most stars you know."
+  },
+  {
+   "shot": "S48",
+   "a": 3833,
+   "b": 3953,
+   "t0": 0,
+   "t1": 120,
+   "line": "Remove the radiator, and everything changes."
+  },
+  {
+   "shot": "S49",
+   "a": 3953,
+   "b": 4015,
+   "t0": 0,
+   "t1": 62,
+   "line": "Here is the cosmic chicken and egg."
+  },
+  {
+   "shot": "S50",
+   "a": 4015,
+   "b": 4094,
+   "t0": 0,
+   "t1": 79,
+   "line": "No carbon, no efficient star formation."
+  },
+  {
+   "shot": "S51",
+   "a": 4094,
+   "b": 4173,
+   "t0": 0,
+   "t1": 79,
+   "line": "No stars, no carbon ever gets made."
+  },
+  {
+   "shot": "S52",
+   "a": 4173,
+   "b": 4243,
+   "t0": 0,
+   "t1": 70,
+   "line": "So how did the first stars form at all?"
+  },
+  {
+   "shot": "S53",
+   "a": 4243,
+   "b": 4334,
+   "t0": 0,
+   "t1": 91,
+   "line": "Badly. Enormously. All at once."
+  },
+  {
+   "shot": "S54",
+   "a": 4334,
+   "b": 4430,
+   "t0": 0,
+   "t1": 96,
+   "line": "Without cooling, only huge clouds could collapse."
+  },
+  {
+   "shot": "S55",
+   "a": 4430,
+   "b": 4497,
+   "t0": 0,
+   "t1": 67,
+   "line": "Huge clouds made huge stars."
+  },
+  {
+   "shot": "S56",
+   "a": 4497,
+   "b": 4553,
+   "t0": 0,
+   "t1": 56,
+   "line": "Far more massive than our Sun."
+  },
+  {
+   "shot": "S57",
+   "a": 4553,
+   "b": 4631,
+   "t0": 0,
+   "t1": 78,
+   "line": "They burned bright. They died fast."
+  },
+  {
+   "shot": "S58",
+   "a": 4631,
+   "b": 4712,
+   "t0": 0,
+   "t1": 81,
+   "line": "And their explosions polluted everything nearby."
+  },
+  {
+   "shot": "S59",
+   "a": 4712,
+   "b": 4796,
+   "t0": 0,
+   "t1": 84,
+   "line": "That pollution is why galaxies like ours exist."
+  },
+  {
+   "shot": "S60",
+   "a": 4796,
+   "b": 4906,
+   "t0": 0,
+   "t1": 110,
+   "line": "And why a pure galaxy should be impossible."
+  },
+  {
+   "shot": "S61",
+   "a": 4906,
+   "b": 4983,
+   "t0": 0,
+   "t1": 77,
+   "line": "Because this galaxy is not from the beginning."
+  },
+  {
+   "shot": "S62",
+   "a": 4983,
+   "b": 5081,
+   "t0": 0,
+   "t1": 98,
+   "line": "We see it one point one billion years after the Big Bang."
+  },
+  {
+   "shot": "S63",
+   "a": 5081,
+   "b": 5145,
+   "t0": 0,
+   "t1": 64,
+   "line": "That is late. Really late."
+  },
+  {
+   "shot": "S64",
+   "a": 5145,
+   "b": 5232,
+   "t0": 0,
+   "t1": 87,
+   "line": "The first stars were already ancient history."
+  },
+  {
+   "shot": "S65",
+   "a": 5232,
+   "b": 5299,
+   "t0": 0,
+   "t1": 67,
+   "line": "Their ashes should have spread everywhere."
+  },
+  {
+   "shot": "S66",
+   "a": 5299,
+   "b": 5375,
+   "t0": 0,
+   "t1": 76,
+   "line": "Most of the universe was already enriched."
+  },
+  {
+   "shot": "S67",
+   "a": 5375,
+   "b": 5449,
+   "t0": 0,
+   "t1": 74,
+   "line": "Yet this pocket stayed almost untouched."
+  },
+  {
+   "shot": "S68",
+   "a": 5449,
+   "b": 5527,
+   "t0": 0,
+   "t1": 78,
+   "line": "Almost entirely hydrogen and helium."
+  },
+  {
+   "shot": "S69",
+   "a": 5527,
+   "b": 5598,
+   "t0": 0,
+   "t1": 71,
+   "line": "As if the first billion years skipped it."
+  },
+  {
+   "shot": "S70",
+   "a": 5598,
+   "b": 5656,
+   "t0": 0,
+   "t1": 58,
+   "line": "The lead author said it plainly."
+  },
+  {
+   "shot": "S71",
+   "a": 5656,
+   "b": 5742,
+   "t0": 0,
+   "t1": 86,
+   "line": "Such a pristine galaxy was not expected then."
+  },
+  {
+   "shot": "S72",
+   "a": 5742,
+   "b": 5847,
+   "t0": 0,
+   "t1": 105,
+   "line": "Some models are already ruled out by it."
+  },
+  {
+   "shot": "S73",
+   "a": 5847,
+   "b": 5920,
+   "t0": 0,
+   "t1": 73,
+   "line": "So how do you find an invisible galaxy?"
+  },
+  {
+   "shot": "S74",
+   "a": 5920,
+   "b": 5994,
+   "t0": 0,
+   "t1": 74,
+   "line": "You cannot. Not by its own light."
+  },
+  {
+   "shot": "S75",
+   "a": 5994,
+   "b": 6057,
+   "t0": 0,
+   "t1": 63,
+   "line": "It is far too small and faint."
+  },
+  {
+   "shot": "S76",
+   "a": 6057,
+   "b": 6146,
+   "t0": 0,
+   "t1": 89,
+   "line": "Even our best telescopes cannot see it directly."
+  },
+  {
+   "shot": "S77",
+   "a": 6146,
+   "b": 6206,
+   "t0": 0,
+   "t1": 60,
+   "line": "You wait for a cosmic backlight."
+  },
+  {
+   "shot": "S78",
+   "a": 6206,
+   "b": 6310,
+   "t0": 0,
+   "t1": 104,
+   "line": "A quasar. A feeding supermassive black hole."
+  },
+  {
+   "shot": "S79",
+   "a": 6310,
+   "b": 6401,
+   "t0": 0,
+   "t1": 91,
+   "line": "Blazing behind the galaxy, perfectly aligned."
+  },
+  {
+   "shot": "S80",
+   "a": 6401,
+   "b": 6475,
+   "t0": 0,
+   "t1": 74,
+   "line": "Like a cloud crossing in front of the Sun."
+  },
+  {
+   "shot": "S81",
+   "a": 6475,
+   "b": 6568,
+   "t0": 0,
+   "t1": 93,
+   "line": "The galaxy absorbs specific wavelengths of light."
+  },
+  {
+   "shot": "S82",
+   "a": 6568,
+   "b": 6639,
+   "t0": 0,
+   "t1": 71,
+   "line": "That shadow is a chemical fingerprint."
+  },
+  {
+   "shot": "S83",
+   "a": 6639,
+   "b": 6723,
+   "t0": 0,
+   "t1": 84,
+   "line": "This one crossed a survey of thirty quasars."
+  },
+  {
+   "shot": "S84",
+   "a": 6723,
+   "b": 6791,
+   "t0": 0,
+   "t1": 68,
+   "line": "Found by chance. Named U M P D L A one."
+  },
+  {
+   "shot": "S84",
+   "a": 6791,
+   "b": 6860,
+   "t0": 68,
+   "t1": 137,
+   "line": "Found by chance. Named U M P D L A one."
+  },
+  {
+   "shot": "S85",
+   "a": 6860,
+   "b": 6942,
+   "t0": 0,
+   "t1": 82,
+   "line": "The telescope was Gemini South, in Chile."
+  },
+  {
+   "shot": "S86",
+   "a": 6942,
+   "b": 7001,
+   "t0": 0,
+   "t1": 59,
+   "line": "Eight point one metres of mirror."
+  },
+  {
+   "shot": "S87",
+   "a": 7001,
+   "b": 7087,
+   "t0": 0,
+   "t1": 86,
+   "line": "Its instrument is called G H O S T."
+  },
+  {
+   "shot": "S88",
+   "a": 7087,
+   "b": 7162,
+   "t0": 0,
+   "t1": 75,
+   "line": "Fitting, for a galaxy found by shadow."
+  },
+  {
+   "shot": "S89",
+   "a": 7162,
+   "b": 7240,
+   "t0": 0,
+   "t1": 78,
+   "line": "The light took twelve point six billion years."
+  },
+  {
+   "shot": "S90",
+   "a": 7240,
+   "b": 7296,
+   "t0": 0,
+   "t1": 56,
+   "line": "Longer than Earth has existed."
+  },
+  {
+   "shot": "S91",
+   "a": 7296,
+   "b": 7397,
+   "t0": 0,
+   "t1": 101,
+   "line": "Carbon to hydrogen, eleven thousand times below the Sun."
+  },
+  {
+   "shot": "S92",
+   "a": 7397,
+   "b": 7471,
+   "t0": 0,
+   "t1": 74,
+   "line": "The most pristine galaxy ever found."
+  },
+  {
+   "shot": "S93",
+   "a": 7471,
+   "b": 7557,
+   "t0": 0,
+   "t1": 86,
+   "line": "By a factor of four. Not even close."
+  },
+  {
+   "shot": "S94",
+   "a": 7557,
+   "b": 7634,
+   "t0": 0,
+   "t1": 77,
+   "line": "Fewer than ten thousand stars, likely."
+  },
+  {
+   "shot": "S95",
+   "a": 7634,
+   "b": 7693,
+   "t0": 0,
+   "t1": 59,
+   "line": "Against our hundreds of billions."
+  },
+  {
+   "shot": "S96",
+   "a": 7693,
+   "b": 7810,
+   "t0": 0,
+   "t1": 117,
+   "line": "And its oxygen to carbon ratio is elevated."
+  },
+  {
+   "shot": "S97",
+   "a": 7810,
+   "b": 7894,
+   "t0": 0,
+   "t1": 84,
+   "line": "That ratio is a message from dead giants."
+  },
+  {
+   "shot": "S98",
+   "a": 7894,
+   "b": 7996,
+   "t0": 0,
+   "t1": 102,
+   "line": "Probably the first, or early second, generation."
+  },
+  {
+   "shot": "S99",
+   "a": 7996,
+   "b": 8099,
+   "t0": 0,
+   "t1": 103,
+   "line": "Because inside this galaxy, star formation is broken."
+  },
+  {
+   "shot": "S100",
+   "a": 8099,
+   "b": 8177,
+   "t0": 0,
+   "t1": 78,
+   "line": "Too little carbon. Too little oxygen."
+  },
+  {
+   "shot": "S101",
+   "a": 8177,
+   "b": 8245,
+   "t0": 0,
+   "t1": 68,
+   "line": "The radiator is essentially missing."
+  },
+  {
+   "shot": "S102",
+   "a": 8245,
+   "b": 8317,
+   "t0": 0,
+   "t1": 72,
+   "line": "Gas cannot cool and fragment normally."
+  },
+  {
+   "shot": "S103",
+   "a": 8317,
+   "b": 8401,
+   "t0": 0,
+   "t1": 84,
+   "line": "So Sun-sized stars cannot form efficiently."
+  },
+  {
+   "shot": "S104",
+   "a": 8401,
+   "b": 8501,
+   "t0": 0,
+   "t1": 100,
+   "line": "Or anything smaller. The only known galaxy like it."
+  },
+  {
+   "shot": "S105",
+   "a": 8501,
+   "b": 8602,
+   "t0": 0,
+   "t1": 101,
+   "line": "Instead, star formation runs in primordial mode."
+  },
+  {
+   "shot": "S106",
+   "a": 8602,
+   "b": 8667,
+   "t0": 0,
+   "t1": 65,
+   "line": "The way it did a billion years earlier."
+  },
+  {
+   "shot": "S107",
+   "a": 8667,
+   "b": 8769,
+   "t0": 0,
+   "t1": 102,
+   "line": "Massive stars. Top-heavy. Short-lived."
+  },
+  {
+   "shot": "S108",
+   "a": 8769,
+   "b": 8888,
+   "t0": 0,
+   "t1": 119,
+   "line": "A galaxy of giants, and almost nothing else."
+  },
+  {
+   "shot": "S109",
+   "a": 8888,
+   "b": 8972,
+   "t0": 0,
+   "t1": 84,
+   "line": "Now the obvious question. Are there more?"
+  },
+  {
+   "shot": "S110",
+   "a": 8972,
+   "b": 9070,
+   "t0": 0,
+   "t1": 98,
+   "line": "Astronomers checked sixty-three similar quasars."
+  },
+  {
+   "shot": "S111",
+   "a": 9070,
+   "b": 9144,
+   "t0": 0,
+   "t1": 74,
+   "line": "They found not one comparable object."
+  },
+  {
+   "shot": "S112",
+   "a": 9144,
+   "b": 9208,
+   "t0": 0,
+   "t1": 64,
+   "line": "This thing is exceedingly rare."
+  },
+  {
+   "shot": "S113",
+   "a": 9208,
+   "b": 9265,
+   "t0": 0,
+   "t1": 57,
+   "line": "Or exceedingly good at hiding."
+  },
+  {
+   "shot": "S114",
+   "a": 9265,
+   "b": 9347,
+   "t0": 0,
+   "t1": 82,
+   "line": "Its hydrogen traces look almost identical."
+  },
+  {
+   "shot": "S115",
+   "a": 9347,
+   "b": 9422,
+   "t0": 0,
+   "t1": 75,
+   "line": "Identical to gas between galaxies."
+  },
+  {
+   "shot": "S116",
+   "a": 9422,
+   "b": 9514,
+   "t0": 0,
+   "t1": 92,
+   "line": "So others may have been mistaken for empty space."
+  },
+  {
+   "shot": "S117",
+   "a": 9514,
+   "b": 9597,
+   "t0": 0,
+   "t1": 83,
+   "line": "A warning, hiding inside the discovery."
+  },
+  {
+   "shot": "S118",
+   "a": 9597,
+   "b": 9664,
+   "t0": 0,
+   "t1": 67,
+   "line": "And a new hunting strategy, too."
+  },
+  {
+   "shot": "S119",
+   "a": 9664,
+   "b": 9736,
+   "t0": 0,
+   "t1": 72,
+   "line": "Stop only looking further back in time."
+  },
+  {
+   "shot": "S120",
+   "a": 9736,
+   "b": 9848,
+   "t0": 0,
+   "t1": 112,
+   "line": "Look for late bloomers, still forming now."
+  },
+  {
+   "shot": "S121",
+   "a": 9848,
+   "b": 9937,
+   "t0": 0,
+   "t1": 89,
+   "line": "So what happens next for U M P D L A one?"
+  },
+  {
+   "shot": "S122",
+   "a": 9937,
+   "b": 10035,
+   "t0": 0,
+   "t1": 98,
+   "line": "The team has applied for J W S T time."
+  },
+  {
+   "shot": "S123",
+   "a": 10035,
+   "b": 10118,
+   "t0": 0,
+   "t1": 83,
+   "line": "To learn where this galaxy actually sits."
+  },
+  {
+   "shot": "S124",
+   "a": 10118,
+   "b": 10217,
+   "t0": 0,
+   "t1": 99,
+   "line": "A primordial cloud, or a cluster's outskirts?"
+  },
+  {
+   "shot": "S125",
+   "a": 10217,
+   "b": 10319,
+   "t0": 0,
+   "t1": 102,
+   "line": "Models disagree. This galaxy can decide."
+  },
+  {
+   "shot": "S126",
+   "a": 10319,
+   "b": 10394,
+   "t0": 0,
+   "t1": 75,
+   "line": "Another telescope already has time booked."
+  },
+  {
+   "shot": "S127",
+   "a": 10394,
+   "b": 10476,
+   "t0": 0,
+   "t1": 82,
+   "line": "X Shooter, on the Very Large Telescope."
+  },
+  {
+   "shot": "S128",
+   "a": 10476,
+   "b": 10566,
+   "t0": 0,
+   "t1": 90,
+   "line": "Hunting iron, aluminium and magnesium."
+  },
+  {
+   "shot": "S129",
+   "a": 10566,
+   "b": 10650,
+   "t0": 0,
+   "t1": 84,
+   "line": "Elements forged inside those giant stars."
+  },
+  {
+   "shot": "S130",
+   "a": 10650,
+   "b": 10735,
+   "t0": 0,
+   "t1": 85,
+   "line": "Their ratios reveal how fusion worked there."
+  },
+  {
+   "shot": "S131",
+   "a": 10735,
+   "b": 10806,
+   "t0": 0,
+   "t1": 71,
+   "line": "A direct glimpse may need a bigger eye."
+  },
+  {
+   "shot": "S132",
+   "a": 10806,
+   "b": 10934,
+   "t0": 0,
+   "t1": 128,
+   "line": "The Extremely Large Telescope, still being built."
+  },
+  {
+   "shot": "S133",
+   "a": 10934,
+   "b": 11000,
+   "t0": 0,
+   "t1": 66,
+   "line": "Which brings us back to your galaxy."
+  },
+  {
+   "shot": "S134",
+   "a": 11000,
+   "b": 11113,
+   "t0": 0,
+   "t1": 113,
+   "line": "Hundreds of billions of stars. Rich. Crowded."
+  },
+  {
+   "shot": "S135",
+   "a": 11113,
+   "b": 11191,
+   "t0": 0,
+   "t1": 78,
+   "line": "Rich enough to build carbon. And you."
+  },
+  {
+   "shot": "S136",
+   "a": 11191,
+   "b": 11270,
+   "t0": 0,
+   "t1": 79,
+   "line": "In that pure little galaxy, none of that."
+  },
+  {
+   "shot": "S137",
+   "a": 11270,
+   "b": 11366,
+   "t0": 0,
+   "t1": 96,
+   "line": "No carbon for bodies. No iron for blood."
+  },
+  {
+   "shot": "S138",
+   "a": 11366,
+   "b": 11452,
+   "t0": 0,
+   "t1": 86,
+   "line": "Just hydrogen, helium, and giants."
+  },
+  {
+   "shot": "S139",
+   "a": 11452,
+   "b": 11568,
+   "t0": 0,
+   "t1": 116,
+   "line": "Beautiful. Pristine. And completely uninhabitable."
+  },
+  {
+   "shot": "S140",
+   "a": 11568,
+   "b": 11636,
+   "t0": 0,
+   "t1": 68,
+   "line": "Would you trade our crowded galaxy for it?"
+  },
+  {
+   "shot": "S141",
+   "a": 11636,
+   "b": 11732,
+   "t0": 0,
+   "t1": 96,
+   "line": "Tell me in the comments. Crowded, or pure?"
+  },
+  {
+   "shot": "S142",
+   "a": 11732,
+   "b": 11835,
+   "t0": 0,
+   "t1": 103,
+   "line": "Tomorrow: Earth tilts, daylight hits rock bottom."
+  },
+  {
+   "shot": "S143",
+   "a": 11835,
+   "b": 11898,
+   "t0": 0,
+   "t1": 63,
+   "line": "The shortest day is coming for you."
+  },
+  {
+   "shot": "S144",
+   "a": 11898,
+   "b": 11967,
+   "t0": 0,
+   "t1": 69,
+   "line": "Count the stars."
+  }
+ ],
+ "shots": [
+  {
+   "id": "S1",
+   "size": "medium",
+   "key": 56,
+   "len": 91,
+   "first": 0,
+   "line": "Your galaxy has hundreds of billions of stars.",
+   "note": "ch0"
+  },
+  {
+   "id": "S2",
+   "size": "close",
+   "key": 53,
+   "len": 85,
+   "first": 91,
+   "line": "This one has ten thousand. Maybe fewer.",
+   "note": "ch0"
+  },
+  {
+   "id": "S3",
+   "size": "wide",
+   "key": 60,
+   "len": 96,
+   "first": 176,
+   "line": "Ten thousand stars. That is the whole galaxy.",
+   "note": "ch0"
+  },
+  {
+   "id": "S4",
+   "size": "medium",
+   "key": 32,
+   "len": 51,
+   "first": 272,
+   "line": "And almost nothing else in it.",
+   "note": "ch0"
+  },
+  {
+   "id": "S5",
+   "size": "close",
+   "key": 50,
+   "len": 80,
+   "first": 323,
+   "line": "Carbon there is eleven thousand times rarer.",
+   "note": "ch0"
+  },
+  {
+   "id": "S6",
+   "size": "insert",
+   "key": 38,
+   "len": 62,
+   "first": 403,
+   "line": "Rarer than in our own Solar System.",
+   "note": "ch0"
+  },
+  {
+   "id": "S7",
+   "size": "medium",
+   "key": 55,
+   "len": 89,
+   "first": 465,
+   "line": "Astronomers call it the emptiest galaxy found.",
+   "note": "ch0"
+  },
+  {
+   "id": "S8",
+   "size": "wide",
+   "key": 40,
+   "len": 64,
+   "first": 554,
+   "line": "But empty is not quite the word.",
+   "note": "ch0"
+  },
+  {
+   "id": "S9",
+   "size": "close",
+   "key": 46,
+   "len": 75,
+   "first": 618,
+   "line": "It is pure. Dangerously pure.",
+   "note": "ch0"
+  },
+  {
+   "id": "S10",
+   "size": "medium",
+   "key": 45,
+   "len": 73,
+   "first": 693,
+   "line": "So pure, it cannot make a Sun.",
+   "note": "ch0"
+  },
+  {
+   "id": "S11",
+   "size": "medium",
+   "key": 46,
+   "len": 74,
+   "first": 766,
+   "line": "This is real. Published this week.",
+   "note": "ch0"
+  },
+  {
+   "id": "S12",
+   "size": "close",
+   "key": 69,
+   "len": 111,
+   "first": 840,
+   "line": "In Nature. And it should not exist.",
+   "note": "ch0"
+  },
+  {
+   "id": "S13",
+   "size": "wide",
+   "key": 56,
+   "len": 90,
+   "first": 951,
+   "line": "First, look at home. The Milky Way.",
+   "note": "ch1"
+  },
+  {
+   "id": "S14",
+   "size": "medium",
+   "key": 48,
+   "len": 77,
+   "first": 1041,
+   "line": "One hundred to four hundred billion stars.",
+   "note": "ch1"
+  },
+  {
+   "id": "S15",
+   "size": "close",
+   "key": 56,
+   "len": 90,
+   "first": 1118,
+   "line": "Crowded. Bright. Chemically rich.",
+   "note": "ch1"
+  },
+  {
+   "id": "S16",
+   "size": "insert",
+   "key": 32,
+   "len": 52,
+   "first": 1208,
+   "line": "You have heard we are stardust.",
+   "note": "ch1"
+  },
+  {
+   "id": "S17",
+   "size": "medium",
+   "key": 48,
+   "len": 78,
+   "first": 1260,
+   "line": "It sounds poetic. It is literal.",
+   "note": "ch1"
+  },
+  {
+   "id": "S18",
+   "size": "wide",
+   "key": 50,
+   "len": 81,
+   "first": 1338,
+   "line": "The carbon in your body was forged in stars.",
+   "note": "ch1"
+  },
+  {
+   "id": "S19",
+   "size": "close",
+   "key": 56,
+   "len": 90,
+   "first": 1419,
+   "line": "The oxygen you breathe. The iron in blood.",
+   "note": "ch1"
+  },
+  {
+   "id": "S20",
+   "size": "medium",
+   "key": 45,
+   "len": 73,
+   "first": 1509,
+   "line": "All of it cooked inside ancient stars.",
+   "note": "ch1"
+  },
+  {
+   "id": "S21",
+   "size": "medium",
+   "key": 48,
+   "len": 78,
+   "first": 1582,
+   "line": "Then blasted out when those stars exploded.",
+   "note": "ch1"
+  },
+  {
+   "id": "S22",
+   "size": "close",
+   "key": 43,
+   "len": 69,
+   "first": 1660,
+   "line": "Astronomers call all of it metals.",
+   "note": "ch1"
+  },
+  {
+   "id": "S23",
+   "size": "wide",
+   "key": 78,
+   "len": 125,
+   "first": 1729,
+   "line": "Carbon, oxygen, iron. Everything heavier than helium.",
+   "note": "ch1"
+  },
+  {
+   "id": "S24",
+   "size": "medium",
+   "key": 66,
+   "len": 107,
+   "first": 1854,
+   "line": "Now imagine a galaxy with almost none.",
+   "note": "ch1"
+  },
+  {
+   "id": "S25",
+   "size": "close",
+   "key": 45,
+   "len": 72,
+   "first": 1961,
+   "line": "Rewind to before any stars existed.",
+   "note": "ch2"
+  },
+  {
+   "id": "S26",
+   "size": "insert",
+   "key": 51,
+   "len": 83,
+   "first": 2033,
+   "line": "The early universe had two ingredients.",
+   "note": "ch2"
+  },
+  {
+   "id": "S27",
+   "size": "medium",
+   "key": 55,
+   "len": 88,
+   "first": 2116,
+   "line": "Hydrogen. And helium. That was it.",
+   "note": "ch2"
+  },
+  {
+   "id": "S28",
+   "size": "wide",
+   "key": 64,
+   "len": 103,
+   "first": 2204,
+   "line": "No carbon. No oxygen. No iron.",
+   "note": "ch2"
+  },
+  {
+   "id": "S29",
+   "size": "close",
+   "key": 61,
+   "len": 99,
+   "first": 2307,
+   "line": "No planets. No rocks. No you.",
+   "note": "ch2"
+  },
+  {
+   "id": "S30",
+   "size": "medium",
+   "key": 45,
+   "len": 72,
+   "first": 2406,
+   "line": "Just gas, drifting in the dark.",
+   "note": "ch2"
+  },
+  {
+   "id": "S31",
+   "size": "medium",
+   "key": 48,
+   "len": 77,
+   "first": 2478,
+   "line": "The first stars formed from that gas.",
+   "note": "ch2"
+  },
+  {
+   "id": "S32",
+   "size": "close",
+   "key": 42,
+   "len": 68,
+   "first": 2555,
+   "line": "Less than a tenth of a billion years in.",
+   "note": "ch2"
+  },
+  {
+   "id": "S33",
+   "size": "wide",
+   "key": 50,
+   "len": 80,
+   "first": 2623,
+   "line": "They fused hydrogen into heavier elements.",
+   "note": "ch2"
+  },
+  {
+   "id": "S34",
+   "size": "medium",
+   "key": 44,
+   "len": 71,
+   "first": 2703,
+   "line": "Then they died, and seeded space.",
+   "note": "ch2"
+  },
+  {
+   "id": "S35",
+   "size": "close",
+   "key": 60,
+   "len": 96,
+   "first": 2774,
+   "line": "Generation after generation, space got richer.",
+   "note": "ch2"
+  },
+  {
+   "id": "S36",
+   "size": "insert",
+   "key": 66,
+   "len": 106,
+   "first": 2870,
+   "line": "Which makes this galaxy a time capsule.",
+   "note": "ch2"
+  },
+  {
+   "id": "S37",
+   "size": "medium",
+   "key": 39,
+   "len": 63,
+   "first": 2976,
+   "line": "But why do metals matter so much?",
+   "note": "ch3"
+  },
+  {
+   "id": "S38",
+   "size": "wide",
+   "key": 54,
+   "len": 87,
+   "first": 3039,
+   "line": "Picture a gas cloud collapsing into a star.",
+   "note": "ch3"
+  },
+  {
+   "id": "S39",
+   "size": "close",
+   "key": 42,
+   "len": 67,
+   "first": 3126,
+   "line": "As it squeezes, it heats up.",
+   "note": "ch3"
+  },
+  {
+   "id": "S40",
+   "size": "medium",
+   "key": 58,
+   "len": 93,
+   "first": 3193,
+   "line": "Hot gas pushes back. Collapse stalls.",
+   "note": "ch3"
+  },
+  {
+   "id": "S41",
+   "size": "medium",
+   "key": 43,
+   "len": 69,
+   "first": 3286,
+   "line": "To keep shrinking, it must shed heat.",
+   "note": "ch3"
+  },
+  {
+   "id": "S42",
+   "size": "close",
+   "key": 46,
+   "len": 74,
+   "first": 3355,
+   "line": "Carbon and oxygen are the radiator.",
+   "note": "ch3"
+  },
+  {
+   "id": "S43",
+   "size": "wide",
+   "key": 50,
+   "len": 81,
+   "first": 3429,
+   "line": "Their electrons get excited by collisions.",
+   "note": "ch3"
+  },
+  {
+   "id": "S44",
+   "size": "medium",
+   "key": 40,
+   "len": 65,
+   "first": 3510,
+   "line": "Then they radiate that energy away.",
+   "note": "ch3"
+  },
+  {
+   "id": "S45",
+   "size": "close",
+   "key": 54,
+   "len": 87,
+   "first": 3575,
+   "line": "Cool gas can fragment into smaller clumps.",
+   "note": "ch3"
+  },
+  {
+   "id": "S46",
+   "size": "insert",
+   "key": 57,
+   "len": 92,
+   "first": 3662,
+   "line": "Small clumps become small, long-lived stars.",
+   "note": "ch3"
+  },
+  {
+   "id": "S47",
+   "size": "medium",
+   "key": 49,
+   "len": 79,
+   "first": 3754,
+   "line": "Like our Sun. Like most stars you know.",
+   "note": "ch3"
+  },
+  {
+   "id": "S48",
+   "size": "wide",
+   "key": 74,
+   "len": 120,
+   "first": 3833,
+   "line": "Remove the radiator, and everything changes.",
+   "note": "ch3"
+  },
+  {
+   "id": "S49",
+   "size": "close",
+   "key": 38,
+   "len": 62,
+   "first": 3953,
+   "line": "Here is the cosmic chicken and egg.",
+   "note": "ch4"
+  },
+  {
+   "id": "S50",
+   "size": "medium",
+   "key": 49,
+   "len": 79,
+   "first": 4015,
+   "line": "No carbon, no efficient star formation.",
+   "note": "ch4"
+  },
+  {
+   "id": "S51",
+   "size": "medium",
+   "key": 49,
+   "len": 79,
+   "first": 4094,
+   "line": "No stars, no carbon ever gets made.",
+   "note": "ch4"
+  },
+  {
+   "id": "S52",
+   "size": "close",
+   "key": 43,
+   "len": 70,
+   "first": 4173,
+   "line": "So how did the first stars form at all?",
+   "note": "ch4"
+  },
+  {
+   "id": "S53",
+   "size": "wide",
+   "key": 56,
+   "len": 91,
+   "first": 4243,
+   "line": "Badly. Enormously. All at once.",
+   "note": "ch4"
+  },
+  {
+   "id": "S54",
+   "size": "medium",
+   "key": 60,
+   "len": 96,
+   "first": 4334,
+   "line": "Without cooling, only huge clouds could collapse.",
+   "note": "ch4"
+  },
+  {
+   "id": "S55",
+   "size": "close",
+   "key": 42,
+   "len": 67,
+   "first": 4430,
+   "line": "Huge clouds made huge stars.",
+   "note": "ch4"
+  },
+  {
+   "id": "S56",
+   "size": "insert",
+   "key": 35,
+   "len": 56,
+   "first": 4497,
+   "line": "Far more massive than our Sun.",
+   "note": "ch4"
+  },
+  {
+   "id": "S57",
+   "size": "medium",
+   "key": 48,
+   "len": 78,
+   "first": 4553,
+   "line": "They burned bright. They died fast.",
+   "note": "ch4"
+  },
+  {
+   "id": "S58",
+   "size": "wide",
+   "key": 50,
+   "len": 81,
+   "first": 4631,
+   "line": "And their explosions polluted everything nearby.",
+   "note": "ch4"
+  },
+  {
+   "id": "S59",
+   "size": "close",
+   "key": 52,
+   "len": 84,
+   "first": 4712,
+   "line": "That pollution is why galaxies like ours exist.",
+   "note": "ch4"
+  },
+  {
+   "id": "S60",
+   "size": "medium",
+   "key": 68,
+   "len": 110,
+   "first": 4796,
+   "line": "And why a pure galaxy should be impossible.",
+   "note": "ch4"
+  },
+  {
+   "id": "S61",
+   "size": "medium",
+   "key": 48,
+   "len": 77,
+   "first": 4906,
+   "line": "Because this galaxy is not from the beginning.",
+   "note": "ch5"
+  },
+  {
+   "id": "S62",
+   "size": "close",
+   "key": 61,
+   "len": 98,
+   "first": 4983,
+   "line": "We see it one point one billion years after the Big Bang.",
+   "note": "ch5"
+  },
+  {
+   "id": "S63",
+   "size": "wide",
+   "key": 40,
+   "len": 64,
+   "first": 5081,
+   "line": "That is late. Really late.",
+   "note": "ch5"
+  },
+  {
+   "id": "S64",
+   "size": "medium",
+   "key": 54,
+   "len": 87,
+   "first": 5145,
+   "line": "The first stars were already ancient history.",
+   "note": "ch5"
+  },
+  {
+   "id": "S65",
+   "size": "close",
+   "key": 42,
+   "len": 67,
+   "first": 5232,
+   "line": "Their ashes should have spread everywhere.",
+   "note": "ch5"
+  },
+  {
+   "id": "S66",
+   "size": "insert",
+   "key": 47,
+   "len": 76,
+   "first": 5299,
+   "line": "Most of the universe was already enriched.",
+   "note": "ch5"
+  },
+  {
+   "id": "S67",
+   "size": "medium",
+   "key": 46,
+   "len": 74,
+   "first": 5375,
+   "line": "Yet this pocket stayed almost untouched.",
+   "note": "ch5"
+  },
+  {
+   "id": "S68",
+   "size": "wide",
+   "key": 48,
+   "len": 78,
+   "first": 5449,
+   "line": "Almost entirely hydrogen and helium.",
+   "note": "ch5"
+  },
+  {
+   "id": "S69",
+   "size": "close",
+   "key": 44,
+   "len": 71,
+   "first": 5527,
+   "line": "As if the first billion years skipped it.",
+   "note": "ch5"
+  },
+  {
+   "id": "S70",
+   "size": "medium",
+   "key": 36,
+   "len": 58,
+   "first": 5598,
+   "line": "The lead author said it plainly.",
+   "note": "ch5"
+  },
+  {
+   "id": "S71",
+   "size": "medium",
+   "key": 53,
+   "len": 86,
+   "first": 5656,
+   "line": "Such a pristine galaxy was not expected then.",
+   "note": "ch5"
+  },
+  {
+   "id": "S72",
+   "size": "close",
+   "key": 65,
+   "len": 105,
+   "first": 5742,
+   "line": "Some models are already ruled out by it.",
+   "note": "ch5"
+  },
+  {
+   "id": "S73",
+   "size": "wide",
+   "key": 45,
+   "len": 73,
+   "first": 5847,
+   "line": "So how do you find an invisible galaxy?",
+   "note": "ch6"
+  },
+  {
+   "id": "S74",
+   "size": "medium",
+   "key": 46,
+   "len": 74,
+   "first": 5920,
+   "line": "You cannot. Not by its own light.",
+   "note": "ch6"
+  },
+  {
+   "id": "S75",
+   "size": "close",
+   "key": 39,
+   "len": 63,
+   "first": 5994,
+   "line": "It is far too small and faint.",
+   "note": "ch6"
+  },
+  {
+   "id": "S76",
+   "size": "insert",
+   "key": 55,
+   "len": 89,
+   "first": 6057,
+   "line": "Even our best telescopes cannot see it directly.",
+   "note": "ch6"
+  },
+  {
+   "id": "S77",
+   "size": "medium",
+   "key": 37,
+   "len": 60,
+   "first": 6146,
+   "line": "You wait for a cosmic backlight.",
+   "note": "ch6"
+  },
+  {
+   "id": "S78",
+   "size": "wide",
+   "key": 64,
+   "len": 104,
+   "first": 6206,
+   "line": "A quasar. A feeding supermassive black hole.",
+   "note": "ch6"
+  },
+  {
+   "id": "S79",
+   "size": "close",
+   "key": 56,
+   "len": 91,
+   "first": 6310,
+   "line": "Blazing behind the galaxy, perfectly aligned.",
+   "note": "ch6"
+  },
+  {
+   "id": "S80",
+   "size": "medium",
+   "key": 46,
+   "len": 74,
+   "first": 6401,
+   "line": "Like a cloud crossing in front of the Sun.",
+   "note": "ch6"
+  },
+  {
+   "id": "S81",
+   "size": "medium",
+   "key": 58,
+   "len": 93,
+   "first": 6475,
+   "line": "The galaxy absorbs specific wavelengths of light.",
+   "note": "ch6"
+  },
+  {
+   "id": "S82",
+   "size": "close",
+   "key": 44,
+   "len": 71,
+   "first": 6568,
+   "line": "That shadow is a chemical fingerprint.",
+   "note": "ch6"
+  },
+  {
+   "id": "S83",
+   "size": "wide",
+   "key": 52,
+   "len": 84,
+   "first": 6639,
+   "line": "This one crossed a survey of thirty quasars.",
+   "note": "ch6"
+  },
+  {
+   "id": "S84",
+   "size": "medium",
+   "key": 85,
+   "len": 137,
+   "first": 6723,
+   "line": "Found by chance. Named U M P D L A one.",
+   "note": "ch6"
+  },
+  {
+   "id": "S85",
+   "size": "close",
+   "key": 51,
+   "len": 82,
+   "first": 6860,
+   "line": "The telescope was Gemini South, in Chile.",
+   "note": "ch7"
+  },
+  {
+   "id": "S86",
+   "size": "insert",
+   "key": 37,
+   "len": 59,
+   "first": 6942,
+   "line": "Eight point one metres of mirror.",
+   "note": "ch7"
+  },
+  {
+   "id": "S87",
+   "size": "medium",
+   "key": 53,
+   "len": 86,
+   "first": 7001,
+   "line": "Its instrument is called G H O S T.",
+   "note": "ch7"
+  },
+  {
+   "id": "S88",
+   "size": "wide",
+   "key": 46,
+   "len": 75,
+   "first": 7087,
+   "line": "Fitting, for a galaxy found by shadow.",
+   "note": "ch7"
+  },
+  {
+   "id": "S89",
+   "size": "close",
+   "key": 48,
+   "len": 78,
+   "first": 7162,
+   "line": "The light took twelve point six billion years.",
+   "note": "ch7"
+  },
+  {
+   "id": "S90",
+   "size": "medium",
+   "key": 35,
+   "len": 56,
+   "first": 7240,
+   "line": "Longer than Earth has existed.",
+   "note": "ch7"
+  },
+  {
+   "id": "S91",
+   "size": "medium",
+   "key": 63,
+   "len": 101,
+   "first": 7296,
+   "line": "Carbon to hydrogen, eleven thousand times below the Sun.",
+   "note": "ch7"
+  },
+  {
+   "id": "S92",
+   "size": "close",
+   "key": 46,
+   "len": 74,
+   "first": 7397,
+   "line": "The most pristine galaxy ever found.",
+   "note": "ch7"
+  },
+  {
+   "id": "S93",
+   "size": "wide",
+   "key": 53,
+   "len": 86,
+   "first": 7471,
+   "line": "By a factor of four. Not even close.",
+   "note": "ch7"
+  },
+  {
+   "id": "S94",
+   "size": "medium",
+   "key": 48,
+   "len": 77,
+   "first": 7557,
+   "line": "Fewer than ten thousand stars, likely.",
+   "note": "ch7"
+  },
+  {
+   "id": "S95",
+   "size": "close",
+   "key": 37,
+   "len": 59,
+   "first": 7634,
+   "line": "Against our hundreds of billions.",
+   "note": "ch7"
+  },
+  {
+   "id": "S96",
+   "size": "insert",
+   "key": 73,
+   "len": 117,
+   "first": 7693,
+   "line": "And its oxygen to carbon ratio is elevated.",
+   "note": "ch7"
+  },
+  {
+   "id": "S97",
+   "size": "medium",
+   "key": 52,
+   "len": 84,
+   "first": 7810,
+   "line": "That ratio is a message from dead giants.",
+   "note": "ch8"
+  },
+  {
+   "id": "S98",
+   "size": "wide",
+   "key": 63,
+   "len": 102,
+   "first": 7894,
+   "line": "Probably the first, or early second, generation.",
+   "note": "ch8"
+  },
+  {
+   "id": "S99",
+   "size": "close",
+   "key": 64,
+   "len": 103,
+   "first": 7996,
+   "line": "Because inside this galaxy, star formation is broken.",
+   "note": "ch8"
+  },
+  {
+   "id": "S100",
+   "size": "medium",
+   "key": 48,
+   "len": 78,
+   "first": 8099,
+   "line": "Too little carbon. Too little oxygen.",
+   "note": "ch8"
+  },
+  {
+   "id": "S101",
+   "size": "medium",
+   "key": 42,
+   "len": 68,
+   "first": 8177,
+   "line": "The radiator is essentially missing.",
+   "note": "ch8"
+  },
+  {
+   "id": "S102",
+   "size": "close",
+   "key": 45,
+   "len": 72,
+   "first": 8245,
+   "line": "Gas cannot cool and fragment normally.",
+   "note": "ch8"
+  },
+  {
+   "id": "S103",
+   "size": "wide",
+   "key": 52,
+   "len": 84,
+   "first": 8317,
+   "line": "So Sun-sized stars cannot form efficiently.",
+   "note": "ch8"
+  },
+  {
+   "id": "S104",
+   "size": "medium",
+   "key": 62,
+   "len": 100,
+   "first": 8401,
+   "line": "Or anything smaller. The only known galaxy like it.",
+   "note": "ch8"
+  },
+  {
+   "id": "S105",
+   "size": "close",
+   "key": 63,
+   "len": 101,
+   "first": 8501,
+   "line": "Instead, star formation runs in primordial mode.",
+   "note": "ch8"
+  },
+  {
+   "id": "S106",
+   "size": "insert",
+   "key": 40,
+   "len": 65,
+   "first": 8602,
+   "line": "The way it did a billion years earlier.",
+   "note": "ch8"
+  },
+  {
+   "id": "S107",
+   "size": "medium",
+   "key": 63,
+   "len": 102,
+   "first": 8667,
+   "line": "Massive stars. Top-heavy. Short-lived.",
+   "note": "ch8"
+  },
+  {
+   "id": "S108",
+   "size": "wide",
+   "key": 74,
+   "len": 119,
+   "first": 8769,
+   "line": "A galaxy of giants, and almost nothing else.",
+   "note": "ch8"
+  },
+  {
+   "id": "S109",
+   "size": "close",
+   "key": 52,
+   "len": 84,
+   "first": 8888,
+   "line": "Now the obvious question. Are there more?",
+   "note": "ch9"
+  },
+  {
+   "id": "S110",
+   "size": "medium",
+   "key": 61,
+   "len": 98,
+   "first": 8972,
+   "line": "Astronomers checked sixty-three similar quasars.",
+   "note": "ch9"
+  },
+  {
+   "id": "S111",
+   "size": "medium",
+   "key": 46,
+   "len": 74,
+   "first": 9070,
+   "line": "They found not one comparable object.",
+   "note": "ch9"
+  },
+  {
+   "id": "S112",
+   "size": "close",
+   "key": 40,
+   "len": 64,
+   "first": 9144,
+   "line": "This thing is exceedingly rare.",
+   "note": "ch9"
+  },
+  {
+   "id": "S113",
+   "size": "wide",
+   "key": 35,
+   "len": 57,
+   "first": 9208,
+   "line": "Or exceedingly good at hiding.",
+   "note": "ch9"
+  },
+  {
+   "id": "S114",
+   "size": "medium",
+   "key": 51,
+   "len": 82,
+   "first": 9265,
+   "line": "Its hydrogen traces look almost identical.",
+   "note": "ch9"
+  },
+  {
+   "id": "S115",
+   "size": "close",
+   "key": 46,
+   "len": 75,
+   "first": 9347,
+   "line": "Identical to gas between galaxies.",
+   "note": "ch9"
+  },
+  {
+   "id": "S116",
+   "size": "insert",
+   "key": 57,
+   "len": 92,
+   "first": 9422,
+   "line": "So others may have been mistaken for empty space.",
+   "note": "ch9"
+  },
+  {
+   "id": "S117",
+   "size": "medium",
+   "key": 51,
+   "len": 83,
+   "first": 9514,
+   "line": "A warning, hiding inside the discovery.",
+   "note": "ch9"
+  },
+  {
+   "id": "S118",
+   "size": "wide",
+   "key": 42,
+   "len": 67,
+   "first": 9597,
+   "line": "And a new hunting strategy, too.",
+   "note": "ch9"
+  },
+  {
+   "id": "S119",
+   "size": "close",
+   "key": 45,
+   "len": 72,
+   "first": 9664,
+   "line": "Stop only looking further back in time.",
+   "note": "ch9"
+  },
+  {
+   "id": "S120",
+   "size": "medium",
+   "key": 69,
+   "len": 112,
+   "first": 9736,
+   "line": "Look for late bloomers, still forming now.",
+   "note": "ch9"
+  },
+  {
+   "id": "S121",
+   "size": "medium",
+   "key": 55,
+   "len": 89,
+   "first": 9848,
+   "line": "So what happens next for U M P D L A one?",
+   "note": "ch10"
+  },
+  {
+   "id": "S122",
+   "size": "close",
+   "key": 61,
+   "len": 98,
+   "first": 9937,
+   "line": "The team has applied for J W S T time.",
+   "note": "ch10"
+  },
+  {
+   "id": "S123",
+   "size": "wide",
+   "key": 51,
+   "len": 83,
+   "first": 10035,
+   "line": "To learn where this galaxy actually sits.",
+   "note": "ch10"
+  },
+  {
+   "id": "S124",
+   "size": "medium",
+   "key": 61,
+   "len": 99,
+   "first": 10118,
+   "line": "A primordial cloud, or a cluster's outskirts?",
+   "note": "ch10"
+  },
+  {
+   "id": "S125",
+   "size": "close",
+   "key": 63,
+   "len": 102,
+   "first": 10217,
+   "line": "Models disagree. This galaxy can decide.",
+   "note": "ch10"
+  },
+  {
+   "id": "S126",
+   "size": "insert",
+   "key": 46,
+   "len": 75,
+   "first": 10319,
+   "line": "Another telescope already has time booked.",
+   "note": "ch10"
+  },
+  {
+   "id": "S127",
+   "size": "medium",
+   "key": 51,
+   "len": 82,
+   "first": 10394,
+   "line": "X Shooter, on the Very Large Telescope.",
+   "note": "ch10"
+  },
+  {
+   "id": "S128",
+   "size": "wide",
+   "key": 56,
+   "len": 90,
+   "first": 10476,
+   "line": "Hunting iron, aluminium and magnesium.",
+   "note": "ch10"
+  },
+  {
+   "id": "S129",
+   "size": "close",
+   "key": 52,
+   "len": 84,
+   "first": 10566,
+   "line": "Elements forged inside those giant stars.",
+   "note": "ch10"
+  },
+  {
+   "id": "S130",
+   "size": "medium",
+   "key": 53,
+   "len": 85,
+   "first": 10650,
+   "line": "Their ratios reveal how fusion worked there.",
+   "note": "ch10"
+  },
+  {
+   "id": "S131",
+   "size": "medium",
+   "key": 44,
+   "len": 71,
+   "first": 10735,
+   "line": "A direct glimpse may need a bigger eye.",
+   "note": "ch10"
+  },
+  {
+   "id": "S132",
+   "size": "close",
+   "key": 79,
+   "len": 128,
+   "first": 10806,
+   "line": "The Extremely Large Telescope, still being built.",
+   "note": "ch10"
+  },
+  {
+   "id": "S133",
+   "size": "wide",
+   "key": 41,
+   "len": 66,
+   "first": 10934,
+   "line": "Which brings us back to your galaxy.",
+   "note": "ch11"
+  },
+  {
+   "id": "S134",
+   "size": "medium",
+   "key": 70,
+   "len": 113,
+   "first": 11000,
+   "line": "Hundreds of billions of stars. Rich. Crowded.",
+   "note": "ch11"
+  },
+  {
+   "id": "S135",
+   "size": "close",
+   "key": 48,
+   "len": 78,
+   "first": 11113,
+   "line": "Rich enough to build carbon. And you.",
+   "note": "ch11"
+  },
+  {
+   "id": "S136",
+   "size": "insert",
+   "key": 49,
+   "len": 79,
+   "first": 11191,
+   "line": "In that pure little galaxy, none of that.",
+   "note": "ch11"
+  },
+  {
+   "id": "S137",
+   "size": "medium",
+   "key": 60,
+   "len": 96,
+   "first": 11270,
+   "line": "No carbon for bodies. No iron for blood.",
+   "note": "ch11"
+  },
+  {
+   "id": "S138",
+   "size": "wide",
+   "key": 53,
+   "len": 86,
+   "first": 11366,
+   "line": "Just hydrogen, helium, and giants.",
+   "note": "ch11"
+  },
+  {
+   "id": "S139",
+   "size": "close",
+   "key": 72,
+   "len": 116,
+   "first": 11452,
+   "line": "Beautiful. Pristine. And completely uninhabitable.",
+   "note": "ch11"
+  },
+  {
+   "id": "S140",
+   "size": "medium",
+   "key": 42,
+   "len": 68,
+   "first": 11568,
+   "line": "Would you trade our crowded galaxy for it?",
+   "note": "ch11"
+  },
+  {
+   "id": "S141",
+   "size": "medium",
+   "key": 60,
+   "len": 96,
+   "first": 11636,
+   "line": "Tell me in the comments. Crowded, or pure?",
+   "note": "ch11"
+  },
+  {
+   "id": "S142",
+   "size": "close",
+   "key": 64,
+   "len": 103,
+   "first": 11732,
+   "line": "Tomorrow: Earth tilts, daylight hits rock bottom.",
+   "note": "ch11"
+  },
+  {
+   "id": "S143",
+   "size": "wide",
+   "key": 39,
+   "len": 63,
+   "first": 11835,
+   "line": "The shortest day is coming for you.",
+   "note": "ch11"
+  },
+  {
+   "id": "S144",
+   "size": "medium",
+   "key": 43,
+   "len": 69,
+   "first": 11898,
+   "line": "Count the stars.",
+   "note": "ch11"
+  }
+ ],
+ "fx": [],
+ "audio": {
+  "voice": "galaxy10k/voice.wav",
+  "sfx": "galaxy10k/sfx.wav",
+  "music": "galaxy10k/music.wav",
+  "voiceVol": 1,
+  "sfxVol": 1,
+  "musicVol": 1
+ }
+}
