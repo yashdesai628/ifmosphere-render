@@ -1,0 +1,274 @@
+{
+ "slug": "galaxy10k",
+ "title": "WHAT IF YOUR GALAXY HAD ONLY 10,000 STARS?",
+ "fps": 30,
+ "total": 1145,
+ "segments": [
+  {
+   "shot": "S1",
+   "a": 0,
+   "b": 93,
+   "t0": 0,
+   "t1": 93,
+   "line": "Ten thousand stars. That is the whole galaxy."
+  },
+  {
+   "shot": "S2",
+   "a": 93,
+   "b": 160,
+   "t0": 0,
+   "t1": 67,
+   "line": "Your galaxy has hundreds of billions."
+  },
+  {
+   "shot": "S3",
+   "a": 160,
+   "b": 247,
+   "t0": 0,
+   "t1": 87,
+   "line": "This one is almost entirely hydrogen and helium."
+  },
+  {
+   "shot": "S4",
+   "a": 247,
+   "b": 322,
+   "t0": 0,
+   "t1": 75,
+   "line": "Carbon is eleven thousand times rarer there."
+  },
+  {
+   "shot": "S5",
+   "a": 322,
+   "b": 385,
+   "t0": 0,
+   "t1": 63,
+   "line": "Too pure to make a Sun-sized star."
+  },
+  {
+   "shot": "S6",
+   "a": 385,
+   "b": 463,
+   "t0": 0,
+   "t1": 78,
+   "line": "Carbon and oxygen cool collapsing gas."
+  },
+  {
+   "shot": "S7",
+   "a": 463,
+   "b": 542,
+   "t0": 0,
+   "t1": 79,
+   "line": "Without them, only giant stars can form."
+  },
+  {
+   "shot": "S8",
+   "a": 542,
+   "b": 619,
+   "t0": 0,
+   "t1": 77,
+   "line": "It stayed pristine for over a billion years."
+  },
+  {
+   "shot": "S9",
+   "a": 619,
+   "b": 689,
+   "t0": 0,
+   "t1": 70,
+   "line": "Astronomers could not see it directly."
+  },
+  {
+   "shot": "S10",
+   "a": 689,
+   "b": 760,
+   "t0": 0,
+   "t1": 71,
+   "line": "They found it by its shadow on a quasar."
+  },
+  {
+   "shot": "S11",
+   "a": 760,
+   "b": 850,
+   "t0": 0,
+   "t1": 90,
+   "line": "Sixty-three other quasars. Nothing like it."
+  },
+  {
+   "shot": "S12",
+   "a": 850,
+   "b": 933,
+   "t0": 0,
+   "t1": 83,
+   "line": "No carbon means no planets. No you."
+  },
+  {
+   "shot": "S13",
+   "a": 933,
+   "b": 997,
+   "t0": 0,
+   "t1": 64,
+   "line": "Crowded galaxy, or pure one?"
+  },
+  {
+   "shot": "S14",
+   "a": 997,
+   "b": 1051,
+   "t0": 0,
+   "t1": 54,
+   "line": "The full story is in the film."
+  },
+  {
+   "shot": "S15",
+   "a": 1051,
+   "b": 1145,
+   "t0": 0,
+   "t1": 94,
+   "line": "Full film on the channel. Count the stars."
+  }
+ ],
+ "shots": [
+  {
+   "id": "S1",
+   "size": "medium",
+   "key": 58,
+   "len": 93,
+   "first": 0,
+   "line": "Ten thousand stars. That is the whole galaxy.",
+   "note": "ch0"
+  },
+  {
+   "id": "S2",
+   "size": "close",
+   "key": 42,
+   "len": 67,
+   "first": 93,
+   "line": "Your galaxy has hundreds of billions.",
+   "note": "ch0"
+  },
+  {
+   "id": "S3",
+   "size": "wide",
+   "key": 54,
+   "len": 87,
+   "first": 160,
+   "line": "This one is almost entirely hydrogen and helium.",
+   "note": "ch0"
+  },
+  {
+   "id": "S4",
+   "size": "medium",
+   "key": 46,
+   "len": 75,
+   "first": 247,
+   "line": "Carbon is eleven thousand times rarer there.",
+   "note": "ch0"
+  },
+  {
+   "id": "S5",
+   "size": "close",
+   "key": 39,
+   "len": 63,
+   "first": 322,
+   "line": "Too pure to make a Sun-sized star.",
+   "note": "ch0"
+  },
+  {
+   "id": "S6",
+   "size": "insert",
+   "key": 48,
+   "len": 78,
+   "first": 385,
+   "line": "Carbon and oxygen cool collapsing gas.",
+   "note": "ch0"
+  },
+  {
+   "id": "S7",
+   "size": "medium",
+   "key": 49,
+   "len": 79,
+   "first": 463,
+   "line": "Without them, only giant stars can form.",
+   "note": "ch0"
+  },
+  {
+   "id": "S8",
+   "size": "wide",
+   "key": 48,
+   "len": 77,
+   "first": 542,
+   "line": "It stayed pristine for over a billion years.",
+   "note": "ch0"
+  },
+  {
+   "id": "S9",
+   "size": "close",
+   "key": 43,
+   "len": 70,
+   "first": 619,
+   "line": "Astronomers could not see it directly.",
+   "note": "ch0"
+  },
+  {
+   "id": "S10",
+   "size": "medium",
+   "key": 44,
+   "len": 71,
+   "first": 689,
+   "line": "They found it by its shadow on a quasar.",
+   "note": "ch0"
+  },
+  {
+   "id": "S11",
+   "size": "medium",
+   "key": 56,
+   "len": 90,
+   "first": 760,
+   "line": "Sixty-three other quasars. Nothing like it.",
+   "note": "ch0"
+  },
+  {
+   "id": "S12",
+   "size": "close",
+   "key": 51,
+   "len": 83,
+   "first": 850,
+   "line": "No carbon means no planets. No you.",
+   "note": "ch0"
+  },
+  {
+   "id": "S13",
+   "size": "wide",
+   "key": 40,
+   "len": 64,
+   "first": 933,
+   "line": "Crowded galaxy, or pure one?",
+   "note": "ch0"
+  },
+  {
+   "id": "S14",
+   "size": "medium",
+   "key": 33,
+   "len": 54,
+   "first": 997,
+   "line": "The full story is in the film.",
+   "note": "ch0"
+  },
+  {
+   "id": "S15",
+   "size": "close",
+   "key": 58,
+   "len": 94,
+   "first": 1051,
+   "line": "Full film on the channel. Count the stars.",
+   "note": "ch0"
+  }
+ ],
+ "fx": [],
+ "audio": {
+  "voice": "galaxy10k/short-voice.wav",
+  "sfx": "galaxy10k/short-sfx.wav",
+  "music": "galaxy10k/short-music.wav",
+  "voiceVol": 1,
+  "sfxVol": 1,
+  "musicVol": 1
+ }
+}
