@@ -1,0 +1,274 @@
+{
+ "slug": "daylight9",
+ "title": "WHAT IF YOU LOST 9 HOURS OF DAYLIGHT?",
+ "fps": 30,
+ "total": 1224,
+ "segments": [
+  {
+   "shot": "S1",
+   "a": 0,
+   "b": 73,
+   "t0": 0,
+   "t1": 73,
+   "line": "You are about to lose nine hours of daylight."
+  },
+  {
+   "shot": "S2",
+   "a": 73,
+   "b": 140,
+   "t0": 0,
+   "t1": 67,
+   "line": "Monday is your shortest day of the year."
+  },
+  {
+   "shot": "S3",
+   "a": 140,
+   "b": 221,
+   "t0": 0,
+   "t1": 81,
+   "line": "London gets seven hours, forty nine minutes."
+  },
+  {
+   "shot": "S4",
+   "a": 221,
+   "b": 328,
+   "t0": 0,
+   "t1": 107,
+   "line": "Sunrise eight oh three. Sunset three fifty three."
+  },
+  {
+   "shot": "S5",
+   "a": 328,
+   "b": 419,
+   "t0": 0,
+   "t1": 91,
+   "line": "In June, you had sixteen hours, thirty eight."
+  },
+  {
+   "shot": "S6",
+   "a": 419,
+   "b": 525,
+   "t0": 0,
+   "t1": 106,
+   "line": "Earth leans away from the Sun. Twenty three point five degrees."
+  },
+  {
+   "shot": "S7",
+   "a": 525,
+   "b": 595,
+   "t0": 0,
+   "t1": 70,
+   "line": "But the darkest evening already happened."
+  },
+  {
+   "shot": "S8",
+   "a": 595,
+   "b": 678,
+   "t0": 0,
+   "t1": 83,
+   "line": "Earliest sunset was around December the twelfth."
+  },
+  {
+   "shot": "S9",
+   "a": 678,
+   "b": 744,
+   "t0": 0,
+   "t1": 66,
+   "line": "And the darkest morning is still coming."
+  },
+  {
+   "shot": "S10",
+   "a": 744,
+   "b": 823,
+   "t0": 0,
+   "t1": 79,
+   "line": "Further north, sunrise stops for weeks."
+  },
+  {
+   "shot": "S11",
+   "a": 823,
+   "b": 906,
+   "t0": 0,
+   "t1": 83,
+   "line": "Same moment, the south gets its longest day."
+  },
+  {
+   "shot": "S12",
+   "a": 906,
+   "b": 982,
+   "t0": 0,
+   "t1": 76,
+   "line": "Then the Sun stands still, and turns."
+  },
+  {
+   "shot": "S13",
+   "a": 982,
+   "b": 1072,
+   "t0": 0,
+   "t1": 90,
+   "line": "Shortest day, or longest? Tell me below."
+  },
+  {
+   "shot": "S14",
+   "a": 1072,
+   "b": 1128,
+   "t0": 0,
+   "t1": 56,
+   "line": "The full story is in the film."
+  },
+  {
+   "shot": "S15",
+   "a": 1128,
+   "b": 1224,
+   "t0": 0,
+   "t1": 96,
+   "line": "Full film on the channel. Count the light."
+  }
+ ],
+ "shots": [
+  {
+   "id": "S1",
+   "size": "medium",
+   "key": 45,
+   "len": 73,
+   "first": 0,
+   "line": "You are about to lose nine hours of daylight.",
+   "note": "ch0"
+  },
+  {
+   "id": "S2",
+   "size": "close",
+   "key": 42,
+   "len": 67,
+   "first": 73,
+   "line": "Monday is your shortest day of the year.",
+   "note": "ch0"
+  },
+  {
+   "id": "S3",
+   "size": "wide",
+   "key": 50,
+   "len": 81,
+   "first": 140,
+   "line": "London gets seven hours, forty nine minutes.",
+   "note": "ch0"
+  },
+  {
+   "id": "S4",
+   "size": "medium",
+   "key": 66,
+   "len": 107,
+   "first": 221,
+   "line": "Sunrise eight oh three. Sunset three fifty three.",
+   "note": "ch0"
+  },
+  {
+   "id": "S5",
+   "size": "close",
+   "key": 56,
+   "len": 91,
+   "first": 328,
+   "line": "In June, you had sixteen hours, thirty eight.",
+   "note": "ch0"
+  },
+  {
+   "id": "S6",
+   "size": "insert",
+   "key": 66,
+   "len": 106,
+   "first": 419,
+   "line": "Earth leans away from the Sun. Twenty three point five degrees.",
+   "note": "ch0"
+  },
+  {
+   "id": "S7",
+   "size": "medium",
+   "key": 43,
+   "len": 70,
+   "first": 525,
+   "line": "But the darkest evening already happened.",
+   "note": "ch0"
+  },
+  {
+   "id": "S8",
+   "size": "wide",
+   "key": 51,
+   "len": 83,
+   "first": 595,
+   "line": "Earliest sunset was around December the twelfth.",
+   "note": "ch0"
+  },
+  {
+   "id": "S9",
+   "size": "close",
+   "key": 41,
+   "len": 66,
+   "first": 678,
+   "line": "And the darkest morning is still coming.",
+   "note": "ch0"
+  },
+  {
+   "id": "S10",
+   "size": "medium",
+   "key": 49,
+   "len": 79,
+   "first": 744,
+   "line": "Further north, sunrise stops for weeks.",
+   "note": "ch0"
+  },
+  {
+   "id": "S11",
+   "size": "medium",
+   "key": 51,
+   "len": 83,
+   "first": 823,
+   "line": "Same moment, the south gets its longest day.",
+   "note": "ch0"
+  },
+  {
+   "id": "S12",
+   "size": "close",
+   "key": 47,
+   "len": 76,
+   "first": 906,
+   "line": "Then the Sun stands still, and turns.",
+   "note": "ch0"
+  },
+  {
+   "id": "S13",
+   "size": "wide",
+   "key": 56,
+   "len": 90,
+   "first": 982,
+   "line": "Shortest day, or longest? Tell me below.",
+   "note": "ch0"
+  },
+  {
+   "id": "S14",
+   "size": "medium",
+   "key": 35,
+   "len": 56,
+   "first": 1072,
+   "line": "The full story is in the film.",
+   "note": "ch0"
+  },
+  {
+   "id": "S15",
+   "size": "close",
+   "key": 60,
+   "len": 96,
+   "first": 1128,
+   "line": "Full film on the channel. Count the light.",
+   "note": "ch0"
+  }
+ ],
+ "fx": [],
+ "audio": {
+  "voice": "daylight9/short-voice.wav",
+  "sfx": "daylight9/short-sfx.wav",
+  "music": "daylight9/short-music.wav",
+  "voiceVol": 1,
+  "sfxVol": 1,
+  "musicVol": 1
+ }
+}
