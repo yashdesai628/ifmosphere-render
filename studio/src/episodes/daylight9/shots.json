@@ -1,0 +1,6059 @@
+{
+ "slug": "daylight9",
+ "id": "Daylight9",
+ "title": [
+  "WHAT IF YOU LOST",
+  "9 HOURS OF DAYLIGHT?"
+ ],
+ "accent": [
+  "9 HOURS"
+ ],
+ "voice": {
+  "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+  "model": "eleven_multilingual_v2",
+  "settings": {
+   "stability": 0.45,
+   "similarity_boost": 0.8,
+   "style": 0.35,
+   "use_speaker_boost": true,
+   "speed": 1.0
+  }
+ },
+ "short_vo": {
+  "stability": 0.42,
+  "style": 0.4,
+  "speed": 1.03
+ },
+ "short_music": {
+  "mood": "mystery",
+  "energy": 0.8
+ },
+ "mix": {
+  "music_under": 19,
+  "sfx_under": 7,
+  "duck_db": 7
+ },
+ "sets": {
+  "shortday": "Shortest day hero set. far: vast dark navy night sky, sparse stars; mid: tiny low sun arc barely above horizon, huge dark, GroundPlane pale rim, clock hint; near: edge silhouettes. Darkness is the point.",
+  "london": "London winter set. far: dark blue-grey sky, low sun; mid: London rooftops, Thames, clock tower silhouette, street lamps glowing at afternoon tea time; near: rooftop edges.",
+  "clockparadox": "Clock paradox set. far: dark; mid: two big clocks showing earliest sunset vs latest sunrise, calendar pages Dec 12 / 21 / 30, daylight window sliding later; near: GroundPlane.",
+  "solsticenight": "Solstice night set. far: starry night; mid: Earth tilted max away, clock at 20:50, Sun long set below horizon, moon glow; near: GroundPlane rim.",
+  "summerday": "Summer longest day set. far: bright blue sky, high sun; mid: green park, long sun arc across sky, dinner table in daylight; near: leaf silhouettes.",
+  "tilt": "Axial tilt set. far: dark space; mid: Earth globe with 23.5 degree tilted axis line, north pole leaning away from Sun rays from right; near: GroundPlane.",
+  "orbit": "Orbit set. far: dark space; mid: Earth at four orbit positions around Sun, axis always pointing same direction, seasons labelled; near: orbit ring edges.",
+  "lowarc": "Low sun arc set. far: pale winter sky; mid: short low sun arc SE to SW over rooftops, slanted spread light rays, long shadows; near: GroundPlane.",
+  "distance": "Distance head-fake set. far: dark space; mid: elliptical orbit, Earth near perihelion in January yet northern winter, distance gauge; near: GroundPlane.",
+  "north": "Further north set. far: dark northern sky, aurora hint; mid: Edinburgh/Shetland rooftops, shrinking daylight bars 6h58 and 5h49; near: snowy edges.",
+  "polarnight": "Polar night set. far: deep blue twilight, stars, aurora; mid: Tromso harbour, snow, lamps, Sun below horizon with blue midday glow; near: snowy GroundPlane.",
+  "southsummer": "Southern summer set. far: bright sky; mid: southern hemisphere beach, high sun, longest day arc, opposite season; near: palm/leaf edges.",
+  "antarctica": "Antarctica set. far: bright polar sky; mid: icebergs, penguin silhouettes abstract, Sun circling without setting, 24h daylight arc; near: ice edges.",
+  "solarnon": "Solar noon drift set. far: dark; mid: sun path diagram, solar noon marker sliding later 30s a day, equation of time analemma figure eight; near: GroundPlane.",
+  "standstill": "Sun stands still set. far: dawn/dusk gradient; mid: sun path arcs stopping then reversing, solstitium stone marker, turning arrow; near: GroundPlane.",
+  "returnlight": "Returning light set. far: gradually brightening sky; mid: sun arc growing day by day, calendar pages, +6 minutes then +1 hour bars; near: GroundPlane.",
+  "stonehenge": "Stonehenge set. far: winter dusk sky; mid: standing stones silhouette, low sun setting into heart of stones, long shadows; near: grassy GroundPlane.",
+  "newgrange": "Newgrange set. far: winter dawn; mid: grass mound tomb, lightbox above door, beam of sunrise reaching inner chamber; near: stone edges.",
+  "yourday": "Your winter day set. far: dark morning/evening; mid: bedroom window dark, commute train, office, lunch low sun over rooftops, night again; near: GroundPlane.",
+  "notilt": "No tilt set. far: space; mid: upright Earth, no seasons, 12 hour day/night split even, calendar flat; near: GroundPlane.",
+  "bigtilt": "Big tilt set. far: space; mid: Earth tilted far over, extreme seasons, pole in months of dark then light; near: GroundPlane.",
+  "meteors": "Ursid meteors teaser set. far: dark starry sky, near-full Moon bright; mid: meteor streaks from Ursa Minor, Little Bear stars; near: GroundPlane.",
+  "bigpic": "Big picture set. far: Earth in space split dark/light; mid: northern winter short arc left vs southern summer long arc right, one tilt; near: GroundPlane."
+ },
+ "props": {
+  "sun": "Sun orb with rays, gold, dark outline. p.size scales.",
+  "clock": "Clock face with hands, cream/gold, dark outline. p.label shown if given.",
+  "earth": "Earth globe with tilted axis, teal/blue, dark outline.",
+  "counter": "Big number counter card, gold digits. p.n shown.",
+  "moon": "Moon orb, pale, dark outline.",
+  "calendar": "Calendar page card, cream, dark outline. p.label shown if given."
+ },
+ "sfx_new": {},
+ "chapters": [
+  {
+   "n": 0,
+   "title": "9 HOURS GONE",
+   "sub": "",
+   "music": {
+    "mood": "mystery",
+    "energy": 0.7
+   },
+   "vo": {
+    "stability": 0.45,
+    "style": 0.35,
+    "speed": 0.98
+   },
+   "bed": {
+    "clip": "room_tone",
+    "gain": 0.05
+   }
+  },
+  {
+   "n": 1,
+   "title": "YOUR SUMMER DAY",
+   "sub": "",
+   "music": {
+    "mood": "wonder",
+    "energy": 0.6
+   },
+   "vo": {
+    "stability": 0.48,
+    "style": 0.3,
+    "speed": 0.96
+   },
+   "bed": {
+    "clip": "room_tone",
+    "gain": 0.05
+   }
+  },
+  {
+   "n": 2,
+   "title": "THE TILT",
+   "sub": "",
+   "music": {
+    "mood": "wonder",
+    "energy": 0.6
+   },
+   "vo": {
+    "stability": 0.48,
+    "style": 0.3,
+    "speed": 0.96
+   },
+   "bed": {
+    "clip": "room_tone",
+    "gain": 0.05
+   }
+  },
+  {
+   "n": 3,
+   "title": "NOT DISTANCE",
+   "sub": "",
+   "music": {
+    "mood": "tense",
+    "energy": 0.6
+   },
+   "vo": {
+    "stability": 0.45,
+    "style": 0.35,
+    "speed": 1.0
+   },
+   "bed": {
+    "clip": "room_tone",
+    "gain": 0.05
+   }
+  },
+  {
+   "n": 4,
+   "title": "CLOCK PARADOX",
+   "sub": "",
+   "music": {
+    "mood": "mystery",
+    "energy": 0.7
+   },
+   "vo": {
+    "stability": 0.45,
+    "style": 0.35,
+    "speed": 1.0
+   },
+   "bed": {
+    "clip": "room_tone",
+    "gain": 0.05
+   }
+  },
+  {
+   "n": 5,
+   "title": "FURTHER NORTH",
+   "sub": "",
+   "music": {
+    "mood": "quiet",
+    "energy": 0.5
+   },
+   "vo": {
+    "stability": 0.48,
+    "style": 0.3,
+    "speed": 0.96
+   },
+   "bed": {
+    "clip": "room_tone",
+    "gain": 0.05
+   }
+  },
+  {
+   "n": 6,
+   "title": "SOUTH SUMMER",
+   "sub": "",
+   "music": {
+    "mood": "wonder",
+    "energy": 0.7
+   },
+   "vo": {
+    "stability": 0.45,
+    "style": 0.35,
+    "speed": 1.0
+   },
+   "bed": {
+    "clip": "room_tone",
+    "gain": 0.05
+   }
+  },
+  {
+   "n": 7,
+   "title": "STANDS STILL",
+   "sub": "",
+   "music": {
+    "mood": "quiet",
+    "energy": 0.5
+   },
+   "vo": {
+    "stability": 0.48,
+    "style": 0.3,
+    "speed": 0.96
+   },
+   "bed": {
+    "clip": "room_tone",
+    "gain": 0.05
+   }
+  },
+  {
+   "n": 8,
+   "title": "STONES",
+   "sub": "",
+   "music": {
+    "mood": "mystery",
+    "energy": 0.6
+   },
+   "vo": {
+    "stability": 0.45,
+    "style": 0.35,
+    "speed": 0.98
+   },
+   "bed": {
+    "clip": "room_tone",
+    "gain": 0.05
+   }
+  },
+  {
+   "n": 9,
+   "title": "YOUR DAY",
+   "sub": "",
+   "music": {
+    "mood": "quiet",
+    "energy": 0.5
+   },
+   "vo": {
+    "stability": 0.48,
+    "style": 0.3,
+    "speed": 0.96
+   },
+   "bed": {
+    "clip": "room_tone",
+    "gain": 0.05
+   }
+  },
+  {
+   "n": 10,
+   "title": "WHAT IF TILT CHANGED",
+   "sub": "",
+   "music": {
+    "mood": "tense",
+    "energy": 0.6
+   },
+   "vo": {
+    "stability": 0.45,
+    "style": 0.35,
+    "speed": 1.0
+   },
+   "bed": {
+    "clip": "room_tone",
+    "gain": 0.05
+   }
+  },
+  {
+   "n": 11,
+   "title": "ENDING",
+   "sub": "",
+   "music": {
+    "mood": "quiet",
+    "energy": 0.5
+   },
+   "vo": {
+    "stability": 0.48,
+    "style": 0.3,
+    "speed": 0.96
+   },
+   "bed": {
+    "clip": "room_tone",
+    "gain": 0.05
+   }
+  }
+ ],
+ "film": [
+  {
+   "id": "S1",
+   "ch": 0,
+   "size": "medium",
+   "vo": "On Monday, you lose nine hours of daylight.",
+   "dir": "big, direct",
+   "set": "shortday",
+   "setp": {},
+   "cam": [
+    [
+     0.48,
+     0.55,
+     1.0
+    ],
+    [
+     0.52,
+     0.5,
+     1.12
+    ]
+   ],
+   "pip": {
+    "x": 0.28,
+    "pose": "stand",
+    "to": "shrug",
+    "expr": "neutral",
+    "rim": "rimR"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "9 HOURS GONE",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": [
+    {
+     "clip": "title_boom",
+     "at": 0.05,
+     "gain": 0.35
+    }
+   ]
+  },
+  {
+   "id": "S2",
+   "ch": 0,
+   "size": "close",
+   "vo": "Well. Almost nine. Eight hours, forty nine minutes.",
+   "dir": "payoff, clear",
+   "set": "shortday",
+   "setp": {},
+   "cam": [
+    [
+     0.45999999999999996,
+     0.55,
+     1.05
+    ],
+    [
+     0.5,
+     0.5,
+     1.1600000000000001
+    ]
+   ],
+   "pip": {
+    "x": 0.34,
+    "pose": "front",
+    "to": "crouch",
+    "expr": "shock",
+    "rim": "rimL"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "8h 49m LESS",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": []
+  },
+  {
+   "id": "S3",
+   "ch": 0,
+   "size": "wide",
+   "vo": "That is your shortest day of the year.",
+   "dir": "flat, two beats",
+   "set": "shortday",
+   "setp": {},
+   "cam": [
+    [
+     0.44,
+     0.55,
+     1.1
+    ],
+    [
+     0.48000000000000004,
+     0.5,
+     1.2000000000000002
+    ]
+   ],
+   "pip": {
+    "x": 0.4,
+    "pose": "threeQuarter",
+    "to": "float",
+    "expr": "worried",
+    "rim": "rimR"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "SHORTEST DAY",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": []
+  },
+  {
+   "id": "S4",
+   "ch": 0,
+   "size": "medium",
+   "vo": "In London, daylight lasts seven hours, forty nine minutes.",
+   "dir": "count it",
+   "set": "london",
+   "setp": {},
+   "cam": [
+    [
+     0.42,
+     0.55,
+     1.15
+    ],
+    [
+     0.52,
+     0.5,
+     1.2400000000000002
+    ]
+   ],
+   "pip": {
+    "x": 0.46,
+    "pose": "point",
+    "to": "pointUp",
+    "expr": "smug",
+    "rim": "rimL"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "7h 49m",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": [
+    {
+     "clip": "gasp",
+     "at": 0.05,
+     "gain": 0.35
+    }
+   ]
+  },
+  {
+   "id": "S5",
+   "ch": 0,
+   "size": "close",
+   "vo": "The Sun rises at eight oh three in the morning.",
+   "dir": "explain, calm",
+   "set": "london",
+   "setp": {},
+   "cam": [
+    [
+     0.48,
+     0.55,
+     1.2
+    ],
+    [
+     0.5,
+     0.5,
+     1.28
+    ]
+   ],
+   "pip": {
+    "x": 0.52,
+    "pose": "think",
+    "to": "cheer",
+    "expr": "oops",
+    "rim": "rimR"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "08:03",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": []
+  },
+  {
+   "id": "S6",
+   "ch": 0,
+   "size": "insert",
+   "vo": "And it sets at three fifty three in the afternoon.",
+   "dir": "punchy",
+   "set": "london",
+   "setp": {},
+   "cam": [
+    [
+     0.45999999999999996,
+     0.55,
+     1.25
+    ],
+    [
+     0.48000000000000004,
+     0.5,
+     1.12
+    ]
+   ],
+   "pip": {
+    "x": 0.5800000000000001,
+    "pose": "shrug",
+    "to": "wave",
+    "expr": "happy",
+    "rim": "rimL"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "15:53",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": []
+  },
+  {
+   "id": "S7",
+   "ch": 0,
+   "size": "medium",
+   "vo": "Tea time. In the dark.",
+   "dir": "comedy, deadpan",
+   "set": "london",
+   "setp": {},
+   "cam": [
+    [
+     0.44,
+     0.55,
+     1.3
+    ],
+    [
+     0.52,
+     0.5,
+     1.1600000000000001
+    ]
+   ],
+   "pip": {
+    "x": 0.64,
+    "pose": "crouch",
+    "to": "jump",
+    "expr": "cool",
+    "rim": "rimR"
+   },
+   "props": [],
+   "text": [],
+   "sfx": [
+    {
+     "clip": "sparkle",
+     "at": 0.05,
+     "gain": 0.35
+    }
+   ]
+  },
+  {
+   "id": "S8",
+   "ch": 0,
+   "size": "wide",
+   "vo": "But here is the twist nobody tells you.",
+   "dir": "head fake, lift",
+   "set": "clockparadox",
+   "setp": {},
+   "cam": [
+    [
+     0.42,
+     0.55,
+     1.0
+    ],
+    [
+     0.5,
+     0.5,
+     1.2000000000000002
+    ]
+   ],
+   "pip": {
+    "x": 0.28,
+    "pose": "float",
+    "to": "hold",
+    "expr": "dizzy",
+    "rim": "rimL"
+   },
+   "props": [],
+   "text": [],
+   "sfx": []
+  },
+  {
+   "id": "S9",
+   "ch": 0,
+   "size": "close",
+   "vo": "The darkest evening of your year already happened.",
+   "dir": "stakes, low",
+   "set": "clockparadox",
+   "setp": {},
+   "cam": [
+    [
+     0.48,
+     0.55,
+     1.05
+    ],
+    [
+     0.48000000000000004,
+     0.5,
+     1.2400000000000002
+    ]
+   ],
+   "pip": {
+    "x": 0.34,
+    "pose": "pointUp",
+    "to": "stand",
+    "expr": "tired",
+    "rim": "rimR"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "ALREADY?",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": []
+  },
+  {
+   "id": "S10",
+   "ch": 0,
+   "size": "medium",
+   "vo": "And the darkest morning is still coming.",
+   "dir": "payoff, slow",
+   "set": "clockparadox",
+   "setp": {},
+   "cam": [
+    [
+     0.45999999999999996,
+     0.55,
+     1.1
+    ],
+    [
+     0.52,
+     0.5,
+     1.28
+    ]
+   ],
+   "pip": {
+    "x": 0.4,
+    "pose": "cheer",
+    "to": "front",
+    "expr": "neutral",
+    "rim": "rimL"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "STILL COMING",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": [
+    {
+     "clip": "drone_hit",
+     "at": 0.05,
+     "gain": 0.35
+    }
+   ]
+  },
+  {
+   "id": "S11",
+   "ch": 0,
+   "size": "medium",
+   "vo": "The solstice moment itself is Monday night.",
+   "dir": "bright, introduce",
+   "set": "solsticenight",
+   "setp": {},
+   "cam": [
+    [
+     0.44,
+     0.55,
+     1.15
+    ],
+    [
+     0.5,
+     0.5,
+     1.12
+    ]
+   ],
+   "pip": {
+    "x": 0.46,
+    "pose": "wave",
+    "to": "threeQuarter",
+    "expr": "neutral",
+    "rim": "rimR"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "MON 20:50",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": []
+  },
+  {
+   "id": "S12",
+   "ch": 0,
+   "size": "close",
+   "vo": "Eight fifty. Hours after the Sun has set.",
+   "dir": "big question, direct",
+   "set": "solsticenight",
+   "setp": {},
+   "cam": [
+    [
+     0.42,
+     0.55,
+     1.2
+    ],
+    [
+     0.48000000000000004,
+     0.5,
+     1.1600000000000001
+    ]
+   ],
+   "pip": {
+    "x": 0.52,
+    "pose": "jump",
+    "to": "point",
+    "expr": "shock",
+    "rim": "rimL"
+   },
+   "props": [],
+   "text": [],
+   "sfx": []
+  },
+  {
+   "id": "S13",
+   "ch": 1,
+   "size": "wide",
+   "vo": "First, remember your summer self.",
+   "dir": "brisk, teacher",
+   "set": "summerday",
+   "setp": {},
+   "cam": [
+    [
+     0.48,
+     0.55,
+     1.25
+    ],
+    [
+     0.52,
+     0.5,
+     1.2000000000000002
+    ]
+   ],
+   "pip": {
+    "x": 0.5800000000000001,
+    "pose": "hold",
+    "to": "think",
+    "expr": "worried",
+    "rim": "rimR"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "JUNE YOU",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": [
+    {
+     "clip": "land",
+     "at": 0.05,
+     "gain": 0.35
+    }
+   ]
+  },
+  {
+   "id": "S14",
+   "ch": 1,
+   "size": "medium",
+   "vo": "On the longest day, London gets sixteen hours, thirty eight minutes.",
+   "dir": "list, quick",
+   "set": "summerday",
+   "setp": {},
+   "cam": [
+    [
+     0.45999999999999996,
+     0.55,
+     1.3
+    ],
+    [
+     0.5,
+     0.5,
+     1.2400000000000002
+    ]
+   ],
+   "pip": {
+    "x": 0.64,
+    "pose": "stand",
+    "to": "shrug",
+    "expr": "smug",
+    "rim": "rimL"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "16h 38m",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": []
+  },
+  {
+   "id": "S15",
+   "ch": 1,
+   "size": "close",
+   "vo": "Sunrise before five. Sunset after nine.",
+   "dir": "flat",
+   "set": "summerday",
+   "setp": {},
+   "cam": [
+    [
+     0.44,
+     0.55,
+     1.0
+    ],
+    [
+     0.48000000000000004,
+     0.5,
+     1.28
+    ]
+   ],
+   "pip": {
+    "x": 0.28,
+    "pose": "front",
+    "to": "crouch",
+    "expr": "oops",
+    "rim": "rimR"
+   },
+   "props": [],
+   "text": [],
+   "sfx": []
+  },
+  {
+   "id": "S16",
+   "ch": 1,
+   "size": "insert",
+   "vo": "You could eat dinner in full daylight.",
+   "dir": "warm, introduce",
+   "set": "summerday",
+   "setp": {},
+   "cam": [
+    [
+     0.42,
+     0.55,
+     1.05
+    ],
+    [
+     0.52,
+     0.5,
+     1.12
+    ]
+   ],
+   "pip": {
+    "x": 0.34,
+    "pose": "threeQuarter",
+    "to": "float",
+    "expr": "happy",
+    "rim": "rimL"
+   },
+   "props": [],
+   "text": [],
+   "sfx": [
+    {
+     "clip": "buzzer",
+     "at": 0.05,
+     "gain": 0.35
+    }
+   ]
+  },
+  {
+   "id": "S17",
+   "ch": 1,
+   "size": "medium",
+   "vo": "Then walk home under a bright sky.",
+   "dir": "flat",
+   "set": "summerday",
+   "setp": {},
+   "cam": [
+    [
+     0.48,
+     0.55,
+     1.1
+    ],
+    [
+     0.5,
+     0.5,
+     1.1600000000000001
+    ]
+   ],
+   "pip": {
+    "x": 0.4,
+    "pose": "point",
+    "to": "pointUp",
+    "expr": "cool",
+    "rim": "rimR"
+   },
+   "props": [],
+   "text": [],
+   "sfx": []
+  },
+  {
+   "id": "S18",
+   "ch": 1,
+   "size": "wide",
+   "vo": "Now compare that with Monday.",
+   "dir": "explain, calm",
+   "set": "shortday",
+   "setp": {},
+   "cam": [
+    [
+     0.45999999999999996,
+     0.55,
+     1.15
+    ],
+    [
+     0.48000000000000004,
+     0.5,
+     1.2000000000000002
+    ]
+   ],
+   "pip": {
+    "x": 0.46,
+    "pose": "think",
+    "to": "cheer",
+    "expr": "dizzy",
+    "rim": "rimL"
+   },
+   "props": [],
+   "text": [],
+   "sfx": []
+  },
+  {
+   "id": "S19",
+   "ch": 1,
+   "size": "close",
+   "vo": "Less than half the daylight. Gone.",
+   "dir": "list, building",
+   "set": "shortday",
+   "setp": {},
+   "cam": [
+    [
+     0.44,
+     0.55,
+     1.2
+    ],
+    [
+     0.52,
+     0.5,
+     1.2400000000000002
+    ]
+   ],
+   "pip": {
+    "x": 0.52,
+    "pose": "shrug",
+    "to": "wave",
+    "expr": "tired",
+    "rim": "rimR"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "UNDER HALF",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": [
+    {
+     "clip": "ding",
+     "at": 0.05,
+     "gain": 0.35
+    }
+   ]
+  },
+  {
+   "id": "S20",
+   "ch": 1,
+   "size": "medium",
+   "vo": "Not stolen in one night, of course.",
+   "dir": "payoff, clear",
+   "set": "tilt",
+   "setp": {},
+   "cam": [
+    [
+     0.42,
+     0.55,
+     1.25
+    ],
+    [
+     0.5,
+     0.5,
+     1.28
+    ]
+   ],
+   "pip": {
+    "x": 0.5800000000000001,
+    "pose": "crouch",
+    "to": "jump",
+    "expr": "neutral",
+    "rim": "rimL"
+   },
+   "props": [],
+   "text": [],
+   "sfx": []
+  },
+  {
+   "id": "S21",
+   "ch": 1,
+   "size": "medium",
+   "vo": "It leaked away, minute by minute, since June.",
+   "dir": "building",
+   "set": "tilt",
+   "setp": {},
+   "cam": [
+    [
+     0.48,
+     0.55,
+     1.3
+    ],
+    [
+     0.48000000000000004,
+     0.5,
+     1.12
+    ]
+   ],
+   "pip": {
+    "x": 0.64,
+    "pose": "float",
+    "to": "hold",
+    "expr": "neutral",
+    "rim": "rimR"
+   },
+   "props": [],
+   "text": [],
+   "sfx": []
+  },
+  {
+   "id": "S22",
+   "ch": 1,
+   "size": "close",
+   "vo": "Every evening, a little earlier. Almost.",
+   "dir": "dry",
+   "set": "clockparadox",
+   "setp": {},
+   "cam": [
+    [
+     0.45999999999999996,
+     0.55,
+     1.0
+    ],
+    [
+     0.52,
+     0.5,
+     1.1600000000000001
+    ]
+   ],
+   "pip": {
+    "x": 0.28,
+    "pose": "pointUp",
+    "to": "stand",
+    "expr": "shock",
+    "rim": "rimL"
+   },
+   "props": [],
+   "text": [],
+   "sfx": [
+    {
+     "clip": "crack",
+     "at": 0.05,
+     "gain": 0.35
+    }
+   ]
+  },
+  {
+   "id": "S23",
+   "ch": 1,
+   "size": "wide",
+   "vo": "Every morning, a little later. Mostly.",
+   "dir": "explain, calm",
+   "set": "clockparadox",
+   "setp": {},
+   "cam": [
+    [
+     0.44,
+     0.55,
+     1.05
+    ],
+    [
+     0.5,
+     0.5,
+     1.2000000000000002
+    ]
+   ],
+   "pip": {
+    "x": 0.34,
+    "pose": "cheer",
+    "to": "front",
+    "expr": "worried",
+    "rim": "rimR"
+   },
+   "props": [],
+   "text": [],
+   "sfx": []
+  },
+  {
+   "id": "S24",
+   "ch": 1,
+   "size": "medium",
+   "vo": "Monday is where the leak hits rock bottom.",
+   "dir": "invite",
+   "set": "shortday",
+   "setp": {},
+   "cam": [
+    [
+     0.42,
+     0.55,
+     1.1
+    ],
+    [
+     0.48000000000000004,
+     0.5,
+     1.2400000000000002
+    ]
+   ],
+   "pip": {
+    "x": 0.4,
+    "pose": "wave",
+    "to": "threeQuarter",
+    "expr": "smug",
+    "rim": "rimL"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "ROCK BOTTOM",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": []
+  },
+  {
+   "id": "S25",
+   "ch": 2,
+   "size": "close",
+   "vo": "So what took your daylight?",
+   "dir": "forward",
+   "set": "tilt",
+   "setp": {},
+   "cam": [
+    [
+     0.48,
+     0.55,
+     1.15
+    ],
+    [
+     0.52,
+     0.5,
+     1.28
+    ]
+   ],
+   "pip": {
+    "x": 0.46,
+    "pose": "jump",
+    "to": "point",
+    "expr": "oops",
+    "rim": "rimR"
+   },
+   "props": [],
+   "text": [],
+   "sfx": [
+    {
+     "clip": "counter_tick",
+     "at": 0.05,
+     "gain": 0.35
+    }
+   ]
+  },
+  {
+   "id": "S26",
+   "ch": 2,
+   "size": "insert",
+   "vo": "A lean. Twenty three point five degrees.",
+   "dir": "count it",
+   "set": "tilt",
+   "setp": {},
+   "cam": [
+    [
+     0.45999999999999996,
+     0.55,
+     1.2
+    ],
+    [
+     0.5,
+     0.5,
+     1.12
+    ]
+   ],
+   "pip": {
+    "x": 0.52,
+    "pose": "hold",
+    "to": "think",
+    "expr": "happy",
+    "rim": "rimL"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "23.5 DEGREES",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": []
+  },
+  {
+   "id": "S27",
+   "ch": 2,
+   "size": "medium",
+   "vo": "Earth does not spin upright. It tilts.",
+   "dir": "flat, list",
+   "set": "tilt",
+   "setp": {},
+   "cam": [
+    [
+     0.44,
+     0.55,
+     1.25
+    ],
+    [
+     0.48000000000000004,
+     0.5,
+     1.1600000000000001
+    ]
+   ],
+   "pip": {
+    "x": 0.5800000000000001,
+    "pose": "stand",
+    "to": "shrug",
+    "expr": "cool",
+    "rim": "rimR"
+   },
+   "props": [],
+   "text": [],
+   "sfx": []
+  },
+  {
+   "id": "S28",
+   "ch": 2,
+   "size": "wide",
+   "vo": "And that tilt keeps pointing the same way in space.",
+   "dir": "list, building",
+   "set": "orbit",
+   "setp": {},
+   "cam": [
+    [
+     0.42,
+     0.55,
+     1.3
+    ],
+    [
+     0.52,
+     0.5,
+     1.2000000000000002
+    ]
+   ],
+   "pip": {
+    "x": 0.64,
+    "pose": "front",
+    "to": "crouch",
+    "expr": "dizzy",
+    "rim": "rimL"
+   },
+   "props": [],
+   "text": [],
+   "sfx": [
+    {
+     "clip": "switch_off",
+     "at": 0.05,
+     "gain": 0.35
+    }
+   ]
+  },
+  {
+   "id": "S29",
+   "ch": 2,
+   "size": "close",
+   "vo": "As Earth travels around the Sun, the lean changes sides.",
+   "dir": "stakes, slow",
+   "set": "orbit",
+   "setp": {},
+   "cam": [
+    [
+     0.48,
+     0.55,
+     1.0
+    ],
+    [
+     0.5,
+     0.5,
+     1.2400000000000002
+    ]
+   ],
+   "pip": {
+    "x": 0.28,
+    "pose": "threeQuarter",
+    "to": "float",
+    "expr": "tired",
+    "rim": "rimR"
+   },
+   "props": [],
+   "text": [],
+   "sfx": []
+  },
+  {
+   "id": "S30",
+   "ch": 2,
+   "size": "medium",
+   "vo": "In June, your hemisphere leans toward the Sun.",
+   "dir": "quiet",
+   "set": "summerday",
+   "setp": {},
+   "cam": [
+    [
+     0.45999999999999996,
+     0.55,
+     1.05
+    ],
+    [
+     0.48000000000000004,
+     0.5,
+     1.28
+    ]
+   ],
+   "pip": {
+    "x": 0.34,
+    "pose": "point",
+    "to": "pointUp",
+    "expr": "neutral",
+    "rim": "rimL"
+   },
+   "props": [],
+   "text": [],
+   "sfx": []
+  },
+  {
+   "id": "S31",
+   "ch": 2,
+   "size": "medium",
+   "vo": "In December, it leans away.",
+   "dir": "explain, calm",
+   "set": "tilt",
+   "setp": {},
+   "cam": [
+    [
+     0.44,
+     0.55,
+     1.1
+    ],
+    [
+     0.52,
+     0.5,
+     1.12
+    ]
+   ],
+   "pip": {
+    "x": 0.4,
+    "pose": "think",
+    "to": "cheer",
+    "expr": "neutral",
+    "rim": "rimR"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "LEANING AWAY",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": [
+    {
+     "clip": "rewind",
+     "at": 0.05,
+     "gain": 0.35
+    }
+   ]
+  },
+  {
+   "id": "S32",
+   "ch": 2,
+   "size": "close",
+   "vo": "On Monday, it leans away as far as it ever gets.",
+   "dir": "big number, slow",
+   "set": "tilt",
+   "setp": {},
+   "cam": [
+    [
+     0.42,
+     0.55,
+     1.15
+    ],
+    [
+     0.5,
+     0.5,
+     1.1600000000000001
+    ]
+   ],
+   "pip": {
+    "x": 0.46,
+    "pose": "shrug",
+    "to": "wave",
+    "expr": "shock",
+    "rim": "rimL"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "MAXIMUM LEAN",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": []
+  },
+  {
+   "id": "S33",
+   "ch": 2,
+   "size": "wide",
+   "vo": "The Sun only climbs a short, low arc.",
+   "dir": "explain, calm",
+   "set": "lowarc",
+   "setp": {},
+   "cam": [
+    [
+     0.48,
+     0.55,
+     1.2
+    ],
+    [
+     0.48000000000000004,
+     0.5,
+     1.2000000000000002
+    ]
+   ],
+   "pip": {
+    "x": 0.52,
+    "pose": "crouch",
+    "to": "jump",
+    "expr": "worried",
+    "rim": "rimR"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "LOW ARC",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": []
+  },
+  {
+   "id": "S34",
+   "ch": 2,
+   "size": "medium",
+   "vo": "It rises in the south east. Sets in the south west.",
+   "dir": "payoff",
+   "set": "lowarc",
+   "setp": {},
+   "cam": [
+    [
+     0.45999999999999996,
+     0.55,
+     1.25
+    ],
+    [
+     0.52,
+     0.5,
+     1.2400000000000002
+    ]
+   ],
+   "pip": {
+    "x": 0.5800000000000001,
+    "pose": "float",
+    "to": "hold",
+    "expr": "smug",
+    "rim": "rimL"
+   },
+   "props": [],
+   "text": [],
+   "sfx": [
+    {
+     "clip": "pop",
+     "at": 0.05,
+     "gain": 0.35
+    }
+   ]
+  },
+  {
+   "id": "S35",
+   "ch": 2,
+   "size": "close",
+   "vo": "Its light arrives slanted, spread thin, easily lost.",
+   "dir": "building",
+   "set": "lowarc",
+   "setp": {},
+   "cam": [
+    [
+     0.44,
+     0.55,
+     1.3
+    ],
+    [
+     0.5,
+     0.5,
+     1.28
+    ]
+   ],
+   "pip": {
+    "x": 0.64,
+    "pose": "pointUp",
+    "to": "stand",
+    "expr": "oops",
+    "rim": "rimR"
+   },
+   "props": [],
+   "text": [],
+   "sfx": []
+  },
+  {
+   "id": "S36",
+   "ch": 2,
+   "size": "insert",
+   "vo": "That slant is your winter. That is the thief.",
+   "dir": "reframe",
+   "set": "tilt",
+   "setp": {},
+   "cam": [
+    [
+     0.42,
+     0.55,
+     1.0
+    ],
+    [
+     0.48000000000000004,
+     0.5,
+     1.12
+    ]
+   ],
+   "pip": {
+    "x": 0.28,
+    "pose": "cheer",
+    "to": "front",
+    "expr": "happy",
+    "rim": "rimL"
+   },
+   "props": [],
+   "text": [],
+   "sfx": []
+  },
+  {
+   "id": "S37",
+   "ch": 3,
+   "size": "medium",
+   "vo": "Wait. Is winter not about being farther away?",
+   "dir": "big question, open",
+   "set": "distance",
+   "setp": {},
+   "cam": [
+    [
+     0.48,
+     0.55,
+     1.05
+    ],
+    [
+     0.52,
+     0.5,
+     1.1600000000000001
+    ]
+   ],
+   "pip": {
+    "x": 0.34,
+    "pose": "wave",
+    "to": "threeQuarter",
+    "expr": "cool",
+    "rim": "rimR"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "FARTHER?",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": [
+    {
+     "clip": "fall_whoosh",
+     "at": 0.05,
+     "gain": 0.35
+    }
+   ]
+  },
+  {
+   "id": "S38",
+   "ch": 3,
+   "size": "wide",
+   "vo": "That is what most of us were taught. Sort of.",
+   "dir": "analogy, casual",
+   "set": "distance",
+   "setp": {},
+   "cam": [
+    [
+     0.45999999999999996,
+     0.55,
+     1.1
+    ],
+    [
+     0.5,
+     0.5,
+     1.2000000000000002
+    ]
+   ],
+   "pip": {
+    "x": 0.4,
+    "pose": "jump",
+    "to": "point",
+    "expr": "dizzy",
+    "rim": "rimL"
+   },
+   "props": [],
+   "text": [],
+   "sfx": []
+  },
+  {
+   "id": "S39",
+   "ch": 3,
+   "size": "close",
+   "vo": "Here is the head fake. Earth is nearly closest now.",
+   "dir": "explain, calm",
+   "set": "distance",
+   "setp": {},
+   "cam": [
+    [
+     0.44,
+     0.55,
+     1.15
+    ],
+    [
+     0.48000000000000004,
+     0.5,
+     1.2400000000000002
+    ]
+   ],
+   "pip": {
+    "x": 0.46,
+    "pose": "hold",
+    "to": "think",
+    "expr": "tired",
+    "rim": "rimR"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "NEARLY CLOSEST",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": []
+  },
+  {
+   "id": "S40",
+   "ch": 3,
+   "size": "medium",
+   "vo": "Closest approach comes in early January.",
+   "dir": "flat",
+   "set": "distance",
+   "setp": {},
+   "cam": [
+    [
+     0.42,
+     0.55,
+     1.2
+    ],
+    [
+     0.52,
+     0.5,
+     1.28
+    ]
+   ],
+   "pip": {
+    "x": 0.52,
+    "pose": "stand",
+    "to": "shrug",
+    "expr": "neutral",
+    "rim": "rimL"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "EARLY JANUARY",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": [
+    {
+     "clip": "clock_back",
+     "at": 0.05,
+     "gain": 0.35
+    }
+   ]
+  },
+  {
+   "id": "S41",
+   "ch": 3,
+   "size": "medium",
+   "vo": "Days after your shortest day. In deep winter.",
+   "dir": "clear",
+   "set": "distance",
+   "setp": {},
+   "cam": [
+    [
+     0.48,
+     0.55,
+     1.25
+    ],
+    [
+     0.5,
+     0.5,
+     1.12
+    ]
+   ],
+   "pip": {
+    "x": 0.5800000000000001,
+    "pose": "front",
+    "to": "crouch",
+    "expr": "neutral",
+    "rim": "rimR"
+   },
+   "props": [],
+   "text": [],
+   "sfx": []
+  },
+  {
+   "id": "S42",
+   "ch": 3,
+   "size": "close",
+   "vo": "So distance cannot be the main story.",
+   "dir": "payoff, punch",
+   "set": "tilt",
+   "setp": {},
+   "cam": [
+    [
+     0.45999999999999996,
+     0.55,
+     1.3
+    ],
+    [
+     0.48000000000000004,
+     0.5,
+     1.1600000000000001
+    ]
+   ],
+   "pip": {
+    "x": 0.64,
+    "pose": "threeQuarter",
+    "to": "float",
+    "expr": "shock",
+    "rim": "rimL"
+   },
+   "props": [],
+   "text": [],
+   "sfx": []
+  },
+  {
+   "id": "S43",
+   "ch": 3,
+   "size": "wide",
+   "vo": "If it were, both hemispheres would share winter.",
+   "dir": "explain, calm",
+   "set": "southsummer",
+   "setp": {},
+   "cam": [
+    [
+     0.44,
+     0.55,
+     1.0
+    ],
+    [
+     0.52,
+     0.5,
+     1.2000000000000002
+    ]
+   ],
+   "pip": {
+    "x": 0.28,
+    "pose": "point",
+    "to": "pointUp",
+    "expr": "worried",
+    "rim": "rimR"
+   },
+   "props": [],
+   "text": [],
+   "sfx": [
+    {
+     "clip": "glitch",
+     "at": 0.05,
+     "gain": 0.35
+    }
+   ]
+  },
+  {
+   "id": "S44",
+   "ch": 3,
+   "size": "medium",
+   "vo": "They do not. They take turns.",
+   "dir": "forward",
+   "set": "southsummer",
+   "setp": {},
+   "cam": [
+    [
+     0.42,
+     0.55,
+     1.05
+    ],
+    [
+     0.5,
+     0.5,
+     1.2400000000000002
+    ]
+   ],
+   "pip": {
+    "x": 0.34,
+    "pose": "think",
+    "to": "cheer",
+    "expr": "smug",
+    "rim": "rimL"
+   },
+   "props": [],
+   "text": [],
+   "sfx": []
+  },
+  {
+   "id": "S45",
+   "ch": 3,
+   "size": "close",
+   "vo": "Angle beats distance. Every single year.",
+   "dir": "explain, calm",
+   "set": "lowarc",
+   "setp": {},
+   "cam": [
+    [
+     0.48,
+     0.55,
+     1.1
+    ],
+    [
+     0.48000000000000004,
+     0.5,
+     1.28
+    ]
+   ],
+   "pip": {
+    "x": 0.4,
+    "pose": "shrug",
+    "to": "wave",
+    "expr": "oops",
+    "rim": "rimR"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "ANGLE WINS",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": []
+  },
+  {
+   "id": "S46",
+   "ch": 3,
+   "size": "insert",
+   "vo": "High Sun, concentrated light, long days.",
+   "dir": "warm",
+   "set": "summerday",
+   "setp": {},
+   "cam": [
+    [
+     0.45999999999999996,
+     0.55,
+     1.15
+    ],
+    [
+     0.52,
+     0.5,
+     1.12
+    ]
+   ],
+   "pip": {
+    "x": 0.46,
+    "pose": "crouch",
+    "to": "jump",
+    "expr": "happy",
+    "rim": "rimL"
+   },
+   "props": [],
+   "text": [],
+   "sfx": [
+    {
+     "clip": "tumble",
+     "at": 0.05,
+     "gain": 0.35
+    }
+   ]
+  },
+  {
+   "id": "S47",
+   "ch": 3,
+   "size": "medium",
+   "vo": "Low Sun, spread light, short days.",
+   "dir": "contrast",
+   "set": "lowarc",
+   "setp": {},
+   "cam": [
+    [
+     0.44,
+     0.55,
+     1.2
+    ],
+    [
+     0.5,
+     0.5,
+     1.1600000000000001
+    ]
+   ],
+   "pip": {
+    "x": 0.52,
+    "pose": "float",
+    "to": "hold",
+    "expr": "cool",
+    "rim": "rimR"
+   },
+   "props": [],
+   "text": [],
+   "sfx": []
+  },
+  {
+   "id": "S48",
+   "ch": 3,
+   "size": "wide",
+   "vo": "You are not far from the Sun. You are leaning away.",
+   "dir": "stakes, low",
+   "set": "tilt",
+   "setp": {},
+   "cam": [
+    [
+     0.42,
+     0.55,
+     1.25
+    ],
+    [
+     0.48000000000000004,
+     0.5,
+     1.2000000000000002
+    ]
+   ],
+   "pip": {
+    "x": 0.5800000000000001,
+    "pose": "pointUp",
+    "to": "stand",
+    "expr": "dizzy",
+    "rim": "rimL"
+   },
+   "props": [],
+   "text": [],
+   "sfx": []
+  },
+  {
+   "id": "S49",
+   "ch": 4,
+   "size": "close",
+   "vo": "Now back to that twist about your evenings.",
+   "dir": "comedy, deadpan",
+   "set": "clockparadox",
+   "setp": {},
+   "cam": [
+    [
+     0.48,
+     0.55,
+     1.3
+    ],
+    [
+     0.52,
+     0.5,
+     1.2400000000000002
+    ]
+   ],
+   "pip": {
+    "x": 0.64,
+    "pose": "cheer",
+    "to": "front",
+    "expr": "tired",
+    "rim": "rimR"
+   },
+   "props": [],
+   "text": [],
+   "sfx": [
+    {
+     "clip": "title_boom",
+     "at": 0.05,
+     "gain": 0.35
+    }
+   ]
+  },
+  {
+   "id": "S50",
+   "ch": 4,
+   "size": "medium",
+   "vo": "Shortest day should mean earliest sunset. Right?",
+   "dir": "flat",
+   "set": "clockparadox",
+   "setp": {},
+   "cam": [
+    [
+     0.45999999999999996,
+     0.55,
+     1.0
+    ],
+    [
+     0.5,
+     0.5,
+     1.28
+    ]
+   ],
+   "pip": {
+    "x": 0.28,
+    "pose": "wave",
+    "to": "threeQuarter",
+    "expr": "neutral",
+    "rim": "rimL"
+   },
+   "props": [],
+   "text": [],
+   "sfx": []
+  },
+  {
+   "id": "S51",
+   "ch": 4,
+   "size": "medium",
+   "vo": "In London, the earliest sunset was around December the twelfth.",
+   "dir": "flat",
+   "set": "london",
+   "setp": {},
+   "cam": [
+    [
+     0.44,
+     0.55,
+     1.05
+    ],
+    [
+     0.48000000000000004,
+     0.5,
+     1.12
+    ]
+   ],
+   "pip": {
+    "x": 0.34,
+    "pose": "jump",
+    "to": "point",
+    "expr": "neutral",
+    "rim": "rimR"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "12 DEC",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": []
+  },
+  {
+   "id": "S52",
+   "ch": 4,
+   "size": "close",
+   "vo": "Three fifty one. Two minutes earlier than Monday.",
+   "dir": "big question, direct",
+   "set": "london",
+   "setp": {},
+   "cam": [
+    [
+     0.42,
+     0.55,
+     1.1
+    ],
+    [
+     0.52,
+     0.5,
+     1.1600000000000001
+    ]
+   ],
+   "pip": {
+    "x": 0.4,
+    "pose": "hold",
+    "to": "think",
+    "expr": "shock",
+    "rim": "rimL"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "15:51",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": [
+    {
+     "clip": "gasp",
+     "at": 0.05,
+     "gain": 0.35
+    }
+   ]
+  },
+  {
+   "id": "S53",
+   "ch": 4,
+   "size": "wide",
+   "vo": "By Monday, sunset has already crept later.",
+   "dir": "three beats",
+   "set": "clockparadox",
+   "setp": {},
+   "cam": [
+    [
+     0.48,
+     0.55,
+     1.15
+    ],
+    [
+     0.5,
+     0.5,
+     1.2000000000000002
+    ]
+   ],
+   "pip": {
+    "x": 0.46,
+    "pose": "stand",
+    "to": "shrug",
+    "expr": "worried",
+    "rim": "rimR"
+   },
+   "props": [],
+   "text": [],
+   "sfx": []
+  },
+  {
+   "id": "S54",
+   "ch": 4,
+   "size": "medium",
+   "vo": "But sunrise keeps getting later until about December the thirtieth.",
+   "dir": "explain, calm",
+   "set": "london",
+   "setp": {},
+   "cam": [
+    [
+     0.45999999999999996,
+     0.55,
+     1.2
+    ],
+    [
+     0.48000000000000004,
+     0.5,
+     1.2400000000000002
+    ]
+   ],
+   "pip": {
+    "x": 0.52,
+    "pose": "front",
+    "to": "crouch",
+    "expr": "smug",
+    "rim": "rimL"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "30 DEC",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": []
+  },
+  {
+   "id": "S55",
+   "ch": 4,
+   "size": "close",
+   "vo": "Eight oh six. Your darkest morning, after the solstice.",
+   "dir": "payoff",
+   "set": "london",
+   "setp": {},
+   "cam": [
+    [
+     0.44,
+     0.55,
+     1.25
+    ],
+    [
+     0.52,
+     0.5,
+     1.28
+    ]
+   ],
+   "pip": {
+    "x": 0.5800000000000001,
+    "pose": "threeQuarter",
+    "to": "float",
+    "expr": "oops",
+    "rim": "rimR"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "08:06",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": [
+    {
+     "clip": "sparkle",
+     "at": 0.05,
+     "gain": 0.35
+    }
+   ]
+  },
+  {
+   "id": "S56",
+   "ch": 4,
+   "size": "insert",
+   "vo": "How can both be true at once?",
+   "dir": "bigger, slow",
+   "set": "clockparadox",
+   "setp": {},
+   "cam": [
+    [
+     0.42,
+     0.55,
+     1.3
+    ],
+    [
+     0.5,
+     0.5,
+     1.12
+    ]
+   ],
+   "pip": {
+    "x": 0.64,
+    "pose": "point",
+    "to": "pointUp",
+    "expr": "happy",
+    "rim": "rimL"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "HOW?",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": []
+  },
+  {
+   "id": "S57",
+   "ch": 4,
+   "size": "medium",
+   "vo": "Because solar noon itself drifts later each day.",
+   "dir": "list, building",
+   "set": "solarnon",
+   "setp": {},
+   "cam": [
+    [
+     0.48,
+     0.55,
+     1.0
+    ],
+    [
+     0.48000000000000004,
+     0.5,
+     1.1600000000000001
+    ]
+   ],
+   "pip": {
+    "x": 0.28,
+    "pose": "think",
+    "to": "cheer",
+    "expr": "cool",
+    "rim": "rimR"
+   },
+   "props": [],
+   "text": [],
+   "sfx": []
+  },
+  {
+   "id": "S58",
+   "ch": 4,
+   "size": "wide",
+   "vo": "Roughly thirty seconds a day, through December.",
+   "dir": "reframe",
+   "set": "solarnon",
+   "setp": {},
+   "cam": [
+    [
+     0.45999999999999996,
+     0.55,
+     1.05
+    ],
+    [
+     0.52,
+     0.5,
+     1.2000000000000002
+    ]
+   ],
+   "pip": {
+    "x": 0.34,
+    "pose": "shrug",
+    "to": "wave",
+    "expr": "dizzy",
+    "rim": "rimL"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "30s A DAY",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": [
+    {
+     "clip": "drone_hit",
+     "at": 0.05,
+     "gain": 0.35
+    }
+   ]
+  },
+  {
+   "id": "S59",
+   "ch": 4,
+   "size": "close",
+   "vo": "The whole daylight window slides later, while shrinking.",
+   "dir": "stakes, slow",
+   "set": "solarnon",
+   "setp": {},
+   "cam": [
+    [
+     0.44,
+     0.55,
+     1.1
+    ],
+    [
+     0.5,
+     0.5,
+     1.2400000000000002
+    ]
+   ],
+   "pip": {
+    "x": 0.4,
+    "pose": "crouch",
+    "to": "jump",
+    "expr": "tired",
+    "rim": "rimR"
+   },
+   "props": [],
+   "text": [],
+   "sfx": []
+  },
+  {
+   "id": "S60",
+   "ch": 4,
+   "size": "medium",
+   "vo": "Evenings gain first. Mornings lose longest. That is the paradox.",
+   "dir": "head fake, lift",
+   "set": "clockparadox",
+   "setp": {},
+   "cam": [
+    [
+     0.42,
+     0.55,
+     1.15
+    ],
+    [
+     0.48000000000000004,
+     0.5,
+     1.28
+    ]
+   ],
+   "pip": {
+    "x": 0.46,
+    "pose": "float",
+    "to": "hold",
+    "expr": "neutral",
+    "rim": "rimL"
+   },
+   "props": [],
+   "text": [],
+   "sfx": []
+  },
+  {
+   "id": "S61",
+   "ch": 5,
+   "size": "medium",
+   "vo": "And London is not even the worst of it.",
+   "dir": "full number, slow",
+   "set": "north",
+   "setp": {},
+   "cam": [
+    [
+     0.48,
+     0.55,
+     1.2
+    ],
+    [
+     0.52,
+     0.5,
+     1.12
+    ]
+   ],
+   "pip": {
+    "x": 0.52,
+    "pose": "pointUp",
+    "to": "stand",
+    "expr": "neutral",
+    "rim": "rimR"
+   },
+   "props": [],
+   "text": [],
+   "sfx": [
+    {
+     "clip": "land",
+     "at": 0.05,
+     "gain": 0.35
+    }
+   ]
+  },
+  {
+   "id": "S62",
+   "ch": 5,
+   "size": "close",
+   "vo": "Go north, and your day shrinks further.",
+   "dir": "dry",
+   "set": "north",
+   "setp": {},
+   "cam": [
+    [
+     0.45999999999999996,
+     0.55,
+     1.25
+    ],
+    [
+     0.5,
+     0.5,
+     1.1600000000000001
+    ]
+   ],
+   "pip": {
+    "x": 0.5800000000000001,
+    "pose": "cheer",
+    "to": "front",
+    "expr": "shock",
+    "rim": "rimL"
+   },
+   "props": [],
+   "text": [],
+   "sfx": []
+  },
+  {
+   "id": "S63",
+   "ch": 5,
+   "size": "wide",
+   "vo": "Edinburgh gets about six hours, fifty eight minutes.",
+   "dir": "explain, calm",
+   "set": "north",
+   "setp": {},
+   "cam": [
+    [
+     0.44,
+     0.55,
+     1.3
+    ],
+    [
+     0.48000000000000004,
+     0.5,
+     1.2000000000000002
+    ]
+   ],
+   "pip": {
+    "x": 0.64,
+    "pose": "wave",
+    "to": "threeQuarter",
+    "expr": "worried",
+    "rim": "rimR"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "6h 58m",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": []
+  },
+  {
+   "id": "S64",
+   "ch": 5,
+   "size": "medium",
+   "vo": "Lerwick, in Shetland, about five hours, forty nine.",
+   "dir": "building",
+   "set": "north",
+   "setp": {},
+   "cam": [
+    [
+     0.42,
+     0.55,
+     1.0
+    ],
+    [
+     0.52,
+     0.5,
+     1.2400000000000002
+    ]
+   ],
+   "pip": {
+    "x": 0.28,
+    "pose": "jump",
+    "to": "point",
+    "expr": "smug",
+    "rim": "rimL"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "5h 49m",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": [
+    {
+     "clip": "buzzer",
+     "at": 0.05,
+     "gain": 0.35
+    }
+   ]
+  },
+  {
+   "id": "S65",
+   "ch": 5,
+   "size": "close",
+   "vo": "Keep going, and sunrise stops entirely.",
+   "dir": "wonder, slow",
+   "set": "polarnight",
+   "setp": {},
+   "cam": [
+    [
+     0.48,
+     0.55,
+     1.05
+    ],
+    [
+     0.5,
+     0.5,
+     1.28
+    ]
+   ],
+   "pip": {
+    "x": 0.34,
+    "pose": "hold",
+    "to": "think",
+    "expr": "oops",
+    "rim": "rimR"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "NO SUNRISE",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": []
+  },
+  {
+   "id": "S66",
+   "ch": 5,
+   "size": "insert",
+   "vo": "North of the Arctic Circle, the Sun can stay down.",
+   "dir": "quiet",
+   "set": "polarnight",
+   "setp": {},
+   "cam": [
+    [
+     0.45999999999999996,
+     0.55,
+     1.1
+    ],
+    [
+     0.48000000000000004,
+     0.5,
+     1.12
+    ]
+   ],
+   "pip": {
+    "x": 0.4,
+    "pose": "stand",
+    "to": "shrug",
+    "expr": "happy",
+    "rim": "rimL"
+   },
+   "props": [],
+   "text": [],
+   "sfx": []
+  },
+  {
+   "id": "S67",
+   "ch": 5,
+   "size": "medium",
+   "vo": "In Tromsoe, in Norway, there is no sunrise for weeks.",
+   "dir": "poetic, slow",
+   "set": "polarnight",
+   "setp": {},
+   "cam": [
+    [
+     0.44,
+     0.55,
+     1.15
+    ],
+    [
+     0.52,
+     0.5,
+     1.1600000000000001
+    ]
+   ],
+   "pip": {
+    "x": 0.46,
+    "pose": "front",
+    "to": "crouch",
+    "expr": "cool",
+    "rim": "rimR"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "TROMSO",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": [
+    {
+     "clip": "ding",
+     "at": 0.05,
+     "gain": 0.35
+    }
+   ]
+  },
+  {
+   "id": "S68",
+   "ch": 5,
+   "size": "wide",
+   "vo": "Roughly late November to mid January. No sunrise.",
+   "dir": "record, careful",
+   "set": "polarnight",
+   "setp": {},
+   "cam": [
+    [
+     0.42,
+     0.55,
+     1.2
+    ],
+    [
+     0.5,
+     0.5,
+     1.2000000000000002
+    ]
+   ],
+   "pip": {
+    "x": 0.52,
+    "pose": "threeQuarter",
+    "to": "float",
+    "expr": "dizzy",
+    "rim": "rimL"
+   },
+   "props": [],
+   "text": [],
+   "sfx": []
+  },
+  {
+   "id": "S69",
+   "ch": 5,
+   "size": "close",
+   "vo": "Midday is a long, blue twilight instead.",
+   "dir": "payoff, clear",
+   "set": "polarnight",
+   "setp": {},
+   "cam": [
+    [
+     0.48,
+     0.55,
+     1.25
+    ],
+    [
+     0.48000000000000004,
+     0.5,
+     1.2400000000000002
+    ]
+   ],
+   "pip": {
+    "x": 0.5800000000000001,
+    "pose": "point",
+    "to": "pointUp",
+    "expr": "tired",
+    "rim": "rimR"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "BLUE MIDDAY",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": []
+  },
+  {
+   "id": "S70",
+   "ch": 5,
+   "size": "medium",
+   "vo": "Beautiful. But it is not daylight.",
+   "dir": "punchy",
+   "set": "polarnight",
+   "setp": {},
+   "cam": [
+    [
+     0.45999999999999996,
+     0.55,
+     1.3
+    ],
+    [
+     0.52,
+     0.5,
+     1.28
+    ]
+   ],
+   "pip": {
+    "x": 0.64,
+    "pose": "think",
+    "to": "cheer",
+    "expr": "neutral",
+    "rim": "rimL"
+   },
+   "props": [],
+   "text": [],
+   "sfx": [
+    {
+     "clip": "crack",
+     "at": 0.05,
+     "gain": 0.35
+    }
+   ]
+  },
+  {
+   "id": "S71",
+   "ch": 5,
+   "size": "medium",
+   "vo": "That is what leaning away really means, up north.",
+   "dir": "careful, clear",
+   "set": "tilt",
+   "setp": {},
+   "cam": [
+    [
+     0.44,
+     0.55,
+     1.0
+    ],
+    [
+     0.5,
+     0.5,
+     1.12
+    ]
+   ],
+   "pip": {
+    "x": 0.28,
+    "pose": "shrug",
+    "to": "wave",
+    "expr": "neutral",
+    "rim": "rimR"
+   },
+   "props": [],
+   "text": [],
+   "sfx": []
+  },
+  {
+   "id": "S72",
+   "ch": 5,
+   "size": "close",
+   "vo": "Your seven hours suddenly look generous.",
+   "dir": "contrast, low",
+   "set": "london",
+   "setp": {},
+   "cam": [
+    [
+     0.42,
+     0.55,
+     1.05
+    ],
+    [
+     0.48000000000000004,
+     0.5,
+     1.1600000000000001
+    ]
+   ],
+   "pip": {
+    "x": 0.34,
+    "pose": "crouch",
+    "to": "jump",
+    "expr": "shock",
+    "rim": "rimL"
+   },
+   "props": [],
+   "text": [],
+   "sfx": []
+  },
+  {
+   "id": "S73",
+   "ch": 6,
+   "size": "wide",
+   "vo": "Now flip the planet over.",
+   "dir": "invite",
+   "set": "southsummer",
+   "setp": {},
+   "cam": [
+    [
+     0.48,
+     0.55,
+     1.1
+    ],
+    [
+     0.52,
+     0.5,
+     1.2000000000000002
+    ]
+   ],
+   "pip": {
+    "x": 0.4,
+    "pose": "float",
+    "to": "hold",
+    "expr": "worried",
+    "rim": "rimR"
+   },
+   "props": [],
+   "text": [],
+   "sfx": [
+    {
+     "clip": "counter_tick",
+     "at": 0.05,
+     "gain": 0.35
+    }
+   ]
+  },
+  {
+   "id": "S74",
+   "ch": 6,
+   "size": "medium",
+   "vo": "Same Monday. Same moment. Opposite story.",
+   "dir": "flat",
+   "set": "southsummer",
+   "setp": {},
+   "cam": [
+    [
+     0.45999999999999996,
+     0.55,
+     1.15
+    ],
+    [
+     0.5,
+     0.5,
+     1.2400000000000002
+    ]
+   ],
+   "pip": {
+    "x": 0.46,
+    "pose": "pointUp",
+    "to": "stand",
+    "expr": "smug",
+    "rim": "rimL"
+   },
+   "props": [],
+   "text": [],
+   "sfx": []
+  },
+  {
+   "id": "S75",
+   "ch": 6,
+   "size": "close",
+   "vo": "The southern hemisphere leans toward the Sun.",
+   "dir": "explain, calm",
+   "set": "southsummer",
+   "setp": {},
+   "cam": [
+    [
+     0.44,
+     0.55,
+     1.2
+    ],
+    [
+     0.48000000000000004,
+     0.5,
+     1.28
+    ]
+   ],
+   "pip": {
+    "x": 0.52,
+    "pose": "cheer",
+    "to": "front",
+    "expr": "oops",
+    "rim": "rimR"
+   },
+   "props": [],
+   "text": [],
+   "sfx": []
+  },
+  {
+   "id": "S76",
+   "ch": 6,
+   "size": "insert",
+   "vo": "For them, Monday is the summer solstice.",
+   "dir": "stakes, slow",
+   "set": "southsummer",
+   "setp": {},
+   "cam": [
+    [
+     0.42,
+     0.55,
+     1.25
+    ],
+    [
+     0.52,
+     0.5,
+     1.12
+    ]
+   ],
+   "pip": {
+    "x": 0.5800000000000001,
+    "pose": "wave",
+    "to": "threeQuarter",
+    "expr": "happy",
+    "rim": "rimL"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "SUMMER THERE",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": [
+    {
+     "clip": "switch_off",
+     "at": 0.05,
+     "gain": 0.35
+    }
+   ]
+  },
+  {
+   "id": "S77",
+   "ch": 6,
+   "size": "medium",
+   "vo": "Their longest day. Your shortest. Simultaneously.",
+   "dir": "forward, bright",
+   "set": "bigpic",
+   "setp": {},
+   "cam": [
+    [
+     0.48,
+     0.55,
+     1.3
+    ],
+    [
+     0.5,
+     0.5,
+     1.1600000000000001
+    ]
+   ],
+   "pip": {
+    "x": 0.64,
+    "pose": "jump",
+    "to": "point",
+    "expr": "cool",
+    "rim": "rimR"
+   },
+   "props": [],
+   "text": [],
+   "sfx": []
+  },
+  {
+   "id": "S78",
+   "ch": 6,
+   "size": "wide",
+   "vo": "In Antarctica, daylight can run around the clock.",
+   "dir": "list, quick",
+   "set": "antarctica",
+   "setp": {},
+   "cam": [
+    [
+     0.45999999999999996,
+     0.55,
+     1.0
+    ],
+    [
+     0.48000000000000004,
+     0.5,
+     1.2000000000000002
+    ]
+   ],
+   "pip": {
+    "x": 0.28,
+    "pose": "hold",
+    "to": "think",
+    "expr": "dizzy",
+    "rim": "rimL"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "24h DAYLIGHT",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": []
+  },
+  {
+   "id": "S79",
+   "ch": 6,
+   "size": "close",
+   "vo": "No sunset. While you get sunset at tea time.",
+   "dir": "building",
+   "set": "antarctica",
+   "setp": {},
+   "cam": [
+    [
+     0.44,
+     0.55,
+     1.05
+    ],
+    [
+     0.52,
+     0.5,
+     1.2400000000000002
+    ]
+   ],
+   "pip": {
+    "x": 0.34,
+    "pose": "stand",
+    "to": "shrug",
+    "expr": "tired",
+    "rim": "rimR"
+   },
+   "props": [],
+   "text": [],
+   "sfx": [
+    {
+     "clip": "rewind",
+     "at": 0.05,
+     "gain": 0.35
+    }
+   ]
+  },
+  {
+   "id": "S80",
+   "ch": 6,
+   "size": "medium",
+   "vo": "One tilt. Two opposite seasons. One planet.",
+   "dir": "analogy, casual",
+   "set": "bigpic",
+   "setp": {},
+   "cam": [
+    [
+     0.42,
+     0.55,
+     1.1
+    ],
+    [
+     0.5,
+     0.5,
+     1.28
+    ]
+   ],
+   "pip": {
+    "x": 0.4,
+    "pose": "front",
+    "to": "crouch",
+    "expr": "neutral",
+    "rim": "rimL"
+   },
+   "props": [],
+   "text": [],
+   "sfx": []
+  },
+  {
+   "id": "S81",
+   "ch": 6,
+   "size": "medium",
+   "vo": "That is the proof it was never about distance.",
+   "dir": "explain, calm",
+   "set": "distance",
+   "setp": {},
+   "cam": [
+    [
+     0.48,
+     0.55,
+     1.15
+    ],
+    [
+     0.48000000000000004,
+     0.5,
+     1.12
+    ]
+   ],
+   "pip": {
+    "x": 0.46,
+    "pose": "threeQuarter",
+    "to": "float",
+    "expr": "neutral",
+    "rim": "rimR"
+   },
+   "props": [],
+   "text": [],
+   "sfx": []
+  },
+  {
+   "id": "S82",
+   "ch": 6,
+   "size": "close",
+   "vo": "Earth cannot be near and far at once.",
+   "dir": "payoff, punch",
+   "set": "distance",
+   "setp": {},
+   "cam": [
+    [
+     0.45999999999999996,
+     0.55,
+     1.2
+    ],
+    [
+     0.52,
+     0.5,
+     1.1600000000000001
+    ]
+   ],
+   "pip": {
+    "x": 0.52,
+    "pose": "point",
+    "to": "pointUp",
+    "expr": "shock",
+    "rim": "rimL"
+   },
+   "props": [],
+   "text": [],
+   "sfx": [
+    {
+     "clip": "pop",
+     "at": 0.05,
+     "gain": 0.35
+    }
+   ]
+  },
+  {
+   "id": "S83",
+   "ch": 6,
+   "size": "wide",
+   "vo": "But it can lean toward one half, away from the other.",
+   "dir": "count it",
+   "set": "tilt",
+   "setp": {},
+   "cam": [
+    [
+     0.44,
+     0.55,
+     1.25
+    ],
+    [
+     0.5,
+     0.5,
+     1.2000000000000002
+    ]
+   ],
+   "pip": {
+    "x": 0.5800000000000001,
+    "pose": "think",
+    "to": "cheer",
+    "expr": "worried",
+    "rim": "rimR"
+   },
+   "props": [],
+   "text": [],
+   "sfx": []
+  },
+  {
+   "id": "S84",
+   "ch": 6,
+   "size": "medium",
+   "vo": "And on Monday, that lean reaches its limit.",
+   "dir": "record, proud",
+   "set": "tilt",
+   "setp": {},
+   "cam": [
+    [
+     0.42,
+     0.55,
+     1.3
+    ],
+    [
+     0.48000000000000004,
+     0.5,
+     1.2400000000000002
+    ]
+   ],
+   "pip": {
+    "x": 0.64,
+    "pose": "shrug",
+    "to": "wave",
+    "expr": "smug",
+    "rim": "rimL"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "THE LIMIT",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": []
+  },
+  {
+   "id": "S85",
+   "ch": 7,
+   "size": "close",
+   "vo": "The word solstice even tells you what happens next.",
+   "dir": "brisk, teacher",
+   "set": "standstill",
+   "setp": {},
+   "cam": [
+    [
+     0.48,
+     0.55,
+     1.0
+    ],
+    [
+     0.52,
+     0.5,
+     1.28
+    ]
+   ],
+   "pip": {
+    "x": 0.28,
+    "pose": "crouch",
+    "to": "jump",
+    "expr": "oops",
+    "rim": "rimR"
+   },
+   "props": [],
+   "text": [],
+   "sfx": [
+    {
+     "clip": "fall_whoosh",
+     "at": 0.05,
+     "gain": 0.35
+    }
+   ]
+  },
+  {
+   "id": "S86",
+   "ch": 7,
+   "size": "insert",
+   "vo": "It comes from Latin. Solstitium. Sun stands still.",
+   "dir": "big number",
+   "set": "standstill",
+   "setp": {},
+   "cam": [
+    [
+     0.45999999999999996,
+     0.55,
+     1.05
+    ],
+    [
+     0.5,
+     0.5,
+     1.12
+    ]
+   ],
+   "pip": {
+    "x": 0.34,
+    "pose": "float",
+    "to": "hold",
+    "expr": "happy",
+    "rim": "rimL"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "STANDS STILL",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": []
+  },
+  {
+   "id": "S87",
+   "ch": 7,
+   "size": "medium",
+   "vo": "The Sun's path stops sliding south.",
+   "dir": "mystery, lift",
+   "set": "standstill",
+   "setp": {},
+   "cam": [
+    [
+     0.44,
+     0.55,
+     1.1
+    ],
+    [
+     0.48000000000000004,
+     0.5,
+     1.1600000000000001
+    ]
+   ],
+   "pip": {
+    "x": 0.4,
+    "pose": "pointUp",
+    "to": "stand",
+    "expr": "cool",
+    "rim": "rimR"
+   },
+   "props": [],
+   "text": [],
+   "sfx": []
+  },
+  {
+   "id": "S88",
+   "ch": 7,
+   "size": "wide",
+   "vo": "It pauses. Then it turns around.",
+   "dir": "comedy, deadpan",
+   "set": "standstill",
+   "setp": {},
+   "cam": [
+    [
+     0.42,
+     0.55,
+     1.15
+    ],
+    [
+     0.52,
+     0.5,
+     1.2000000000000002
+    ]
+   ],
+   "pip": {
+    "x": 0.46,
+    "pose": "cheer",
+    "to": "front",
+    "expr": "dizzy",
+    "rim": "rimL"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "THE TURN",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": [
+    {
+     "clip": "clock_back",
+     "at": 0.05,
+     "gain": 0.35
+    }
+   ]
+  },
+  {
+   "id": "S89",
+   "ch": 7,
+   "size": "close",
+   "vo": "From Tuesday, your daylight grows again.",
+   "dir": "full number, slow",
+   "set": "returnlight",
+   "setp": {},
+   "cam": [
+    [
+     0.48,
+     0.55,
+     1.2
+    ],
+    [
+     0.5,
+     0.5,
+     1.2400000000000002
+    ]
+   ],
+   "pip": {
+    "x": 0.52,
+    "pose": "wave",
+    "to": "threeQuarter",
+    "expr": "tired",
+    "rim": "rimR"
+   },
+   "props": [],
+   "text": [],
+   "sfx": []
+  },
+  {
+   "id": "S90",
+   "ch": 7,
+   "size": "medium",
+   "vo": "Do not expect a flood. Expect seconds.",
+   "dir": "contrast",
+   "set": "returnlight",
+   "setp": {},
+   "cam": [
+    [
+     0.45999999999999996,
+     0.55,
+     1.25
+    ],
+    [
+     0.48000000000000004,
+     0.5,
+     1.28
+    ]
+   ],
+   "pip": {
+    "x": 0.5800000000000001,
+    "pose": "jump",
+    "to": "point",
+    "expr": "neutral",
+    "rim": "rimL"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "SECONDS FIRST",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": []
+  },
+  {
+   "id": "S91",
+   "ch": 7,
+   "size": "medium",
+   "vo": "By New Year's Eve, London gains only about six minutes.",
+   "dir": "count it",
+   "set": "returnlight",
+   "setp": {},
+   "cam": [
+    [
+     0.44,
+     0.55,
+     1.3
+    ],
+    [
+     0.52,
+     0.5,
+     1.12
+    ]
+   ],
+   "pip": {
+    "x": 0.64,
+    "pose": "hold",
+    "to": "think",
+    "expr": "neutral",
+    "rim": "rimR"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "+6 MINUTES",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": [
+    {
+     "clip": "glitch",
+     "at": 0.05,
+     "gain": 0.35
+    }
+   ]
+  },
+  {
+   "id": "S92",
+   "ch": 7,
+   "size": "close",
+   "vo": "Almost all of it in the evening.",
+   "dir": "record, proud",
+   "set": "returnlight",
+   "setp": {},
+   "cam": [
+    [
+     0.42,
+     0.55,
+     1.0
+    ],
+    [
+     0.5,
+     0.5,
+     1.1600000000000001
+    ]
+   ],
+   "pip": {
+    "x": 0.28,
+    "pose": "stand",
+    "to": "shrug",
+    "expr": "shock",
+    "rim": "rimL"
+   },
+   "props": [],
+   "text": [],
+   "sfx": []
+  },
+  {
+   "id": "S93",
+   "ch": 7,
+   "size": "wide",
+   "vo": "Mornings stay dark a little longer. Sorry.",
+   "dir": "punchy",
+   "set": "london",
+   "setp": {},
+   "cam": [
+    [
+     0.48,
+     0.55,
+     1.05
+    ],
+    [
+     0.48000000000000004,
+     0.5,
+     1.2000000000000002
+    ]
+   ],
+   "pip": {
+    "x": 0.34,
+    "pose": "front",
+    "to": "crouch",
+    "expr": "worried",
+    "rim": "rimR"
+   },
+   "props": [],
+   "text": [],
+   "sfx": []
+  },
+  {
+   "id": "S94",
+   "ch": 7,
+   "size": "medium",
+   "vo": "But by the end of January, over an hour is back.",
+   "dir": "careful, clear",
+   "set": "returnlight",
+   "setp": {},
+   "cam": [
+    [
+     0.45999999999999996,
+     0.55,
+     1.1
+    ],
+    [
+     0.52,
+     0.5,
+     1.2400000000000002
+    ]
+   ],
+   "pip": {
+    "x": 0.4,
+    "pose": "threeQuarter",
+    "to": "float",
+    "expr": "smug",
+    "rim": "rimL"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "+1 HOUR",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": [
+    {
+     "clip": "tumble",
+     "at": 0.05,
+     "gain": 0.35
+    }
+   ]
+  },
+  {
+   "id": "S95",
+   "ch": 7,
+   "size": "close",
+   "vo": "The light returns the way it left. Quietly.",
+   "dir": "contrast, low",
+   "set": "returnlight",
+   "setp": {},
+   "cam": [
+    [
+     0.44,
+     0.55,
+     1.15
+    ],
+    [
+     0.5,
+     0.5,
+     1.28
+    ]
+   ],
+   "pip": {
+    "x": 0.46,
+    "pose": "point",
+    "to": "pointUp",
+    "expr": "oops",
+    "rim": "rimR"
+   },
+   "props": [],
+   "text": [],
+   "sfx": []
+  },
+  {
+   "id": "S96",
+   "ch": 7,
+   "size": "insert",
+   "vo": "Monday is not the end of winter. It is the turning point.",
+   "dir": "explain, calm",
+   "set": "standstill",
+   "setp": {},
+   "cam": [
+    [
+     0.42,
+     0.55,
+     1.2
+    ],
+    [
+     0.48000000000000004,
+     0.5,
+     1.12
+    ]
+   ],
+   "pip": {
+    "x": 0.52,
+    "pose": "think",
+    "to": "cheer",
+    "expr": "happy",
+    "rim": "rimL"
+   },
+   "props": [],
+   "text": [],
+   "sfx": []
+  },
+  {
+   "id": "S97",
+   "ch": 8,
+   "size": "medium",
+   "vo": "People noticed this turning point long before clocks.",
+   "dir": "wonder, slow",
+   "set": "stonehenge",
+   "setp": {},
+   "cam": [
+    [
+     0.48,
+     0.55,
+     1.25
+    ],
+    [
+     0.52,
+     0.5,
+     1.1600000000000001
+    ]
+   ],
+   "pip": {
+    "x": 0.5800000000000001,
+    "pose": "shrug",
+    "to": "wave",
+    "expr": "cool",
+    "rim": "rimR"
+   },
+   "props": [],
+   "text": [],
+   "sfx": [
+    {
+     "clip": "title_boom",
+     "at": 0.05,
+     "gain": 0.35
+    }
+   ]
+  },
+  {
+   "id": "S98",
+   "ch": 8,
+   "size": "wide",
+   "vo": "At Stonehenge, the winter solstice Sun sets into the stones.",
+   "dir": "careful, clear",
+   "set": "stonehenge",
+   "setp": {},
+   "cam": [
+    [
+     0.45999999999999996,
+     0.55,
+     1.3
+    ],
+    [
+     0.5,
+     0.5,
+     1.2000000000000002
+    ]
+   ],
+   "pip": {
+    "x": 0.64,
+    "pose": "crouch",
+    "to": "jump",
+    "expr": "dizzy",
+    "rim": "rimL"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "STONEHENGE",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": []
+  },
+  {
+   "id": "S99",
+   "ch": 8,
+   "size": "close",
+   "vo": "Into the heart of the monument itself.",
+   "dir": "stakes, low",
+   "set": "stonehenge",
+   "setp": {},
+   "cam": [
+    [
+     0.44,
+     0.55,
+     1.0
+    ],
+    [
+     0.48000000000000004,
+     0.5,
+     1.2400000000000002
+    ]
+   ],
+   "pip": {
+    "x": 0.28,
+    "pose": "float",
+    "to": "hold",
+    "expr": "tired",
+    "rim": "rimR"
+   },
+   "props": [],
+   "text": [],
+   "sfx": []
+  },
+  {
+   "id": "S100",
+   "ch": 8,
+   "size": "medium",
+   "vo": "In Ireland, Newgrange was built for this sunrise.",
+   "dir": "list, building",
+   "set": "newgrange",
+   "setp": {},
+   "cam": [
+    [
+     0.42,
+     0.55,
+     1.05
+    ],
+    [
+     0.52,
+     0.5,
+     1.28
+    ]
+   ],
+   "pip": {
+    "x": 0.34,
+    "pose": "pointUp",
+    "to": "stand",
+    "expr": "neutral",
+    "rim": "rimL"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "NEWGRANGE",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": [
+    {
+     "clip": "gasp",
+     "at": 0.05,
+     "gain": 0.35
+    }
+   ]
+  },
+  {
+   "id": "S101",
+   "ch": 8,
+   "size": "medium",
+   "vo": "A lightbox above the door catches the low Sun.",
+   "dir": "callback, quiet",
+   "set": "newgrange",
+   "setp": {},
+   "cam": [
+    [
+     0.48,
+     0.55,
+     1.1
+    ],
+    [
+     0.5,
+     0.5,
+     1.12
+    ]
+   ],
+   "pip": {
+    "x": 0.4,
+    "pose": "cheer",
+    "to": "front",
+    "expr": "neutral",
+    "rim": "rimR"
+   },
+   "props": [],
+   "text": [],
+   "sfx": []
+  },
+  {
+   "id": "S102",
+   "ch": 8,
+   "size": "close",
+   "vo": "Around the solstice, light reaches the inner chamber.",
+   "dir": "explain, calm",
+   "set": "newgrange",
+   "setp": {},
+   "cam": [
+    [
+     0.45999999999999996,
+     0.55,
+     1.15
+    ],
+    [
+     0.48000000000000004,
+     0.5,
+     1.1600000000000001
+    ]
+   ],
+   "pip": {
+    "x": 0.46,
+    "pose": "wave",
+    "to": "threeQuarter",
+    "expr": "shock",
+    "rim": "rimL"
+   },
+   "props": [],
+   "text": [],
+   "sfx": []
+  },
+  {
+   "id": "S103",
+   "ch": 8,
+   "size": "wide",
+   "vo": "A dark room, lit for a few mornings a year.",
+   "dir": "payoff, clear",
+   "set": "newgrange",
+   "setp": {},
+   "cam": [
+    [
+     0.44,
+     0.55,
+     1.2
+    ],
+    [
+     0.52,
+     0.5,
+     1.2000000000000002
+    ]
+   ],
+   "pip": {
+    "x": 0.52,
+    "pose": "jump",
+    "to": "point",
+    "expr": "worried",
+    "rim": "rimR"
+   },
+   "props": [],
+   "text": [],
+   "sfx": [
+    {
+     "clip": "sparkle",
+     "at": 0.05,
+     "gain": 0.35
+    }
+   ]
+  },
+  {
+   "id": "S104",
+   "ch": 8,
+   "size": "medium",
+   "vo": "That is not decoration. That is a calendar.",
+   "dir": "record, careful",
+   "set": "stonehenge",
+   "setp": {},
+   "cam": [
+    [
+     0.42,
+     0.55,
+     1.25
+    ],
+    [
+     0.5,
+     0.5,
+     1.2400000000000002
+    ]
+   ],
+   "pip": {
+    "x": 0.5800000000000001,
+    "pose": "hold",
+    "to": "think",
+    "expr": "smug",
+    "rim": "rimL"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "A CALENDAR",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": []
+  },
+  {
+   "id": "S105",
+   "ch": 8,
+   "size": "close",
+   "vo": "Built by people who felt those nine lost hours.",
+   "dir": "reframe",
+   "set": "stonehenge",
+   "setp": {},
+   "cam": [
+    [
+     0.48,
+     0.55,
+     1.3
+    ],
+    [
+     0.48000000000000004,
+     0.5,
+     1.28
+    ]
+   ],
+   "pip": {
+    "x": 0.64,
+    "pose": "stand",
+    "to": "shrug",
+    "expr": "oops",
+    "rim": "rimR"
+   },
+   "props": [],
+   "text": [],
+   "sfx": []
+  },
+  {
+   "id": "S106",
+   "ch": 8,
+   "size": "insert",
+   "vo": "Who watched food, cold and darkness close in.",
+   "dir": "explain, calm",
+   "set": "stonehenge",
+   "setp": {},
+   "cam": [
+    [
+     0.45999999999999996,
+     0.55,
+     1.0
+    ],
+    [
+     0.52,
+     0.5,
+     1.12
+    ]
+   ],
+   "pip": {
+    "x": 0.28,
+    "pose": "front",
+    "to": "crouch",
+    "expr": "happy",
+    "rim": "rimL"
+   },
+   "props": [],
+   "text": [],
+   "sfx": [
+    {
+     "clip": "drone_hit",
+     "at": 0.05,
+     "gain": 0.35
+    }
+   ]
+  },
+  {
+   "id": "S107",
+   "ch": 8,
+   "size": "medium",
+   "vo": "And marked the exact day the light turned back.",
+   "dir": "three beats",
+   "set": "returnlight",
+   "setp": {},
+   "cam": [
+    [
+     0.44,
+     0.55,
+     1.05
+    ],
+    [
+     0.5,
+     0.5,
+     1.1600000000000001
+    ]
+   ],
+   "pip": {
+    "x": 0.34,
+    "pose": "threeQuarter",
+    "to": "float",
+    "expr": "cool",
+    "rim": "rimR"
+   },
+   "props": [],
+   "text": [],
+   "sfx": []
+  },
+  {
+   "id": "S108",
+   "ch": 8,
+   "size": "wide",
+   "vo": "You check your phone. They built in stone.",
+   "dir": "poetic, slow",
+   "set": "stonehenge",
+   "setp": {},
+   "cam": [
+    [
+     0.42,
+     0.55,
+     1.1
+    ],
+    [
+     0.48000000000000004,
+     0.5,
+     1.2000000000000002
+    ]
+   ],
+   "pip": {
+    "x": 0.4,
+    "pose": "point",
+    "to": "pointUp",
+    "expr": "dizzy",
+    "rim": "rimL"
+   },
+   "props": [],
+   "text": [],
+   "sfx": []
+  },
+  {
+   "id": "S109",
+   "ch": 9,
+   "size": "close",
+   "vo": "So what does Monday actually feel like, for you?",
+   "dir": "invite",
+   "set": "yourday",
+   "setp": {},
+   "cam": [
+    [
+     0.48,
+     0.55,
+     1.15
+    ],
+    [
+     0.52,
+     0.5,
+     1.2400000000000002
+    ]
+   ],
+   "pip": {
+    "x": 0.46,
+    "pose": "think",
+    "to": "cheer",
+    "expr": "tired",
+    "rim": "rimR"
+   },
+   "props": [],
+   "text": [],
+   "sfx": [
+    {
+     "clip": "land",
+     "at": 0.05,
+     "gain": 0.35
+    }
+   ]
+  },
+  {
+   "id": "S110",
+   "ch": 9,
+   "size": "medium",
+   "vo": "You wake in the dark. You commute in the dark.",
+   "dir": "count it",
+   "set": "yourday",
+   "setp": {},
+   "cam": [
+    [
+     0.45999999999999996,
+     0.55,
+     1.2
+    ],
+    [
+     0.5,
+     0.5,
+     1.28
+    ]
+   ],
+   "pip": {
+    "x": 0.52,
+    "pose": "shrug",
+    "to": "wave",
+    "expr": "neutral",
+    "rim": "rimL"
+   },
+   "props": [],
+   "text": [],
+   "sfx": []
+  },
+  {
+   "id": "S111",
+   "ch": 9,
+   "size": "medium",
+   "vo": "At lunch, the Sun barely clears the rooftops.",
+   "dir": "flat",
+   "set": "lowarc",
+   "setp": {},
+   "cam": [
+    [
+     0.44,
+     0.55,
+     1.25
+    ],
+    [
+     0.48000000000000004,
+     0.5,
+     1.12
+    ]
+   ],
+   "pip": {
+    "x": 0.5800000000000001,
+    "pose": "crouch",
+    "to": "jump",
+    "expr": "neutral",
+    "rim": "rimR"
+   },
+   "props": [],
+   "text": [],
+   "sfx": []
+  },
+  {
+   "id": "S112",
+   "ch": 9,
+   "size": "close",
+   "vo": "By the time work ends, it is night again.",
+   "dir": "dry",
+   "set": "yourday",
+   "setp": {},
+   "cam": [
+    [
+     0.42,
+     0.55,
+     1.3
+    ],
+    [
+     0.52,
+     0.5,
+     1.1600000000000001
+    ]
+   ],
+   "pip": {
+    "x": 0.64,
+    "pose": "float",
+    "to": "hold",
+    "expr": "shock",
+    "rim": "rimL"
+   },
+   "props": [],
+   "text": [],
+   "sfx": [
+    {
+     "clip": "buzzer",
+     "at": 0.05,
+     "gain": 0.35
+    }
+   ]
+  },
+  {
+   "id": "S113",
+   "ch": 9,
+   "size": "wide",
+   "vo": "Astronomical winter officially starts on Monday.",
+   "dir": "head fake, lift",
+   "set": "yourday",
+   "setp": {},
+   "cam": [
+    [
+     0.48,
+     0.55,
+     1.0
+    ],
+    [
+     0.5,
+     0.5,
+     1.2000000000000002
+    ]
+   ],
+   "pip": {
+    "x": 0.28,
+    "pose": "pointUp",
+    "to": "stand",
+    "expr": "worried",
+    "rim": "rimR"
+   },
+   "props": [],
+   "text": [],
+   "sfx": []
+  },
+  {
+   "id": "S114",
+   "ch": 9,
+   "size": "medium",
+   "vo": "Meteorological winter started back on December the first.",
+   "dir": "explain, calm",
+   "set": "yourday",
+   "setp": {},
+   "cam": [
+    [
+     0.45999999999999996,
+     0.55,
+     1.05
+    ],
+    [
+     0.48000000000000004,
+     0.5,
+     1.2400000000000002
+    ]
+   ],
+   "pip": {
+    "x": 0.34,
+    "pose": "cheer",
+    "to": "front",
+    "expr": "smug",
+    "rim": "rimL"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "1 DEC",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": []
+  },
+  {
+   "id": "S115",
+   "ch": 9,
+   "size": "close",
+   "vo": "And the coldest weather usually lags behind.",
+   "dir": "wonder, slow",
+   "set": "yourday",
+   "setp": {},
+   "cam": [
+    [
+     0.44,
+     0.55,
+     1.1
+    ],
+    [
+     0.52,
+     0.5,
+     1.28
+    ]
+   ],
+   "pip": {
+    "x": 0.4,
+    "pose": "wave",
+    "to": "threeQuarter",
+    "expr": "oops",
+    "rim": "rimR"
+   },
+   "props": [],
+   "text": [],
+   "sfx": [
+    {
+     "clip": "ding",
+     "at": 0.05,
+     "gain": 0.35
+    }
+   ]
+  },
+  {
+   "id": "S116",
+   "ch": 9,
+   "size": "insert",
+   "vo": "Land and sea take time to lose their heat.",
+   "dir": "stakes, slow",
+   "set": "yourday",
+   "setp": {},
+   "cam": [
+    [
+     0.42,
+     0.55,
+     1.15
+    ],
+    [
+     0.5,
+     0.5,
+     1.12
+    ]
+   ],
+   "pip": {
+    "x": 0.46,
+    "pose": "jump",
+    "to": "point",
+    "expr": "happy",
+    "rim": "rimL"
+   },
+   "props": [],
+   "text": [],
+   "sfx": []
+  },
+  {
+   "id": "S117",
+   "ch": 9,
+   "size": "medium",
+   "vo": "So shortest day does not mean coldest day.",
+   "dir": "forward, bright",
+   "set": "yourday",
+   "setp": {},
+   "cam": [
+    [
+     0.48,
+     0.55,
+     1.2
+    ],
+    [
+     0.48000000000000004,
+     0.5,
+     1.1600000000000001
+    ]
+   ],
+   "pip": {
+    "x": 0.52,
+    "pose": "hold",
+    "to": "think",
+    "expr": "cool",
+    "rim": "rimR"
+   },
+   "props": [],
+   "text": [],
+   "sfx": []
+  },
+  {
+   "id": "S118",
+   "ch": 9,
+   "size": "wide",
+   "vo": "It means the light has bottomed out.",
+   "dir": "clear",
+   "set": "shortday",
+   "setp": {},
+   "cam": [
+    [
+     0.45999999999999996,
+     0.55,
+     1.25
+    ],
+    [
+     0.52,
+     0.5,
+     1.2000000000000002
+    ]
+   ],
+   "pip": {
+    "x": 0.5800000000000001,
+    "pose": "stand",
+    "to": "shrug",
+    "expr": "dizzy",
+    "rim": "rimL"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "BOTTOMED OUT",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": [
+    {
+     "clip": "crack",
+     "at": 0.05,
+     "gain": 0.35
+    }
+   ]
+  },
+  {
+   "id": "S119",
+   "ch": 9,
+   "size": "close",
+   "vo": "From here, every day is a tiny refund.",
+   "dir": "payoff",
+   "set": "returnlight",
+   "setp": {},
+   "cam": [
+    [
+     0.44,
+     0.55,
+     1.3
+    ],
+    [
+     0.5,
+     0.5,
+     1.2400000000000002
+    ]
+   ],
+   "pip": {
+    "x": 0.64,
+    "pose": "front",
+    "to": "crouch",
+    "expr": "tired",
+    "rim": "rimR"
+   },
+   "props": [],
+   "text": [],
+   "sfx": []
+  },
+  {
+   "id": "S120",
+   "ch": 9,
+   "size": "medium",
+   "vo": "Nine hours, returned to you, minute by minute.",
+   "dir": "big question, open",
+   "set": "returnlight",
+   "setp": {},
+   "cam": [
+    [
+     0.42,
+     0.55,
+     1.0
+    ],
+    [
+     0.48000000000000004,
+     0.5,
+     1.28
+    ]
+   ],
+   "pip": {
+    "x": 0.28,
+    "pose": "threeQuarter",
+    "to": "float",
+    "expr": "neutral",
+    "rim": "rimL"
+   },
+   "props": [],
+   "text": [],
+   "sfx": []
+  },
+  {
+   "id": "S121",
+   "ch": 10,
+   "size": "medium",
+   "vo": "Now imagine changing the lean itself.",
+   "dir": "list, quick",
+   "set": "notilt",
+   "setp": {},
+   "cam": [
+    [
+     0.48,
+     0.55,
+     1.05
+    ],
+    [
+     0.52,
+     0.5,
+     1.12
+    ]
+   ],
+   "pip": {
+    "x": 0.34,
+    "pose": "point",
+    "to": "pointUp",
+    "expr": "neutral",
+    "rim": "rimR"
+   },
+   "props": [],
+   "text": [],
+   "sfx": [
+    {
+     "clip": "counter_tick",
+     "at": 0.05,
+     "gain": 0.35
+    }
+   ]
+  },
+  {
+   "id": "S122",
+   "ch": 10,
+   "size": "close",
+   "vo": "No tilt at all. Earth spinning perfectly upright.",
+   "dir": "explain, calm",
+   "set": "notilt",
+   "setp": {},
+   "cam": [
+    [
+     0.45999999999999996,
+     0.55,
+     1.1
+    ],
+    [
+     0.5,
+     0.5,
+     1.1600000000000001
+    ]
+   ],
+   "pip": {
+    "x": 0.4,
+    "pose": "think",
+    "to": "cheer",
+    "expr": "shock",
+    "rim": "rimL"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "NO TILT",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": []
+  },
+  {
+   "id": "S123",
+   "ch": 10,
+   "size": "wide",
+   "vo": "Then seasons mostly vanish.",
+   "dir": "question, wider",
+   "set": "notilt",
+   "setp": {},
+   "cam": [
+    [
+     0.44,
+     0.55,
+     1.15
+    ],
+    [
+     0.48000000000000004,
+     0.5,
+     1.2000000000000002
+    ]
+   ],
+   "pip": {
+    "x": 0.46,
+    "pose": "shrug",
+    "to": "wave",
+    "expr": "worried",
+    "rim": "rimR"
+   },
+   "props": [],
+   "text": [],
+   "sfx": []
+  },
+  {
+   "id": "S124",
+   "ch": 10,
+   "size": "medium",
+   "vo": "Daylight stays near twelve hours, all year.",
+   "dir": "punchy",
+   "set": "notilt",
+   "setp": {},
+   "cam": [
+    [
+     0.42,
+     0.55,
+     1.2
+    ],
+    [
+     0.52,
+     0.5,
+     1.2400000000000002
+    ]
+   ],
+   "pip": {
+    "x": 0.52,
+    "pose": "crouch",
+    "to": "jump",
+    "expr": "smug",
+    "rim": "rimL"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "12 HOURS",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": [
+    {
+     "clip": "switch_off",
+     "at": 0.05,
+     "gain": 0.35
+    }
+   ]
+  },
+  {
+   "id": "S125",
+   "ch": 10,
+   "size": "close",
+   "vo": "No longest day. No shortest day. No solstice.",
+   "dir": "building",
+   "set": "notilt",
+   "setp": {},
+   "cam": [
+    [
+     0.48,
+     0.55,
+     1.25
+    ],
+    [
+     0.5,
+     0.5,
+     1.28
+    ]
+   ],
+   "pip": {
+    "x": 0.5800000000000001,
+    "pose": "float",
+    "to": "hold",
+    "expr": "oops",
+    "rim": "rimR"
+   },
+   "props": [],
+   "text": [],
+   "sfx": []
+  },
+  {
+   "id": "S126",
+   "ch": 10,
+   "size": "insert",
+   "vo": "Now tilt Earth much further instead.",
+   "dir": "explain, calm",
+   "set": "bigtilt",
+   "setp": {},
+   "cam": [
+    [
+     0.45999999999999996,
+     0.55,
+     1.3
+    ],
+    [
+     0.48000000000000004,
+     0.5,
+     1.12
+    ]
+   ],
+   "pip": {
+    "x": 0.64,
+    "pose": "pointUp",
+    "to": "stand",
+    "expr": "happy",
+    "rim": "rimL"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "MORE TILT",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": []
+  },
+  {
+   "id": "S127",
+   "ch": 10,
+   "size": "medium",
+   "vo": "Seasons turn savage. Poles swing between extremes.",
+   "dir": "wonder",
+   "set": "bigtilt",
+   "setp": {},
+   "cam": [
+    [
+     0.44,
+     0.55,
+     1.0
+    ],
+    [
+     0.52,
+     0.5,
+     1.1600000000000001
+    ]
+   ],
+   "pip": {
+    "x": 0.28,
+    "pose": "cheer",
+    "to": "front",
+    "expr": "cool",
+    "rim": "rimR"
+   },
+   "props": [],
+   "text": [],
+   "sfx": [
+    {
+     "clip": "rewind",
+     "at": 0.05,
+     "gain": 0.35
+    }
+   ]
+  },
+  {
+   "id": "S128",
+   "ch": 10,
+   "size": "wide",
+   "vo": "Months of darkness. Then months of daylight.",
+   "dir": "explain, calm",
+   "set": "polarnight",
+   "setp": {},
+   "cam": [
+    [
+     0.42,
+     0.55,
+     1.05
+    ],
+    [
+     0.5,
+     0.5,
+     1.2000000000000002
+    ]
+   ],
+   "pip": {
+    "x": 0.34,
+    "pose": "wave",
+    "to": "threeQuarter",
+    "expr": "dizzy",
+    "rim": "rimL"
+   },
+   "props": [],
+   "text": [],
+   "sfx": []
+  },
+  {
+   "id": "S129",
+   "ch": 10,
+   "size": "close",
+   "vo": "Your nine lost hours would look gentle.",
+   "dir": "building",
+   "set": "bigtilt",
+   "setp": {},
+   "cam": [
+    [
+     0.48,
+     0.55,
+     1.1
+    ],
+    [
+     0.48000000000000004,
+     0.5,
+     1.2400000000000002
+    ]
+   ],
+   "pip": {
+    "x": 0.4,
+    "pose": "jump",
+    "to": "point",
+    "expr": "tired",
+    "rim": "rimR"
+   },
+   "props": [],
+   "text": [],
+   "sfx": []
+  },
+  {
+   "id": "S130",
+   "ch": 10,
+   "size": "medium",
+   "vo": "Twenty three point five degrees is a compromise.",
+   "dir": "big number, slow",
+   "set": "tilt",
+   "setp": {},
+   "cam": [
+    [
+     0.45999999999999996,
+     0.55,
+     1.15
+    ],
+    [
+     0.52,
+     0.5,
+     1.28
+    ]
+   ],
+   "pip": {
+    "x": 0.46,
+    "pose": "hold",
+    "to": "think",
+    "expr": "neutral",
+    "rim": "rimL"
+   },
+   "props": [],
+   "text": [],
+   "sfx": [
+    {
+     "clip": "pop",
+     "at": 0.05,
+     "gain": 0.35
+    }
+   ]
+  },
+  {
+   "id": "S131",
+   "ch": 10,
+   "size": "medium",
+   "vo": "Enough lean for seasons. Not enough to break you.",
+   "dir": "callback, forward",
+   "set": "tilt",
+   "setp": {},
+   "cam": [
+    [
+     0.44,
+     0.55,
+     1.2
+    ],
+    [
+     0.5,
+     0.5,
+     1.12
+    ]
+   ],
+   "pip": {
+    "x": 0.52,
+    "pose": "stand",
+    "to": "shrug",
+    "expr": "neutral",
+    "rim": "rimR"
+   },
+   "props": [],
+   "text": [],
+   "sfx": []
+  },
+  {
+   "id": "S132",
+   "ch": 10,
+   "size": "close",
+   "vo": "Mostly. Ask anyone commuting at four in the afternoon.",
+   "dir": "list, slow",
+   "set": "yourday",
+   "setp": {},
+   "cam": [
+    [
+     0.42,
+     0.55,
+     1.25
+    ],
+    [
+     0.48000000000000004,
+     0.5,
+     1.1600000000000001
+    ]
+   ],
+   "pip": {
+    "x": 0.5800000000000001,
+    "pose": "front",
+    "to": "crouch",
+    "expr": "shock",
+    "rim": "rimL"
+   },
+   "props": [],
+   "text": [],
+   "sfx": []
+  },
+  {
+   "id": "S133",
+   "ch": 11,
+   "size": "wide",
+   "vo": "So, Monday. Eight fifty at night.",
+   "dir": "callback, quiet",
+   "set": "solsticenight",
+   "setp": {},
+   "cam": [
+    [
+     0.48,
+     0.55,
+     1.3
+    ],
+    [
+     0.52,
+     0.5,
+     1.2000000000000002
+    ]
+   ],
+   "pip": {
+    "x": 0.64,
+    "pose": "threeQuarter",
+    "to": "float",
+    "expr": "worried",
+    "rim": "rimR"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "MON 20:50",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": [
+    {
+     "clip": "fall_whoosh",
+     "at": 0.05,
+     "gain": 0.35
+    }
+   ]
+  },
+  {
+   "id": "S134",
+   "ch": 11,
+   "size": "medium",
+   "vo": "In London, the Sun set five hours earlier.",
+   "dir": "contrast, low",
+   "set": "solsticenight",
+   "setp": {},
+   "cam": [
+    [
+     0.45999999999999996,
+     0.55,
+     1.0
+    ],
+    [
+     0.5,
+     0.5,
+     1.2400000000000002
+    ]
+   ],
+   "pip": {
+    "x": 0.28,
+    "pose": "point",
+    "to": "pointUp",
+    "expr": "smug",
+    "rim": "rimL"
+   },
+   "props": [],
+   "text": [],
+   "sfx": []
+  },
+  {
+   "id": "S135",
+   "ch": 11,
+   "size": "close",
+   "vo": "And in that dark, Earth reaches maximum lean.",
+   "dir": "list, building",
+   "set": "tilt",
+   "setp": {},
+   "cam": [
+    [
+     0.44,
+     0.55,
+     1.05
+    ],
+    [
+     0.48000000000000004,
+     0.5,
+     1.28
+    ]
+   ],
+   "pip": {
+    "x": 0.34,
+    "pose": "think",
+    "to": "cheer",
+    "expr": "oops",
+    "rim": "rimR"
+   },
+   "props": [],
+   "text": [],
+   "sfx": []
+  },
+  {
+   "id": "S136",
+   "ch": 11,
+   "size": "insert",
+   "vo": "The Sun stands still. Then turns.",
+   "dir": "quiet",
+   "set": "standstill",
+   "setp": {},
+   "cam": [
+    [
+     0.42,
+     0.55,
+     1.1
+    ],
+    [
+     0.52,
+     0.5,
+     1.12
+    ]
+   ],
+   "pip": {
+    "x": 0.4,
+    "pose": "shrug",
+    "to": "wave",
+    "expr": "happy",
+    "rim": "rimL"
+   },
+   "props": [],
+   "text": [],
+   "sfx": [
+    {
+     "clip": "clock_back",
+     "at": 0.05,
+     "gain": 0.35
+    }
+   ]
+  },
+  {
+   "id": "S137",
+   "ch": 11,
+   "size": "medium",
+   "vo": "Your shortest day. Your longest night.",
+   "dir": "three beats",
+   "set": "shortday",
+   "setp": {},
+   "cam": [
+    [
+     0.48,
+     0.55,
+     1.15
+    ],
+    [
+     0.5,
+     0.5,
+     1.1600000000000001
+    ]
+   ],
+   "pip": {
+    "x": 0.46,
+    "pose": "crouch",
+    "to": "jump",
+    "expr": "cool",
+    "rim": "rimR"
+   },
+   "props": [],
+   "text": [],
+   "sfx": []
+  },
+  {
+   "id": "S138",
+   "ch": 11,
+   "size": "wide",
+   "vo": "And the first day of the light coming back.",
+   "dir": "payoff, warm",
+   "set": "returnlight",
+   "setp": {},
+   "cam": [
+    [
+     0.45999999999999996,
+     0.55,
+     1.2
+    ],
+    [
+     0.48000000000000004,
+     0.5,
+     1.2000000000000002
+    ]
+   ],
+   "pip": {
+    "x": 0.52,
+    "pose": "float",
+    "to": "hold",
+    "expr": "dizzy",
+    "rim": "rimL"
+   },
+   "props": [],
+   "text": [],
+   "sfx": []
+  },
+  {
+   "id": "S139",
+   "ch": 11,
+   "size": "close",
+   "vo": "Would you trade nine hours of light for that?",
+   "dir": "comment prompt, bright",
+   "set": "bigpic",
+   "setp": {},
+   "cam": [
+    [
+     0.44,
+     0.55,
+     1.25
+    ],
+    [
+     0.52,
+     0.5,
+     1.2400000000000002
+    ]
+   ],
+   "pip": {
+    "x": 0.5800000000000001,
+    "pose": "pointUp",
+    "to": "stand",
+    "expr": "tired",
+    "rim": "rimR"
+   },
+   "props": [],
+   "text": [],
+   "sfx": [
+    {
+     "clip": "glitch",
+     "at": 0.05,
+     "gain": 0.35
+    }
+   ]
+  },
+  {
+   "id": "S140",
+   "ch": 11,
+   "size": "medium",
+   "vo": "Tell me in the comments. Shortest day, or longest?",
+   "dir": "teaser, forward",
+   "set": "bigpic",
+   "setp": {},
+   "cam": [
+    [
+     0.42,
+     0.55,
+     1.3
+    ],
+    [
+     0.5,
+     0.5,
+     1.28
+    ]
+   ],
+   "pip": {
+    "x": 0.64,
+    "pose": "cheer",
+    "to": "front",
+    "expr": "neutral",
+    "rim": "rimL"
+   },
+   "props": [],
+   "text": [],
+   "sfx": []
+  },
+  {
+   "id": "S141",
+   "ch": 11,
+   "size": "medium",
+   "vo": "Tomorrow: the year's last meteors race a near full Moon.",
+   "dir": "question, wider",
+   "set": "meteors",
+   "setp": {},
+   "cam": [
+    [
+     0.48,
+     0.55,
+     1.0
+    ],
+    [
+     0.48000000000000004,
+     0.5,
+     1.12
+    ]
+   ],
+   "pip": {
+    "x": 0.28,
+    "pose": "wave",
+    "to": "threeQuarter",
+    "expr": "neutral",
+    "rim": "rimR"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "TOMORROW",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": []
+  },
+  {
+   "id": "S142",
+   "ch": 11,
+   "size": "close",
+   "vo": "Ten an hour, if the Moon lets you see them.",
+   "dir": "one word, let it land",
+   "set": "meteors",
+   "setp": {},
+   "cam": [
+    [
+     0.45999999999999996,
+     0.55,
+     1.05
+    ],
+    [
+     0.52,
+     0.5,
+     1.1600000000000001
+    ]
+   ],
+   "pip": {
+    "x": 0.34,
+    "pose": "jump",
+    "to": "point",
+    "expr": "shock",
+    "rim": "rimL"
+   },
+   "props": [],
+   "text": [],
+   "sfx": [
+    {
+     "clip": "tumble",
+     "at": 0.05,
+     "gain": 0.35
+    }
+   ]
+  },
+  {
+   "id": "S143",
+   "ch": 11,
+   "size": "wide",
+   "vo": "Count the light.",
+   "dir": "payoff, warm",
+   "set": "returnlight",
+   "setp": {},
+   "cam": [
+    [
+     0.44,
+     0.55,
+     1.1
+    ],
+    [
+     0.5,
+     0.5,
+     1.2000000000000002
+    ]
+   ],
+   "pip": {
+    "x": 0.4,
+    "pose": "hold",
+    "to": "think",
+    "expr": "worried",
+    "rim": "rimR"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "COUNT IT",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": []
+  },
+  {
+   "id": "S144",
+   "ch": 11,
+   "size": "medium",
+   "vo": "It is coming back.",
+   "dir": "quiet",
+   "set": "returnlight",
+   "setp": {},
+   "cam": [
+    [
+     0.42,
+     0.55,
+     1.15
+    ],
+    [
+     0.48000000000000004,
+     0.5,
+     1.2400000000000002
+    ]
+   ],
+   "pip": {
+    "x": 0.46,
+    "pose": "stand",
+    "to": "shrug",
+    "expr": "smug",
+    "rim": "rimL"
+   },
+   "props": [],
+   "text": [],
+   "sfx": []
+  }
+ ],
+ "short": [
+  {
+   "id": "S1",
+   "ch": 0,
+   "size": "medium",
+   "vo": "You are about to lose nine hours of daylight.",
+   "dir": "punchy, clear",
+   "set": "shortday",
+   "setp": {},
+   "cam": [
+    [
+     0.48,
+     0.55,
+     1.0
+    ],
+    [
+     0.52,
+     0.5,
+     1.12
+    ]
+   ],
+   "pip": {
+    "x": 0.28,
+    "pose": "stand",
+    "to": "shrug",
+    "expr": "neutral",
+    "rim": "rimR"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "9 HOURS",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": [
+    {
+     "clip": "title_boom",
+     "at": 0.05,
+     "gain": 0.35
+    }
+   ]
+  },
+  {
+   "id": "S2",
+   "ch": 0,
+   "size": "close",
+   "vo": "Monday is your shortest day of the year.",
+   "dir": "list, quick",
+   "set": "shortday",
+   "setp": {},
+   "cam": [
+    [
+     0.45999999999999996,
+     0.55,
+     1.05
+    ],
+    [
+     0.5,
+     0.5,
+     1.1600000000000001
+    ]
+   ],
+   "pip": {
+    "x": 0.34,
+    "pose": "front",
+    "to": "crouch",
+    "expr": "shock",
+    "rim": "rimL"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "MONDAY",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": []
+  },
+  {
+   "id": "S3",
+   "ch": 0,
+   "size": "wide",
+   "vo": "London gets seven hours, forty nine minutes.",
+   "dir": "payoff, punch",
+   "set": "london",
+   "setp": {},
+   "cam": [
+    [
+     0.44,
+     0.55,
+     1.1
+    ],
+    [
+     0.48000000000000004,
+     0.5,
+     1.2000000000000002
+    ]
+   ],
+   "pip": {
+    "x": 0.4,
+    "pose": "threeQuarter",
+    "to": "float",
+    "expr": "worried",
+    "rim": "rimR"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "7h 49m",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": []
+  },
+  {
+   "id": "S4",
+   "ch": 0,
+   "size": "medium",
+   "vo": "Sunrise eight oh three. Sunset three fifty three.",
+   "dir": "count it",
+   "set": "london",
+   "setp": {},
+   "cam": [
+    [
+     0.42,
+     0.55,
+     1.15
+    ],
+    [
+     0.52,
+     0.5,
+     1.2400000000000002
+    ]
+   ],
+   "pip": {
+    "x": 0.46,
+    "pose": "point",
+    "to": "pointUp",
+    "expr": "smug",
+    "rim": "rimL"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "15:53",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": [
+    {
+     "clip": "gasp",
+     "at": 0.05,
+     "gain": 0.35
+    }
+   ]
+  },
+  {
+   "id": "S5",
+   "ch": 0,
+   "size": "close",
+   "vo": "In June, you had sixteen hours, thirty eight.",
+   "dir": "forward",
+   "set": "summerday",
+   "setp": {},
+   "cam": [
+    [
+     0.48,
+     0.55,
+     1.2
+    ],
+    [
+     0.5,
+     0.5,
+     1.28
+    ]
+   ],
+   "pip": {
+    "x": 0.52,
+    "pose": "think",
+    "to": "cheer",
+    "expr": "oops",
+    "rim": "rimR"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "16h 38m",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": []
+  },
+  {
+   "id": "S6",
+   "ch": 0,
+   "size": "insert",
+   "vo": "Earth leans away from the Sun. Twenty three point five degrees.",
+   "dir": "bigger, slow",
+   "set": "tilt",
+   "setp": {},
+   "cam": [
+    [
+     0.45999999999999996,
+     0.55,
+     1.25
+    ],
+    [
+     0.48000000000000004,
+     0.5,
+     1.12
+    ]
+   ],
+   "pip": {
+    "x": 0.5800000000000001,
+    "pose": "shrug",
+    "to": "wave",
+    "expr": "happy",
+    "rim": "rimL"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "23.5 DEG",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": []
+  },
+  {
+   "id": "S7",
+   "ch": 0,
+   "size": "medium",
+   "vo": "But the darkest evening already happened.",
+   "dir": "stakes",
+   "set": "clockparadox",
+   "setp": {},
+   "cam": [
+    [
+     0.44,
+     0.55,
+     1.3
+    ],
+    [
+     0.52,
+     0.5,
+     1.1600000000000001
+    ]
+   ],
+   "pip": {
+    "x": 0.64,
+    "pose": "crouch",
+    "to": "jump",
+    "expr": "cool",
+    "rim": "rimR"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "ALREADY?",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": [
+    {
+     "clip": "sparkle",
+     "at": 0.05,
+     "gain": 0.35
+    }
+   ]
+  },
+  {
+   "id": "S8",
+   "ch": 0,
+   "size": "wide",
+   "vo": "Earliest sunset was around December the twelfth.",
+   "dir": "head fake, dry",
+   "set": "clockparadox",
+   "setp": {},
+   "cam": [
+    [
+     0.42,
+     0.55,
+     1.0
+    ],
+    [
+     0.5,
+     0.5,
+     1.2000000000000002
+    ]
+   ],
+   "pip": {
+    "x": 0.28,
+    "pose": "float",
+    "to": "hold",
+    "expr": "dizzy",
+    "rim": "rimL"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "12 DEC",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": []
+  },
+  {
+   "id": "S9",
+   "ch": 0,
+   "size": "close",
+   "vo": "And the darkest morning is still coming.",
+   "dir": "lift",
+   "set": "clockparadox",
+   "setp": {},
+   "cam": [
+    [
+     0.48,
+     0.55,
+     1.05
+    ],
+    [
+     0.48000000000000004,
+     0.5,
+     1.2400000000000002
+    ]
+   ],
+   "pip": {
+    "x": 0.34,
+    "pose": "pointUp",
+    "to": "stand",
+    "expr": "tired",
+    "rim": "rimR"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "30 DEC",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": []
+  },
+  {
+   "id": "S10",
+   "ch": 0,
+   "size": "medium",
+   "vo": "Further north, sunrise stops for weeks.",
+   "dir": "payoff",
+   "set": "polarnight",
+   "setp": {},
+   "cam": [
+    [
+     0.45999999999999996,
+     0.55,
+     1.1
+    ],
+    [
+     0.52,
+     0.5,
+     1.28
+    ]
+   ],
+   "pip": {
+    "x": 0.4,
+    "pose": "cheer",
+    "to": "front",
+    "expr": "neutral",
+    "rim": "rimL"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "NO SUNRISE",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": [
+    {
+     "clip": "drone_hit",
+     "at": 0.05,
+     "gain": 0.35
+    }
+   ]
+  },
+  {
+   "id": "S11",
+   "ch": 0,
+   "size": "medium",
+   "vo": "Same moment, the south gets its longest day.",
+   "dir": "big number",
+   "set": "southsummer",
+   "setp": {},
+   "cam": [
+    [
+     0.44,
+     0.55,
+     1.15
+    ],
+    [
+     0.5,
+     0.5,
+     1.12
+    ]
+   ],
+   "pip": {
+    "x": 0.46,
+    "pose": "wave",
+    "to": "threeQuarter",
+    "expr": "neutral",
+    "rim": "rimR"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "SUMMER",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": []
+  },
+  {
+   "id": "S12",
+   "ch": 0,
+   "size": "close",
+   "vo": "Then the Sun stands still, and turns.",
+   "dir": "payoff, warm",
+   "set": "standstill",
+   "setp": {},
+   "cam": [
+    [
+     0.42,
+     0.55,
+     1.2
+    ],
+    [
+     0.48000000000000004,
+     0.5,
+     1.1600000000000001
+    ]
+   ],
+   "pip": {
+    "x": 0.52,
+    "pose": "jump",
+    "to": "point",
+    "expr": "shock",
+    "rim": "rimL"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "THE TURN",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": []
+  },
+  {
+   "id": "S13",
+   "ch": 0,
+   "size": "wide",
+   "vo": "Shortest day, or longest? Tell me below.",
+   "dir": "careful",
+   "set": "bigpic",
+   "setp": {},
+   "cam": [
+    [
+     0.48,
+     0.55,
+     1.25
+    ],
+    [
+     0.52,
+     0.5,
+     1.2000000000000002
+    ]
+   ],
+   "pip": {
+    "x": 0.5800000000000001,
+    "pose": "hold",
+    "to": "think",
+    "expr": "worried",
+    "rim": "rimR"
+   },
+   "props": [],
+   "text": [],
+   "sfx": [
+    {
+     "clip": "land",
+     "at": 0.05,
+     "gain": 0.35
+    }
+   ]
+  },
+  {
+   "id": "S14",
+   "ch": 0,
+   "size": "medium",
+   "vo": "The full story is in the film.",
+   "dir": "pointer, forward",
+   "set": "shortday",
+   "setp": {},
+   "cam": [
+    [
+     0.45999999999999996,
+     0.55,
+     1.3
+    ],
+    [
+     0.5,
+     0.5,
+     1.2400000000000002
+    ]
+   ],
+   "pip": {
+    "x": 0.64,
+    "pose": "stand",
+    "to": "shrug",
+    "expr": "smug",
+    "rim": "rimL"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "FULL FILM",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": []
+  },
+  {
+   "id": "S15",
+   "ch": 0,
+   "size": "close",
+   "vo": "Full film on the channel. Count the light.",
+   "dir": "loop line",
+   "set": "returnlight",
+   "setp": {},
+   "cam": [
+    [
+     0.44,
+     0.55,
+     1.0
+    ],
+    [
+     0.48000000000000004,
+     0.5,
+     1.28
+    ]
+   ],
+   "pip": {
+    "x": 0.28,
+    "pose": "front",
+    "to": "crouch",
+    "expr": "oops",
+    "rim": "rimR"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "COUNT IT",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": []
+  }
+ ]
+}
