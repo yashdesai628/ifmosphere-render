@@ -1,0 +1,56 @@
+import type { Registry } from './render';
+import {
+  ShortdaySet,
+  LondonSet,
+  ClockParadoxSet,
+  SolsticeNightSet,
+  SummerdaySet,
+  TiltSet,
+  OrbitSet,
+  LowArcSet,
+} from './sets-a';
+import {
+  DistanceSet,
+  NorthSet,
+  PolarNightSet,
+  SouthSummerSet,
+  AntarcticaSet,
+  SolarNoonSet,
+  StandstillSet,
+  ReturnLightSet,
+} from './sets-b';
+import {
+  StonehengeSet,
+  NewgrangeSet,
+  YourDaySet,
+  NoTiltSet,
+  BigTiltSet,
+  MeteorsSet,
+  BigPicSet,
+} from './sets-c';
+
+export const SETS: Registry['sets'] = {
+  shortday: ShortdaySet,
+  london: LondonSet,
+  clockparadox: ClockParadoxSet,
+  solsticenight: SolsticeNightSet,
+  summerday: SummerdaySet,
+  tilt: TiltSet,
+  orbit: OrbitSet,
+  lowarc: LowArcSet,
+  distance: DistanceSet,
+  north: NorthSet,
+  polarnight: PolarNightSet,
+  southsummer: SouthSummerSet,
+  antarctica: AntarcticaSet,
+  solarnon: SolarNoonSet,
+  standstill: StandstillSet,
+  returnlight: ReturnLightSet,
+  stonehenge: StonehengeSet,
+  newgrange: NewgrangeSet,
+  yourday: YourDaySet,
+  notilt: NoTiltSet,
+  bigtilt: BigTiltSet,
+  meteors: MeteorsSet,
+  bigpic: BigPicSet,
+};
