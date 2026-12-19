@@ -1,0 +1,2491 @@
+{
+ "slug": "daylight9",
+ "title": "WHAT IF YOU LOST 9 HOURS OF DAYLIGHT?",
+ "fps": 30,
+ "total": 13378,
+ "segments": [
+  {
+   "shot": "S1",
+   "a": 0,
+   "b": 83,
+   "t0": 0,
+   "t1": 83,
+   "line": "On Monday, you lose nine hours of daylight."
+  },
+  {
+   "shot": "S2",
+   "a": 83,
+   "b": 210,
+   "t0": 0,
+   "t1": 127,
+   "line": "Well. Almost nine. Eight hours, forty nine minutes."
+  },
+  {
+   "shot": "S3",
+   "a": 210,
+   "b": 271,
+   "t0": 0,
+   "t1": 61,
+   "line": "That is your shortest day of the year."
+  },
+  {
+   "shot": "S4",
+   "a": 271,
+   "b": 394,
+   "t0": 0,
+   "t1": 123,
+   "line": "In London, daylight lasts seven hours, forty nine minutes."
+  },
+  {
+   "shot": "S5",
+   "a": 394,
+   "b": 482,
+   "t0": 0,
+   "t1": 88,
+   "line": "The Sun rises at eight oh three in the morning."
+  },
+  {
+   "shot": "S6",
+   "a": 482,
+   "b": 567,
+   "t0": 0,
+   "t1": 85,
+   "line": "And it sets at three fifty three in the afternoon."
+  },
+  {
+   "shot": "S7",
+   "a": 567,
+   "b": 629,
+   "t0": 0,
+   "t1": 62,
+   "line": "Tea time. In the dark."
+  },
+  {
+   "shot": "S8",
+   "a": 629,
+   "b": 699,
+   "t0": 0,
+   "t1": 70,
+   "line": "But here is the twist nobody tells you."
+  },
+  {
+   "shot": "S9",
+   "a": 699,
+   "b": 784,
+   "t0": 0,
+   "t1": 85,
+   "line": "The darkest evening of your year already happened."
+  },
+  {
+   "shot": "S10",
+   "a": 784,
+   "b": 855,
+   "t0": 0,
+   "t1": 71,
+   "line": "And the darkest morning is still coming."
+  },
+  {
+   "shot": "S11",
+   "a": 855,
+   "b": 945,
+   "t0": 0,
+   "t1": 90,
+   "line": "The solstice moment itself is Monday night."
+  },
+  {
+   "shot": "S12",
+   "a": 945,
+   "b": 1070,
+   "t0": 0,
+   "t1": 125,
+   "line": "Eight fifty. Hours after the Sun has set."
+  },
+  {
+   "shot": "S13",
+   "a": 1070,
+   "b": 1146,
+   "t0": 0,
+   "t1": 76,
+   "line": "First, remember your summer self."
+  },
+  {
+   "shot": "S14",
+   "a": 1146,
+   "b": 1278,
+   "t0": 0,
+   "t1": 132,
+   "line": "On the longest day, London gets sixteen hours, thirty eight minutes."
+  },
+  {
+   "shot": "S15",
+   "a": 1278,
+   "b": 1384,
+   "t0": 0,
+   "t1": 106,
+   "line": "Sunrise before five. Sunset after nine."
+  },
+  {
+   "shot": "S16",
+   "a": 1384,
+   "b": 1448,
+   "t0": 0,
+   "t1": 64,
+   "line": "You could eat dinner in full daylight."
+  },
+  {
+   "shot": "S17",
+   "a": 1448,
+   "b": 1514,
+   "t0": 0,
+   "t1": 66,
+   "line": "Then walk home under a bright sky."
+  },
+  {
+   "shot": "S18",
+   "a": 1514,
+   "b": 1568,
+   "t0": 0,
+   "t1": 54,
+   "line": "Now compare that with Monday."
+  },
+  {
+   "shot": "S19",
+   "a": 1568,
+   "b": 1647,
+   "t0": 0,
+   "t1": 79,
+   "line": "Less than half the daylight. Gone."
+  },
+  {
+   "shot": "S20",
+   "a": 1647,
+   "b": 1717,
+   "t0": 0,
+   "t1": 70,
+   "line": "Not stolen in one night, of course."
+  },
+  {
+   "shot": "S21",
+   "a": 1717,
+   "b": 1811,
+   "t0": 0,
+   "t1": 94,
+   "line": "It leaked away, minute by minute, since June."
+  },
+  {
+   "shot": "S22",
+   "a": 1811,
+   "b": 1914,
+   "t0": 0,
+   "t1": 103,
+   "line": "Every evening, a little earlier. Almost."
+  },
+  {
+   "shot": "S23",
+   "a": 1914,
+   "b": 2010,
+   "t0": 0,
+   "t1": 96,
+   "line": "Every morning, a little later. Mostly."
+  },
+  {
+   "shot": "S24",
+   "a": 2010,
+   "b": 2119,
+   "t0": 0,
+   "t1": 109,
+   "line": "Monday is where the leak hits rock bottom."
+  },
+  {
+   "shot": "S25",
+   "a": 2119,
+   "b": 2167,
+   "t0": 0,
+   "t1": 48,
+   "line": "So what took your daylight?"
+  },
+  {
+   "shot": "S26",
+   "a": 2167,
+   "b": 2266,
+   "t0": 0,
+   "t1": 99,
+   "line": "A lean. Twenty three point five degrees."
+  },
+  {
+   "shot": "S27",
+   "a": 2266,
+   "b": 2358,
+   "t0": 0,
+   "t1": 92,
+   "line": "Earth does not spin upright. It tilts."
+  },
+  {
+   "shot": "S28",
+   "a": 2358,
+   "b": 2448,
+   "t0": 0,
+   "t1": 90,
+   "line": "And that tilt keeps pointing the same way in space."
+  },
+  {
+   "shot": "S29",
+   "a": 2448,
+   "b": 2562,
+   "t0": 0,
+   "t1": 114,
+   "line": "As Earth travels around the Sun, the lean changes sides."
+  },
+  {
+   "shot": "S30",
+   "a": 2562,
+   "b": 2651,
+   "t0": 0,
+   "t1": 89,
+   "line": "In June, your hemisphere leans toward the Sun."
+  },
+  {
+   "shot": "S31",
+   "a": 2651,
+   "b": 2717,
+   "t0": 0,
+   "t1": 66,
+   "line": "In December, it leans away."
+  },
+  {
+   "shot": "S32",
+   "a": 2717,
+   "b": 2822,
+   "t0": 0,
+   "t1": 105,
+   "line": "On Monday, it leans away as far as it ever gets."
+  },
+  {
+   "shot": "S33",
+   "a": 2822,
+   "b": 2912,
+   "t0": 0,
+   "t1": 90,
+   "line": "The Sun only climbs a short, low arc."
+  },
+  {
+   "shot": "S34",
+   "a": 2912,
+   "b": 3023,
+   "t0": 0,
+   "t1": 111,
+   "line": "It rises in the south east. Sets in the south west."
+  },
+  {
+   "shot": "S35",
+   "a": 3023,
+   "b": 3141,
+   "t0": 0,
+   "t1": 118,
+   "line": "Its light arrives slanted, spread thin, easily lost."
+  },
+  {
+   "shot": "S36",
+   "a": 3141,
+   "b": 3259,
+   "t0": 0,
+   "t1": 118,
+   "line": "That slant is your winter. That is the thief."
+  },
+  {
+   "shot": "S37",
+   "a": 3259,
+   "b": 3349,
+   "t0": 0,
+   "t1": 90,
+   "line": "Wait. Is winter not about being farther away?"
+  },
+  {
+   "shot": "S38",
+   "a": 3349,
+   "b": 3434,
+   "t0": 0,
+   "t1": 85,
+   "line": "That is what most of us were taught. Sort of."
+  },
+  {
+   "shot": "S39",
+   "a": 3434,
+   "b": 3536,
+   "t0": 0,
+   "t1": 102,
+   "line": "Here is the head fake. Earth is nearly closest now."
+  },
+  {
+   "shot": "S40",
+   "a": 3536,
+   "b": 3618,
+   "t0": 0,
+   "t1": 82,
+   "line": "Closest approach comes in early January."
+  },
+  {
+   "shot": "S41",
+   "a": 3618,
+   "b": 3704,
+   "t0": 0,
+   "t1": 86,
+   "line": "Days after your shortest day. In deep winter."
+  },
+  {
+   "shot": "S42",
+   "a": 3704,
+   "b": 3780,
+   "t0": 0,
+   "t1": 76,
+   "line": "So distance cannot be the main story."
+  },
+  {
+   "shot": "S43",
+   "a": 3780,
+   "b": 3871,
+   "t0": 0,
+   "t1": 91,
+   "line": "If it were, both hemispheres would share winter."
+  },
+  {
+   "shot": "S44",
+   "a": 3871,
+   "b": 3945,
+   "t0": 0,
+   "t1": 74,
+   "line": "They do not. They take turns."
+  },
+  {
+   "shot": "S45",
+   "a": 3945,
+   "b": 4036,
+   "t0": 0,
+   "t1": 91,
+   "line": "Angle beats distance. Every single year."
+  },
+  {
+   "shot": "S46",
+   "a": 4036,
+   "b": 4132,
+   "t0": 0,
+   "t1": 96,
+   "line": "High Sun, concentrated light, long days."
+  },
+  {
+   "shot": "S47",
+   "a": 4132,
+   "b": 4214,
+   "t0": 0,
+   "t1": 82,
+   "line": "Low Sun, spread light, short days."
+  },
+  {
+   "shot": "S48",
+   "a": 4214,
+   "b": 4340,
+   "t0": 0,
+   "t1": 126,
+   "line": "You are not far from the Sun. You are leaning away."
+  },
+  {
+   "shot": "S49",
+   "a": 4340,
+   "b": 4414,
+   "t0": 0,
+   "t1": 74,
+   "line": "Now back to that twist about your evenings."
+  },
+  {
+   "shot": "S50",
+   "a": 4414,
+   "b": 4521,
+   "t0": 0,
+   "t1": 107,
+   "line": "Shortest day should mean earliest sunset. Right?"
+  },
+  {
+   "shot": "S51",
+   "a": 4521,
+   "b": 4632,
+   "t0": 0,
+   "t1": 111,
+   "line": "In London, the earliest sunset was around December the twelfth."
+  },
+  {
+   "shot": "S52",
+   "a": 4632,
+   "b": 4730,
+   "t0": 0,
+   "t1": 98,
+   "line": "Three fifty one. Two minutes earlier than Monday."
+  },
+  {
+   "shot": "S53",
+   "a": 4730,
+   "b": 4817,
+   "t0": 0,
+   "t1": 87,
+   "line": "By Monday, sunset has already crept later."
+  },
+  {
+   "shot": "S54",
+   "a": 4817,
+   "b": 4934,
+   "t0": 0,
+   "t1": 117,
+   "line": "But sunrise keeps getting later until about December the thirtieth."
+  },
+  {
+   "shot": "S55",
+   "a": 4934,
+   "b": 5050,
+   "t0": 0,
+   "t1": 116,
+   "line": "Eight oh six. Your darkest morning, after the solstice."
+  },
+  {
+   "shot": "S56",
+   "a": 5050,
+   "b": 5107,
+   "t0": 0,
+   "t1": 57,
+   "line": "How can both be true at once?"
+  },
+  {
+   "shot": "S57",
+   "a": 5107,
+   "b": 5196,
+   "t0": 0,
+   "t1": 89,
+   "line": "Because solar noon itself drifts later each day."
+  },
+  {
+   "shot": "S58",
+   "a": 5196,
+   "b": 5288,
+   "t0": 0,
+   "t1": 92,
+   "line": "Roughly thirty seconds a day, through December."
+  },
+  {
+   "shot": "S59",
+   "a": 5288,
+   "b": 5386,
+   "t0": 0,
+   "t1": 98,
+   "line": "The whole daylight window slides later, while shrinking."
+  },
+  {
+   "shot": "S60",
+   "a": 5386,
+   "b": 5476,
+   "t0": 0,
+   "t1": 90,
+   "line": "Evenings gain first. Mornings lose longest. That is the paradox."
+  },
+  {
+   "shot": "S60",
+   "a": 5476,
+   "b": 5566,
+   "t0": 90,
+   "t1": 180,
+   "line": "Evenings gain first. Mornings lose longest. That is the paradox."
+  },
+  {
+   "shot": "S61",
+   "a": 5566,
+   "b": 5639,
+   "t0": 0,
+   "t1": 73,
+   "line": "And London is not even the worst of it."
+  },
+  {
+   "shot": "S62",
+   "a": 5639,
+   "b": 5719,
+   "t0": 0,
+   "t1": 80,
+   "line": "Go north, and your day shrinks further."
+  },
+  {
+   "shot": "S63",
+   "a": 5719,
+   "b": 5824,
+   "t0": 0,
+   "t1": 105,
+   "line": "Edinburgh gets about six hours, fifty eight minutes."
+  },
+  {
+   "shot": "S64",
+   "a": 5824,
+   "b": 5947,
+   "t0": 0,
+   "t1": 123,
+   "line": "Lerwick, in Shetland, about five hours, forty nine."
+  },
+  {
+   "shot": "S65",
+   "a": 5947,
+   "b": 6039,
+   "t0": 0,
+   "t1": 92,
+   "line": "Keep going, and sunrise stops entirely."
+  },
+  {
+   "shot": "S66",
+   "a": 6039,
+   "b": 6138,
+   "t0": 0,
+   "t1": 99,
+   "line": "North of the Arctic Circle, the Sun can stay down."
+  },
+  {
+   "shot": "S67",
+   "a": 6138,
+   "b": 6253,
+   "t0": 0,
+   "t1": 115,
+   "line": "In Tromsoe, in Norway, there is no sunrise for weeks."
+  },
+  {
+   "shot": "S68",
+   "a": 6253,
+   "b": 6375,
+   "t0": 0,
+   "t1": 122,
+   "line": "Roughly late November to mid January. No sunrise."
+  },
+  {
+   "shot": "S69",
+   "a": 6375,
+   "b": 6473,
+   "t0": 0,
+   "t1": 98,
+   "line": "Midday is a long, blue twilight instead."
+  },
+  {
+   "shot": "S70",
+   "a": 6473,
+   "b": 6549,
+   "t0": 0,
+   "t1": 76,
+   "line": "Beautiful. But it is not daylight."
+  },
+  {
+   "shot": "S71",
+   "a": 6549,
+   "b": 6647,
+   "t0": 0,
+   "t1": 98,
+   "line": "That is what leaning away really means, up north."
+  },
+  {
+   "shot": "S72",
+   "a": 6647,
+   "b": 6755,
+   "t0": 0,
+   "t1": 108,
+   "line": "Your seven hours suddenly look generous."
+  },
+  {
+   "shot": "S73",
+   "a": 6755,
+   "b": 6810,
+   "t0": 0,
+   "t1": 55,
+   "line": "Now flip the planet over."
+  },
+  {
+   "shot": "S74",
+   "a": 6810,
+   "b": 6919,
+   "t0": 0,
+   "t1": 109,
+   "line": "Same Monday. Same moment. Opposite story."
+  },
+  {
+   "shot": "S75",
+   "a": 6919,
+   "b": 6997,
+   "t0": 0,
+   "t1": 78,
+   "line": "The southern hemisphere leans toward the Sun."
+  },
+  {
+   "shot": "S76",
+   "a": 6997,
+   "b": 7082,
+   "t0": 0,
+   "t1": 85,
+   "line": "For them, Monday is the summer solstice."
+  },
+  {
+   "shot": "S77",
+   "a": 7082,
+   "b": 7204,
+   "t0": 0,
+   "t1": 122,
+   "line": "Their longest day. Your shortest. Simultaneously."
+  },
+  {
+   "shot": "S78",
+   "a": 7204,
+   "b": 7295,
+   "t0": 0,
+   "t1": 91,
+   "line": "In Antarctica, daylight can run around the clock."
+  },
+  {
+   "shot": "S79",
+   "a": 7295,
+   "b": 7392,
+   "t0": 0,
+   "t1": 97,
+   "line": "No sunset. While you get sunset at tea time."
+  },
+  {
+   "shot": "S80",
+   "a": 7392,
+   "b": 7513,
+   "t0": 0,
+   "t1": 121,
+   "line": "One tilt. Two opposite seasons. One planet."
+  },
+  {
+   "shot": "S81",
+   "a": 7513,
+   "b": 7593,
+   "t0": 0,
+   "t1": 80,
+   "line": "That is the proof it was never about distance."
+  },
+  {
+   "shot": "S82",
+   "a": 7593,
+   "b": 7666,
+   "t0": 0,
+   "t1": 73,
+   "line": "Earth cannot be near and far at once."
+  },
+  {
+   "shot": "S83",
+   "a": 7666,
+   "b": 7760,
+   "t0": 0,
+   "t1": 94,
+   "line": "But it can lean toward one half, away from the other."
+  },
+  {
+   "shot": "S84",
+   "a": 7760,
+   "b": 7875,
+   "t0": 0,
+   "t1": 115,
+   "line": "And on Monday, that lean reaches its limit."
+  },
+  {
+   "shot": "S85",
+   "a": 7875,
+   "b": 7970,
+   "t0": 0,
+   "t1": 95,
+   "line": "The word solstice even tells you what happens next."
+  },
+  {
+   "shot": "S86",
+   "a": 7970,
+   "b": 8097,
+   "t0": 0,
+   "t1": 127,
+   "line": "It comes from Latin. Solstitium. Sun stands still."
+  },
+  {
+   "shot": "S87",
+   "a": 8097,
+   "b": 8179,
+   "t0": 0,
+   "t1": 82,
+   "line": "The Sun's path stops sliding south."
+  },
+  {
+   "shot": "S88",
+   "a": 8179,
+   "b": 8264,
+   "t0": 0,
+   "t1": 85,
+   "line": "It pauses. Then it turns around."
+  },
+  {
+   "shot": "S89",
+   "a": 8264,
+   "b": 8337,
+   "t0": 0,
+   "t1": 73,
+   "line": "From Tuesday, your daylight grows again."
+  },
+  {
+   "shot": "S90",
+   "a": 8337,
+   "b": 8436,
+   "t0": 0,
+   "t1": 99,
+   "line": "Do not expect a flood. Expect seconds."
+  },
+  {
+   "shot": "S91",
+   "a": 8436,
+   "b": 8553,
+   "t0": 0,
+   "t1": 117,
+   "line": "By New Year's Eve, London gains only about six minutes."
+  },
+  {
+   "shot": "S92",
+   "a": 8553,
+   "b": 8608,
+   "t0": 0,
+   "t1": 55,
+   "line": "Almost all of it in the evening."
+  },
+  {
+   "shot": "S93",
+   "a": 8608,
+   "b": 8709,
+   "t0": 0,
+   "t1": 101,
+   "line": "Mornings stay dark a little longer. Sorry."
+  },
+  {
+   "shot": "S94",
+   "a": 8709,
+   "b": 8810,
+   "t0": 0,
+   "t1": 101,
+   "line": "But by the end of January, over an hour is back."
+  },
+  {
+   "shot": "S95",
+   "a": 8810,
+   "b": 8907,
+   "t0": 0,
+   "t1": 97,
+   "line": "The light returns the way it left. Quietly."
+  },
+  {
+   "shot": "S96",
+   "a": 8907,
+   "b": 8977,
+   "t0": 0,
+   "t1": 70,
+   "line": "Monday is not the end of winter. It is the turning point."
+  },
+  {
+   "shot": "S96",
+   "a": 8977,
+   "b": 9047,
+   "t0": 70,
+   "t1": 140,
+   "line": "Monday is not the end of winter. It is the turning point."
+  },
+  {
+   "shot": "S97",
+   "a": 9047,
+   "b": 9142,
+   "t0": 0,
+   "t1": 95,
+   "line": "People noticed this turning point long before clocks."
+  },
+  {
+   "shot": "S98",
+   "a": 9142,
+   "b": 9255,
+   "t0": 0,
+   "t1": 113,
+   "line": "At Stonehenge, the winter solstice Sun sets into the stones."
+  },
+  {
+   "shot": "S99",
+   "a": 9255,
+   "b": 9323,
+   "t0": 0,
+   "t1": 68,
+   "line": "Into the heart of the monument itself."
+  },
+  {
+   "shot": "S100",
+   "a": 9323,
+   "b": 9422,
+   "t0": 0,
+   "t1": 99,
+   "line": "In Ireland, Newgrange was built for this sunrise."
+  },
+  {
+   "shot": "S101",
+   "a": 9422,
+   "b": 9508,
+   "t0": 0,
+   "t1": 86,
+   "line": "A lightbox above the door catches the low Sun."
+  },
+  {
+   "shot": "S102",
+   "a": 9508,
+   "b": 9606,
+   "t0": 0,
+   "t1": 98,
+   "line": "Around the solstice, light reaches the inner chamber."
+  },
+  {
+   "shot": "S103",
+   "a": 9606,
+   "b": 9691,
+   "t0": 0,
+   "t1": 85,
+   "line": "A dark room, lit for a few mornings a year."
+  },
+  {
+   "shot": "S104",
+   "a": 9691,
+   "b": 9781,
+   "t0": 0,
+   "t1": 90,
+   "line": "That is not decoration. That is a calendar."
+  },
+  {
+   "shot": "S105",
+   "a": 9781,
+   "b": 9873,
+   "t0": 0,
+   "t1": 92,
+   "line": "Built by people who felt those nine lost hours."
+  },
+  {
+   "shot": "S106",
+   "a": 9873,
+   "b": 9965,
+   "t0": 0,
+   "t1": 92,
+   "line": "Who watched food, cold and darkness close in."
+  },
+  {
+   "shot": "S107",
+   "a": 9965,
+   "b": 10049,
+   "t0": 0,
+   "t1": 84,
+   "line": "And marked the exact day the light turned back."
+  },
+  {
+   "shot": "S108",
+   "a": 10049,
+   "b": 10164,
+   "t0": 0,
+   "t1": 115,
+   "line": "You check your phone. They built in stone."
+  },
+  {
+   "shot": "S109",
+   "a": 10164,
+   "b": 10255,
+   "t0": 0,
+   "t1": 91,
+   "line": "So what does Monday actually feel like, for you?"
+  },
+  {
+   "shot": "S110",
+   "a": 10255,
+   "b": 10346,
+   "t0": 0,
+   "t1": 91,
+   "line": "You wake in the dark. You commute in the dark."
+  },
+  {
+   "shot": "S111",
+   "a": 10346,
+   "b": 10446,
+   "t0": 0,
+   "t1": 100,
+   "line": "At lunch, the Sun barely clears the rooftops."
+  },
+  {
+   "shot": "S112",
+   "a": 10446,
+   "b": 10524,
+   "t0": 0,
+   "t1": 78,
+   "line": "By the time work ends, it is night again."
+  },
+  {
+   "shot": "S113",
+   "a": 10524,
+   "b": 10618,
+   "t0": 0,
+   "t1": 94,
+   "line": "Astronomical winter officially starts on Monday."
+  },
+  {
+   "shot": "S114",
+   "a": 10618,
+   "b": 10733,
+   "t0": 0,
+   "t1": 115,
+   "line": "Meteorological winter started back on December the first."
+  },
+  {
+   "shot": "S115",
+   "a": 10733,
+   "b": 10821,
+   "t0": 0,
+   "t1": 88,
+   "line": "And the coldest weather usually lags behind."
+  },
+  {
+   "shot": "S116",
+   "a": 10821,
+   "b": 10902,
+   "t0": 0,
+   "t1": 81,
+   "line": "Land and sea take time to lose their heat."
+  },
+  {
+   "shot": "S117",
+   "a": 10902,
+   "b": 10986,
+   "t0": 0,
+   "t1": 84,
+   "line": "So shortest day does not mean coldest day."
+  },
+  {
+   "shot": "S118",
+   "a": 10986,
+   "b": 11045,
+   "t0": 0,
+   "t1": 59,
+   "line": "It means the light has bottomed out."
+  },
+  {
+   "shot": "S119",
+   "a": 11045,
+   "b": 11133,
+   "t0": 0,
+   "t1": 88,
+   "line": "From here, every day is a tiny refund."
+  },
+  {
+   "shot": "S120",
+   "a": 11133,
+   "b": 11262,
+   "t0": 0,
+   "t1": 129,
+   "line": "Nine hours, returned to you, minute by minute."
+  },
+  {
+   "shot": "S121",
+   "a": 11262,
+   "b": 11334,
+   "t0": 0,
+   "t1": 72,
+   "line": "Now imagine changing the lean itself."
+  },
+  {
+   "shot": "S122",
+   "a": 11334,
+   "b": 11440,
+   "t0": 0,
+   "t1": 106,
+   "line": "No tilt at all. Earth spinning perfectly upright."
+  },
+  {
+   "shot": "S123",
+   "a": 11440,
+   "b": 11503,
+   "t0": 0,
+   "t1": 63,
+   "line": "Then seasons mostly vanish."
+  },
+  {
+   "shot": "S124",
+   "a": 11503,
+   "b": 11587,
+   "t0": 0,
+   "t1": 84,
+   "line": "Daylight stays near twelve hours, all year."
+  },
+  {
+   "shot": "S125",
+   "a": 11587,
+   "b": 11705,
+   "t0": 0,
+   "t1": 118,
+   "line": "No longest day. No shortest day. No solstice."
+  },
+  {
+   "shot": "S126",
+   "a": 11705,
+   "b": 11776,
+   "t0": 0,
+   "t1": 71,
+   "line": "Now tilt Earth much further instead."
+  },
+  {
+   "shot": "S127",
+   "a": 11776,
+   "b": 11893,
+   "t0": 0,
+   "t1": 117,
+   "line": "Seasons turn savage. Poles swing between extremes."
+  },
+  {
+   "shot": "S128",
+   "a": 11893,
+   "b": 11981,
+   "t0": 0,
+   "t1": 88,
+   "line": "Months of darkness. Then months of daylight."
+  },
+  {
+   "shot": "S129",
+   "a": 11981,
+   "b": 12051,
+   "t0": 0,
+   "t1": 70,
+   "line": "Your nine lost hours would look gentle."
+  },
+  {
+   "shot": "S130",
+   "a": 12051,
+   "b": 12145,
+   "t0": 0,
+   "t1": 94,
+   "line": "Twenty three point five degrees is a compromise."
+  },
+  {
+   "shot": "S131",
+   "a": 12145,
+   "b": 12241,
+   "t0": 0,
+   "t1": 96,
+   "line": "Enough lean for seasons. Not enough to break you."
+  },
+  {
+   "shot": "S132",
+   "a": 12241,
+   "b": 12311,
+   "t0": 0,
+   "t1": 70,
+   "line": "Mostly. Ask anyone commuting at four in the afternoon."
+  },
+  {
+   "shot": "S132",
+   "a": 12311,
+   "b": 12382,
+   "t0": 70,
+   "t1": 141,
+   "line": "Mostly. Ask anyone commuting at four in the afternoon."
+  },
+  {
+   "shot": "S133",
+   "a": 12382,
+   "b": 12468,
+   "t0": 0,
+   "t1": 86,
+   "line": "So, Monday. Eight fifty at night."
+  },
+  {
+   "shot": "S134",
+   "a": 12468,
+   "b": 12563,
+   "t0": 0,
+   "t1": 95,
+   "line": "In London, the Sun set five hours earlier."
+  },
+  {
+   "shot": "S135",
+   "a": 12563,
+   "b": 12656,
+   "t0": 0,
+   "t1": 93,
+   "line": "And in that dark, Earth reaches maximum lean."
+  },
+  {
+   "shot": "S136",
+   "a": 12656,
+   "b": 12741,
+   "t0": 0,
+   "t1": 85,
+   "line": "The Sun stands still. Then turns."
+  },
+  {
+   "shot": "S137",
+   "a": 12741,
+   "b": 12821,
+   "t0": 0,
+   "t1": 80,
+   "line": "Your shortest day. Your longest night."
+  },
+  {
+   "shot": "S138",
+   "a": 12821,
+   "b": 12897,
+   "t0": 0,
+   "t1": 76,
+   "line": "And the first day of the light coming back."
+  },
+  {
+   "shot": "S139",
+   "a": 12897,
+   "b": 12966,
+   "t0": 0,
+   "t1": 69,
+   "line": "Would you trade nine hours of light for that?"
+  },
+  {
+   "shot": "S140",
+   "a": 12966,
+   "b": 13078,
+   "t0": 0,
+   "t1": 112,
+   "line": "Tell me in the comments. Shortest day, or longest?"
+  },
+  {
+   "shot": "S141",
+   "a": 13078,
+   "b": 13194,
+   "t0": 0,
+   "t1": 116,
+   "line": "Tomorrow: the year's last meteors race a near full Moon."
+  },
+  {
+   "shot": "S142",
+   "a": 13194,
+   "b": 13270,
+   "t0": 0,
+   "t1": 76,
+   "line": "Ten an hour, if the Moon lets you see them."
+  },
+  {
+   "shot": "S143",
+   "a": 13270,
+   "b": 13304,
+   "t0": 0,
+   "t1": 34,
+   "line": "Count the light."
+  },
+  {
+   "shot": "S144",
+   "a": 13304,
+   "b": 13378,
+   "t0": 0,
+   "t1": 74,
+   "line": "It is coming back."
+  }
+ ],
+ "shots": [
+  {
+   "id": "S1",
+   "size": "medium",
+   "key": 51,
+   "len": 83,
+   "first": 0,
+   "line": "On Monday, you lose nine hours of daylight.",
+   "note": "ch0"
+  },
+  {
+   "id": "S2",
+   "size": "close",
+   "key": 79,
+   "len": 127,
+   "first": 83,
+   "line": "Well. Almost nine. Eight hours, forty nine minutes.",
+   "note": "ch0"
+  },
+  {
+   "id": "S3",
+   "size": "wide",
+   "key": 38,
+   "len": 61,
+   "first": 210,
+   "line": "That is your shortest day of the year.",
+   "note": "ch0"
+  },
+  {
+   "id": "S4",
+   "size": "medium",
+   "key": 76,
+   "len": 123,
+   "first": 271,
+   "line": "In London, daylight lasts seven hours, forty nine minutes.",
+   "note": "ch0"
+  },
+  {
+   "id": "S5",
+   "size": "close",
+   "key": 55,
+   "len": 88,
+   "first": 394,
+   "line": "The Sun rises at eight oh three in the morning.",
+   "note": "ch0"
+  },
+  {
+   "id": "S6",
+   "size": "insert",
+   "key": 53,
+   "len": 85,
+   "first": 482,
+   "line": "And it sets at three fifty three in the afternoon.",
+   "note": "ch0"
+  },
+  {
+   "id": "S7",
+   "size": "medium",
+   "key": 38,
+   "len": 62,
+   "first": 567,
+   "line": "Tea time. In the dark.",
+   "note": "ch0"
+  },
+  {
+   "id": "S8",
+   "size": "wide",
+   "key": 43,
+   "len": 70,
+   "first": 629,
+   "line": "But here is the twist nobody tells you.",
+   "note": "ch0"
+  },
+  {
+   "id": "S9",
+   "size": "close",
+   "key": 53,
+   "len": 85,
+   "first": 699,
+   "line": "The darkest evening of your year already happened.",
+   "note": "ch0"
+  },
+  {
+   "id": "S10",
+   "size": "medium",
+   "key": 44,
+   "len": 71,
+   "first": 784,
+   "line": "And the darkest morning is still coming.",
+   "note": "ch0"
+  },
+  {
+   "id": "S11",
+   "size": "medium",
+   "key": 56,
+   "len": 90,
+   "first": 855,
+   "line": "The solstice moment itself is Monday night.",
+   "note": "ch0"
+  },
+  {
+   "id": "S12",
+   "size": "close",
+   "key": 78,
+   "len": 125,
+   "first": 945,
+   "line": "Eight fifty. Hours after the Sun has set.",
+   "note": "ch0"
+  },
+  {
+   "id": "S13",
+   "size": "wide",
+   "key": 47,
+   "len": 76,
+   "first": 1070,
+   "line": "First, remember your summer self.",
+   "note": "ch1"
+  },
+  {
+   "id": "S14",
+   "size": "medium",
+   "key": 82,
+   "len": 132,
+   "first": 1146,
+   "line": "On the longest day, London gets sixteen hours, thirty eight minutes.",
+   "note": "ch1"
+  },
+  {
+   "id": "S15",
+   "size": "close",
+   "key": 66,
+   "len": 106,
+   "first": 1278,
+   "line": "Sunrise before five. Sunset after nine.",
+   "note": "ch1"
+  },
+  {
+   "id": "S16",
+   "size": "insert",
+   "key": 40,
+   "len": 64,
+   "first": 1384,
+   "line": "You could eat dinner in full daylight.",
+   "note": "ch1"
+  },
+  {
+   "id": "S17",
+   "size": "medium",
+   "key": 41,
+   "len": 66,
+   "first": 1448,
+   "line": "Then walk home under a bright sky.",
+   "note": "ch1"
+  },
+  {
+   "id": "S18",
+   "size": "wide",
+   "key": 33,
+   "len": 54,
+   "first": 1514,
+   "line": "Now compare that with Monday.",
+   "note": "ch1"
+  },
+  {
+   "id": "S19",
+   "size": "close",
+   "key": 49,
+   "len": 79,
+   "first": 1568,
+   "line": "Less than half the daylight. Gone.",
+   "note": "ch1"
+  },
+  {
+   "id": "S20",
+   "size": "medium",
+   "key": 43,
+   "len": 70,
+   "first": 1647,
+   "line": "Not stolen in one night, of course.",
+   "note": "ch1"
+  },
+  {
+   "id": "S21",
+   "size": "medium",
+   "key": 58,
+   "len": 94,
+   "first": 1717,
+   "line": "It leaked away, minute by minute, since June.",
+   "note": "ch1"
+  },
+  {
+   "id": "S22",
+   "size": "close",
+   "key": 64,
+   "len": 103,
+   "first": 1811,
+   "line": "Every evening, a little earlier. Almost.",
+   "note": "ch1"
+  },
+  {
+   "id": "S23",
+   "size": "wide",
+   "key": 60,
+   "len": 96,
+   "first": 1914,
+   "line": "Every morning, a little later. Mostly.",
+   "note": "ch1"
+  },
+  {
+   "id": "S24",
+   "size": "medium",
+   "key": 68,
+   "len": 109,
+   "first": 2010,
+   "line": "Monday is where the leak hits rock bottom.",
+   "note": "ch1"
+  },
+  {
+   "id": "S25",
+   "size": "close",
+   "key": 30,
+   "len": 48,
+   "first": 2119,
+   "line": "So what took your daylight?",
+   "note": "ch2"
+  },
+  {
+   "id": "S26",
+   "size": "insert",
+   "key": 61,
+   "len": 99,
+   "first": 2167,
+   "line": "A lean. Twenty three point five degrees.",
+   "note": "ch2"
+  },
+  {
+   "id": "S27",
+   "size": "medium",
+   "key": 57,
+   "len": 92,
+   "first": 2266,
+   "line": "Earth does not spin upright. It tilts.",
+   "note": "ch2"
+  },
+  {
+   "id": "S28",
+   "size": "wide",
+   "key": 56,
+   "len": 90,
+   "first": 2358,
+   "line": "And that tilt keeps pointing the same way in space.",
+   "note": "ch2"
+  },
+  {
+   "id": "S29",
+   "size": "close",
+   "key": 71,
+   "len": 114,
+   "first": 2448,
+   "line": "As Earth travels around the Sun, the lean changes sides.",
+   "note": "ch2"
+  },
+  {
+   "id": "S30",
+   "size": "medium",
+   "key": 55,
+   "len": 89,
+   "first": 2562,
+   "line": "In June, your hemisphere leans toward the Sun.",
+   "note": "ch2"
+  },
+  {
+   "id": "S31",
+   "size": "medium",
+   "key": 41,
+   "len": 66,
+   "first": 2651,
+   "line": "In December, it leans away.",
+   "note": "ch2"
+  },
+  {
+   "id": "S32",
+   "size": "close",
+   "key": 65,
+   "len": 105,
+   "first": 2717,
+   "line": "On Monday, it leans away as far as it ever gets.",
+   "note": "ch2"
+  },
+  {
+   "id": "S33",
+   "size": "wide",
+   "key": 56,
+   "len": 90,
+   "first": 2822,
+   "line": "The Sun only climbs a short, low arc.",
+   "note": "ch2"
+  },
+  {
+   "id": "S34",
+   "size": "medium",
+   "key": 69,
+   "len": 111,
+   "first": 2912,
+   "line": "It rises in the south east. Sets in the south west.",
+   "note": "ch2"
+  },
+  {
+   "id": "S35",
+   "size": "close",
+   "key": 73,
+   "len": 118,
+   "first": 3023,
+   "line": "Its light arrives slanted, spread thin, easily lost.",
+   "note": "ch2"
+  },
+  {
+   "id": "S36",
+   "size": "insert",
+   "key": 73,
+   "len": 118,
+   "first": 3141,
+   "line": "That slant is your winter. That is the thief.",
+   "note": "ch2"
+  },
+  {
+   "id": "S37",
+   "size": "medium",
+   "key": 56,
+   "len": 90,
+   "first": 3259,
+   "line": "Wait. Is winter not about being farther away?",
+   "note": "ch3"
+  },
+  {
+   "id": "S38",
+   "size": "wide",
+   "key": 53,
+   "len": 85,
+   "first": 3349,
+   "line": "That is what most of us were taught. Sort of.",
+   "note": "ch3"
+  },
+  {
+   "id": "S39",
+   "size": "close",
+   "key": 63,
+   "len": 102,
+   "first": 3434,
+   "line": "Here is the head fake. Earth is nearly closest now.",
+   "note": "ch3"
+  },
+  {
+   "id": "S40",
+   "size": "medium",
+   "key": 51,
+   "len": 82,
+   "first": 3536,
+   "line": "Closest approach comes in early January.",
+   "note": "ch3"
+  },
+  {
+   "id": "S41",
+   "size": "medium",
+   "key": 53,
+   "len": 86,
+   "first": 3618,
+   "line": "Days after your shortest day. In deep winter.",
+   "note": "ch3"
+  },
+  {
+   "id": "S42",
+   "size": "close",
+   "key": 47,
+   "len": 76,
+   "first": 3704,
+   "line": "So distance cannot be the main story.",
+   "note": "ch3"
+  },
+  {
+   "id": "S43",
+   "size": "wide",
+   "key": 56,
+   "len": 91,
+   "first": 3780,
+   "line": "If it were, both hemispheres would share winter.",
+   "note": "ch3"
+  },
+  {
+   "id": "S44",
+   "size": "medium",
+   "key": 46,
+   "len": 74,
+   "first": 3871,
+   "line": "They do not. They take turns.",
+   "note": "ch3"
+  },
+  {
+   "id": "S45",
+   "size": "close",
+   "key": 56,
+   "len": 91,
+   "first": 3945,
+   "line": "Angle beats distance. Every single year.",
+   "note": "ch3"
+  },
+  {
+   "id": "S46",
+   "size": "insert",
+   "key": 60,
+   "len": 96,
+   "first": 4036,
+   "line": "High Sun, concentrated light, long days.",
+   "note": "ch3"
+  },
+  {
+   "id": "S47",
+   "size": "medium",
+   "key": 51,
+   "len": 82,
+   "first": 4132,
+   "line": "Low Sun, spread light, short days.",
+   "note": "ch3"
+  },
+  {
+   "id": "S48",
+   "size": "wide",
+   "key": 78,
+   "len": 126,
+   "first": 4214,
+   "line": "You are not far from the Sun. You are leaning away.",
+   "note": "ch3"
+  },
+  {
+   "id": "S49",
+   "size": "close",
+   "key": 46,
+   "len": 74,
+   "first": 4340,
+   "line": "Now back to that twist about your evenings.",
+   "note": "ch4"
+  },
+  {
+   "id": "S50",
+   "size": "medium",
+   "key": 66,
+   "len": 107,
+   "first": 4414,
+   "line": "Shortest day should mean earliest sunset. Right?",
+   "note": "ch4"
+  },
+  {
+   "id": "S51",
+   "size": "medium",
+   "key": 69,
+   "len": 111,
+   "first": 4521,
+   "line": "In London, the earliest sunset was around December the twelfth.",
+   "note": "ch4"
+  },
+  {
+   "id": "S52",
+   "size": "close",
+   "key": 61,
+   "len": 98,
+   "first": 4632,
+   "line": "Three fifty one. Two minutes earlier than Monday.",
+   "note": "ch4"
+  },
+  {
+   "id": "S53",
+   "size": "wide",
+   "key": 54,
+   "len": 87,
+   "first": 4730,
+   "line": "By Monday, sunset has already crept later.",
+   "note": "ch4"
+  },
+  {
+   "id": "S54",
+   "size": "medium",
+   "key": 73,
+   "len": 117,
+   "first": 4817,
+   "line": "But sunrise keeps getting later until about December the thirtieth.",
+   "note": "ch4"
+  },
+  {
+   "id": "S55",
+   "size": "close",
+   "key": 72,
+   "len": 116,
+   "first": 4934,
+   "line": "Eight oh six. Your darkest morning, after the solstice.",
+   "note": "ch4"
+  },
+  {
+   "id": "S56",
+   "size": "insert",
+   "key": 35,
+   "len": 57,
+   "first": 5050,
+   "line": "How can both be true at once?",
+   "note": "ch4"
+  },
+  {
+   "id": "S57",
+   "size": "medium",
+   "key": 55,
+   "len": 89,
+   "first": 5107,
+   "line": "Because solar noon itself drifts later each day.",
+   "note": "ch4"
+  },
+  {
+   "id": "S58",
+   "size": "wide",
+   "key": 57,
+   "len": 92,
+   "first": 5196,
+   "line": "Roughly thirty seconds a day, through December.",
+   "note": "ch4"
+  },
+  {
+   "id": "S59",
+   "size": "close",
+   "key": 61,
+   "len": 98,
+   "first": 5288,
+   "line": "The whole daylight window slides later, while shrinking.",
+   "note": "ch4"
+  },
+  {
+   "id": "S60",
+   "size": "medium",
+   "key": 112,
+   "len": 180,
+   "first": 5386,
+   "line": "Evenings gain first. Mornings lose longest. That is the paradox.",
+   "note": "ch4"
+  },
+  {
+   "id": "S61",
+   "size": "medium",
+   "key": 45,
+   "len": 73,
+   "first": 5566,
+   "line": "And London is not even the worst of it.",
+   "note": "ch5"
+  },
+  {
+   "id": "S62",
+   "size": "close",
+   "key": 50,
+   "len": 80,
+   "first": 5639,
+   "line": "Go north, and your day shrinks further.",
+   "note": "ch5"
+  },
+  {
+   "id": "S63",
+   "size": "wide",
+   "key": 65,
+   "len": 105,
+   "first": 5719,
+   "line": "Edinburgh gets about six hours, fifty eight minutes.",
+   "note": "ch5"
+  },
+  {
+   "id": "S64",
+   "size": "medium",
+   "key": 76,
+   "len": 123,
+   "first": 5824,
+   "line": "Lerwick, in Shetland, about five hours, forty nine.",
+   "note": "ch5"
+  },
+  {
+   "id": "S65",
+   "size": "close",
+   "key": 57,
+   "len": 92,
+   "first": 5947,
+   "line": "Keep going, and sunrise stops entirely.",
+   "note": "ch5"
+  },
+  {
+   "id": "S66",
+   "size": "insert",
+   "key": 61,
+   "len": 99,
+   "first": 6039,
+   "line": "North of the Arctic Circle, the Sun can stay down.",
+   "note": "ch5"
+  },
+  {
+   "id": "S67",
+   "size": "medium",
+   "key": 71,
+   "len": 115,
+   "first": 6138,
+   "line": "In Tromsoe, in Norway, there is no sunrise for weeks.",
+   "note": "ch5"
+  },
+  {
+   "id": "S68",
+   "size": "wide",
+   "key": 76,
+   "len": 122,
+   "first": 6253,
+   "line": "Roughly late November to mid January. No sunrise.",
+   "note": "ch5"
+  },
+  {
+   "id": "S69",
+   "size": "close",
+   "key": 61,
+   "len": 98,
+   "first": 6375,
+   "line": "Midday is a long, blue twilight instead.",
+   "note": "ch5"
+  },
+  {
+   "id": "S70",
+   "size": "medium",
+   "key": 47,
+   "len": 76,
+   "first": 6473,
+   "line": "Beautiful. But it is not daylight.",
+   "note": "ch5"
+  },
+  {
+   "id": "S71",
+   "size": "medium",
+   "key": 61,
+   "len": 98,
+   "first": 6549,
+   "line": "That is what leaning away really means, up north.",
+   "note": "ch5"
+  },
+  {
+   "id": "S72",
+   "size": "close",
+   "key": 67,
+   "len": 108,
+   "first": 6647,
+   "line": "Your seven hours suddenly look generous.",
+   "note": "ch5"
+  },
+  {
+   "id": "S73",
+   "size": "wide",
+   "key": 34,
+   "len": 55,
+   "first": 6755,
+   "line": "Now flip the planet over.",
+   "note": "ch6"
+  },
+  {
+   "id": "S74",
+   "size": "medium",
+   "key": 68,
+   "len": 109,
+   "first": 6810,
+   "line": "Same Monday. Same moment. Opposite story.",
+   "note": "ch6"
+  },
+  {
+   "id": "S75",
+   "size": "close",
+   "key": 48,
+   "len": 78,
+   "first": 6919,
+   "line": "The southern hemisphere leans toward the Sun.",
+   "note": "ch6"
+  },
+  {
+   "id": "S76",
+   "size": "insert",
+   "key": 53,
+   "len": 85,
+   "first": 6997,
+   "line": "For them, Monday is the summer solstice.",
+   "note": "ch6"
+  },
+  {
+   "id": "S77",
+   "size": "medium",
+   "key": 76,
+   "len": 122,
+   "first": 7082,
+   "line": "Their longest day. Your shortest. Simultaneously.",
+   "note": "ch6"
+  },
+  {
+   "id": "S78",
+   "size": "wide",
+   "key": 56,
+   "len": 91,
+   "first": 7204,
+   "line": "In Antarctica, daylight can run around the clock.",
+   "note": "ch6"
+  },
+  {
+   "id": "S79",
+   "size": "close",
+   "key": 60,
+   "len": 97,
+   "first": 7295,
+   "line": "No sunset. While you get sunset at tea time.",
+   "note": "ch6"
+  },
+  {
+   "id": "S80",
+   "size": "medium",
+   "key": 75,
+   "len": 121,
+   "first": 7392,
+   "line": "One tilt. Two opposite seasons. One planet.",
+   "note": "ch6"
+  },
+  {
+   "id": "S81",
+   "size": "medium",
+   "key": 50,
+   "len": 80,
+   "first": 7513,
+   "line": "That is the proof it was never about distance.",
+   "note": "ch6"
+  },
+  {
+   "id": "S82",
+   "size": "close",
+   "key": 45,
+   "len": 73,
+   "first": 7593,
+   "line": "Earth cannot be near and far at once.",
+   "note": "ch6"
+  },
+  {
+   "id": "S83",
+   "size": "wide",
+   "key": 58,
+   "len": 94,
+   "first": 7666,
+   "line": "But it can lean toward one half, away from the other.",
+   "note": "ch6"
+  },
+  {
+   "id": "S84",
+   "size": "medium",
+   "key": 71,
+   "len": 115,
+   "first": 7760,
+   "line": "And on Monday, that lean reaches its limit.",
+   "note": "ch6"
+  },
+  {
+   "id": "S85",
+   "size": "close",
+   "key": 59,
+   "len": 95,
+   "first": 7875,
+   "line": "The word solstice even tells you what happens next.",
+   "note": "ch7"
+  },
+  {
+   "id": "S86",
+   "size": "insert",
+   "key": 79,
+   "len": 127,
+   "first": 7970,
+   "line": "It comes from Latin. Solstitium. Sun stands still.",
+   "note": "ch7"
+  },
+  {
+   "id": "S87",
+   "size": "medium",
+   "key": 51,
+   "len": 82,
+   "first": 8097,
+   "line": "The Sun's path stops sliding south.",
+   "note": "ch7"
+  },
+  {
+   "id": "S88",
+   "size": "wide",
+   "key": 53,
+   "len": 85,
+   "first": 8179,
+   "line": "It pauses. Then it turns around.",
+   "note": "ch7"
+  },
+  {
+   "id": "S89",
+   "size": "close",
+   "key": 45,
+   "len": 73,
+   "first": 8264,
+   "line": "From Tuesday, your daylight grows again.",
+   "note": "ch7"
+  },
+  {
+   "id": "S90",
+   "size": "medium",
+   "key": 61,
+   "len": 99,
+   "first": 8337,
+   "line": "Do not expect a flood. Expect seconds.",
+   "note": "ch7"
+  },
+  {
+   "id": "S91",
+   "size": "medium",
+   "key": 73,
+   "len": 117,
+   "first": 8436,
+   "line": "By New Year's Eve, London gains only about six minutes.",
+   "note": "ch7"
+  },
+  {
+   "id": "S92",
+   "size": "close",
+   "key": 34,
+   "len": 55,
+   "first": 8553,
+   "line": "Almost all of it in the evening.",
+   "note": "ch7"
+  },
+  {
+   "id": "S93",
+   "size": "wide",
+   "key": 63,
+   "len": 101,
+   "first": 8608,
+   "line": "Mornings stay dark a little longer. Sorry.",
+   "note": "ch7"
+  },
+  {
+   "id": "S94",
+   "size": "medium",
+   "key": 63,
+   "len": 101,
+   "first": 8709,
+   "line": "But by the end of January, over an hour is back.",
+   "note": "ch7"
+  },
+  {
+   "id": "S95",
+   "size": "close",
+   "key": 60,
+   "len": 97,
+   "first": 8810,
+   "line": "The light returns the way it left. Quietly.",
+   "note": "ch7"
+  },
+  {
+   "id": "S96",
+   "size": "insert",
+   "key": 87,
+   "len": 140,
+   "first": 8907,
+   "line": "Monday is not the end of winter. It is the turning point.",
+   "note": "ch7"
+  },
+  {
+   "id": "S97",
+   "size": "medium",
+   "key": 59,
+   "len": 95,
+   "first": 9047,
+   "line": "People noticed this turning point long before clocks.",
+   "note": "ch8"
+  },
+  {
+   "id": "S98",
+   "size": "wide",
+   "key": 70,
+   "len": 113,
+   "first": 9142,
+   "line": "At Stonehenge, the winter solstice Sun sets into the stones.",
+   "note": "ch8"
+  },
+  {
+   "id": "S99",
+   "size": "close",
+   "key": 42,
+   "len": 68,
+   "first": 9255,
+   "line": "Into the heart of the monument itself.",
+   "note": "ch8"
+  },
+  {
+   "id": "S100",
+   "size": "medium",
+   "key": 61,
+   "len": 99,
+   "first": 9323,
+   "line": "In Ireland, Newgrange was built for this sunrise.",
+   "note": "ch8"
+  },
+  {
+   "id": "S101",
+   "size": "medium",
+   "key": 53,
+   "len": 86,
+   "first": 9422,
+   "line": "A lightbox above the door catches the low Sun.",
+   "note": "ch8"
+  },
+  {
+   "id": "S102",
+   "size": "close",
+   "key": 61,
+   "len": 98,
+   "first": 9508,
+   "line": "Around the solstice, light reaches the inner chamber.",
+   "note": "ch8"
+  },
+  {
+   "id": "S103",
+   "size": "wide",
+   "key": 53,
+   "len": 85,
+   "first": 9606,
+   "line": "A dark room, lit for a few mornings a year.",
+   "note": "ch8"
+  },
+  {
+   "id": "S104",
+   "size": "medium",
+   "key": 56,
+   "len": 90,
+   "first": 9691,
+   "line": "That is not decoration. That is a calendar.",
+   "note": "ch8"
+  },
+  {
+   "id": "S105",
+   "size": "close",
+   "key": 57,
+   "len": 92,
+   "first": 9781,
+   "line": "Built by people who felt those nine lost hours.",
+   "note": "ch8"
+  },
+  {
+   "id": "S106",
+   "size": "insert",
+   "key": 57,
+   "len": 92,
+   "first": 9873,
+   "line": "Who watched food, cold and darkness close in.",
+   "note": "ch8"
+  },
+  {
+   "id": "S107",
+   "size": "medium",
+   "key": 52,
+   "len": 84,
+   "first": 9965,
+   "line": "And marked the exact day the light turned back.",
+   "note": "ch8"
+  },
+  {
+   "id": "S108",
+   "size": "wide",
+   "key": 71,
+   "len": 115,
+   "first": 10049,
+   "line": "You check your phone. They built in stone.",
+   "note": "ch8"
+  },
+  {
+   "id": "S109",
+   "size": "close",
+   "key": 56,
+   "len": 91,
+   "first": 10164,
+   "line": "So what does Monday actually feel like, for you?",
+   "note": "ch9"
+  },
+  {
+   "id": "S110",
+   "size": "medium",
+   "key": 56,
+   "len": 91,
+   "first": 10255,
+   "line": "You wake in the dark. You commute in the dark.",
+   "note": "ch9"
+  },
+  {
+   "id": "S111",
+   "size": "medium",
+   "key": 62,
+   "len": 100,
+   "first": 10346,
+   "line": "At lunch, the Sun barely clears the rooftops.",
+   "note": "ch9"
+  },
+  {
+   "id": "S112",
+   "size": "close",
+   "key": 48,
+   "len": 78,
+   "first": 10446,
+   "line": "By the time work ends, it is night again.",
+   "note": "ch9"
+  },
+  {
+   "id": "S113",
+   "size": "wide",
+   "key": 58,
+   "len": 94,
+   "first": 10524,
+   "line": "Astronomical winter officially starts on Monday.",
+   "note": "ch9"
+  },
+  {
+   "id": "S114",
+   "size": "medium",
+   "key": 71,
+   "len": 115,
+   "first": 10618,
+   "line": "Meteorological winter started back on December the first.",
+   "note": "ch9"
+  },
+  {
+   "id": "S115",
+   "size": "close",
+   "key": 55,
+   "len": 88,
+   "first": 10733,
+   "line": "And the coldest weather usually lags behind.",
+   "note": "ch9"
+  },
+  {
+   "id": "S116",
+   "size": "insert",
+   "key": 50,
+   "len": 81,
+   "first": 10821,
+   "line": "Land and sea take time to lose their heat.",
+   "note": "ch9"
+  },
+  {
+   "id": "S117",
+   "size": "medium",
+   "key": 52,
+   "len": 84,
+   "first": 10902,
+   "line": "So shortest day does not mean coldest day.",
+   "note": "ch9"
+  },
+  {
+   "id": "S118",
+   "size": "wide",
+   "key": 37,
+   "len": 59,
+   "first": 10986,
+   "line": "It means the light has bottomed out.",
+   "note": "ch9"
+  },
+  {
+   "id": "S119",
+   "size": "close",
+   "key": 55,
+   "len": 88,
+   "first": 11045,
+   "line": "From here, every day is a tiny refund.",
+   "note": "ch9"
+  },
+  {
+   "id": "S120",
+   "size": "medium",
+   "key": 80,
+   "len": 129,
+   "first": 11133,
+   "line": "Nine hours, returned to you, minute by minute.",
+   "note": "ch9"
+  },
+  {
+   "id": "S121",
+   "size": "medium",
+   "key": 45,
+   "len": 72,
+   "first": 11262,
+   "line": "Now imagine changing the lean itself.",
+   "note": "ch10"
+  },
+  {
+   "id": "S122",
+   "size": "close",
+   "key": 66,
+   "len": 106,
+   "first": 11334,
+   "line": "No tilt at all. Earth spinning perfectly upright.",
+   "note": "ch10"
+  },
+  {
+   "id": "S123",
+   "size": "wide",
+   "key": 39,
+   "len": 63,
+   "first": 11440,
+   "line": "Then seasons mostly vanish.",
+   "note": "ch10"
+  },
+  {
+   "id": "S124",
+   "size": "medium",
+   "key": 52,
+   "len": 84,
+   "first": 11503,
+   "line": "Daylight stays near twelve hours, all year.",
+   "note": "ch10"
+  },
+  {
+   "id": "S125",
+   "size": "close",
+   "key": 73,
+   "len": 118,
+   "first": 11587,
+   "line": "No longest day. No shortest day. No solstice.",
+   "note": "ch10"
+  },
+  {
+   "id": "S126",
+   "size": "insert",
+   "key": 44,
+   "len": 71,
+   "first": 11705,
+   "line": "Now tilt Earth much further instead.",
+   "note": "ch10"
+  },
+  {
+   "id": "S127",
+   "size": "medium",
+   "key": 73,
+   "len": 117,
+   "first": 11776,
+   "line": "Seasons turn savage. Poles swing between extremes.",
+   "note": "ch10"
+  },
+  {
+   "id": "S128",
+   "size": "wide",
+   "key": 55,
+   "len": 88,
+   "first": 11893,
+   "line": "Months of darkness. Then months of daylight.",
+   "note": "ch10"
+  },
+  {
+   "id": "S129",
+   "size": "close",
+   "key": 43,
+   "len": 70,
+   "first": 11981,
+   "line": "Your nine lost hours would look gentle.",
+   "note": "ch10"
+  },
+  {
+   "id": "S130",
+   "size": "medium",
+   "key": 58,
+   "len": 94,
+   "first": 12051,
+   "line": "Twenty three point five degrees is a compromise.",
+   "note": "ch10"
+  },
+  {
+   "id": "S131",
+   "size": "medium",
+   "key": 60,
+   "len": 96,
+   "first": 12145,
+   "line": "Enough lean for seasons. Not enough to break you.",
+   "note": "ch10"
+  },
+  {
+   "id": "S132",
+   "size": "close",
+   "key": 87,
+   "len": 141,
+   "first": 12241,
+   "line": "Mostly. Ask anyone commuting at four in the afternoon.",
+   "note": "ch10"
+  },
+  {
+   "id": "S133",
+   "size": "wide",
+   "key": 53,
+   "len": 86,
+   "first": 12382,
+   "line": "So, Monday. Eight fifty at night.",
+   "note": "ch11"
+  },
+  {
+   "id": "S134",
+   "size": "medium",
+   "key": 59,
+   "len": 95,
+   "first": 12468,
+   "line": "In London, the Sun set five hours earlier.",
+   "note": "ch11"
+  },
+  {
+   "id": "S135",
+   "size": "close",
+   "key": 58,
+   "len": 93,
+   "first": 12563,
+   "line": "And in that dark, Earth reaches maximum lean.",
+   "note": "ch11"
+  },
+  {
+   "id": "S136",
+   "size": "insert",
+   "key": 53,
+   "len": 85,
+   "first": 12656,
+   "line": "The Sun stands still. Then turns.",
+   "note": "ch11"
+  },
+  {
+   "id": "S137",
+   "size": "medium",
+   "key": 50,
+   "len": 80,
+   "first": 12741,
+   "line": "Your shortest day. Your longest night.",
+   "note": "ch11"
+  },
+  {
+   "id": "S138",
+   "size": "wide",
+   "key": 47,
+   "len": 76,
+   "first": 12821,
+   "line": "And the first day of the light coming back.",
+   "note": "ch11"
+  },
+  {
+   "id": "S139",
+   "size": "close",
+   "key": 43,
+   "len": 69,
+   "first": 12897,
+   "line": "Would you trade nine hours of light for that?",
+   "note": "ch11"
+  },
+  {
+   "id": "S140",
+   "size": "medium",
+   "key": 69,
+   "len": 112,
+   "first": 12966,
+   "line": "Tell me in the comments. Shortest day, or longest?",
+   "note": "ch11"
+  },
+  {
+   "id": "S141",
+   "size": "medium",
+   "key": 72,
+   "len": 116,
+   "first": 13078,
+   "line": "Tomorrow: the year's last meteors race a near full Moon.",
+   "note": "ch11"
+  },
+  {
+   "id": "S142",
+   "size": "close",
+   "key": 47,
+   "len": 76,
+   "first": 13194,
+   "line": "Ten an hour, if the Moon lets you see them.",
+   "note": "ch11"
+  },
+  {
+   "id": "S143",
+   "size": "wide",
+   "key": 21,
+   "len": 34,
+   "first": 13270,
+   "line": "Count the light.",
+   "note": "ch11"
+  },
+  {
+   "id": "S144",
+   "size": "medium",
+   "key": 46,
+   "len": 74,
+   "first": 13304,
+   "line": "It is coming back.",
+   "note": "ch11"
+  }
+ ],
+ "fx": [],
+ "audio": {
+  "voice": "daylight9/voice.wav",
+  "sfx": "daylight9/sfx.wav",
+  "music": "daylight9/music.wav",
+  "voiceVol": 1,
+  "sfxVol": 1,
+  "musicVol": 1
+ }
+}
