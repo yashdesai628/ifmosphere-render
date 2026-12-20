@@ -1,0 +1,56 @@
+import type { Registry } from './render';
+import {
+  UrsidMainSet,
+  MoonBrightSet,
+  GeminidSet,
+  LittleDipperSet,
+  RadiantSet,
+  OutburstSet,
+  FaintSet,
+  SupermoonSet,
+} from './sets-a';
+import {
+  CometSet,
+  DustTrailSet,
+  EarthCrossSet,
+  AphelionSet,
+  ResonanceSet,
+  NorthOnlySet,
+  SpeedSet,
+  FilamentSet,
+} from './sets-b';
+import {
+  SolsticeSet,
+  ChristmasEveSet,
+  WatchGuideSet,
+  BigPicSet,
+  CountingSet,
+  DawnBestSet,
+  CalendarSet,
+} from './sets-c';
+
+export const SETS: Registry['sets'] = {
+  ursidhero: UrsidMainSet,
+  moonbright: MoonBrightSet,
+  geminid: GeminidSet,
+  littledipper: LittleDipperSet,
+  radiant: RadiantSet,
+  comet: CometSet,
+  dusttrail: DustTrailSet,
+  earthcross: EarthCrossSet,
+  outburst: OutburstSet,
+  aphelion: AphelionSet,
+  resonance: ResonanceSet,
+  solstice: SolsticeSet,
+  christmaseve: ChristmasEveSet,
+  watchguide: WatchGuideSet,
+  northonly: NorthOnlySet,
+  speed: SpeedSet,
+  faint: FaintSet,
+  filament: FilamentSet,
+  supermoon: SupermoonSet,
+  bigpic: BigPicSet,
+  counting: CountingSet,
+  dawnbest: DawnBestSet,
+  calendarset: CalendarSet,
+};
