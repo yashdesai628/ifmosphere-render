@@ -1,0 +1,2475 @@
+{
+ "slug": "ursid10",
+ "title": "WHAT IF YOU CHASED 10 METEORS AN HOUR?",
+ "fps": 30,
+ "total": 12160,
+ "segments": [
+  {
+   "shot": "S1",
+   "a": 0,
+   "b": 123,
+   "t0": 0,
+   "t1": 123,
+   "line": "On Tuesday, you get ten meteors an hour. If the Moon lets you."
+  },
+  {
+   "shot": "S2",
+   "a": 123,
+   "b": 222,
+   "t0": 0,
+   "t1": 99,
+   "line": "That is the deal. Ten, in a perfect sky."
+  },
+  {
+   "shot": "S3",
+   "a": 222,
+   "b": 304,
+   "t0": 0,
+   "t1": 82,
+   "line": "Five to ten, say the people who count them."
+  },
+  {
+   "shot": "S4",
+   "a": 304,
+   "b": 383,
+   "t0": 0,
+   "t1": 79,
+   "line": "And your sky on Tuesday is not perfect."
+  },
+  {
+   "shot": "S5",
+   "a": 383,
+   "b": 470,
+   "t0": 0,
+   "t1": 87,
+   "line": "A near full Moon sits in it, flooding everything."
+  },
+  {
+   "shot": "S6",
+   "a": 470,
+   "b": 543,
+   "t0": 0,
+   "t1": 73,
+   "line": "Eighty nine percent lit on the peak night."
+  },
+  {
+   "shot": "S7",
+   "a": 543,
+   "b": 629,
+   "t0": 0,
+   "t1": 86,
+   "line": "Ninety six percent by the maximum itself."
+  },
+  {
+   "shot": "S8",
+   "a": 629,
+   "b": 727,
+   "t0": 0,
+   "t1": 98,
+   "line": "Two days later, that Moon turns completely full."
+  },
+  {
+   "shot": "S9",
+   "a": 727,
+   "b": 805,
+   "t0": 0,
+   "t1": 78,
+   "line": "So most of your ten meteors will vanish."
+  },
+  {
+   "shot": "S10",
+   "a": 805,
+   "b": 878,
+   "t0": 0,
+   "t1": 73,
+   "line": "Only the brightest streaks will fight through."
+  },
+  {
+   "shot": "S11",
+   "a": 878,
+   "b": 948,
+   "t0": 0,
+   "t1": 70,
+   "line": "This is the Ursid meteor shower."
+  },
+  {
+   "shot": "S12",
+   "a": 948,
+   "b": 1048,
+   "t0": 0,
+   "t1": 100,
+   "line": "The last meteor shower of your year."
+  },
+  {
+   "shot": "S13",
+   "a": 1048,
+   "b": 1172,
+   "t0": 0,
+   "t1": 124,
+   "line": "Last. As in, after this, the year closes."
+  },
+  {
+   "shot": "S14",
+   "a": 1172,
+   "b": 1258,
+   "t0": 0,
+   "t1": 86,
+   "line": "The Ursids run from December the seventeenth."
+  },
+  {
+   "shot": "S15",
+   "a": 1258,
+   "b": 1324,
+   "t0": 0,
+   "t1": 66,
+   "line": "Through to December the twenty sixth."
+  },
+  {
+   "shot": "S16",
+   "a": 1324,
+   "b": 1389,
+   "t0": 0,
+   "t1": 65,
+   "line": "Peak night is Monday into Tuesday."
+  },
+  {
+   "shot": "S17",
+   "a": 1389,
+   "b": 1486,
+   "t0": 0,
+   "t1": 97,
+   "line": "Maximum, Tuesday night, around ten o'clock."
+  },
+  {
+   "shot": "S18",
+   "a": 1486,
+   "b": 1554,
+   "t0": 0,
+   "t1": 68,
+   "line": "Right after the shortest day of the year."
+  },
+  {
+   "shot": "S19",
+   "a": 1554,
+   "b": 1644,
+   "t0": 0,
+   "t1": 90,
+   "line": "The longest nights. The busiest week."
+  },
+  {
+   "shot": "S20",
+   "a": 1644,
+   "b": 1718,
+   "t0": 0,
+   "t1": 74,
+   "line": "No wonder almost nobody watches them."
+  },
+  {
+   "shot": "S21",
+   "a": 1718,
+   "b": 1801,
+   "t0": 0,
+   "t1": 83,
+   "line": "Astronomers literally call them neglected."
+  },
+  {
+   "shot": "S22",
+   "a": 1801,
+   "b": 1894,
+   "t0": 0,
+   "t1": 93,
+   "line": "Peak just before Christmas, every single year."
+  },
+  {
+   "shot": "S23",
+   "a": 1894,
+   "b": 1987,
+   "t0": 0,
+   "t1": 93,
+   "line": "While you wrap presents, meteors fall uncounted."
+  },
+  {
+   "shot": "S24",
+   "a": 1987,
+   "b": 2096,
+   "t0": 0,
+   "t1": 109,
+   "line": "But neglected is not the same as boring."
+  },
+  {
+   "shot": "S25",
+   "a": 2096,
+   "b": 2173,
+   "t0": 0,
+   "t1": 77,
+   "line": "One week earlier, you had the Geminids."
+  },
+  {
+   "shot": "S26",
+   "a": 2173,
+   "b": 2249,
+   "t0": 0,
+   "t1": 76,
+   "line": "Around a hundred and twenty meteors an hour."
+  },
+  {
+   "shot": "S27",
+   "a": 2249,
+   "b": 2335,
+   "t0": 0,
+   "t1": 86,
+   "line": "In ideal skies, that shower is a storm."
+  },
+  {
+   "shot": "S28",
+   "a": 2335,
+   "b": 2415,
+   "t0": 0,
+   "t1": 80,
+   "line": "Then the Ursids arrive, a week later."
+  },
+  {
+   "shot": "S29",
+   "a": 2415,
+   "b": 2480,
+   "t0": 0,
+   "t1": 65,
+   "line": "Ten an hour. If you are lucky."
+  },
+  {
+   "shot": "S30",
+   "a": 2480,
+   "b": 2564,
+   "t0": 0,
+   "t1": 84,
+   "line": "Twelve times quieter, at their very best."
+  },
+  {
+   "shot": "S31",
+   "a": 2564,
+   "b": 2658,
+   "t0": 0,
+   "t1": 94,
+   "line": "Same December sky. Completely different show."
+  },
+  {
+   "shot": "S32",
+   "a": 2658,
+   "b": 2717,
+   "t0": 0,
+   "t1": 59,
+   "line": "So why would you chase the quiet one?"
+  },
+  {
+   "shot": "S33",
+   "a": 2717,
+   "b": 2809,
+   "t0": 0,
+   "t1": 92,
+   "line": "Because quiet showers keep the strangest secrets."
+  },
+  {
+   "shot": "S34",
+   "a": 2809,
+   "b": 2873,
+   "t0": 0,
+   "t1": 64,
+   "line": "And this one has exploded before."
+  },
+  {
+   "shot": "S35",
+   "a": 2873,
+   "b": 2943,
+   "t0": 0,
+   "t1": 70,
+   "line": "But first, look where they come from."
+  },
+  {
+   "shot": "S36",
+   "a": 2943,
+   "b": 3053,
+   "t0": 0,
+   "t1": 110,
+   "line": "Face north. Find the Little Bear."
+  },
+  {
+   "shot": "S37",
+   "a": 3053,
+   "b": 3130,
+   "t0": 0,
+   "t1": 77,
+   "line": "The Ursids radiate from Ursa Minor."
+  },
+  {
+   "shot": "S38",
+   "a": 3130,
+   "b": 3209,
+   "t0": 0,
+   "t1": 79,
+   "line": "The Little Bear. The Little Dipper."
+  },
+  {
+   "shot": "S39",
+   "a": 3209,
+   "b": 3267,
+   "t0": 0,
+   "t1": 58,
+   "line": "Near a star called Kochab."
+  },
+  {
+   "shot": "S40",
+   "a": 3267,
+   "b": 3338,
+   "t0": 0,
+   "t1": 71,
+   "line": "Not far from the North Star itself."
+  },
+  {
+   "shot": "S41",
+   "a": 3338,
+   "b": 3413,
+   "t0": 0,
+   "t1": 75,
+   "line": "Every streak seems to fly out of there."
+  },
+  {
+   "shot": "S42",
+   "a": 3413,
+   "b": 3475,
+   "t0": 0,
+   "t1": 62,
+   "line": "That point is called the radiant."
+  },
+  {
+   "shot": "S43",
+   "a": 3475,
+   "b": 3566,
+   "t0": 0,
+   "t1": 91,
+   "line": "It is not where they start. It is perspective."
+  },
+  {
+   "shot": "S44",
+   "a": 3566,
+   "b": 3655,
+   "t0": 0,
+   "t1": 89,
+   "line": "Parallel dust trails, seen from inside."
+  },
+  {
+   "shot": "S45",
+   "a": 3655,
+   "b": 3728,
+   "t0": 0,
+   "t1": 73,
+   "line": "Like snow rushing past a moving car."
+  },
+  {
+   "shot": "S46",
+   "a": 3728,
+   "b": 3820,
+   "t0": 0,
+   "t1": 92,
+   "line": "Here is the gift. That radiant never sets."
+  },
+  {
+   "shot": "S47",
+   "a": 3820,
+   "b": 3926,
+   "t0": 0,
+   "t1": 106,
+   "line": "For northern observers, it circles the pole all night."
+  },
+  {
+   "shot": "S48",
+   "a": 3926,
+   "b": 4040,
+   "t0": 0,
+   "t1": 114,
+   "line": "Low in the evening. Highest before dawn."
+  },
+  {
+   "shot": "S49",
+   "a": 4040,
+   "b": 4102,
+   "t0": 0,
+   "t1": 62,
+   "line": "So what are you actually chasing?"
+  },
+  {
+   "shot": "S50",
+   "a": 4102,
+   "b": 4185,
+   "t0": 0,
+   "t1": 83,
+   "line": "Dust. Left behind by a comet."
+  },
+  {
+   "shot": "S51",
+   "a": 4185,
+   "b": 4273,
+   "t0": 0,
+   "t1": 88,
+   "line": "Comet eight P Tuttle, to be precise."
+  },
+  {
+   "shot": "S52",
+   "a": 4273,
+   "b": 4380,
+   "t0": 0,
+   "t1": 107,
+   "line": "It loops around the Sun every thirteen point six years."
+  },
+  {
+   "shot": "S53",
+   "a": 4380,
+   "b": 4480,
+   "t0": 0,
+   "t1": 100,
+   "line": "Each pass, it sheds crumbs of rock and ice."
+  },
+  {
+   "shot": "S54",
+   "a": 4480,
+   "b": 4556,
+   "t0": 0,
+   "t1": 76,
+   "line": "Those crumbs spread along its old path."
+  },
+  {
+   "shot": "S55",
+   "a": 4556,
+   "b": 4648,
+   "t0": 0,
+   "t1": 92,
+   "line": "Every December, Earth ploughs through that path."
+  },
+  {
+   "shot": "S56",
+   "a": 4648,
+   "b": 4763,
+   "t0": 0,
+   "t1": 115,
+   "line": "Grains hit your atmosphere at thirty three kilometres a second."
+  },
+  {
+   "shot": "S57",
+   "a": 4763,
+   "b": 4856,
+   "t0": 0,
+   "t1": 93,
+   "line": "They burn. That burn is your shooting star."
+  },
+  {
+   "shot": "S58",
+   "a": 4856,
+   "b": 4959,
+   "t0": 0,
+   "t1": 103,
+   "line": "Most grains are tiny. Most streaks are faint."
+  },
+  {
+   "shot": "S59",
+   "a": 4959,
+   "b": 5048,
+   "t0": 0,
+   "t1": 89,
+   "line": "That is why moonlight hurts this shower so much."
+  },
+  {
+   "shot": "S60",
+   "a": 5048,
+   "b": 5166,
+   "t0": 0,
+   "t1": 118,
+   "line": "A faint rich shower, against a near full Moon."
+  },
+  {
+   "shot": "S61",
+   "a": 5166,
+   "b": 5273,
+   "t0": 0,
+   "t1": 107,
+   "line": "Now the secret. Sometimes, ten becomes a storm."
+  },
+  {
+   "shot": "S62",
+   "a": 5273,
+   "b": 5379,
+   "t0": 0,
+   "t1": 106,
+   "line": "In nineteen forty five, observers counted far more."
+  },
+  {
+   "shot": "S63",
+   "a": 5379,
+   "b": 5490,
+   "t0": 0,
+   "t1": 111,
+   "line": "Reports put that outburst near a hundred and sixty nine an hour."
+  },
+  {
+   "shot": "S64",
+   "a": 5490,
+   "b": 5588,
+   "t0": 0,
+   "t1": 98,
+   "line": "That is Geminid territory. From the quiet shower."
+  },
+  {
+   "shot": "S65",
+   "a": 5588,
+   "b": 5666,
+   "t0": 0,
+   "t1": 78,
+   "line": "It happened again in nineteen eighty six."
+  },
+  {
+   "shot": "S66",
+   "a": 5666,
+   "b": 5752,
+   "t0": 0,
+   "t1": 86,
+   "line": "Around a hundred and twenty an hour, reported."
+  },
+  {
+   "shot": "S67",
+   "a": 5752,
+   "b": 5817,
+   "t0": 0,
+   "t1": 65,
+   "line": "And again around the year two thousand."
+  },
+  {
+   "shot": "S68",
+   "a": 5817,
+   "b": 5879,
+   "t0": 0,
+   "t1": 62,
+   "line": "Roughly ninety an hour that time."
+  },
+  {
+   "shot": "S69",
+   "a": 5879,
+   "b": 5970,
+   "t0": 0,
+   "t1": 91,
+   "line": "Occasional outbursts pass twenty five an hour."
+  },
+  {
+   "shot": "S70",
+   "a": 5970,
+   "b": 6061,
+   "t0": 0,
+   "t1": 91,
+   "line": "Nobody schedules them. Nobody promises them."
+  },
+  {
+   "shot": "S71",
+   "a": 6061,
+   "b": 6160,
+   "t0": 0,
+   "t1": 99,
+   "line": "This Tuesday, a weak extra filament may cross."
+  },
+  {
+   "shot": "S72",
+   "a": 6160,
+   "b": 6273,
+   "t0": 0,
+   "t1": 113,
+   "line": "Under twenty an hour, if the models are right."
+  },
+  {
+   "shot": "S73",
+   "a": 6273,
+   "b": 6368,
+   "t0": 0,
+   "t1": 95,
+   "line": "Here is the paradox. When did those storms happen?"
+  },
+  {
+   "shot": "S74",
+   "a": 6368,
+   "b": 6473,
+   "t0": 0,
+   "t1": 105,
+   "line": "When the comet was close, surely. Fresh dust."
+  },
+  {
+   "shot": "S75",
+   "a": 6473,
+   "b": 6584,
+   "t0": 0,
+   "t1": 111,
+   "line": "No. The opposite. The comet was far away."
+  },
+  {
+   "shot": "S76",
+   "a": 6584,
+   "b": 6678,
+   "t0": 0,
+   "t1": 94,
+   "line": "Near the far end of its orbit. Barely active."
+  },
+  {
+   "shot": "S77",
+   "a": 6678,
+   "b": 6746,
+   "t0": 0,
+   "t1": 68,
+   "line": "So how did Earth meet so much dust?"
+  },
+  {
+   "shot": "S78",
+   "a": 6746,
+   "b": 6813,
+   "t0": 0,
+   "t1": 67,
+   "line": "Jupiter herds some of those grains."
+  },
+  {
+   "shot": "S79",
+   "a": 6813,
+   "b": 6880,
+   "t0": 0,
+   "t1": 67,
+   "line": "Trapped in rhythm with the giant planet."
+  },
+  {
+   "shot": "S80",
+   "a": 6880,
+   "b": 6955,
+   "t0": 0,
+   "t1": 75,
+   "line": "Seven orbits for every six of Jupiter."
+  },
+  {
+   "shot": "S81",
+   "a": 6955,
+   "b": 7049,
+   "t0": 0,
+   "t1": 94,
+   "line": "Old trails stay bunched, instead of spreading thin."
+  },
+  {
+   "shot": "S82",
+   "a": 7049,
+   "b": 7135,
+   "t0": 0,
+   "t1": 86,
+   "line": "Some outburst dust left the comet centuries ago."
+  },
+  {
+   "shot": "S83",
+   "a": 7135,
+   "b": 7215,
+   "t0": 0,
+   "t1": 80,
+   "line": "Between the ninth and fourteenth centuries."
+  },
+  {
+   "shot": "S84",
+   "a": 7215,
+   "b": 7323,
+   "t0": 0,
+   "t1": 108,
+   "line": "You could watch dust older than telescopes."
+  },
+  {
+   "shot": "S85",
+   "a": 7323,
+   "b": 7398,
+   "t0": 0,
+   "t1": 75,
+   "line": "So why is the normal rate only ten?"
+  },
+  {
+   "shot": "S86",
+   "a": 7398,
+   "b": 7471,
+   "t0": 0,
+   "t1": 73,
+   "line": "The stream Earth crosses is narrow."
+  },
+  {
+   "shot": "S87",
+   "a": 7471,
+   "b": 7563,
+   "t0": 0,
+   "t1": 92,
+   "line": "Miss the densest ribbon, and rates collapse."
+  },
+  {
+   "shot": "S88",
+   "a": 7563,
+   "b": 7640,
+   "t0": 0,
+   "t1": 77,
+   "line": "Away from the peak, under one an hour."
+  },
+  {
+   "shot": "S89",
+   "a": 7640,
+   "b": 7717,
+   "t0": 0,
+   "t1": 77,
+   "line": "That is why timing matters so much."
+  },
+  {
+   "shot": "S90",
+   "a": 7717,
+   "b": 7799,
+   "t0": 0,
+   "t1": 82,
+   "line": "A night early, and there is almost nothing."
+  },
+  {
+   "shot": "S91",
+   "a": 7799,
+   "b": 7875,
+   "t0": 0,
+   "t1": 76,
+   "line": "A night late, the same empty sky."
+  },
+  {
+   "shot": "S92",
+   "a": 7875,
+   "b": 7936,
+   "t0": 0,
+   "t1": 61,
+   "line": "And the south gets nothing at all."
+  },
+  {
+   "shot": "S93",
+   "a": 7936,
+   "b": 8010,
+   "t0": 0,
+   "t1": 74,
+   "line": "The radiant never clears their horizon."
+  },
+  {
+   "shot": "S94",
+   "a": 8010,
+   "b": 8081,
+   "t0": 0,
+   "t1": 71,
+   "line": "Strictly a northern hemisphere event."
+  },
+  {
+   "shot": "S95",
+   "a": 8081,
+   "b": 8179,
+   "t0": 0,
+   "t1": 98,
+   "line": "Long nights, cold air, Christmas chaos."
+  },
+  {
+   "shot": "S96",
+   "a": 8179,
+   "b": 8290,
+   "t0": 0,
+   "t1": 111,
+   "line": "The most overlooked shower on the calendar."
+  },
+  {
+   "shot": "S97",
+   "a": 8290,
+   "b": 8353,
+   "t0": 0,
+   "t1": 63,
+   "line": "Can you actually see any on Tuesday?"
+  },
+  {
+   "shot": "S98",
+   "a": 8353,
+   "b": 8439,
+   "t0": 0,
+   "t1": 86,
+   "line": "Yes. But you have to outsmart the Moon."
+  },
+  {
+   "shot": "S99",
+   "a": 8439,
+   "b": 8512,
+   "t0": 0,
+   "t1": 73,
+   "line": "Put a building or a tree in front of it."
+  },
+  {
+   "shot": "S100",
+   "a": 8512,
+   "b": 8588,
+   "t0": 0,
+   "t1": 76,
+   "line": "Block the glare, not the whole sky."
+  },
+  {
+   "shot": "S101",
+   "a": 8588,
+   "b": 8656,
+   "t0": 0,
+   "t1": 68,
+   "line": "Look north, toward the Little Bear."
+  },
+  {
+   "shot": "S102",
+   "a": 8656,
+   "b": 8724,
+   "t0": 0,
+   "t1": 68,
+   "line": "Give your eyes twenty minutes to adapt."
+  },
+  {
+   "shot": "S103",
+   "a": 8724,
+   "b": 8822,
+   "t0": 0,
+   "t1": 98,
+   "line": "No phone. One glance resets your night vision."
+  },
+  {
+   "shot": "S104",
+   "a": 8822,
+   "b": 8900,
+   "t0": 0,
+   "t1": 78,
+   "line": "The best hours are the last before dawn."
+  },
+  {
+   "shot": "S105",
+   "a": 8900,
+   "b": 8971,
+   "t0": 0,
+   "t1": 71,
+   "line": "That is when the radiant climbs highest."
+  },
+  {
+   "shot": "S106",
+   "a": 8971,
+   "b": 9050,
+   "t0": 0,
+   "t1": 79,
+   "line": "Expect a few bright ones, not ten."
+  },
+  {
+   "shot": "S107",
+   "a": 9050,
+   "b": 9134,
+   "t0": 0,
+   "t1": 84,
+   "line": "Each one, a grain older than your house."
+  },
+  {
+   "shot": "S108",
+   "a": 9134,
+   "b": 9203,
+   "t0": 0,
+   "t1": 69,
+   "line": "Each one, burning at thirty three kilometres a second."
+  },
+  {
+   "shot": "S108",
+   "a": 9203,
+   "b": 9273,
+   "t0": 69,
+   "t1": 139,
+   "line": "Each one, burning at thirty three kilometres a second."
+  },
+  {
+   "shot": "S109",
+   "a": 9273,
+   "b": 9345,
+   "t0": 0,
+   "t1": 72,
+   "line": "Now imagine Tuesday without that Moon."
+  },
+  {
+   "shot": "S110",
+   "a": 9345,
+   "b": 9446,
+   "t0": 0,
+   "t1": 101,
+   "line": "No glare. A truly dark December sky."
+  },
+  {
+   "shot": "S111",
+   "a": 9446,
+   "b": 9529,
+   "t0": 0,
+   "t1": 83,
+   "line": "Your full ten an hour, faint ones included."
+  },
+  {
+   "shot": "S112",
+   "a": 9529,
+   "b": 9601,
+   "t0": 0,
+   "t1": 72,
+   "line": "One every six minutes, on average."
+  },
+  {
+   "shot": "S113",
+   "a": 9601,
+   "b": 9706,
+   "t0": 0,
+   "t1": 105,
+   "line": "Slow. Patient. Almost meditative."
+  },
+  {
+   "shot": "S114",
+   "a": 9706,
+   "b": 9762,
+   "t0": 0,
+   "t1": 56,
+   "line": "Nothing like the Geminid storm."
+  },
+  {
+   "shot": "S115",
+   "a": 9762,
+   "b": 9826,
+   "t0": 0,
+   "t1": 64,
+   "line": "But every streak would be yours alone."
+  },
+  {
+   "shot": "S116",
+   "a": 9826,
+   "b": 9912,
+   "t0": 0,
+   "t1": 86,
+   "line": "Most people never look. That is the point."
+  },
+  {
+   "shot": "S117",
+   "a": 9912,
+   "b": 9994,
+   "t0": 0,
+   "t1": 82,
+   "line": "The sky keeps a show nobody attends."
+  },
+  {
+   "shot": "S118",
+   "a": 9994,
+   "b": 10066,
+   "t0": 0,
+   "t1": 72,
+   "line": "And some years, that show erupts."
+  },
+  {
+   "shot": "S119",
+   "a": 10066,
+   "b": 10150,
+   "t0": 0,
+   "t1": 84,
+   "line": "Which raises the only question that matters."
+  },
+  {
+   "shot": "S120",
+   "a": 10150,
+   "b": 10249,
+   "t0": 0,
+   "t1": 99,
+   "line": "Could this Tuesday be one of those years?"
+  },
+  {
+   "shot": "S121",
+   "a": 10249,
+   "b": 10350,
+   "t0": 0,
+   "t1": 101,
+   "line": "Honestly? Probably not. And that is fine."
+  },
+  {
+   "shot": "S122",
+   "a": 10350,
+   "b": 10414,
+   "t0": 0,
+   "t1": 64,
+   "line": "The filament crossing looks weak."
+  },
+  {
+   "shot": "S123",
+   "a": 10414,
+   "b": 10511,
+   "t0": 0,
+   "t1": 97,
+   "line": "Under twenty an hour, before moonlight takes its cut."
+  },
+  {
+   "shot": "S124",
+   "a": 10511,
+   "b": 10591,
+   "t0": 0,
+   "t1": 80,
+   "line": "Models have been surprised before, though."
+  },
+  {
+   "shot": "S125",
+   "a": 10591,
+   "b": 10670,
+   "t0": 0,
+   "t1": 79,
+   "line": "Nineteen forty five surprised everyone."
+  },
+  {
+   "shot": "S126",
+   "a": 10670,
+   "b": 10745,
+   "t0": 0,
+   "t1": 75,
+   "line": "The shower was barely even confirmed then."
+  },
+  {
+   "shot": "S127",
+   "a": 10745,
+   "b": 10808,
+   "t0": 0,
+   "t1": 63,
+   "line": "One strong night put it on the map."
+  },
+  {
+   "shot": "S128",
+   "a": 10808,
+   "b": 10878,
+   "t0": 0,
+   "t1": 70,
+   "line": "That is the gamble of a quiet shower."
+  },
+  {
+   "shot": "S129",
+   "a": 10878,
+   "b": 10963,
+   "t0": 0,
+   "t1": 85,
+   "line": "Nine years of ten. Then one year of storm."
+  },
+  {
+   "shot": "S130",
+   "a": 10963,
+   "b": 11017,
+   "t0": 0,
+   "t1": 54,
+   "line": "You cannot know until you look up."
+  },
+  {
+   "shot": "S131",
+   "a": 11017,
+   "b": 11089,
+   "t0": 0,
+   "t1": 72,
+   "line": "And looking up costs you nothing but cold."
+  },
+  {
+   "shot": "S132",
+   "a": 11089,
+   "b": 11214,
+   "t0": 0,
+   "t1": 125,
+   "line": "Well. Cold, and a little lost sleep."
+  },
+  {
+   "shot": "S133",
+   "a": 11214,
+   "b": 11310,
+   "t0": 0,
+   "t1": 96,
+   "line": "So, Tuesday night. Ten meteors an hour."
+  },
+  {
+   "shot": "S134",
+   "a": 11310,
+   "b": 11386,
+   "t0": 0,
+   "t1": 76,
+   "line": "A near full Moon, hiding most of them."
+  },
+  {
+   "shot": "S135",
+   "a": 11386,
+   "b": 11460,
+   "t0": 0,
+   "t1": 74,
+   "line": "Dust from a comet, centuries old."
+  },
+  {
+   "shot": "S136",
+   "a": 11460,
+   "b": 11545,
+   "t0": 0,
+   "t1": 85,
+   "line": "Falling from the Little Bear, all night long."
+  },
+  {
+   "shot": "S137",
+   "a": 11545,
+   "b": 11607,
+   "t0": 0,
+   "t1": 62,
+   "line": "The last meteors of your year."
+  },
+  {
+   "shot": "S138",
+   "a": 11607,
+   "b": 11693,
+   "t0": 0,
+   "t1": 86,
+   "line": "Would you chase ten meteors against a near full Moon?"
+  },
+  {
+   "shot": "S139",
+   "a": 11693,
+   "b": 11772,
+   "t0": 0,
+   "t1": 79,
+   "line": "Or wait for a darker, easier shower?"
+  },
+  {
+   "shot": "S140",
+   "a": 11772,
+   "b": 11871,
+   "t0": 0,
+   "t1": 99,
+   "line": "Tell me in the comments. Chase, or sleep?"
+  },
+  {
+   "shot": "S141",
+   "a": 11871,
+   "b": 11975,
+   "t0": 0,
+   "t1": 104,
+   "line": "Tomorrow: the closest full Moon of the year rises."
+  },
+  {
+   "shot": "S142",
+   "a": 11975,
+   "b": 12044,
+   "t0": 0,
+   "t1": 69,
+   "line": "The same Moon that hid your meteors."
+  },
+  {
+   "shot": "S143",
+   "a": 12044,
+   "b": 12082,
+   "t0": 0,
+   "t1": 38,
+   "line": "Chase the ten."
+  },
+  {
+   "shot": "S144",
+   "a": 12082,
+   "b": 12160,
+   "t0": 0,
+   "t1": 78,
+   "line": "They are falling anyway."
+  }
+ ],
+ "shots": [
+  {
+   "id": "S1",
+   "size": "medium",
+   "key": 76,
+   "len": 123,
+   "first": 0,
+   "line": "On Tuesday, you get ten meteors an hour. If the Moon lets you.",
+   "note": "ch0"
+  },
+  {
+   "id": "S2",
+   "size": "close",
+   "key": 61,
+   "len": 99,
+   "first": 123,
+   "line": "That is the deal. Ten, in a perfect sky.",
+   "note": "ch0"
+  },
+  {
+   "id": "S3",
+   "size": "wide",
+   "key": 51,
+   "len": 82,
+   "first": 222,
+   "line": "Five to ten, say the people who count them.",
+   "note": "ch0"
+  },
+  {
+   "id": "S4",
+   "size": "medium",
+   "key": 49,
+   "len": 79,
+   "first": 304,
+   "line": "And your sky on Tuesday is not perfect.",
+   "note": "ch0"
+  },
+  {
+   "id": "S5",
+   "size": "close",
+   "key": 54,
+   "len": 87,
+   "first": 383,
+   "line": "A near full Moon sits in it, flooding everything.",
+   "note": "ch0"
+  },
+  {
+   "id": "S6",
+   "size": "insert",
+   "key": 45,
+   "len": 73,
+   "first": 470,
+   "line": "Eighty nine percent lit on the peak night.",
+   "note": "ch0"
+  },
+  {
+   "id": "S7",
+   "size": "medium",
+   "key": 53,
+   "len": 86,
+   "first": 543,
+   "line": "Ninety six percent by the maximum itself.",
+   "note": "ch0"
+  },
+  {
+   "id": "S8",
+   "size": "wide",
+   "key": 61,
+   "len": 98,
+   "first": 629,
+   "line": "Two days later, that Moon turns completely full.",
+   "note": "ch0"
+  },
+  {
+   "id": "S9",
+   "size": "close",
+   "key": 48,
+   "len": 78,
+   "first": 727,
+   "line": "So most of your ten meteors will vanish.",
+   "note": "ch0"
+  },
+  {
+   "id": "S10",
+   "size": "medium",
+   "key": 45,
+   "len": 73,
+   "first": 805,
+   "line": "Only the brightest streaks will fight through.",
+   "note": "ch0"
+  },
+  {
+   "id": "S11",
+   "size": "medium",
+   "key": 43,
+   "len": 70,
+   "first": 878,
+   "line": "This is the Ursid meteor shower.",
+   "note": "ch0"
+  },
+  {
+   "id": "S12",
+   "size": "close",
+   "key": 62,
+   "len": 100,
+   "first": 948,
+   "line": "The last meteor shower of your year.",
+   "note": "ch0"
+  },
+  {
+   "id": "S13",
+   "size": "wide",
+   "key": 77,
+   "len": 124,
+   "first": 1048,
+   "line": "Last. As in, after this, the year closes.",
+   "note": "ch1"
+  },
+  {
+   "id": "S14",
+   "size": "medium",
+   "key": 53,
+   "len": 86,
+   "first": 1172,
+   "line": "The Ursids run from December the seventeenth.",
+   "note": "ch1"
+  },
+  {
+   "id": "S15",
+   "size": "close",
+   "key": 41,
+   "len": 66,
+   "first": 1258,
+   "line": "Through to December the twenty sixth.",
+   "note": "ch1"
+  },
+  {
+   "id": "S16",
+   "size": "insert",
+   "key": 40,
+   "len": 65,
+   "first": 1324,
+   "line": "Peak night is Monday into Tuesday.",
+   "note": "ch1"
+  },
+  {
+   "id": "S17",
+   "size": "medium",
+   "key": 60,
+   "len": 97,
+   "first": 1389,
+   "line": "Maximum, Tuesday night, around ten o'clock.",
+   "note": "ch1"
+  },
+  {
+   "id": "S18",
+   "size": "wide",
+   "key": 42,
+   "len": 68,
+   "first": 1486,
+   "line": "Right after the shortest day of the year.",
+   "note": "ch1"
+  },
+  {
+   "id": "S19",
+   "size": "close",
+   "key": 56,
+   "len": 90,
+   "first": 1554,
+   "line": "The longest nights. The busiest week.",
+   "note": "ch1"
+  },
+  {
+   "id": "S20",
+   "size": "medium",
+   "key": 46,
+   "len": 74,
+   "first": 1644,
+   "line": "No wonder almost nobody watches them.",
+   "note": "ch1"
+  },
+  {
+   "id": "S21",
+   "size": "medium",
+   "key": 51,
+   "len": 83,
+   "first": 1718,
+   "line": "Astronomers literally call them neglected.",
+   "note": "ch1"
+  },
+  {
+   "id": "S22",
+   "size": "close",
+   "key": 58,
+   "len": 93,
+   "first": 1801,
+   "line": "Peak just before Christmas, every single year.",
+   "note": "ch1"
+  },
+  {
+   "id": "S23",
+   "size": "wide",
+   "key": 58,
+   "len": 93,
+   "first": 1894,
+   "line": "While you wrap presents, meteors fall uncounted.",
+   "note": "ch1"
+  },
+  {
+   "id": "S24",
+   "size": "medium",
+   "key": 68,
+   "len": 109,
+   "first": 1987,
+   "line": "But neglected is not the same as boring.",
+   "note": "ch1"
+  },
+  {
+   "id": "S25",
+   "size": "close",
+   "key": 48,
+   "len": 77,
+   "first": 2096,
+   "line": "One week earlier, you had the Geminids.",
+   "note": "ch2"
+  },
+  {
+   "id": "S26",
+   "size": "insert",
+   "key": 47,
+   "len": 76,
+   "first": 2173,
+   "line": "Around a hundred and twenty meteors an hour.",
+   "note": "ch2"
+  },
+  {
+   "id": "S27",
+   "size": "medium",
+   "key": 53,
+   "len": 86,
+   "first": 2249,
+   "line": "In ideal skies, that shower is a storm.",
+   "note": "ch2"
+  },
+  {
+   "id": "S28",
+   "size": "wide",
+   "key": 50,
+   "len": 80,
+   "first": 2335,
+   "line": "Then the Ursids arrive, a week later.",
+   "note": "ch2"
+  },
+  {
+   "id": "S29",
+   "size": "close",
+   "key": 40,
+   "len": 65,
+   "first": 2415,
+   "line": "Ten an hour. If you are lucky.",
+   "note": "ch2"
+  },
+  {
+   "id": "S30",
+   "size": "medium",
+   "key": 52,
+   "len": 84,
+   "first": 2480,
+   "line": "Twelve times quieter, at their very best.",
+   "note": "ch2"
+  },
+  {
+   "id": "S31",
+   "size": "medium",
+   "key": 58,
+   "len": 94,
+   "first": 2564,
+   "line": "Same December sky. Completely different show.",
+   "note": "ch2"
+  },
+  {
+   "id": "S32",
+   "size": "close",
+   "key": 37,
+   "len": 59,
+   "first": 2658,
+   "line": "So why would you chase the quiet one?",
+   "note": "ch2"
+  },
+  {
+   "id": "S33",
+   "size": "wide",
+   "key": 57,
+   "len": 92,
+   "first": 2717,
+   "line": "Because quiet showers keep the strangest secrets.",
+   "note": "ch2"
+  },
+  {
+   "id": "S34",
+   "size": "medium",
+   "key": 40,
+   "len": 64,
+   "first": 2809,
+   "line": "And this one has exploded before.",
+   "note": "ch2"
+  },
+  {
+   "id": "S35",
+   "size": "close",
+   "key": 43,
+   "len": 70,
+   "first": 2873,
+   "line": "But first, look where they come from.",
+   "note": "ch2"
+  },
+  {
+   "id": "S36",
+   "size": "insert",
+   "key": 68,
+   "len": 110,
+   "first": 2943,
+   "line": "Face north. Find the Little Bear.",
+   "note": "ch2"
+  },
+  {
+   "id": "S37",
+   "size": "medium",
+   "key": 48,
+   "len": 77,
+   "first": 3053,
+   "line": "The Ursids radiate from Ursa Minor.",
+   "note": "ch3"
+  },
+  {
+   "id": "S38",
+   "size": "wide",
+   "key": 49,
+   "len": 79,
+   "first": 3130,
+   "line": "The Little Bear. The Little Dipper.",
+   "note": "ch3"
+  },
+  {
+   "id": "S39",
+   "size": "close",
+   "key": 36,
+   "len": 58,
+   "first": 3209,
+   "line": "Near a star called Kochab.",
+   "note": "ch3"
+  },
+  {
+   "id": "S40",
+   "size": "medium",
+   "key": 44,
+   "len": 71,
+   "first": 3267,
+   "line": "Not far from the North Star itself.",
+   "note": "ch3"
+  },
+  {
+   "id": "S41",
+   "size": "medium",
+   "key": 46,
+   "len": 75,
+   "first": 3338,
+   "line": "Every streak seems to fly out of there.",
+   "note": "ch3"
+  },
+  {
+   "id": "S42",
+   "size": "close",
+   "key": 38,
+   "len": 62,
+   "first": 3413,
+   "line": "That point is called the radiant.",
+   "note": "ch3"
+  },
+  {
+   "id": "S43",
+   "size": "wide",
+   "key": 56,
+   "len": 91,
+   "first": 3475,
+   "line": "It is not where they start. It is perspective.",
+   "note": "ch3"
+  },
+  {
+   "id": "S44",
+   "size": "medium",
+   "key": 55,
+   "len": 89,
+   "first": 3566,
+   "line": "Parallel dust trails, seen from inside.",
+   "note": "ch3"
+  },
+  {
+   "id": "S45",
+   "size": "close",
+   "key": 45,
+   "len": 73,
+   "first": 3655,
+   "line": "Like snow rushing past a moving car.",
+   "note": "ch3"
+  },
+  {
+   "id": "S46",
+   "size": "insert",
+   "key": 57,
+   "len": 92,
+   "first": 3728,
+   "line": "Here is the gift. That radiant never sets.",
+   "note": "ch3"
+  },
+  {
+   "id": "S47",
+   "size": "medium",
+   "key": 66,
+   "len": 106,
+   "first": 3820,
+   "line": "For northern observers, it circles the pole all night.",
+   "note": "ch3"
+  },
+  {
+   "id": "S48",
+   "size": "wide",
+   "key": 71,
+   "len": 114,
+   "first": 3926,
+   "line": "Low in the evening. Highest before dawn.",
+   "note": "ch3"
+  },
+  {
+   "id": "S49",
+   "size": "close",
+   "key": 38,
+   "len": 62,
+   "first": 4040,
+   "line": "So what are you actually chasing?",
+   "note": "ch4"
+  },
+  {
+   "id": "S50",
+   "size": "medium",
+   "key": 51,
+   "len": 83,
+   "first": 4102,
+   "line": "Dust. Left behind by a comet.",
+   "note": "ch4"
+  },
+  {
+   "id": "S51",
+   "size": "medium",
+   "key": 55,
+   "len": 88,
+   "first": 4185,
+   "line": "Comet eight P Tuttle, to be precise.",
+   "note": "ch4"
+  },
+  {
+   "id": "S52",
+   "size": "close",
+   "key": 66,
+   "len": 107,
+   "first": 4273,
+   "line": "It loops around the Sun every thirteen point six years.",
+   "note": "ch4"
+  },
+  {
+   "id": "S53",
+   "size": "wide",
+   "key": 62,
+   "len": 100,
+   "first": 4380,
+   "line": "Each pass, it sheds crumbs of rock and ice.",
+   "note": "ch4"
+  },
+  {
+   "id": "S54",
+   "size": "medium",
+   "key": 47,
+   "len": 76,
+   "first": 4480,
+   "line": "Those crumbs spread along its old path.",
+   "note": "ch4"
+  },
+  {
+   "id": "S55",
+   "size": "close",
+   "key": 57,
+   "len": 92,
+   "first": 4556,
+   "line": "Every December, Earth ploughs through that path.",
+   "note": "ch4"
+  },
+  {
+   "id": "S56",
+   "size": "insert",
+   "key": 71,
+   "len": 115,
+   "first": 4648,
+   "line": "Grains hit your atmosphere at thirty three kilometres a second.",
+   "note": "ch4"
+  },
+  {
+   "id": "S57",
+   "size": "medium",
+   "key": 58,
+   "len": 93,
+   "first": 4763,
+   "line": "They burn. That burn is your shooting star.",
+   "note": "ch4"
+  },
+  {
+   "id": "S58",
+   "size": "wide",
+   "key": 64,
+   "len": 103,
+   "first": 4856,
+   "line": "Most grains are tiny. Most streaks are faint.",
+   "note": "ch4"
+  },
+  {
+   "id": "S59",
+   "size": "close",
+   "key": 55,
+   "len": 89,
+   "first": 4959,
+   "line": "That is why moonlight hurts this shower so much.",
+   "note": "ch4"
+  },
+  {
+   "id": "S60",
+   "size": "medium",
+   "key": 73,
+   "len": 118,
+   "first": 5048,
+   "line": "A faint rich shower, against a near full Moon.",
+   "note": "ch4"
+  },
+  {
+   "id": "S61",
+   "size": "medium",
+   "key": 66,
+   "len": 107,
+   "first": 5166,
+   "line": "Now the secret. Sometimes, ten becomes a storm.",
+   "note": "ch5"
+  },
+  {
+   "id": "S62",
+   "size": "close",
+   "key": 66,
+   "len": 106,
+   "first": 5273,
+   "line": "In nineteen forty five, observers counted far more.",
+   "note": "ch5"
+  },
+  {
+   "id": "S63",
+   "size": "wide",
+   "key": 69,
+   "len": 111,
+   "first": 5379,
+   "line": "Reports put that outburst near a hundred and sixty nine an hour.",
+   "note": "ch5"
+  },
+  {
+   "id": "S64",
+   "size": "medium",
+   "key": 61,
+   "len": 98,
+   "first": 5490,
+   "line": "That is Geminid territory. From the quiet shower.",
+   "note": "ch5"
+  },
+  {
+   "id": "S65",
+   "size": "close",
+   "key": 48,
+   "len": 78,
+   "first": 5588,
+   "line": "It happened again in nineteen eighty six.",
+   "note": "ch5"
+  },
+  {
+   "id": "S66",
+   "size": "insert",
+   "key": 53,
+   "len": 86,
+   "first": 5666,
+   "line": "Around a hundred and twenty an hour, reported.",
+   "note": "ch5"
+  },
+  {
+   "id": "S67",
+   "size": "medium",
+   "key": 40,
+   "len": 65,
+   "first": 5752,
+   "line": "And again around the year two thousand.",
+   "note": "ch5"
+  },
+  {
+   "id": "S68",
+   "size": "wide",
+   "key": 38,
+   "len": 62,
+   "first": 5817,
+   "line": "Roughly ninety an hour that time.",
+   "note": "ch5"
+  },
+  {
+   "id": "S69",
+   "size": "close",
+   "key": 56,
+   "len": 91,
+   "first": 5879,
+   "line": "Occasional outbursts pass twenty five an hour.",
+   "note": "ch5"
+  },
+  {
+   "id": "S70",
+   "size": "medium",
+   "key": 56,
+   "len": 91,
+   "first": 5970,
+   "line": "Nobody schedules them. Nobody promises them.",
+   "note": "ch5"
+  },
+  {
+   "id": "S71",
+   "size": "medium",
+   "key": 61,
+   "len": 99,
+   "first": 6061,
+   "line": "This Tuesday, a weak extra filament may cross.",
+   "note": "ch5"
+  },
+  {
+   "id": "S72",
+   "size": "close",
+   "key": 70,
+   "len": 113,
+   "first": 6160,
+   "line": "Under twenty an hour, if the models are right.",
+   "note": "ch5"
+  },
+  {
+   "id": "S73",
+   "size": "wide",
+   "key": 59,
+   "len": 95,
+   "first": 6273,
+   "line": "Here is the paradox. When did those storms happen?",
+   "note": "ch6"
+  },
+  {
+   "id": "S74",
+   "size": "medium",
+   "key": 65,
+   "len": 105,
+   "first": 6368,
+   "line": "When the comet was close, surely. Fresh dust.",
+   "note": "ch6"
+  },
+  {
+   "id": "S75",
+   "size": "close",
+   "key": 69,
+   "len": 111,
+   "first": 6473,
+   "line": "No. The opposite. The comet was far away.",
+   "note": "ch6"
+  },
+  {
+   "id": "S76",
+   "size": "insert",
+   "key": 58,
+   "len": 94,
+   "first": 6584,
+   "line": "Near the far end of its orbit. Barely active.",
+   "note": "ch6"
+  },
+  {
+   "id": "S77",
+   "size": "medium",
+   "key": 42,
+   "len": 68,
+   "first": 6678,
+   "line": "So how did Earth meet so much dust?",
+   "note": "ch6"
+  },
+  {
+   "id": "S78",
+   "size": "wide",
+   "key": 42,
+   "len": 67,
+   "first": 6746,
+   "line": "Jupiter herds some of those grains.",
+   "note": "ch6"
+  },
+  {
+   "id": "S79",
+   "size": "close",
+   "key": 42,
+   "len": 67,
+   "first": 6813,
+   "line": "Trapped in rhythm with the giant planet.",
+   "note": "ch6"
+  },
+  {
+   "id": "S80",
+   "size": "medium",
+   "key": 46,
+   "len": 75,
+   "first": 6880,
+   "line": "Seven orbits for every six of Jupiter.",
+   "note": "ch6"
+  },
+  {
+   "id": "S81",
+   "size": "medium",
+   "key": 58,
+   "len": 94,
+   "first": 6955,
+   "line": "Old trails stay bunched, instead of spreading thin.",
+   "note": "ch6"
+  },
+  {
+   "id": "S82",
+   "size": "close",
+   "key": 53,
+   "len": 86,
+   "first": 7049,
+   "line": "Some outburst dust left the comet centuries ago.",
+   "note": "ch6"
+  },
+  {
+   "id": "S83",
+   "size": "wide",
+   "key": 50,
+   "len": 80,
+   "first": 7135,
+   "line": "Between the ninth and fourteenth centuries.",
+   "note": "ch6"
+  },
+  {
+   "id": "S84",
+   "size": "medium",
+   "key": 67,
+   "len": 108,
+   "first": 7215,
+   "line": "You could watch dust older than telescopes.",
+   "note": "ch6"
+  },
+  {
+   "id": "S85",
+   "size": "close",
+   "key": 46,
+   "len": 75,
+   "first": 7323,
+   "line": "So why is the normal rate only ten?",
+   "note": "ch7"
+  },
+  {
+   "id": "S86",
+   "size": "insert",
+   "key": 45,
+   "len": 73,
+   "first": 7398,
+   "line": "The stream Earth crosses is narrow.",
+   "note": "ch7"
+  },
+  {
+   "id": "S87",
+   "size": "medium",
+   "key": 57,
+   "len": 92,
+   "first": 7471,
+   "line": "Miss the densest ribbon, and rates collapse.",
+   "note": "ch7"
+  },
+  {
+   "id": "S88",
+   "size": "wide",
+   "key": 48,
+   "len": 77,
+   "first": 7563,
+   "line": "Away from the peak, under one an hour.",
+   "note": "ch7"
+  },
+  {
+   "id": "S89",
+   "size": "close",
+   "key": 48,
+   "len": 77,
+   "first": 7640,
+   "line": "That is why timing matters so much.",
+   "note": "ch7"
+  },
+  {
+   "id": "S90",
+   "size": "medium",
+   "key": 51,
+   "len": 82,
+   "first": 7717,
+   "line": "A night early, and there is almost nothing.",
+   "note": "ch7"
+  },
+  {
+   "id": "S91",
+   "size": "medium",
+   "key": 47,
+   "len": 76,
+   "first": 7799,
+   "line": "A night late, the same empty sky.",
+   "note": "ch7"
+  },
+  {
+   "id": "S92",
+   "size": "close",
+   "key": 38,
+   "len": 61,
+   "first": 7875,
+   "line": "And the south gets nothing at all.",
+   "note": "ch7"
+  },
+  {
+   "id": "S93",
+   "size": "wide",
+   "key": 46,
+   "len": 74,
+   "first": 7936,
+   "line": "The radiant never clears their horizon.",
+   "note": "ch7"
+  },
+  {
+   "id": "S94",
+   "size": "medium",
+   "key": 44,
+   "len": 71,
+   "first": 8010,
+   "line": "Strictly a northern hemisphere event.",
+   "note": "ch7"
+  },
+  {
+   "id": "S95",
+   "size": "close",
+   "key": 61,
+   "len": 98,
+   "first": 8081,
+   "line": "Long nights, cold air, Christmas chaos.",
+   "note": "ch7"
+  },
+  {
+   "id": "S96",
+   "size": "insert",
+   "key": 69,
+   "len": 111,
+   "first": 8179,
+   "line": "The most overlooked shower on the calendar.",
+   "note": "ch7"
+  },
+  {
+   "id": "S97",
+   "size": "medium",
+   "key": 39,
+   "len": 63,
+   "first": 8290,
+   "line": "Can you actually see any on Tuesday?",
+   "note": "ch8"
+  },
+  {
+   "id": "S98",
+   "size": "wide",
+   "key": 53,
+   "len": 86,
+   "first": 8353,
+   "line": "Yes. But you have to outsmart the Moon.",
+   "note": "ch8"
+  },
+  {
+   "id": "S99",
+   "size": "close",
+   "key": 45,
+   "len": 73,
+   "first": 8439,
+   "line": "Put a building or a tree in front of it.",
+   "note": "ch8"
+  },
+  {
+   "id": "S100",
+   "size": "medium",
+   "key": 47,
+   "len": 76,
+   "first": 8512,
+   "line": "Block the glare, not the whole sky.",
+   "note": "ch8"
+  },
+  {
+   "id": "S101",
+   "size": "medium",
+   "key": 42,
+   "len": 68,
+   "first": 8588,
+   "line": "Look north, toward the Little Bear.",
+   "note": "ch8"
+  },
+  {
+   "id": "S102",
+   "size": "close",
+   "key": 42,
+   "len": 68,
+   "first": 8656,
+   "line": "Give your eyes twenty minutes to adapt.",
+   "note": "ch8"
+  },
+  {
+   "id": "S103",
+   "size": "wide",
+   "key": 61,
+   "len": 98,
+   "first": 8724,
+   "line": "No phone. One glance resets your night vision.",
+   "note": "ch8"
+  },
+  {
+   "id": "S104",
+   "size": "medium",
+   "key": 48,
+   "len": 78,
+   "first": 8822,
+   "line": "The best hours are the last before dawn.",
+   "note": "ch8"
+  },
+  {
+   "id": "S105",
+   "size": "close",
+   "key": 44,
+   "len": 71,
+   "first": 8900,
+   "line": "That is when the radiant climbs highest.",
+   "note": "ch8"
+  },
+  {
+   "id": "S106",
+   "size": "insert",
+   "key": 49,
+   "len": 79,
+   "first": 8971,
+   "line": "Expect a few bright ones, not ten.",
+   "note": "ch8"
+  },
+  {
+   "id": "S107",
+   "size": "medium",
+   "key": 52,
+   "len": 84,
+   "first": 9050,
+   "line": "Each one, a grain older than your house.",
+   "note": "ch8"
+  },
+  {
+   "id": "S108",
+   "size": "wide",
+   "key": 86,
+   "len": 139,
+   "first": 9134,
+   "line": "Each one, burning at thirty three kilometres a second.",
+   "note": "ch8"
+  },
+  {
+   "id": "S109",
+   "size": "close",
+   "key": 45,
+   "len": 72,
+   "first": 9273,
+   "line": "Now imagine Tuesday without that Moon.",
+   "note": "ch9"
+  },
+  {
+   "id": "S110",
+   "size": "medium",
+   "key": 63,
+   "len": 101,
+   "first": 9345,
+   "line": "No glare. A truly dark December sky.",
+   "note": "ch9"
+  },
+  {
+   "id": "S111",
+   "size": "medium",
+   "key": 51,
+   "len": 83,
+   "first": 9446,
+   "line": "Your full ten an hour, faint ones included.",
+   "note": "ch9"
+  },
+  {
+   "id": "S112",
+   "size": "close",
+   "key": 45,
+   "len": 72,
+   "first": 9529,
+   "line": "One every six minutes, on average.",
+   "note": "ch9"
+  },
+  {
+   "id": "S113",
+   "size": "wide",
+   "key": 65,
+   "len": 105,
+   "first": 9601,
+   "line": "Slow. Patient. Almost meditative.",
+   "note": "ch9"
+  },
+  {
+   "id": "S114",
+   "size": "medium",
+   "key": 35,
+   "len": 56,
+   "first": 9706,
+   "line": "Nothing like the Geminid storm.",
+   "note": "ch9"
+  },
+  {
+   "id": "S115",
+   "size": "close",
+   "key": 40,
+   "len": 64,
+   "first": 9762,
+   "line": "But every streak would be yours alone.",
+   "note": "ch9"
+  },
+  {
+   "id": "S116",
+   "size": "insert",
+   "key": 53,
+   "len": 86,
+   "first": 9826,
+   "line": "Most people never look. That is the point.",
+   "note": "ch9"
+  },
+  {
+   "id": "S117",
+   "size": "medium",
+   "key": 51,
+   "len": 82,
+   "first": 9912,
+   "line": "The sky keeps a show nobody attends.",
+   "note": "ch9"
+  },
+  {
+   "id": "S118",
+   "size": "wide",
+   "key": 45,
+   "len": 72,
+   "first": 9994,
+   "line": "And some years, that show erupts.",
+   "note": "ch9"
+  },
+  {
+   "id": "S119",
+   "size": "close",
+   "key": 52,
+   "len": 84,
+   "first": 10066,
+   "line": "Which raises the only question that matters.",
+   "note": "ch9"
+  },
+  {
+   "id": "S120",
+   "size": "medium",
+   "key": 61,
+   "len": 99,
+   "first": 10150,
+   "line": "Could this Tuesday be one of those years?",
+   "note": "ch9"
+  },
+  {
+   "id": "S121",
+   "size": "medium",
+   "key": 63,
+   "len": 101,
+   "first": 10249,
+   "line": "Honestly? Probably not. And that is fine.",
+   "note": "ch10"
+  },
+  {
+   "id": "S122",
+   "size": "close",
+   "key": 40,
+   "len": 64,
+   "first": 10350,
+   "line": "The filament crossing looks weak.",
+   "note": "ch10"
+  },
+  {
+   "id": "S123",
+   "size": "wide",
+   "key": 60,
+   "len": 97,
+   "first": 10414,
+   "line": "Under twenty an hour, before moonlight takes its cut.",
+   "note": "ch10"
+  },
+  {
+   "id": "S124",
+   "size": "medium",
+   "key": 50,
+   "len": 80,
+   "first": 10511,
+   "line": "Models have been surprised before, though.",
+   "note": "ch10"
+  },
+  {
+   "id": "S125",
+   "size": "close",
+   "key": 49,
+   "len": 79,
+   "first": 10591,
+   "line": "Nineteen forty five surprised everyone.",
+   "note": "ch10"
+  },
+  {
+   "id": "S126",
+   "size": "insert",
+   "key": 46,
+   "len": 75,
+   "first": 10670,
+   "line": "The shower was barely even confirmed then.",
+   "note": "ch10"
+  },
+  {
+   "id": "S127",
+   "size": "medium",
+   "key": 39,
+   "len": 63,
+   "first": 10745,
+   "line": "One strong night put it on the map.",
+   "note": "ch10"
+  },
+  {
+   "id": "S128",
+   "size": "wide",
+   "key": 43,
+   "len": 70,
+   "first": 10808,
+   "line": "That is the gamble of a quiet shower.",
+   "note": "ch10"
+  },
+  {
+   "id": "S129",
+   "size": "close",
+   "key": 53,
+   "len": 85,
+   "first": 10878,
+   "line": "Nine years of ten. Then one year of storm.",
+   "note": "ch10"
+  },
+  {
+   "id": "S130",
+   "size": "medium",
+   "key": 33,
+   "len": 54,
+   "first": 10963,
+   "line": "You cannot know until you look up.",
+   "note": "ch10"
+  },
+  {
+   "id": "S131",
+   "size": "medium",
+   "key": 45,
+   "len": 72,
+   "first": 11017,
+   "line": "And looking up costs you nothing but cold.",
+   "note": "ch10"
+  },
+  {
+   "id": "S132",
+   "size": "close",
+   "key": 78,
+   "len": 125,
+   "first": 11089,
+   "line": "Well. Cold, and a little lost sleep.",
+   "note": "ch10"
+  },
+  {
+   "id": "S133",
+   "size": "wide",
+   "key": 60,
+   "len": 96,
+   "first": 11214,
+   "line": "So, Tuesday night. Ten meteors an hour.",
+   "note": "ch11"
+  },
+  {
+   "id": "S134",
+   "size": "medium",
+   "key": 47,
+   "len": 76,
+   "first": 11310,
+   "line": "A near full Moon, hiding most of them.",
+   "note": "ch11"
+  },
+  {
+   "id": "S135",
+   "size": "close",
+   "key": 46,
+   "len": 74,
+   "first": 11386,
+   "line": "Dust from a comet, centuries old.",
+   "note": "ch11"
+  },
+  {
+   "id": "S136",
+   "size": "insert",
+   "key": 53,
+   "len": 85,
+   "first": 11460,
+   "line": "Falling from the Little Bear, all night long.",
+   "note": "ch11"
+  },
+  {
+   "id": "S137",
+   "size": "medium",
+   "key": 38,
+   "len": 62,
+   "first": 11545,
+   "line": "The last meteors of your year.",
+   "note": "ch11"
+  },
+  {
+   "id": "S138",
+   "size": "wide",
+   "key": 53,
+   "len": 86,
+   "first": 11607,
+   "line": "Would you chase ten meteors against a near full Moon?",
+   "note": "ch11"
+  },
+  {
+   "id": "S139",
+   "size": "close",
+   "key": 49,
+   "len": 79,
+   "first": 11693,
+   "line": "Or wait for a darker, easier shower?",
+   "note": "ch11"
+  },
+  {
+   "id": "S140",
+   "size": "medium",
+   "key": 61,
+   "len": 99,
+   "first": 11772,
+   "line": "Tell me in the comments. Chase, or sleep?",
+   "note": "ch11"
+  },
+  {
+   "id": "S141",
+   "size": "medium",
+   "key": 64,
+   "len": 104,
+   "first": 11871,
+   "line": "Tomorrow: the closest full Moon of the year rises.",
+   "note": "ch11"
+  },
+  {
+   "id": "S142",
+   "size": "close",
+   "key": 43,
+   "len": 69,
+   "first": 11975,
+   "line": "The same Moon that hid your meteors.",
+   "note": "ch11"
+  },
+  {
+   "id": "S143",
+   "size": "wide",
+   "key": 24,
+   "len": 38,
+   "first": 12044,
+   "line": "Chase the ten.",
+   "note": "ch11"
+  },
+  {
+   "id": "S144",
+   "size": "medium",
+   "key": 48,
+   "len": 78,
+   "first": 12082,
+   "line": "They are falling anyway.",
+   "note": "ch11"
+  }
+ ],
+ "fx": [],
+ "audio": {
+  "voice": "ursid10/voice.wav",
+  "sfx": "ursid10/sfx.wav",
+  "music": "ursid10/music.wav",
+  "voiceVol": 1,
+  "sfxVol": 1,
+  "musicVol": 1
+ }
+}
