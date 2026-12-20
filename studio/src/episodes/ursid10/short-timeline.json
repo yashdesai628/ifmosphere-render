@@ -1,0 +1,274 @@
+{
+ "slug": "ursid10",
+ "title": "WHAT IF YOU CHASED 10 METEORS AN HOUR?",
+ "fps": 30,
+ "total": 1253,
+ "segments": [
+  {
+   "shot": "S1",
+   "a": 0,
+   "b": 96,
+   "t0": 0,
+   "t1": 96,
+   "line": "Ten meteors an hour. The Moon hides most of them."
+  },
+  {
+   "shot": "S2",
+   "a": 96,
+   "b": 185,
+   "t0": 0,
+   "t1": 89,
+   "line": "Tuesday night. The last meteors of your year."
+  },
+  {
+   "shot": "S3",
+   "a": 185,
+   "b": 253,
+   "t0": 0,
+   "t1": 68,
+   "line": "The Ursids peak against a near full Moon."
+  },
+  {
+   "shot": "S4",
+   "a": 253,
+   "b": 335,
+   "t0": 0,
+   "t1": 82,
+   "line": "Ninety six percent lit. Glare everywhere."
+  },
+  {
+   "shot": "S5",
+   "a": 335,
+   "b": 411,
+   "t0": 0,
+   "t1": 76,
+   "line": "Five to ten an hour, in a perfect sky."
+  },
+  {
+   "shot": "S6",
+   "a": 411,
+   "b": 508,
+   "t0": 0,
+   "t1": 97,
+   "line": "Yours is not perfect. Only the brightest survive."
+  },
+  {
+   "shot": "S7",
+   "a": 508,
+   "b": 584,
+   "t0": 0,
+   "t1": 76,
+   "line": "They fall from the Little Bear, near Kochab."
+  },
+  {
+   "shot": "S8",
+   "a": 584,
+   "b": 643,
+   "t0": 0,
+   "t1": 59,
+   "line": "Dust from comet eight P Tuttle."
+  },
+  {
+   "shot": "S9",
+   "a": 643,
+   "b": 721,
+   "t0": 0,
+   "t1": 78,
+   "line": "Burning at thirty three kilometres a second."
+  },
+  {
+   "shot": "S10",
+   "a": 721,
+   "b": 832,
+   "t0": 0,
+   "t1": 111,
+   "line": "Once, this quiet shower hit a hundred and sixty nine an hour."
+  },
+  {
+   "shot": "S11",
+   "a": 832,
+   "b": 920,
+   "t0": 0,
+   "t1": 88,
+   "line": "With its comet far away. Dust centuries old."
+  },
+  {
+   "shot": "S12",
+   "a": 920,
+   "b": 1013,
+   "t0": 0,
+   "t1": 93,
+   "line": "Block the Moon. Look north. Before dawn."
+  },
+  {
+   "shot": "S13",
+   "a": 1013,
+   "b": 1096,
+   "t0": 0,
+   "t1": 83,
+   "line": "Chase them, or sleep? Tell me below."
+  },
+  {
+   "shot": "S14",
+   "a": 1096,
+   "b": 1152,
+   "t0": 0,
+   "t1": 56,
+   "line": "The full story is in the film."
+  },
+  {
+   "shot": "S15",
+   "a": 1152,
+   "b": 1253,
+   "t0": 0,
+   "t1": 101,
+   "line": "Full film on the channel. Chase the ten."
+  }
+ ],
+ "shots": [
+  {
+   "id": "S1",
+   "size": "medium",
+   "key": 60,
+   "len": 96,
+   "first": 0,
+   "line": "Ten meteors an hour. The Moon hides most of them.",
+   "note": "ch0"
+  },
+  {
+   "id": "S2",
+   "size": "close",
+   "key": 55,
+   "len": 89,
+   "first": 96,
+   "line": "Tuesday night. The last meteors of your year.",
+   "note": "ch0"
+  },
+  {
+   "id": "S3",
+   "size": "wide",
+   "key": 42,
+   "len": 68,
+   "first": 185,
+   "line": "The Ursids peak against a near full Moon.",
+   "note": "ch0"
+  },
+  {
+   "id": "S4",
+   "size": "medium",
+   "key": 51,
+   "len": 82,
+   "first": 253,
+   "line": "Ninety six percent lit. Glare everywhere.",
+   "note": "ch0"
+  },
+  {
+   "id": "S5",
+   "size": "close",
+   "key": 47,
+   "len": 76,
+   "first": 335,
+   "line": "Five to ten an hour, in a perfect sky.",
+   "note": "ch0"
+  },
+  {
+   "id": "S6",
+   "size": "insert",
+   "key": 60,
+   "len": 97,
+   "first": 411,
+   "line": "Yours is not perfect. Only the brightest survive.",
+   "note": "ch0"
+  },
+  {
+   "id": "S7",
+   "size": "medium",
+   "key": 47,
+   "len": 76,
+   "first": 508,
+   "line": "They fall from the Little Bear, near Kochab.",
+   "note": "ch0"
+  },
+  {
+   "id": "S8",
+   "size": "wide",
+   "key": 37,
+   "len": 59,
+   "first": 584,
+   "line": "Dust from comet eight P Tuttle.",
+   "note": "ch0"
+  },
+  {
+   "id": "S9",
+   "size": "close",
+   "key": 48,
+   "len": 78,
+   "first": 643,
+   "line": "Burning at thirty three kilometres a second.",
+   "note": "ch0"
+  },
+  {
+   "id": "S10",
+   "size": "medium",
+   "key": 69,
+   "len": 111,
+   "first": 721,
+   "line": "Once, this quiet shower hit a hundred and sixty nine an hour.",
+   "note": "ch0"
+  },
+  {
+   "id": "S11",
+   "size": "medium",
+   "key": 55,
+   "len": 88,
+   "first": 832,
+   "line": "With its comet far away. Dust centuries old.",
+   "note": "ch0"
+  },
+  {
+   "id": "S12",
+   "size": "close",
+   "key": 58,
+   "len": 93,
+   "first": 920,
+   "line": "Block the Moon. Look north. Before dawn.",
+   "note": "ch0"
+  },
+  {
+   "id": "S13",
+   "size": "wide",
+   "key": 51,
+   "len": 83,
+   "first": 1013,
+   "line": "Chase them, or sleep? Tell me below.",
+   "note": "ch0"
+  },
+  {
+   "id": "S14",
+   "size": "medium",
+   "key": 35,
+   "len": 56,
+   "first": 1096,
+   "line": "The full story is in the film.",
+   "note": "ch0"
+  },
+  {
+   "id": "S15",
+   "size": "close",
+   "key": 63,
+   "len": 101,
+   "first": 1152,
+   "line": "Full film on the channel. Chase the ten.",
+   "note": "ch0"
+  }
+ ],
+ "fx": [],
+ "audio": {
+  "voice": "ursid10/short-voice.wav",
+  "sfx": "ursid10/short-sfx.wav",
+  "music": "ursid10/short-music.wav",
+  "voiceVol": 1,
+  "sfxVol": 1,
+  "musicVol": 1
+ }
+}
