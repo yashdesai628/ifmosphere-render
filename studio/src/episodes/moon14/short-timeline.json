@@ -1,0 +1,274 @@
+{
+ "slug": "moon14",
+ "title": "WHAT IF YOU SAW THE MOON 14% BIGGER?",
+ "fps": 30,
+ "total": 1259,
+ "segments": [
+  {
+   "shot": "S1",
+   "a": 0,
+   "b": 94,
+   "t0": 0,
+   "t1": 94,
+   "line": "Fourteen percent bigger. You will barely notice."
+  },
+  {
+   "shot": "S2",
+   "a": 94,
+   "b": 184,
+   "t0": 0,
+   "t1": 90,
+   "line": "Christmas Eve. The closest full Moon of your year."
+  },
+  {
+   "shot": "S3",
+   "a": 184,
+   "b": 268,
+   "t0": 0,
+   "t1": 84,
+   "line": "Three hundred and fifty six thousand kilometres away."
+  },
+  {
+   "shot": "S4",
+   "a": 268,
+   "b": 351,
+   "t0": 0,
+   "t1": 83,
+   "line": "Fourteen percent wider than the smallest full Moon."
+  },
+  {
+   "shot": "S5",
+   "a": 351,
+   "b": 443,
+   "t0": 0,
+   "t1": 92,
+   "line": "But only seven or eight percent wider than average."
+  },
+  {
+   "shot": "S6",
+   "a": 443,
+   "b": 517,
+   "t0": 0,
+   "t1": 74,
+   "line": "Alone in the sky, your eyes cannot tell."
+  },
+  {
+   "shot": "S7",
+   "a": 517,
+   "b": 609,
+   "t0": 0,
+   "t1": 92,
+   "line": "At moonrise, though, your brain makes it enormous."
+  },
+  {
+   "shot": "S8",
+   "a": 609,
+   "b": 677,
+   "t0": 0,
+   "t1": 68,
+   "line": "That illusion beats the real closeness."
+  },
+  {
+   "shot": "S9",
+   "a": 677,
+   "b": 769,
+   "t0": 0,
+   "t1": 92,
+   "line": "The word supermoon? Invented by an astrologer."
+  },
+  {
+   "shot": "S10",
+   "a": 769,
+   "b": 855,
+   "t0": 0,
+   "t1": 86,
+   "line": "Nineteen seventy nine. Not a science word."
+  },
+  {
+   "shot": "S11",
+   "a": 855,
+   "b": 933,
+   "t0": 0,
+   "t1": 78,
+   "line": "The real effect is tides, a foot higher."
+  },
+  {
+   "shot": "S12",
+   "a": 933,
+   "b": 1011,
+   "t0": 0,
+   "t1": 78,
+   "line": "Wednesday evening. Look east at moonrise."
+  },
+  {
+   "shot": "S13",
+   "a": 1011,
+   "b": 1097,
+   "t0": 0,
+   "t1": 86,
+   "line": "Moonrise, or stay warm? Tell me below."
+  },
+  {
+   "shot": "S14",
+   "a": 1097,
+   "b": 1151,
+   "t0": 0,
+   "t1": 54,
+   "line": "The full story is in the film."
+  },
+  {
+   "shot": "S15",
+   "a": 1151,
+   "b": 1259,
+   "t0": 0,
+   "t1": 108,
+   "line": "Full film on the channel. Fourteen percent bigger."
+  }
+ ],
+ "shots": [
+  {
+   "id": "S1",
+   "size": "medium",
+   "key": 58,
+   "len": 94,
+   "first": 0,
+   "line": "Fourteen percent bigger. You will barely notice.",
+   "note": "ch0"
+  },
+  {
+   "id": "S2",
+   "size": "close",
+   "key": 56,
+   "len": 90,
+   "first": 94,
+   "line": "Christmas Eve. The closest full Moon of your year.",
+   "note": "ch0"
+  },
+  {
+   "id": "S3",
+   "size": "wide",
+   "key": 52,
+   "len": 84,
+   "first": 184,
+   "line": "Three hundred and fifty six thousand kilometres away.",
+   "note": "ch0"
+  },
+  {
+   "id": "S4",
+   "size": "medium",
+   "key": 51,
+   "len": 83,
+   "first": 268,
+   "line": "Fourteen percent wider than the smallest full Moon.",
+   "note": "ch0"
+  },
+  {
+   "id": "S5",
+   "size": "close",
+   "key": 57,
+   "len": 92,
+   "first": 351,
+   "line": "But only seven or eight percent wider than average.",
+   "note": "ch0"
+  },
+  {
+   "id": "S6",
+   "size": "insert",
+   "key": 46,
+   "len": 74,
+   "first": 443,
+   "line": "Alone in the sky, your eyes cannot tell.",
+   "note": "ch0"
+  },
+  {
+   "id": "S7",
+   "size": "medium",
+   "key": 57,
+   "len": 92,
+   "first": 517,
+   "line": "At moonrise, though, your brain makes it enormous.",
+   "note": "ch0"
+  },
+  {
+   "id": "S8",
+   "size": "wide",
+   "key": 42,
+   "len": 68,
+   "first": 609,
+   "line": "That illusion beats the real closeness.",
+   "note": "ch0"
+  },
+  {
+   "id": "S9",
+   "size": "close",
+   "key": 57,
+   "len": 92,
+   "first": 677,
+   "line": "The word supermoon? Invented by an astrologer.",
+   "note": "ch0"
+  },
+  {
+   "id": "S10",
+   "size": "medium",
+   "key": 53,
+   "len": 86,
+   "first": 769,
+   "line": "Nineteen seventy nine. Not a science word.",
+   "note": "ch0"
+  },
+  {
+   "id": "S11",
+   "size": "medium",
+   "key": 48,
+   "len": 78,
+   "first": 855,
+   "line": "The real effect is tides, a foot higher.",
+   "note": "ch0"
+  },
+  {
+   "id": "S12",
+   "size": "close",
+   "key": 48,
+   "len": 78,
+   "first": 933,
+   "line": "Wednesday evening. Look east at moonrise.",
+   "note": "ch0"
+  },
+  {
+   "id": "S13",
+   "size": "wide",
+   "key": 53,
+   "len": 86,
+   "first": 1011,
+   "line": "Moonrise, or stay warm? Tell me below.",
+   "note": "ch0"
+  },
+  {
+   "id": "S14",
+   "size": "medium",
+   "key": 33,
+   "len": 54,
+   "first": 1097,
+   "line": "The full story is in the film.",
+   "note": "ch0"
+  },
+  {
+   "id": "S15",
+   "size": "close",
+   "key": 67,
+   "len": 108,
+   "first": 1151,
+   "line": "Full film on the channel. Fourteen percent bigger.",
+   "note": "ch0"
+  }
+ ],
+ "fx": [],
+ "audio": {
+  "voice": "moon14/short-voice.wav",
+  "sfx": "moon14/short-sfx.wav",
+  "music": "moon14/short-music.wav",
+  "voiceVol": 1,
+  "sfxVol": 1,
+  "musicVol": 1
+ }
+}
