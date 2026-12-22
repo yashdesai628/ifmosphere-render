@@ -1,0 +1,2467 @@
+{
+ "slug": "sunrise9",
+ "title": "WHAT IF SUNRISE CAME 9 DAYS LATE?",
+ "fps": 30,
+ "total": 12317,
+ "segments": [
+  {
+   "shot": "S1",
+   "a": 0,
+   "b": 126,
+   "t0": 0,
+   "t1": 126,
+   "line": "The shortest day is behind you. Your sunrise is still getting later."
+  },
+  {
+   "shot": "S2",
+   "a": 126,
+   "b": 195,
+   "t0": 0,
+   "t1": 69,
+   "line": "Nine more mornings of darkness are coming."
+  },
+  {
+   "shot": "S3",
+   "a": 195,
+   "b": 297,
+   "t0": 0,
+   "t1": 102,
+   "line": "The days are getting longer. Your mornings are getting darker."
+  },
+  {
+   "shot": "S4",
+   "a": 297,
+   "b": 368,
+   "t0": 0,
+   "t1": 71,
+   "line": "Both true. At the same time."
+  },
+  {
+   "shot": "S5",
+   "a": 368,
+   "b": 433,
+   "t0": 0,
+   "t1": 65,
+   "line": "Your alarm goes off in the dark today."
+  },
+  {
+   "shot": "S6",
+   "a": 433,
+   "b": 499,
+   "t0": 0,
+   "t1": 66,
+   "line": "It will go off in darker dark tomorrow."
+  },
+  {
+   "shot": "S7",
+   "a": 499,
+   "b": 579,
+   "t0": 0,
+   "t1": 80,
+   "line": "And the morning after that. And after that."
+  },
+  {
+   "shot": "S8",
+   "a": 579,
+   "b": 680,
+   "t0": 0,
+   "t1": 101,
+   "line": "Until the thirtieth of December. Nine days late."
+  },
+  {
+   "shot": "S9",
+   "a": 680,
+   "b": 747,
+   "t0": 0,
+   "t1": 67,
+   "line": "That is the latest sunrise of your year."
+  },
+  {
+   "shot": "S10",
+   "a": 747,
+   "b": 823,
+   "t0": 0,
+   "t1": 76,
+   "line": "Not the shortest day. That was yesterday."
+  },
+  {
+   "shot": "S11",
+   "a": 823,
+   "b": 872,
+   "t0": 0,
+   "t1": 49,
+   "line": "So who stole your mornings?"
+  },
+  {
+   "shot": "S12",
+   "a": 872,
+   "b": 993,
+   "t0": 0,
+   "t1": 121,
+   "line": "Stay with me. The Sun is sliding on your clock."
+  },
+  {
+   "shot": "S13",
+   "a": 993,
+   "b": 1091,
+   "t0": 0,
+   "t1": 98,
+   "line": "First, yesterday. The winter solstice."
+  },
+  {
+   "shot": "S14",
+   "a": 1091,
+   "b": 1208,
+   "t0": 0,
+   "t1": 117,
+   "line": "Twenty first of December, eight fifty at night, UK time."
+  },
+  {
+   "shot": "S15",
+   "a": 1208,
+   "b": 1312,
+   "t0": 0,
+   "t1": 104,
+   "line": "London got seven hours, forty nine minutes of daylight."
+  },
+  {
+   "shot": "S16",
+   "a": 1312,
+   "b": 1420,
+   "t0": 0,
+   "t1": 108,
+   "line": "Sunrise just after eight. Sunset before four."
+  },
+  {
+   "shot": "S17",
+   "a": 1420,
+   "b": 1525,
+   "t0": 0,
+   "t1": 105,
+   "line": "The shortest day of your year. Done. Finished."
+  },
+  {
+   "shot": "S18",
+   "a": 1525,
+   "b": 1629,
+   "t0": 0,
+   "t1": 104,
+   "line": "From here, daylight only grows. In theory."
+  },
+  {
+   "shot": "S19",
+   "a": 1629,
+   "b": 1700,
+   "t0": 0,
+   "t1": 71,
+   "line": "That is the promise everyone repeats."
+  },
+  {
+   "shot": "S20",
+   "a": 1700,
+   "b": 1808,
+   "t0": 0,
+   "t1": 108,
+   "line": "Days get longer. Mornings get lighter. Soon."
+  },
+  {
+   "shot": "S21",
+   "a": 1808,
+   "b": 1868,
+   "t0": 0,
+   "t1": 60,
+   "line": "Except your window disagrees."
+  },
+  {
+   "shot": "S22",
+   "a": 1868,
+   "b": 1942,
+   "t0": 0,
+   "t1": 74,
+   "line": "This morning was darker than the shortest day."
+  },
+  {
+   "shot": "S23",
+   "a": 1942,
+   "b": 2008,
+   "t0": 0,
+   "t1": 66,
+   "line": "Tomorrow morning, darker still."
+  },
+  {
+   "shot": "S24",
+   "a": 2008,
+   "b": 2138,
+   "t0": 0,
+   "t1": 130,
+   "line": "The promise is true. It is just badly timed."
+  },
+  {
+   "shot": "S25",
+   "a": 2138,
+   "b": 2230,
+   "t0": 0,
+   "t1": 92,
+   "line": "Here is why. Daylight returns in seconds."
+  },
+  {
+   "shot": "S26",
+   "a": 2230,
+   "b": 2318,
+   "t0": 0,
+   "t1": 88,
+   "line": "Today, London gains about one second of daylight."
+  },
+  {
+   "shot": "S27",
+   "a": 2318,
+   "b": 2416,
+   "t0": 0,
+   "t1": 98,
+   "line": "One second. Split between morning and evening."
+  },
+  {
+   "shot": "S28",
+   "a": 2416,
+   "b": 2510,
+   "t0": 0,
+   "t1": 94,
+   "line": "Half a second for your sunrise. Generous."
+  },
+  {
+   "shot": "S29",
+   "a": 2510,
+   "b": 2594,
+   "t0": 0,
+   "t1": 84,
+   "line": "By Christmas Day, the gain is twenty seconds."
+  },
+  {
+   "shot": "S30",
+   "a": 2594,
+   "b": 2664,
+   "t0": 0,
+   "t1": 70,
+   "line": "By the twenty eighth, forty seconds."
+  },
+  {
+   "shot": "S31",
+   "a": 2664,
+   "b": 2753,
+   "t0": 0,
+   "t1": 89,
+   "line": "By New Year's Day, about sixty five seconds."
+  },
+  {
+   "shot": "S32",
+   "a": 2753,
+   "b": 2852,
+   "t0": 0,
+   "t1": 99,
+   "line": "Real growth. But tiny. Almost nothing."
+  },
+  {
+   "shot": "S33",
+   "a": 2852,
+   "b": 2936,
+   "t0": 0,
+   "t1": 84,
+   "line": "Near the solstice, the Sun barely moves."
+  },
+  {
+   "shot": "S34",
+   "a": 2936,
+   "b": 3021,
+   "t0": 0,
+   "t1": 85,
+   "line": "Solstice even means the Sun stands still."
+  },
+  {
+   "shot": "S35",
+   "a": 3021,
+   "b": 3121,
+   "t0": 0,
+   "t1": 100,
+   "line": "Its height freezes. Then turns, slowly."
+  },
+  {
+   "shot": "S36",
+   "a": 3121,
+   "b": 3220,
+   "t0": 0,
+   "t1": 99,
+   "line": "Something else is moving much faster."
+  },
+  {
+   "shot": "S37",
+   "a": 3220,
+   "b": 3295,
+   "t0": 0,
+   "t1": 75,
+   "line": "Your latest sunrise lands on the thirtieth."
+  },
+  {
+   "shot": "S38",
+   "a": 3295,
+   "b": 3360,
+   "t0": 0,
+   "t1": 65,
+   "line": "Eight oh six in the morning, in London."
+  },
+  {
+   "shot": "S39",
+   "a": 3360,
+   "b": 3418,
+   "t0": 0,
+   "t1": 58,
+   "line": "Nine days after the shortest day."
+  },
+  {
+   "shot": "S40",
+   "a": 3418,
+   "b": 3480,
+   "t0": 0,
+   "t1": 62,
+   "line": "Cardiff waits until eight eighteen."
+  },
+  {
+   "shot": "S41",
+   "a": 3480,
+   "b": 3613,
+   "t0": 0,
+   "t1": 133,
+   "line": "Edinburgh, eight forty four. Belfast, eight forty six."
+  },
+  {
+   "shot": "S42",
+   "a": 3613,
+   "b": 3705,
+   "t0": 0,
+   "t1": 92,
+   "line": "Their latest comes a day earlier. Still late."
+  },
+  {
+   "shot": "S43",
+   "a": 3705,
+   "b": 3814,
+   "t0": 0,
+   "t1": 109,
+   "line": "From Christmas to the fifth of January, London barely changes."
+  },
+  {
+   "shot": "S44",
+   "a": 3814,
+   "b": 3909,
+   "t0": 0,
+   "t1": 95,
+   "line": "Sunrise stays within a minute of eight oh six."
+  },
+  {
+   "shot": "S45",
+   "a": 3909,
+   "b": 3998,
+   "t0": 0,
+   "t1": 89,
+   "line": "A plateau of darkness. Every single morning."
+  },
+  {
+   "shot": "S46",
+   "a": 3998,
+   "b": 4071,
+   "t0": 0,
+   "t1": 73,
+   "line": "Only by mid January does it ease."
+  },
+  {
+   "shot": "S47",
+   "a": 4071,
+   "b": 4141,
+   "t0": 0,
+   "t1": 70,
+   "line": "Ten minutes earlier by the nineteenth."
+  },
+  {
+   "shot": "S48",
+   "a": 4141,
+   "b": 4232,
+   "t0": 0,
+   "t1": 91,
+   "line": "That is the countdown you are living through."
+  },
+  {
+   "shot": "S49",
+   "a": 4232,
+   "b": 4314,
+   "t0": 0,
+   "t1": 82,
+   "line": "But wait. Your evenings already turned."
+  },
+  {
+   "shot": "S50",
+   "a": 4314,
+   "b": 4392,
+   "t0": 0,
+   "t1": 78,
+   "line": "The earliest sunset was around the twelfth."
+  },
+  {
+   "shot": "S51",
+   "a": 4392,
+   "b": 4483,
+   "t0": 0,
+   "t1": 91,
+   "line": "About three fifty one in the afternoon, in London."
+  },
+  {
+   "shot": "S52",
+   "a": 4483,
+   "b": 4549,
+   "t0": 0,
+   "t1": 66,
+   "line": "More than a week before the shortest day."
+  },
+  {
+   "shot": "S53",
+   "a": 4549,
+   "b": 4637,
+   "t0": 0,
+   "t1": 88,
+   "line": "Since then, sunset creeps later every day."
+  },
+  {
+   "shot": "S54",
+   "a": 4637,
+   "b": 4737,
+   "t0": 0,
+   "t1": 100,
+   "line": "By the thirtieth, sunset reaches about four oh one."
+  },
+  {
+   "shot": "S55",
+   "a": 4737,
+   "b": 4800,
+   "t0": 0,
+   "t1": 63,
+   "line": "Ten extra minutes of evening light."
+  },
+  {
+   "shot": "S56",
+   "a": 4800,
+   "b": 4877,
+   "t0": 0,
+   "t1": 77,
+   "line": "While mornings lose light at the same time."
+  },
+  {
+   "shot": "S57",
+   "a": 4877,
+   "b": 4970,
+   "t0": 0,
+   "t1": 93,
+   "line": "Same daylight. Sliding later on the clock."
+  },
+  {
+   "shot": "S58",
+   "a": 4970,
+   "b": 5059,
+   "t0": 0,
+   "t1": 89,
+   "line": "Evenings win first. Mornings pay for it."
+  },
+  {
+   "shot": "S59",
+   "a": 5059,
+   "b": 5118,
+   "t0": 0,
+   "t1": 59,
+   "line": "That slide is the whole mystery."
+  },
+  {
+   "shot": "S60",
+   "a": 5118,
+   "b": 5217,
+   "t0": 0,
+   "t1": 99,
+   "line": "And it moves thirty seconds every day."
+  },
+  {
+   "shot": "S61",
+   "a": 5217,
+   "b": 5262,
+   "t0": 0,
+   "t1": 45,
+   "line": "Watch the middle of your day."
+  },
+  {
+   "shot": "S62",
+   "a": 5262,
+   "b": 5341,
+   "t0": 0,
+   "t1": 79,
+   "line": "Solar noon is when the Sun stands highest."
+  },
+  {
+   "shot": "S63",
+   "a": 5341,
+   "b": 5404,
+   "t0": 0,
+   "t1": 63,
+   "line": "You would expect it at twelve o'clock."
+  },
+  {
+   "shot": "S64",
+   "a": 5404,
+   "b": 5497,
+   "t0": 0,
+   "t1": 93,
+   "line": "On the shortest day, London's noon came before twelve."
+  },
+  {
+   "shot": "S65",
+   "a": 5497,
+   "b": 5590,
+   "t0": 0,
+   "t1": 93,
+   "line": "By the thirtieth, it falls after twelve oh three."
+  },
+  {
+   "shot": "S66",
+   "a": 5590,
+   "b": 5663,
+   "t0": 0,
+   "t1": 73,
+   "line": "The whole block of daylight slides later."
+  },
+  {
+   "shot": "S67",
+   "a": 5663,
+   "b": 5780,
+   "t0": 0,
+   "t1": 117,
+   "line": "Sunrise, noon and sunset. All dragged together."
+  },
+  {
+   "shot": "S68",
+   "a": 5780,
+   "b": 5876,
+   "t0": 0,
+   "t1": 96,
+   "line": "About thirty seconds later. Every single day."
+  },
+  {
+   "shot": "S69",
+   "a": 5876,
+   "b": 5947,
+   "t0": 0,
+   "t1": 71,
+   "line": "That beats your half second of morning gain."
+  },
+  {
+   "shot": "S70",
+   "a": 5947,
+   "b": 6053,
+   "t0": 0,
+   "t1": 106,
+   "line": "Thirty seconds of slide. Half a second of growth."
+  },
+  {
+   "shot": "S71",
+   "a": 6053,
+   "b": 6142,
+   "t0": 0,
+   "t1": 89,
+   "line": "The slide wins. Sunrise gets later."
+  },
+  {
+   "shot": "S72",
+   "a": 6142,
+   "b": 6254,
+   "t0": 0,
+   "t1": 112,
+   "line": "Until growth finally outruns the slide."
+  },
+  {
+   "shot": "S73",
+   "a": 6254,
+   "b": 6348,
+   "t0": 0,
+   "t1": 94,
+   "line": "This drift has a name. The equation of time."
+  },
+  {
+   "shot": "S74",
+   "a": 6348,
+   "b": 6428,
+   "t0": 0,
+   "t1": 80,
+   "line": "It is the gap between sundial and clock."
+  },
+  {
+   "shot": "S75",
+   "a": 6428,
+   "b": 6500,
+   "t0": 0,
+   "t1": 72,
+   "line": "Your clock ticks perfectly even days."
+  },
+  {
+   "shot": "S76",
+   "a": 6500,
+   "b": 6604,
+   "t0": 0,
+   "t1": 104,
+   "line": "The Sun does not. Its day stretches and shrinks."
+  },
+  {
+   "shot": "S77",
+   "a": 6604,
+   "b": 6715,
+   "t0": 0,
+   "t1": 111,
+   "line": "In early November, the Sun ran sixteen minutes fast."
+  },
+  {
+   "shot": "S78",
+   "a": 6715,
+   "b": 6811,
+   "t0": 0,
+   "t1": 96,
+   "line": "By mid February, it runs fourteen minutes slow."
+  },
+  {
+   "shot": "S79",
+   "a": 6811,
+   "b": 6909,
+   "t0": 0,
+   "t1": 98,
+   "line": "Around Christmas Day, the two agree. Briefly."
+  },
+  {
+   "shot": "S80",
+   "a": 6909,
+   "b": 6978,
+   "t0": 0,
+   "t1": 69,
+   "line": "Then the Sun falls behind your clock."
+  },
+  {
+   "shot": "S81",
+   "a": 6978,
+   "b": 7060,
+   "t0": 0,
+   "t1": 82,
+   "line": "December is when this gap changes fastest."
+  },
+  {
+   "shot": "S82",
+   "a": 7060,
+   "b": 7139,
+   "t0": 0,
+   "t1": 79,
+   "line": "Exactly when daylight changes slowest."
+  },
+  {
+   "shot": "S83",
+   "a": 7139,
+   "b": 7218,
+   "t0": 0,
+   "t1": 79,
+   "line": "That cruel coincidence steals your mornings."
+  },
+  {
+   "shot": "S84",
+   "a": 7218,
+   "b": 7340,
+   "t0": 0,
+   "t1": 122,
+   "line": "Two causes push together. Both at once."
+  },
+  {
+   "shot": "S85",
+   "a": 7340,
+   "b": 7399,
+   "t0": 0,
+   "t1": 59,
+   "line": "Cause one is the tilt of the Earth."
+  },
+  {
+   "shot": "S86",
+   "a": 7399,
+   "b": 7492,
+   "t0": 0,
+   "t1": 93,
+   "line": "Twenty three point four degrees. Always leaning."
+  },
+  {
+   "shot": "S87",
+   "a": 7492,
+   "b": 7547,
+   "t0": 0,
+   "t1": 55,
+   "line": "That lean gives you the seasons."
+  },
+  {
+   "shot": "S88",
+   "a": 7547,
+   "b": 7630,
+   "t0": 0,
+   "t1": 83,
+   "line": "In December, your half leans away from the Sun."
+  },
+  {
+   "shot": "S89",
+   "a": 7630,
+   "b": 7710,
+   "t0": 0,
+   "t1": 80,
+   "line": "The Sun's path runs flat against the equator."
+  },
+  {
+   "shot": "S90",
+   "a": 7710,
+   "b": 7795,
+   "t0": 0,
+   "t1": 85,
+   "line": "So its daily step points mostly sideways."
+  },
+  {
+   "shot": "S91",
+   "a": 7795,
+   "b": 7892,
+   "t0": 0,
+   "t1": 97,
+   "line": "Sideways means eastward. Eastward means later."
+  },
+  {
+   "shot": "S92",
+   "a": 7892,
+   "b": 7962,
+   "t0": 0,
+   "t1": 70,
+   "line": "Earth must turn a little further to catch it."
+  },
+  {
+   "shot": "S93",
+   "a": 7962,
+   "b": 8031,
+   "t0": 0,
+   "t1": 69,
+   "line": "A little further, every single day."
+  },
+  {
+   "shot": "S94",
+   "a": 8031,
+   "b": 8090,
+   "t0": 0,
+   "t1": 59,
+   "line": "That alone stretches the solar day."
+  },
+  {
+   "shot": "S95",
+   "a": 8090,
+   "b": 8151,
+   "t0": 0,
+   "t1": 61,
+   "line": "But December adds a second push."
+  },
+  {
+   "shot": "S96",
+   "a": 8151,
+   "b": 8242,
+   "t0": 0,
+   "t1": 91,
+   "line": "And it comes from falling toward the Sun."
+  },
+  {
+   "shot": "S97",
+   "a": 8242,
+   "b": 8346,
+   "t0": 0,
+   "t1": 104,
+   "line": "Earth's orbit is not a circle. It is an ellipse."
+  },
+  {
+   "shot": "S98",
+   "a": 8346,
+   "b": 8444,
+   "t0": 0,
+   "t1": 98,
+   "line": "Early January, Earth reaches its closest point."
+  },
+  {
+   "shot": "S99",
+   "a": 8444,
+   "b": 8537,
+   "t0": 0,
+   "t1": 93,
+   "line": "Perihelion. Around the third of January."
+  },
+  {
+   "shot": "S100",
+   "a": 8537,
+   "b": 8629,
+   "t0": 0,
+   "t1": 92,
+   "line": "Closest to the Sun. In your coldest weeks."
+  },
+  {
+   "shot": "S101",
+   "a": 8629,
+   "b": 8727,
+   "t0": 0,
+   "t1": 98,
+   "line": "Closer means faster. Gravity insists."
+  },
+  {
+   "shot": "S102",
+   "a": 8727,
+   "b": 8825,
+   "t0": 0,
+   "t1": 98,
+   "line": "About thirty point three kilometres every second."
+  },
+  {
+   "shot": "S103",
+   "a": 8825,
+   "b": 8936,
+   "t0": 0,
+   "t1": 111,
+   "line": "In July, farthest away, nearer twenty nine point three."
+  },
+  {
+   "shot": "S104",
+   "a": 8936,
+   "b": 9014,
+   "t0": 0,
+   "t1": 78,
+   "line": "Faster orbit, bigger daily step for the Sun."
+  },
+  {
+   "shot": "S105",
+   "a": 9014,
+   "b": 9086,
+   "t0": 0,
+   "t1": 72,
+   "line": "Earth turns further again to catch up."
+  },
+  {
+   "shot": "S106",
+   "a": 9086,
+   "b": 9181,
+   "t0": 0,
+   "t1": 95,
+   "line": "Tilt plus speed. Both pushing the same way."
+  },
+  {
+   "shot": "S107",
+   "a": 9181,
+   "b": 9299,
+   "t0": 0,
+   "t1": 118,
+   "line": "The solar day stretches to twenty four hours, thirty seconds."
+  },
+  {
+   "shot": "S108",
+   "a": 9299,
+   "b": 9394,
+   "t0": 0,
+   "t1": 95,
+   "line": "The longest solar days of your year."
+  },
+  {
+   "shot": "S109",
+   "a": 9394,
+   "b": 9447,
+   "t0": 0,
+   "t1": 53,
+   "line": "You can photograph this theft."
+  },
+  {
+   "shot": "S110",
+   "a": 9447,
+   "b": 9545,
+   "t0": 0,
+   "t1": 98,
+   "line": "Same spot. Same clock time. All year."
+  },
+  {
+   "shot": "S111",
+   "a": 9545,
+   "b": 9614,
+   "t0": 0,
+   "t1": 69,
+   "line": "The Sun traces a giant figure eight."
+  },
+  {
+   "shot": "S112",
+   "a": 9614,
+   "b": 9671,
+   "t0": 0,
+   "t1": 57,
+   "line": "That loop is called the analemma."
+  },
+  {
+   "shot": "S113",
+   "a": 9671,
+   "b": 9757,
+   "t0": 0,
+   "t1": 86,
+   "line": "Up and down is the seasons. The tilt."
+  },
+  {
+   "shot": "S114",
+   "a": 9757,
+   "b": 9826,
+   "t0": 0,
+   "t1": 69,
+   "line": "Side to side is the equation of time."
+  },
+  {
+   "shot": "S115",
+   "a": 9826,
+   "b": 9893,
+   "t0": 0,
+   "t1": 67,
+   "line": "December sits at the bottom of the eight."
+  },
+  {
+   "shot": "S116",
+   "a": 9893,
+   "b": 9973,
+   "t0": 0,
+   "t1": 80,
+   "line": "Moving sideways faster than any other month."
+  },
+  {
+   "shot": "S117",
+   "a": 9973,
+   "b": 10040,
+   "t0": 0,
+   "t1": 67,
+   "line": "Your mornings are that sideways slide."
+  },
+  {
+   "shot": "S118",
+   "a": 10040,
+   "b": 10136,
+   "t0": 0,
+   "t1": 96,
+   "line": "Not less daylight. Daylight, delivered later."
+  },
+  {
+   "shot": "S119",
+   "a": 10136,
+   "b": 10201,
+   "t0": 0,
+   "t1": 65,
+   "line": "Your evenings got the delivery first."
+  },
+  {
+   "shot": "S120",
+   "a": 10201,
+   "b": 10299,
+   "t0": 0,
+   "t1": 98,
+   "line": "Your mornings are still waiting at the door."
+  },
+  {
+   "shot": "S121",
+   "a": 10299,
+   "b": 10370,
+   "t0": 0,
+   "t1": 71,
+   "line": "What if your clock followed the Sun instead?"
+  },
+  {
+   "shot": "S122",
+   "a": 10370,
+   "b": 10442,
+   "t0": 0,
+   "t1": 72,
+   "line": "Noon would always mean the Sun highest."
+  },
+  {
+   "shot": "S123",
+   "a": 10442,
+   "b": 10510,
+   "t0": 0,
+   "t1": 68,
+   "line": "But every clock would drift through the year."
+  },
+  {
+   "shot": "S124",
+   "a": 10510,
+   "b": 10592,
+   "t0": 0,
+   "t1": 82,
+   "line": "Trains, alarms and meetings would wander."
+  },
+  {
+   "shot": "S125",
+   "a": 10592,
+   "b": 10651,
+   "t0": 0,
+   "t1": 59,
+   "line": "What if Earth had no tilt at all?"
+  },
+  {
+   "shot": "S126",
+   "a": 10651,
+   "b": 10775,
+   "t0": 0,
+   "t1": 124,
+   "line": "No seasons. No shortest day. No slide like this."
+  },
+  {
+   "shot": "S127",
+   "a": 10775,
+   "b": 10856,
+   "t0": 0,
+   "t1": 81,
+   "line": "Sunrise would barely move, all year long."
+  },
+  {
+   "shot": "S128",
+   "a": 10856,
+   "b": 10970,
+   "t0": 0,
+   "t1": 114,
+   "line": "No darkest mornings. Also, no summer evenings."
+  },
+  {
+   "shot": "S129",
+   "a": 10970,
+   "b": 11030,
+   "t0": 0,
+   "t1": 60,
+   "line": "The tilt that steals December mornings"
+  },
+  {
+   "shot": "S130",
+   "a": 11030,
+   "b": 11103,
+   "t0": 0,
+   "t1": 73,
+   "line": "is the same tilt that gifts June nights."
+  },
+  {
+   "shot": "S131",
+   "a": 11103,
+   "b": 11164,
+   "t0": 0,
+   "t1": 61,
+   "line": "You do not get one without the other."
+  },
+  {
+   "shot": "S132",
+   "a": 11164,
+   "b": 11262,
+   "t0": 0,
+   "t1": 98,
+   "line": "Nine late mornings is the price."
+  },
+  {
+   "shot": "S133",
+   "a": 11262,
+   "b": 11310,
+   "t0": 0,
+   "t1": 48,
+   "line": "So here is your countdown."
+  },
+  {
+   "shot": "S134",
+   "a": 11310,
+   "b": 11400,
+   "t0": 0,
+   "t1": 90,
+   "line": "Darkest mornings until the thirtieth of December."
+  },
+  {
+   "shot": "S135",
+   "a": 11400,
+   "b": 11513,
+   "t0": 0,
+   "t1": 113,
+   "line": "Then sunrise turns. Slowly, then faster."
+  },
+  {
+   "shot": "S136",
+   "a": 11513,
+   "b": 11604,
+   "t0": 0,
+   "t1": 91,
+   "line": "Evenings are already winning. Mornings catch up."
+  },
+  {
+   "shot": "S137",
+   "a": 11604,
+   "b": 11685,
+   "t0": 0,
+   "t1": 81,
+   "line": "Would you trade nine dark mornings for June nights?"
+  },
+  {
+   "shot": "S138",
+   "a": 11685,
+   "b": 11752,
+   "t0": 0,
+   "t1": 67,
+   "line": "Or should clocks follow the Sun instead?"
+  },
+  {
+   "shot": "S139",
+   "a": 11752,
+   "b": 11875,
+   "t0": 0,
+   "t1": 123,
+   "line": "Tell me in the comments. Dark mornings, or drifting clocks?"
+  },
+  {
+   "shot": "S140",
+   "a": 11875,
+   "b": 11974,
+   "t0": 0,
+   "t1": 99,
+   "line": "Tomorrow: Earth is about to be closest to the Sun."
+  },
+  {
+   "shot": "S141",
+   "a": 11974,
+   "b": 12031,
+   "t0": 0,
+   "t1": 57,
+   "line": "In the coldest weeks of your year."
+  },
+  {
+   "shot": "S142",
+   "a": 12031,
+   "b": 12132,
+   "t0": 0,
+   "t1": 101,
+   "line": "Until then, set your alarm. It is still dark."
+  },
+  {
+   "shot": "S143",
+   "a": 12132,
+   "b": 12216,
+   "t0": 0,
+   "t1": 84,
+   "line": "Nine days late. But the light is coming."
+  },
+  {
+   "shot": "S144",
+   "a": 12216,
+   "b": 12317,
+   "t0": 0,
+   "t1": 101,
+   "line": "It just arrives in the evening first."
+  }
+ ],
+ "shots": [
+  {
+   "id": "S1",
+   "size": "medium",
+   "key": 78,
+   "len": 126,
+   "first": 0,
+   "line": "The shortest day is behind you. Your sunrise is still getting later.",
+   "note": "ch0"
+  },
+  {
+   "id": "S2",
+   "size": "close",
+   "key": 43,
+   "len": 69,
+   "first": 126,
+   "line": "Nine more mornings of darkness are coming.",
+   "note": "ch0"
+  },
+  {
+   "id": "S3",
+   "size": "wide",
+   "key": 63,
+   "len": 102,
+   "first": 195,
+   "line": "The days are getting longer. Your mornings are getting darker.",
+   "note": "ch0"
+  },
+  {
+   "id": "S4",
+   "size": "medium",
+   "key": 44,
+   "len": 71,
+   "first": 297,
+   "line": "Both true. At the same time.",
+   "note": "ch0"
+  },
+  {
+   "id": "S5",
+   "size": "close",
+   "key": 40,
+   "len": 65,
+   "first": 368,
+   "line": "Your alarm goes off in the dark today.",
+   "note": "ch0"
+  },
+  {
+   "id": "S6",
+   "size": "insert",
+   "key": 41,
+   "len": 66,
+   "first": 433,
+   "line": "It will go off in darker dark tomorrow.",
+   "note": "ch0"
+  },
+  {
+   "id": "S7",
+   "size": "medium",
+   "key": 50,
+   "len": 80,
+   "first": 499,
+   "line": "And the morning after that. And after that.",
+   "note": "ch0"
+  },
+  {
+   "id": "S8",
+   "size": "wide",
+   "key": 63,
+   "len": 101,
+   "first": 579,
+   "line": "Until the thirtieth of December. Nine days late.",
+   "note": "ch0"
+  },
+  {
+   "id": "S9",
+   "size": "close",
+   "key": 42,
+   "len": 67,
+   "first": 680,
+   "line": "That is the latest sunrise of your year.",
+   "note": "ch0"
+  },
+  {
+   "id": "S10",
+   "size": "medium",
+   "key": 47,
+   "len": 76,
+   "first": 747,
+   "line": "Not the shortest day. That was yesterday.",
+   "note": "ch0"
+  },
+  {
+   "id": "S11",
+   "size": "medium",
+   "key": 30,
+   "len": 49,
+   "first": 823,
+   "line": "So who stole your mornings?",
+   "note": "ch0"
+  },
+  {
+   "id": "S12",
+   "size": "close",
+   "key": 75,
+   "len": 121,
+   "first": 872,
+   "line": "Stay with me. The Sun is sliding on your clock.",
+   "note": "ch0"
+  },
+  {
+   "id": "S13",
+   "size": "wide",
+   "key": 61,
+   "len": 98,
+   "first": 993,
+   "line": "First, yesterday. The winter solstice.",
+   "note": "ch1"
+  },
+  {
+   "id": "S14",
+   "size": "medium",
+   "key": 73,
+   "len": 117,
+   "first": 1091,
+   "line": "Twenty first of December, eight fifty at night, UK time.",
+   "note": "ch1"
+  },
+  {
+   "id": "S15",
+   "size": "close",
+   "key": 64,
+   "len": 104,
+   "first": 1208,
+   "line": "London got seven hours, forty nine minutes of daylight.",
+   "note": "ch1"
+  },
+  {
+   "id": "S16",
+   "size": "insert",
+   "key": 67,
+   "len": 108,
+   "first": 1312,
+   "line": "Sunrise just after eight. Sunset before four.",
+   "note": "ch1"
+  },
+  {
+   "id": "S17",
+   "size": "medium",
+   "key": 65,
+   "len": 105,
+   "first": 1420,
+   "line": "The shortest day of your year. Done. Finished.",
+   "note": "ch1"
+  },
+  {
+   "id": "S18",
+   "size": "wide",
+   "key": 64,
+   "len": 104,
+   "first": 1525,
+   "line": "From here, daylight only grows. In theory.",
+   "note": "ch1"
+  },
+  {
+   "id": "S19",
+   "size": "close",
+   "key": 44,
+   "len": 71,
+   "first": 1629,
+   "line": "That is the promise everyone repeats.",
+   "note": "ch1"
+  },
+  {
+   "id": "S20",
+   "size": "medium",
+   "key": 67,
+   "len": 108,
+   "first": 1700,
+   "line": "Days get longer. Mornings get lighter. Soon.",
+   "note": "ch1"
+  },
+  {
+   "id": "S21",
+   "size": "medium",
+   "key": 37,
+   "len": 60,
+   "first": 1808,
+   "line": "Except your window disagrees.",
+   "note": "ch1"
+  },
+  {
+   "id": "S22",
+   "size": "close",
+   "key": 46,
+   "len": 74,
+   "first": 1868,
+   "line": "This morning was darker than the shortest day.",
+   "note": "ch1"
+  },
+  {
+   "id": "S23",
+   "size": "wide",
+   "key": 41,
+   "len": 66,
+   "first": 1942,
+   "line": "Tomorrow morning, darker still.",
+   "note": "ch1"
+  },
+  {
+   "id": "S24",
+   "size": "medium",
+   "key": 81,
+   "len": 130,
+   "first": 2008,
+   "line": "The promise is true. It is just badly timed.",
+   "note": "ch1"
+  },
+  {
+   "id": "S25",
+   "size": "close",
+   "key": 57,
+   "len": 92,
+   "first": 2138,
+   "line": "Here is why. Daylight returns in seconds.",
+   "note": "ch2"
+  },
+  {
+   "id": "S26",
+   "size": "insert",
+   "key": 55,
+   "len": 88,
+   "first": 2230,
+   "line": "Today, London gains about one second of daylight.",
+   "note": "ch2"
+  },
+  {
+   "id": "S27",
+   "size": "medium",
+   "key": 61,
+   "len": 98,
+   "first": 2318,
+   "line": "One second. Split between morning and evening.",
+   "note": "ch2"
+  },
+  {
+   "id": "S28",
+   "size": "wide",
+   "key": 58,
+   "len": 94,
+   "first": 2416,
+   "line": "Half a second for your sunrise. Generous.",
+   "note": "ch2"
+  },
+  {
+   "id": "S29",
+   "size": "close",
+   "key": 52,
+   "len": 84,
+   "first": 2510,
+   "line": "By Christmas Day, the gain is twenty seconds.",
+   "note": "ch2"
+  },
+  {
+   "id": "S30",
+   "size": "medium",
+   "key": 43,
+   "len": 70,
+   "first": 2594,
+   "line": "By the twenty eighth, forty seconds.",
+   "note": "ch2"
+  },
+  {
+   "id": "S31",
+   "size": "medium",
+   "key": 55,
+   "len": 89,
+   "first": 2664,
+   "line": "By New Year's Day, about sixty five seconds.",
+   "note": "ch2"
+  },
+  {
+   "id": "S32",
+   "size": "close",
+   "key": 61,
+   "len": 99,
+   "first": 2753,
+   "line": "Real growth. But tiny. Almost nothing.",
+   "note": "ch2"
+  },
+  {
+   "id": "S33",
+   "size": "wide",
+   "key": 52,
+   "len": 84,
+   "first": 2852,
+   "line": "Near the solstice, the Sun barely moves.",
+   "note": "ch2"
+  },
+  {
+   "id": "S34",
+   "size": "medium",
+   "key": 53,
+   "len": 85,
+   "first": 2936,
+   "line": "Solstice even means the Sun stands still.",
+   "note": "ch2"
+  },
+  {
+   "id": "S35",
+   "size": "close",
+   "key": 62,
+   "len": 100,
+   "first": 3021,
+   "line": "Its height freezes. Then turns, slowly.",
+   "note": "ch2"
+  },
+  {
+   "id": "S36",
+   "size": "insert",
+   "key": 61,
+   "len": 99,
+   "first": 3121,
+   "line": "Something else is moving much faster.",
+   "note": "ch2"
+  },
+  {
+   "id": "S37",
+   "size": "medium",
+   "key": 46,
+   "len": 75,
+   "first": 3220,
+   "line": "Your latest sunrise lands on the thirtieth.",
+   "note": "ch3"
+  },
+  {
+   "id": "S38",
+   "size": "wide",
+   "key": 40,
+   "len": 65,
+   "first": 3295,
+   "line": "Eight oh six in the morning, in London.",
+   "note": "ch3"
+  },
+  {
+   "id": "S39",
+   "size": "close",
+   "key": 36,
+   "len": 58,
+   "first": 3360,
+   "line": "Nine days after the shortest day.",
+   "note": "ch3"
+  },
+  {
+   "id": "S40",
+   "size": "medium",
+   "key": 38,
+   "len": 62,
+   "first": 3418,
+   "line": "Cardiff waits until eight eighteen.",
+   "note": "ch3"
+  },
+  {
+   "id": "S41",
+   "size": "medium",
+   "key": 82,
+   "len": 133,
+   "first": 3480,
+   "line": "Edinburgh, eight forty four. Belfast, eight forty six.",
+   "note": "ch3"
+  },
+  {
+   "id": "S42",
+   "size": "close",
+   "key": 57,
+   "len": 92,
+   "first": 3613,
+   "line": "Their latest comes a day earlier. Still late.",
+   "note": "ch3"
+  },
+  {
+   "id": "S43",
+   "size": "wide",
+   "key": 68,
+   "len": 109,
+   "first": 3705,
+   "line": "From Christmas to the fifth of January, London barely changes.",
+   "note": "ch3"
+  },
+  {
+   "id": "S44",
+   "size": "medium",
+   "key": 59,
+   "len": 95,
+   "first": 3814,
+   "line": "Sunrise stays within a minute of eight oh six.",
+   "note": "ch3"
+  },
+  {
+   "id": "S45",
+   "size": "close",
+   "key": 55,
+   "len": 89,
+   "first": 3909,
+   "line": "A plateau of darkness. Every single morning.",
+   "note": "ch3"
+  },
+  {
+   "id": "S46",
+   "size": "insert",
+   "key": 45,
+   "len": 73,
+   "first": 3998,
+   "line": "Only by mid January does it ease.",
+   "note": "ch3"
+  },
+  {
+   "id": "S47",
+   "size": "medium",
+   "key": 43,
+   "len": 70,
+   "first": 4071,
+   "line": "Ten minutes earlier by the nineteenth.",
+   "note": "ch3"
+  },
+  {
+   "id": "S48",
+   "size": "wide",
+   "key": 56,
+   "len": 91,
+   "first": 4141,
+   "line": "That is the countdown you are living through.",
+   "note": "ch3"
+  },
+  {
+   "id": "S49",
+   "size": "close",
+   "key": 51,
+   "len": 82,
+   "first": 4232,
+   "line": "But wait. Your evenings already turned.",
+   "note": "ch4"
+  },
+  {
+   "id": "S50",
+   "size": "medium",
+   "key": 48,
+   "len": 78,
+   "first": 4314,
+   "line": "The earliest sunset was around the twelfth.",
+   "note": "ch4"
+  },
+  {
+   "id": "S51",
+   "size": "medium",
+   "key": 56,
+   "len": 91,
+   "first": 4392,
+   "line": "About three fifty one in the afternoon, in London.",
+   "note": "ch4"
+  },
+  {
+   "id": "S52",
+   "size": "close",
+   "key": 41,
+   "len": 66,
+   "first": 4483,
+   "line": "More than a week before the shortest day.",
+   "note": "ch4"
+  },
+  {
+   "id": "S53",
+   "size": "wide",
+   "key": 55,
+   "len": 88,
+   "first": 4549,
+   "line": "Since then, sunset creeps later every day.",
+   "note": "ch4"
+  },
+  {
+   "id": "S54",
+   "size": "medium",
+   "key": 62,
+   "len": 100,
+   "first": 4637,
+   "line": "By the thirtieth, sunset reaches about four oh one.",
+   "note": "ch4"
+  },
+  {
+   "id": "S55",
+   "size": "close",
+   "key": 39,
+   "len": 63,
+   "first": 4737,
+   "line": "Ten extra minutes of evening light.",
+   "note": "ch4"
+  },
+  {
+   "id": "S56",
+   "size": "insert",
+   "key": 48,
+   "len": 77,
+   "first": 4800,
+   "line": "While mornings lose light at the same time.",
+   "note": "ch4"
+  },
+  {
+   "id": "S57",
+   "size": "medium",
+   "key": 58,
+   "len": 93,
+   "first": 4877,
+   "line": "Same daylight. Sliding later on the clock.",
+   "note": "ch4"
+  },
+  {
+   "id": "S58",
+   "size": "wide",
+   "key": 55,
+   "len": 89,
+   "first": 4970,
+   "line": "Evenings win first. Mornings pay for it.",
+   "note": "ch4"
+  },
+  {
+   "id": "S59",
+   "size": "close",
+   "key": 37,
+   "len": 59,
+   "first": 5059,
+   "line": "That slide is the whole mystery.",
+   "note": "ch4"
+  },
+  {
+   "id": "S60",
+   "size": "medium",
+   "key": 61,
+   "len": 99,
+   "first": 5118,
+   "line": "And it moves thirty seconds every day.",
+   "note": "ch4"
+  },
+  {
+   "id": "S61",
+   "size": "medium",
+   "key": 28,
+   "len": 45,
+   "first": 5217,
+   "line": "Watch the middle of your day.",
+   "note": "ch5"
+  },
+  {
+   "id": "S62",
+   "size": "close",
+   "key": 49,
+   "len": 79,
+   "first": 5262,
+   "line": "Solar noon is when the Sun stands highest.",
+   "note": "ch5"
+  },
+  {
+   "id": "S63",
+   "size": "wide",
+   "key": 39,
+   "len": 63,
+   "first": 5341,
+   "line": "You would expect it at twelve o'clock.",
+   "note": "ch5"
+  },
+  {
+   "id": "S64",
+   "size": "medium",
+   "key": 58,
+   "len": 93,
+   "first": 5404,
+   "line": "On the shortest day, London's noon came before twelve.",
+   "note": "ch5"
+  },
+  {
+   "id": "S65",
+   "size": "close",
+   "key": 58,
+   "len": 93,
+   "first": 5497,
+   "line": "By the thirtieth, it falls after twelve oh three.",
+   "note": "ch5"
+  },
+  {
+   "id": "S66",
+   "size": "insert",
+   "key": 45,
+   "len": 73,
+   "first": 5590,
+   "line": "The whole block of daylight slides later.",
+   "note": "ch5"
+  },
+  {
+   "id": "S67",
+   "size": "medium",
+   "key": 73,
+   "len": 117,
+   "first": 5663,
+   "line": "Sunrise, noon and sunset. All dragged together.",
+   "note": "ch5"
+  },
+  {
+   "id": "S68",
+   "size": "wide",
+   "key": 60,
+   "len": 96,
+   "first": 5780,
+   "line": "About thirty seconds later. Every single day.",
+   "note": "ch5"
+  },
+  {
+   "id": "S69",
+   "size": "close",
+   "key": 44,
+   "len": 71,
+   "first": 5876,
+   "line": "That beats your half second of morning gain.",
+   "note": "ch5"
+  },
+  {
+   "id": "S70",
+   "size": "medium",
+   "key": 66,
+   "len": 106,
+   "first": 5947,
+   "line": "Thirty seconds of slide. Half a second of growth.",
+   "note": "ch5"
+  },
+  {
+   "id": "S71",
+   "size": "medium",
+   "key": 55,
+   "len": 89,
+   "first": 6053,
+   "line": "The slide wins. Sunrise gets later.",
+   "note": "ch5"
+  },
+  {
+   "id": "S72",
+   "size": "close",
+   "key": 69,
+   "len": 112,
+   "first": 6142,
+   "line": "Until growth finally outruns the slide.",
+   "note": "ch5"
+  },
+  {
+   "id": "S73",
+   "size": "wide",
+   "key": 58,
+   "len": 94,
+   "first": 6254,
+   "line": "This drift has a name. The equation of time.",
+   "note": "ch6"
+  },
+  {
+   "id": "S74",
+   "size": "medium",
+   "key": 50,
+   "len": 80,
+   "first": 6348,
+   "line": "It is the gap between sundial and clock.",
+   "note": "ch6"
+  },
+  {
+   "id": "S75",
+   "size": "close",
+   "key": 45,
+   "len": 72,
+   "first": 6428,
+   "line": "Your clock ticks perfectly even days.",
+   "note": "ch6"
+  },
+  {
+   "id": "S76",
+   "size": "insert",
+   "key": 64,
+   "len": 104,
+   "first": 6500,
+   "line": "The Sun does not. Its day stretches and shrinks.",
+   "note": "ch6"
+  },
+  {
+   "id": "S77",
+   "size": "medium",
+   "key": 69,
+   "len": 111,
+   "first": 6604,
+   "line": "In early November, the Sun ran sixteen minutes fast.",
+   "note": "ch6"
+  },
+  {
+   "id": "S78",
+   "size": "wide",
+   "key": 60,
+   "len": 96,
+   "first": 6715,
+   "line": "By mid February, it runs fourteen minutes slow.",
+   "note": "ch6"
+  },
+  {
+   "id": "S79",
+   "size": "close",
+   "key": 61,
+   "len": 98,
+   "first": 6811,
+   "line": "Around Christmas Day, the two agree. Briefly.",
+   "note": "ch6"
+  },
+  {
+   "id": "S80",
+   "size": "medium",
+   "key": 43,
+   "len": 69,
+   "first": 6909,
+   "line": "Then the Sun falls behind your clock.",
+   "note": "ch6"
+  },
+  {
+   "id": "S81",
+   "size": "medium",
+   "key": 51,
+   "len": 82,
+   "first": 6978,
+   "line": "December is when this gap changes fastest.",
+   "note": "ch6"
+  },
+  {
+   "id": "S82",
+   "size": "close",
+   "key": 49,
+   "len": 79,
+   "first": 7060,
+   "line": "Exactly when daylight changes slowest.",
+   "note": "ch6"
+  },
+  {
+   "id": "S83",
+   "size": "wide",
+   "key": 49,
+   "len": 79,
+   "first": 7139,
+   "line": "That cruel coincidence steals your mornings.",
+   "note": "ch6"
+  },
+  {
+   "id": "S84",
+   "size": "medium",
+   "key": 76,
+   "len": 122,
+   "first": 7218,
+   "line": "Two causes push together. Both at once.",
+   "note": "ch6"
+  },
+  {
+   "id": "S85",
+   "size": "close",
+   "key": 37,
+   "len": 59,
+   "first": 7340,
+   "line": "Cause one is the tilt of the Earth.",
+   "note": "ch7"
+  },
+  {
+   "id": "S86",
+   "size": "insert",
+   "key": 58,
+   "len": 93,
+   "first": 7399,
+   "line": "Twenty three point four degrees. Always leaning.",
+   "note": "ch7"
+  },
+  {
+   "id": "S87",
+   "size": "medium",
+   "key": 34,
+   "len": 55,
+   "first": 7492,
+   "line": "That lean gives you the seasons.",
+   "note": "ch7"
+  },
+  {
+   "id": "S88",
+   "size": "wide",
+   "key": 51,
+   "len": 83,
+   "first": 7547,
+   "line": "In December, your half leans away from the Sun.",
+   "note": "ch7"
+  },
+  {
+   "id": "S89",
+   "size": "close",
+   "key": 50,
+   "len": 80,
+   "first": 7630,
+   "line": "The Sun's path runs flat against the equator.",
+   "note": "ch7"
+  },
+  {
+   "id": "S90",
+   "size": "medium",
+   "key": 53,
+   "len": 85,
+   "first": 7710,
+   "line": "So its daily step points mostly sideways.",
+   "note": "ch7"
+  },
+  {
+   "id": "S91",
+   "size": "medium",
+   "key": 60,
+   "len": 97,
+   "first": 7795,
+   "line": "Sideways means eastward. Eastward means later.",
+   "note": "ch7"
+  },
+  {
+   "id": "S92",
+   "size": "close",
+   "key": 43,
+   "len": 70,
+   "first": 7892,
+   "line": "Earth must turn a little further to catch it.",
+   "note": "ch7"
+  },
+  {
+   "id": "S93",
+   "size": "wide",
+   "key": 43,
+   "len": 69,
+   "first": 7962,
+   "line": "A little further, every single day.",
+   "note": "ch7"
+  },
+  {
+   "id": "S94",
+   "size": "medium",
+   "key": 37,
+   "len": 59,
+   "first": 8031,
+   "line": "That alone stretches the solar day.",
+   "note": "ch7"
+  },
+  {
+   "id": "S95",
+   "size": "close",
+   "key": 38,
+   "len": 61,
+   "first": 8090,
+   "line": "But December adds a second push.",
+   "note": "ch7"
+  },
+  {
+   "id": "S96",
+   "size": "insert",
+   "key": 56,
+   "len": 91,
+   "first": 8151,
+   "line": "And it comes from falling toward the Sun.",
+   "note": "ch7"
+  },
+  {
+   "id": "S97",
+   "size": "medium",
+   "key": 64,
+   "len": 104,
+   "first": 8242,
+   "line": "Earth's orbit is not a circle. It is an ellipse.",
+   "note": "ch8"
+  },
+  {
+   "id": "S98",
+   "size": "wide",
+   "key": 61,
+   "len": 98,
+   "first": 8346,
+   "line": "Early January, Earth reaches its closest point.",
+   "note": "ch8"
+  },
+  {
+   "id": "S99",
+   "size": "close",
+   "key": 58,
+   "len": 93,
+   "first": 8444,
+   "line": "Perihelion. Around the third of January.",
+   "note": "ch8"
+  },
+  {
+   "id": "S100",
+   "size": "medium",
+   "key": 57,
+   "len": 92,
+   "first": 8537,
+   "line": "Closest to the Sun. In your coldest weeks.",
+   "note": "ch8"
+  },
+  {
+   "id": "S101",
+   "size": "medium",
+   "key": 61,
+   "len": 98,
+   "first": 8629,
+   "line": "Closer means faster. Gravity insists.",
+   "note": "ch8"
+  },
+  {
+   "id": "S102",
+   "size": "close",
+   "key": 61,
+   "len": 98,
+   "first": 8727,
+   "line": "About thirty point three kilometres every second.",
+   "note": "ch8"
+  },
+  {
+   "id": "S103",
+   "size": "wide",
+   "key": 69,
+   "len": 111,
+   "first": 8825,
+   "line": "In July, farthest away, nearer twenty nine point three.",
+   "note": "ch8"
+  },
+  {
+   "id": "S104",
+   "size": "medium",
+   "key": 48,
+   "len": 78,
+   "first": 8936,
+   "line": "Faster orbit, bigger daily step for the Sun.",
+   "note": "ch8"
+  },
+  {
+   "id": "S105",
+   "size": "close",
+   "key": 45,
+   "len": 72,
+   "first": 9014,
+   "line": "Earth turns further again to catch up.",
+   "note": "ch8"
+  },
+  {
+   "id": "S106",
+   "size": "insert",
+   "key": 59,
+   "len": 95,
+   "first": 9086,
+   "line": "Tilt plus speed. Both pushing the same way.",
+   "note": "ch8"
+  },
+  {
+   "id": "S107",
+   "size": "medium",
+   "key": 73,
+   "len": 118,
+   "first": 9181,
+   "line": "The solar day stretches to twenty four hours, thirty seconds.",
+   "note": "ch8"
+  },
+  {
+   "id": "S108",
+   "size": "wide",
+   "key": 59,
+   "len": 95,
+   "first": 9299,
+   "line": "The longest solar days of your year.",
+   "note": "ch8"
+  },
+  {
+   "id": "S109",
+   "size": "close",
+   "key": 33,
+   "len": 53,
+   "first": 9394,
+   "line": "You can photograph this theft.",
+   "note": "ch9"
+  },
+  {
+   "id": "S110",
+   "size": "medium",
+   "key": 61,
+   "len": 98,
+   "first": 9447,
+   "line": "Same spot. Same clock time. All year.",
+   "note": "ch9"
+  },
+  {
+   "id": "S111",
+   "size": "medium",
+   "key": 43,
+   "len": 69,
+   "first": 9545,
+   "line": "The Sun traces a giant figure eight.",
+   "note": "ch9"
+  },
+  {
+   "id": "S112",
+   "size": "close",
+   "key": 35,
+   "len": 57,
+   "first": 9614,
+   "line": "That loop is called the analemma.",
+   "note": "ch9"
+  },
+  {
+   "id": "S113",
+   "size": "wide",
+   "key": 53,
+   "len": 86,
+   "first": 9671,
+   "line": "Up and down is the seasons. The tilt.",
+   "note": "ch9"
+  },
+  {
+   "id": "S114",
+   "size": "medium",
+   "key": 43,
+   "len": 69,
+   "first": 9757,
+   "line": "Side to side is the equation of time.",
+   "note": "ch9"
+  },
+  {
+   "id": "S115",
+   "size": "close",
+   "key": 42,
+   "len": 67,
+   "first": 9826,
+   "line": "December sits at the bottom of the eight.",
+   "note": "ch9"
+  },
+  {
+   "id": "S116",
+   "size": "insert",
+   "key": 50,
+   "len": 80,
+   "first": 9893,
+   "line": "Moving sideways faster than any other month.",
+   "note": "ch9"
+  },
+  {
+   "id": "S117",
+   "size": "medium",
+   "key": 42,
+   "len": 67,
+   "first": 9973,
+   "line": "Your mornings are that sideways slide.",
+   "note": "ch9"
+  },
+  {
+   "id": "S118",
+   "size": "wide",
+   "key": 60,
+   "len": 96,
+   "first": 10040,
+   "line": "Not less daylight. Daylight, delivered later.",
+   "note": "ch9"
+  },
+  {
+   "id": "S119",
+   "size": "close",
+   "key": 40,
+   "len": 65,
+   "first": 10136,
+   "line": "Your evenings got the delivery first.",
+   "note": "ch9"
+  },
+  {
+   "id": "S120",
+   "size": "medium",
+   "key": 61,
+   "len": 98,
+   "first": 10201,
+   "line": "Your mornings are still waiting at the door.",
+   "note": "ch9"
+  },
+  {
+   "id": "S121",
+   "size": "medium",
+   "key": 44,
+   "len": 71,
+   "first": 10299,
+   "line": "What if your clock followed the Sun instead?",
+   "note": "ch10"
+  },
+  {
+   "id": "S122",
+   "size": "close",
+   "key": 45,
+   "len": 72,
+   "first": 10370,
+   "line": "Noon would always mean the Sun highest.",
+   "note": "ch10"
+  },
+  {
+   "id": "S123",
+   "size": "wide",
+   "key": 42,
+   "len": 68,
+   "first": 10442,
+   "line": "But every clock would drift through the year.",
+   "note": "ch10"
+  },
+  {
+   "id": "S124",
+   "size": "medium",
+   "key": 51,
+   "len": 82,
+   "first": 10510,
+   "line": "Trains, alarms and meetings would wander.",
+   "note": "ch10"
+  },
+  {
+   "id": "S125",
+   "size": "close",
+   "key": 37,
+   "len": 59,
+   "first": 10592,
+   "line": "What if Earth had no tilt at all?",
+   "note": "ch10"
+  },
+  {
+   "id": "S126",
+   "size": "insert",
+   "key": 77,
+   "len": 124,
+   "first": 10651,
+   "line": "No seasons. No shortest day. No slide like this.",
+   "note": "ch10"
+  },
+  {
+   "id": "S127",
+   "size": "medium",
+   "key": 50,
+   "len": 81,
+   "first": 10775,
+   "line": "Sunrise would barely move, all year long.",
+   "note": "ch10"
+  },
+  {
+   "id": "S128",
+   "size": "wide",
+   "key": 71,
+   "len": 114,
+   "first": 10856,
+   "line": "No darkest mornings. Also, no summer evenings.",
+   "note": "ch10"
+  },
+  {
+   "id": "S129",
+   "size": "close",
+   "key": 37,
+   "len": 60,
+   "first": 10970,
+   "line": "The tilt that steals December mornings",
+   "note": "ch10"
+  },
+  {
+   "id": "S130",
+   "size": "medium",
+   "key": 45,
+   "len": 73,
+   "first": 11030,
+   "line": "is the same tilt that gifts June nights.",
+   "note": "ch10"
+  },
+  {
+   "id": "S131",
+   "size": "medium",
+   "key": 38,
+   "len": 61,
+   "first": 11103,
+   "line": "You do not get one without the other.",
+   "note": "ch10"
+  },
+  {
+   "id": "S132",
+   "size": "close",
+   "key": 61,
+   "len": 98,
+   "first": 11164,
+   "line": "Nine late mornings is the price.",
+   "note": "ch10"
+  },
+  {
+   "id": "S133",
+   "size": "wide",
+   "key": 30,
+   "len": 48,
+   "first": 11262,
+   "line": "So here is your countdown.",
+   "note": "ch11"
+  },
+  {
+   "id": "S134",
+   "size": "medium",
+   "key": 56,
+   "len": 90,
+   "first": 11310,
+   "line": "Darkest mornings until the thirtieth of December.",
+   "note": "ch11"
+  },
+  {
+   "id": "S135",
+   "size": "close",
+   "key": 70,
+   "len": 113,
+   "first": 11400,
+   "line": "Then sunrise turns. Slowly, then faster.",
+   "note": "ch11"
+  },
+  {
+   "id": "S136",
+   "size": "insert",
+   "key": 56,
+   "len": 91,
+   "first": 11513,
+   "line": "Evenings are already winning. Mornings catch up.",
+   "note": "ch11"
+  },
+  {
+   "id": "S137",
+   "size": "medium",
+   "key": 50,
+   "len": 81,
+   "first": 11604,
+   "line": "Would you trade nine dark mornings for June nights?",
+   "note": "ch11"
+  },
+  {
+   "id": "S138",
+   "size": "wide",
+   "key": 42,
+   "len": 67,
+   "first": 11685,
+   "line": "Or should clocks follow the Sun instead?",
+   "note": "ch11"
+  },
+  {
+   "id": "S139",
+   "size": "close",
+   "key": 76,
+   "len": 123,
+   "first": 11752,
+   "line": "Tell me in the comments. Dark mornings, or drifting clocks?",
+   "note": "ch11"
+  },
+  {
+   "id": "S140",
+   "size": "medium",
+   "key": 61,
+   "len": 99,
+   "first": 11875,
+   "line": "Tomorrow: Earth is about to be closest to the Sun.",
+   "note": "ch11"
+  },
+  {
+   "id": "S141",
+   "size": "medium",
+   "key": 35,
+   "len": 57,
+   "first": 11974,
+   "line": "In the coldest weeks of your year.",
+   "note": "ch11"
+  },
+  {
+   "id": "S142",
+   "size": "close",
+   "key": 63,
+   "len": 101,
+   "first": 12031,
+   "line": "Until then, set your alarm. It is still dark.",
+   "note": "ch11"
+  },
+  {
+   "id": "S143",
+   "size": "wide",
+   "key": 52,
+   "len": 84,
+   "first": 12132,
+   "line": "Nine days late. But the light is coming.",
+   "note": "ch11"
+  },
+  {
+   "id": "S144",
+   "size": "medium",
+   "key": 63,
+   "len": 101,
+   "first": 12216,
+   "line": "It just arrives in the evening first.",
+   "note": "ch11"
+  }
+ ],
+ "fx": [],
+ "audio": {
+  "voice": "sunrise9/voice.wav",
+  "sfx": "sunrise9/sfx.wav",
+  "music": "sunrise9/music.wav",
+  "voiceVol": 1,
+  "sfxVol": 1,
+  "musicVol": 1
+ }
+}
