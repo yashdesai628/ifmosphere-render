@@ -1,0 +1,274 @@
+{
+ "slug": "sunrise9",
+ "title": "WHAT IF SUNRISE CAME 9 DAYS LATE?",
+ "fps": 30,
+ "total": 1013,
+ "segments": [
+  {
+   "shot": "S1",
+   "a": 0,
+   "b": 73,
+   "t0": 0,
+   "t1": 73,
+   "line": "Longer days. Darker mornings."
+  },
+  {
+   "shot": "S2",
+   "a": 73,
+   "b": 126,
+   "t0": 0,
+   "t1": 53,
+   "line": "The shortest day was yesterday."
+  },
+  {
+   "shot": "S3",
+   "a": 126,
+   "b": 187,
+   "t0": 0,
+   "t1": 61,
+   "line": "But your sunrise keeps getting later."
+  },
+  {
+   "shot": "S4",
+   "a": 187,
+   "b": 243,
+   "t0": 0,
+   "t1": 56,
+   "line": "Nine more mornings of darkness."
+  },
+  {
+   "shot": "S5",
+   "a": 243,
+   "b": 333,
+   "t0": 0,
+   "t1": 90,
+   "line": "Latest sunrise? The thirtieth of December."
+  },
+  {
+   "shot": "S6",
+   "a": 333,
+   "b": 396,
+   "t0": 0,
+   "t1": 63,
+   "line": "Eight oh six. In London."
+  },
+  {
+   "shot": "S7",
+   "a": 396,
+   "b": 448,
+   "t0": 0,
+   "t1": 52,
+   "line": "Yet your evenings already turned."
+  },
+  {
+   "shot": "S8",
+   "a": 448,
+   "b": 506,
+   "t0": 0,
+   "t1": 58,
+   "line": "Earliest sunset was the twelfth."
+  },
+  {
+   "shot": "S9",
+   "a": 506,
+   "b": 579,
+   "t0": 0,
+   "t1": 73,
+   "line": "The whole day slides thirty seconds later."
+  },
+  {
+   "shot": "S10",
+   "a": 579,
+   "b": 672,
+   "t0": 0,
+   "t1": 93,
+   "line": "Every day. Sunrise, noon, sunset."
+  },
+  {
+   "shot": "S11",
+   "a": 672,
+   "b": 737,
+   "t0": 0,
+   "t1": 65,
+   "line": "Daylight grows by one second today."
+  },
+  {
+   "shot": "S12",
+   "a": 737,
+   "b": 810,
+   "t0": 0,
+   "t1": 73,
+   "line": "Thirty beats one. Mornings lose."
+  },
+  {
+   "shot": "S13",
+   "a": 810,
+   "b": 863,
+   "t0": 0,
+   "t1": 53,
+   "line": "Why does the Sun slide at all?"
+  },
+  {
+   "shot": "S14",
+   "a": 863,
+   "b": 917,
+   "t0": 0,
+   "t1": 54,
+   "line": "The full story is in the film."
+  },
+  {
+   "shot": "S15",
+   "a": 917,
+   "b": 1013,
+   "t0": 0,
+   "t1": 96,
+   "line": "Full film on the channel. Darker mornings."
+  }
+ ],
+ "shots": [
+  {
+   "id": "S1",
+   "size": "medium",
+   "key": 45,
+   "len": 73,
+   "first": 0,
+   "line": "Longer days. Darker mornings.",
+   "note": "ch0"
+  },
+  {
+   "id": "S2",
+   "size": "close",
+   "key": 33,
+   "len": 53,
+   "first": 73,
+   "line": "The shortest day was yesterday.",
+   "note": "ch0"
+  },
+  {
+   "id": "S3",
+   "size": "wide",
+   "key": 38,
+   "len": 61,
+   "first": 126,
+   "line": "But your sunrise keeps getting later.",
+   "note": "ch0"
+  },
+  {
+   "id": "S4",
+   "size": "medium",
+   "key": 35,
+   "len": 56,
+   "first": 187,
+   "line": "Nine more mornings of darkness.",
+   "note": "ch0"
+  },
+  {
+   "id": "S5",
+   "size": "close",
+   "key": 56,
+   "len": 90,
+   "first": 243,
+   "line": "Latest sunrise? The thirtieth of December.",
+   "note": "ch0"
+  },
+  {
+   "id": "S6",
+   "size": "insert",
+   "key": 39,
+   "len": 63,
+   "first": 333,
+   "line": "Eight oh six. In London.",
+   "note": "ch0"
+  },
+  {
+   "id": "S7",
+   "size": "medium",
+   "key": 32,
+   "len": 52,
+   "first": 396,
+   "line": "Yet your evenings already turned.",
+   "note": "ch0"
+  },
+  {
+   "id": "S8",
+   "size": "wide",
+   "key": 36,
+   "len": 58,
+   "first": 448,
+   "line": "Earliest sunset was the twelfth.",
+   "note": "ch0"
+  },
+  {
+   "id": "S9",
+   "size": "close",
+   "key": 45,
+   "len": 73,
+   "first": 506,
+   "line": "The whole day slides thirty seconds later.",
+   "note": "ch0"
+  },
+  {
+   "id": "S10",
+   "size": "medium",
+   "key": 58,
+   "len": 93,
+   "first": 579,
+   "line": "Every day. Sunrise, noon, sunset.",
+   "note": "ch0"
+  },
+  {
+   "id": "S11",
+   "size": "medium",
+   "key": 40,
+   "len": 65,
+   "first": 672,
+   "line": "Daylight grows by one second today.",
+   "note": "ch0"
+  },
+  {
+   "id": "S12",
+   "size": "close",
+   "key": 45,
+   "len": 73,
+   "first": 737,
+   "line": "Thirty beats one. Mornings lose.",
+   "note": "ch0"
+  },
+  {
+   "id": "S13",
+   "size": "wide",
+   "key": 33,
+   "len": 53,
+   "first": 810,
+   "line": "Why does the Sun slide at all?",
+   "note": "ch0"
+  },
+  {
+   "id": "S14",
+   "size": "medium",
+   "key": 33,
+   "len": 54,
+   "first": 863,
+   "line": "The full story is in the film.",
+   "note": "ch0"
+  },
+  {
+   "id": "S15",
+   "size": "close",
+   "key": 60,
+   "len": 96,
+   "first": 917,
+   "line": "Full film on the channel. Darker mornings.",
+   "note": "ch0"
+  }
+ ],
+ "fx": [],
+ "audio": {
+  "voice": "sunrise9/short-voice.wav",
+  "sfx": "sunrise9/short-sfx.wav",
+  "music": "sunrise9/short-music.wav",
+  "voiceVol": 1,
+  "sfxVol": 1,
+  "musicVol": 1
+ }
+}
