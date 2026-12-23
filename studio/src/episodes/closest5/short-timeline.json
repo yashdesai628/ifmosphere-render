@@ -1,0 +1,257 @@
+{
+ "slug": "closest5",
+ "title": "WHAT IF YOU MOVED 5 MILLION KM CLOSER?",
+ "fps": 30,
+ "total": 939,
+ "segments": [
+  {
+   "shot": "S1",
+   "a": 0,
+   "b": 78,
+   "t0": 0,
+   "t1": 78,
+   "line": "Closest to the Sun. Still freezing."
+  },
+  {
+   "shot": "S2",
+   "a": 78,
+   "b": 143,
+   "t0": 0,
+   "t1": 65,
+   "line": "In eleven days, Earth is nearest."
+  },
+  {
+   "shot": "S3",
+   "a": 143,
+   "b": 220,
+   "t0": 0,
+   "t1": 77,
+   "line": "Five million kilometres closer than July."
+  },
+  {
+   "shot": "S4",
+   "a": 220,
+   "b": 282,
+   "t0": 0,
+   "t1": 62,
+   "line": "Seven percent more sunlight, too."
+  },
+  {
+   "shot": "S5",
+   "a": 282,
+   "b": 369,
+   "t0": 0,
+   "t1": 87,
+   "line": "The third of January. Closest approach."
+  },
+  {
+   "shot": "S6",
+   "a": 369,
+   "b": 425,
+   "t0": 0,
+   "t1": 56,
+   "line": "Yet summer gets farthest Earth."
+  },
+  {
+   "shot": "S7",
+   "a": 425,
+   "b": 508,
+   "t0": 0,
+   "t1": 83,
+   "line": "Australia has summer. Same distance."
+  },
+  {
+   "shot": "S8",
+   "a": 508,
+   "b": 566,
+   "t0": 0,
+   "t1": 58,
+   "line": "Earth even moves fastest now."
+  },
+  {
+   "shot": "S9",
+   "a": 566,
+   "b": 624,
+   "t0": 0,
+   "t1": 58,
+   "line": "Winter becomes the shortest season."
+  },
+  {
+   "shot": "S10",
+   "a": 624,
+   "b": 675,
+   "t0": 0,
+   "t1": 51,
+   "line": "So why are you still freezing?"
+  },
+  {
+   "shot": "S11",
+   "a": 675,
+   "b": 751,
+   "t0": 0,
+   "t1": 76,
+   "line": "Seven percent more light. Still cold."
+  },
+  {
+   "shot": "S12",
+   "a": 751,
+   "b": 797,
+   "t0": 0,
+   "t1": 46,
+   "line": "The answer is one lean."
+  },
+  {
+   "shot": "S13",
+   "a": 797,
+   "b": 846,
+   "t0": 0,
+   "t1": 49,
+   "line": "Full story is in the film."
+  },
+  {
+   "shot": "S14",
+   "a": 846,
+   "b": 939,
+   "t0": 0,
+   "t1": 93,
+   "line": "Full film on the channel. Still freezing."
+  }
+ ],
+ "shots": [
+  {
+   "id": "S1",
+   "size": "medium",
+   "key": 48,
+   "len": 78,
+   "first": 0,
+   "line": "Closest to the Sun. Still freezing.",
+   "note": "ch0"
+  },
+  {
+   "id": "S2",
+   "size": "close",
+   "key": 40,
+   "len": 65,
+   "first": 78,
+   "line": "In eleven days, Earth is nearest.",
+   "note": "ch0"
+  },
+  {
+   "id": "S3",
+   "size": "wide",
+   "key": 48,
+   "len": 77,
+   "first": 143,
+   "line": "Five million kilometres closer than July.",
+   "note": "ch0"
+  },
+  {
+   "id": "S4",
+   "size": "medium",
+   "key": 38,
+   "len": 62,
+   "first": 220,
+   "line": "Seven percent more sunlight, too.",
+   "note": "ch0"
+  },
+  {
+   "id": "S5",
+   "size": "close",
+   "key": 54,
+   "len": 87,
+   "first": 282,
+   "line": "The third of January. Closest approach.",
+   "note": "ch0"
+  },
+  {
+   "id": "S6",
+   "size": "insert",
+   "key": 35,
+   "len": 56,
+   "first": 369,
+   "line": "Yet summer gets farthest Earth.",
+   "note": "ch0"
+  },
+  {
+   "id": "S7",
+   "size": "medium",
+   "key": 51,
+   "len": 83,
+   "first": 425,
+   "line": "Australia has summer. Same distance.",
+   "note": "ch0"
+  },
+  {
+   "id": "S8",
+   "size": "wide",
+   "key": 36,
+   "len": 58,
+   "first": 508,
+   "line": "Earth even moves fastest now.",
+   "note": "ch0"
+  },
+  {
+   "id": "S9",
+   "size": "close",
+   "key": 36,
+   "len": 58,
+   "first": 566,
+   "line": "Winter becomes the shortest season.",
+   "note": "ch0"
+  },
+  {
+   "id": "S10",
+   "size": "medium",
+   "key": 32,
+   "len": 51,
+   "first": 624,
+   "line": "So why are you still freezing?",
+   "note": "ch0"
+  },
+  {
+   "id": "S11",
+   "size": "medium",
+   "key": 47,
+   "len": 76,
+   "first": 675,
+   "line": "Seven percent more light. Still cold.",
+   "note": "ch0"
+  },
+  {
+   "id": "S12",
+   "size": "close",
+   "key": 29,
+   "len": 46,
+   "first": 751,
+   "line": "The answer is one lean.",
+   "note": "ch0"
+  },
+  {
+   "id": "S13",
+   "size": "wide",
+   "key": 30,
+   "len": 49,
+   "first": 797,
+   "line": "Full story is in the film.",
+   "note": "ch0"
+  },
+  {
+   "id": "S14",
+   "size": "medium",
+   "key": 58,
+   "len": 93,
+   "first": 846,
+   "line": "Full film on the channel. Still freezing.",
+   "note": "ch0"
+  }
+ ],
+ "fx": [],
+ "audio": {
+  "voice": "closest5/short-voice.wav",
+  "sfx": "closest5/short-sfx.wav",
+  "music": "closest5/short-music.wav",
+  "voiceVol": 1,
+  "sfxVol": 1,
+  "musicVol": 1
+ }
+}
