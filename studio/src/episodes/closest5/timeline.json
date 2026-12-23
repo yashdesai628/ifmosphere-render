@@ -1,0 +1,2491 @@
+{
+ "slug": "closest5",
+ "title": "WHAT IF YOU MOVED 5 MILLION KM CLOSER?",
+ "fps": 30,
+ "total": 12258,
+ "segments": [
+  {
+   "shot": "S1",
+   "a": 0,
+   "b": 88,
+   "t0": 0,
+   "t1": 88,
+   "line": "In eleven days, you will be closest to the Sun."
+  },
+  {
+   "shot": "S2",
+   "a": 88,
+   "b": 135,
+   "t0": 0,
+   "t1": 47,
+   "line": "You will still be freezing."
+  },
+  {
+   "shot": "S3",
+   "a": 135,
+   "b": 216,
+   "t0": 0,
+   "t1": 81,
+   "line": "Five million kilometres closer than July."
+  },
+  {
+   "shot": "S4",
+   "a": 216,
+   "b": 282,
+   "t0": 0,
+   "t1": 66,
+   "line": "Seven percent more sunlight, too."
+  },
+  {
+   "shot": "S5",
+   "a": 282,
+   "b": 373,
+   "t0": 0,
+   "t1": 91,
+   "line": "Closest to the Sun. In your coldest weeks."
+  },
+  {
+   "shot": "S6",
+   "a": 373,
+   "b": 458,
+   "t0": 0,
+   "t1": 85,
+   "line": "That sounds backwards. It is backwards."
+  },
+  {
+   "shot": "S7",
+   "a": 458,
+   "b": 531,
+   "t0": 0,
+   "t1": 73,
+   "line": "Summer gets the farthest Earth of the year."
+  },
+  {
+   "shot": "S8",
+   "a": 531,
+   "b": 612,
+   "t0": 0,
+   "t1": 81,
+   "line": "Winter gets the closest. And the cold."
+  },
+  {
+   "shot": "S9",
+   "a": 612,
+   "b": 659,
+   "t0": 0,
+   "t1": 47,
+   "line": "So who stole the warmth?"
+  },
+  {
+   "shot": "S10",
+   "a": 659,
+   "b": 738,
+   "t0": 0,
+   "t1": 79,
+   "line": "Stay with me. The answer is a lean."
+  },
+  {
+   "shot": "S11",
+   "a": 738,
+   "b": 800,
+   "t0": 0,
+   "t1": 62,
+   "line": "And a race Earth is about to win."
+  },
+  {
+   "shot": "S12",
+   "a": 800,
+   "b": 876,
+   "t0": 0,
+   "t1": 76,
+   "line": "Your fastest, closest, coldest weeks. Together."
+  },
+  {
+   "shot": "S12",
+   "a": 876,
+   "b": 952,
+   "t0": 76,
+   "t1": 152,
+   "line": "Your fastest, closest, coldest weeks. Together."
+  },
+  {
+   "shot": "S13",
+   "a": 952,
+   "b": 1050,
+   "t0": 0,
+   "t1": 98,
+   "line": "First, the date. The third of January."
+  },
+  {
+   "shot": "S14",
+   "a": 1050,
+   "b": 1142,
+   "t0": 0,
+   "t1": 92,
+   "line": "About half past two in the morning, UK time."
+  },
+  {
+   "shot": "S15",
+   "a": 1142,
+   "b": 1241,
+   "t0": 0,
+   "t1": 99,
+   "line": "Earth reaches perihelion. Its closest point."
+  },
+  {
+   "shot": "S16",
+   "a": 1241,
+   "b": 1332,
+   "t0": 0,
+   "t1": 91,
+   "line": "Peri means near. Helios means Sun."
+  },
+  {
+   "shot": "S17",
+   "a": 1332,
+   "b": 1418,
+   "t0": 0,
+   "t1": 86,
+   "line": "One hundred forty seven million kilometres away."
+  },
+  {
+   "shot": "S18",
+   "a": 1418,
+   "b": 1489,
+   "t0": 0,
+   "t1": 71,
+   "line": "That is the nearest the Sun gets all year."
+  },
+  {
+   "shot": "S19",
+   "a": 1489,
+   "b": 1566,
+   "t0": 0,
+   "t1": 77,
+   "line": "Eleven days from now. Counting down."
+  },
+  {
+   "shot": "S20",
+   "a": 1566,
+   "b": 1660,
+   "t0": 0,
+   "t1": 94,
+   "line": "Christmas, New Year, then closest approach."
+  },
+  {
+   "shot": "S21",
+   "a": 1660,
+   "b": 1774,
+   "t0": 0,
+   "t1": 114,
+   "line": "No fireball. No heatwave. Just geometry."
+  },
+  {
+   "shot": "S22",
+   "a": 1774,
+   "b": 1853,
+   "t0": 0,
+   "t1": 79,
+   "line": "The Sun will look almost exactly the same."
+  },
+  {
+   "shot": "S23",
+   "a": 1853,
+   "b": 1948,
+   "t0": 0,
+   "t1": 95,
+   "line": "Almost. Look closer, and it changes."
+  },
+  {
+   "shot": "S24",
+   "a": 1948,
+   "b": 2019,
+   "t0": 0,
+   "t1": 71,
+   "line": "Bigger disc. Stronger light. Faster Earth."
+  },
+  {
+   "shot": "S24",
+   "a": 2019,
+   "b": 2091,
+   "t0": 71,
+   "t1": 143,
+   "line": "Bigger disc. Stronger light. Faster Earth."
+  },
+  {
+   "shot": "S25",
+   "a": 2091,
+   "b": 2180,
+   "t0": 0,
+   "t1": 89,
+   "line": "Now the gap. Five million kilometres."
+  },
+  {
+   "shot": "S26",
+   "a": 2180,
+   "b": 2269,
+   "t0": 0,
+   "t1": 89,
+   "line": "July takes Earth to one hundred fifty two million."
+  },
+  {
+   "shot": "S27",
+   "a": 2269,
+   "b": 2358,
+   "t0": 0,
+   "t1": 89,
+   "line": "January brings it to one hundred forty seven."
+  },
+  {
+   "shot": "S28",
+   "a": 2358,
+   "b": 2453,
+   "t0": 0,
+   "t1": 95,
+   "line": "Same planet. Same Sun. Different distance."
+  },
+  {
+   "shot": "S29",
+   "a": 2453,
+   "b": 2524,
+   "t0": 0,
+   "t1": 71,
+   "line": "Five million kilometres is not small."
+  },
+  {
+   "shot": "S30",
+   "a": 2524,
+   "b": 2610,
+   "t0": 0,
+   "t1": 86,
+   "line": "It is thirteen trips to the Moon, roughly."
+  },
+  {
+   "shot": "S31",
+   "a": 2610,
+   "b": 2682,
+   "t0": 0,
+   "t1": 72,
+   "line": "Stacked end to end, in empty space."
+  },
+  {
+   "shot": "S32",
+   "a": 2682,
+   "b": 2761,
+   "t0": 0,
+   "t1": 79,
+   "line": "Yet against the whole distance, it is tiny."
+  },
+  {
+   "shot": "S33",
+   "a": 2761,
+   "b": 2850,
+   "t0": 0,
+   "t1": 89,
+   "line": "About three percent closer. That is all."
+  },
+  {
+   "shot": "S34",
+   "a": 2850,
+   "b": 2935,
+   "t0": 0,
+   "t1": 85,
+   "line": "Earth's orbit is nearly a perfect circle."
+  },
+  {
+   "shot": "S35",
+   "a": 2935,
+   "b": 3003,
+   "t0": 0,
+   "t1": 68,
+   "line": "Drawn to scale, you could not tell."
+  },
+  {
+   "shot": "S36",
+   "a": 3003,
+   "b": 3100,
+   "t0": 0,
+   "t1": 97,
+   "line": "But three percent is enough to measure."
+  },
+  {
+   "shot": "S37",
+   "a": 3100,
+   "b": 3188,
+   "t0": 0,
+   "t1": 88,
+   "line": "Light spreads as it travels. Always thinning."
+  },
+  {
+   "shot": "S38",
+   "a": 3188,
+   "b": 3261,
+   "t0": 0,
+   "t1": 73,
+   "line": "Move closer, and the thinning slows."
+  },
+  {
+   "shot": "S39",
+   "a": 3261,
+   "b": 3354,
+   "t0": 0,
+   "t1": 93,
+   "line": "Three percent closer means seven percent stronger."
+  },
+  {
+   "shot": "S40",
+   "a": 3354,
+   "b": 3431,
+   "t0": 0,
+   "t1": 77,
+   "line": "Seven percent more sunlight reaches Earth."
+  },
+  {
+   "shot": "S41",
+   "a": 3431,
+   "b": 3508,
+   "t0": 0,
+   "t1": 77,
+   "line": "In January. In the middle of winter."
+  },
+  {
+   "shot": "S42",
+   "a": 3508,
+   "b": 3574,
+   "t0": 0,
+   "t1": 66,
+   "line": "The Sun's disc grows a little, too."
+  },
+  {
+   "shot": "S43",
+   "a": 3574,
+   "b": 3642,
+   "t0": 0,
+   "t1": 68,
+   "line": "Over three percent wider than in July."
+  },
+  {
+   "shot": "S44",
+   "a": 3642,
+   "b": 3717,
+   "t0": 0,
+   "t1": 75,
+   "line": "Its light arrives a touch sooner, as well."
+  },
+  {
+   "shot": "S45",
+   "a": 3717,
+   "b": 3799,
+   "t0": 0,
+   "t1": 82,
+   "line": "About eight minutes, eleven seconds of travel."
+  },
+  {
+   "shot": "S46",
+   "a": 3799,
+   "b": 3895,
+   "t0": 0,
+   "t1": 96,
+   "line": "Stronger light. Bigger Sun. Sooner arrival."
+  },
+  {
+   "shot": "S47",
+   "a": 3895,
+   "b": 3987,
+   "t0": 0,
+   "t1": 92,
+   "line": "Everything says warmer. Your coat disagrees."
+  },
+  {
+   "shot": "S48",
+   "a": 3987,
+   "b": 4091,
+   "t0": 0,
+   "t1": 104,
+   "line": "Because distance is not running your seasons."
+  },
+  {
+   "shot": "S49",
+   "a": 4091,
+   "b": 4190,
+   "t0": 0,
+   "t1": 99,
+   "line": "Earth leans. Twenty three point four degrees."
+  },
+  {
+   "shot": "S50",
+   "a": 4190,
+   "b": 4256,
+   "t0": 0,
+   "t1": 66,
+   "line": "That lean never flips during the year."
+  },
+  {
+   "shot": "S51",
+   "a": 4256,
+   "b": 4331,
+   "t0": 0,
+   "t1": 75,
+   "line": "In January, your half leans away."
+  },
+  {
+   "shot": "S52",
+   "a": 4331,
+   "b": 4415,
+   "t0": 0,
+   "t1": 84,
+   "line": "The Sun stays low. Days stay short."
+  },
+  {
+   "shot": "S53",
+   "a": 4415,
+   "b": 4491,
+   "t0": 0,
+   "t1": 76,
+   "line": "Low sunlight spreads thin over the ground."
+  },
+  {
+   "shot": "S54",
+   "a": 4491,
+   "b": 4562,
+   "t0": 0,
+   "t1": 71,
+   "line": "Like a torch aimed almost sideways."
+  },
+  {
+   "shot": "S55",
+   "a": 4562,
+   "b": 4672,
+   "t0": 0,
+   "t1": 110,
+   "line": "Same beam. Longer patch. Weaker warmth."
+  },
+  {
+   "shot": "S56",
+   "a": 4672,
+   "b": 4749,
+   "t0": 0,
+   "t1": 77,
+   "line": "Tilt swings your sunlight by roughly half."
+  },
+  {
+   "shot": "S57",
+   "a": 4749,
+   "b": 4847,
+   "t0": 0,
+   "t1": 98,
+   "line": "Distance adds seven percent. Tilt decides."
+  },
+  {
+   "shot": "S58",
+   "a": 4847,
+   "b": 4919,
+   "t0": 0,
+   "t1": 72,
+   "line": "That is why closest still means cold."
+  },
+  {
+   "shot": "S59",
+   "a": 4919,
+   "b": 5015,
+   "t0": 0,
+   "t1": 96,
+   "line": "The lean beats the distance. Every January."
+  },
+  {
+   "shot": "S60",
+   "a": 5015,
+   "b": 5130,
+   "t0": 0,
+   "t1": 115,
+   "line": "But wait. Someone else gets your sunlight."
+  },
+  {
+   "shot": "S61",
+   "a": 5130,
+   "b": 5197,
+   "t0": 0,
+   "t1": 67,
+   "line": "Australia is in summer right now."
+  },
+  {
+   "shot": "S62",
+   "a": 5197,
+   "b": 5312,
+   "t0": 0,
+   "t1": 115,
+   "line": "Argentina too. Same Earth. Same distance."
+  },
+  {
+   "shot": "S63",
+   "a": 5312,
+   "b": 5389,
+   "t0": 0,
+   "t1": 77,
+   "line": "One planet cannot be close and far."
+  },
+  {
+   "shot": "S64",
+   "a": 5389,
+   "b": 5482,
+   "t0": 0,
+   "t1": 93,
+   "line": "So distance cannot explain opposite seasons."
+  },
+  {
+   "shot": "S65",
+   "a": 5482,
+   "b": 5535,
+   "t0": 0,
+   "t1": 53,
+   "line": "The southern half leans toward the Sun."
+  },
+  {
+   "shot": "S66",
+   "a": 5535,
+   "b": 5624,
+   "t0": 0,
+   "t1": 89,
+   "line": "High Sun. Long days. Summer heat."
+  },
+  {
+   "shot": "S67",
+   "a": 5624,
+   "b": 5700,
+   "t0": 0,
+   "t1": 76,
+   "line": "Your half leans away. Winter bites."
+  },
+  {
+   "shot": "S68",
+   "a": 5700,
+   "b": 5809,
+   "t0": 0,
+   "t1": 109,
+   "line": "Same five million kilometres. Opposite worlds."
+  },
+  {
+   "shot": "S69",
+   "a": 5809,
+   "b": 5881,
+   "t0": 0,
+   "t1": 72,
+   "line": "And the south gets the stronger sunlight."
+  },
+  {
+   "shot": "S70",
+   "a": 5881,
+   "b": 5965,
+   "t0": 0,
+   "t1": 84,
+   "line": "Southern summers receive that seven percent."
+  },
+  {
+   "shot": "S71",
+   "a": 5965,
+   "b": 6050,
+   "t0": 0,
+   "t1": 85,
+   "line": "Northern summers get the weaker, farther Sun."
+  },
+  {
+   "shot": "S72",
+   "a": 6050,
+   "b": 6168,
+   "t0": 0,
+   "t1": 118,
+   "line": "Yet your July still wins. Because tilt."
+  },
+  {
+   "shot": "S73",
+   "a": 6168,
+   "b": 6276,
+   "t0": 0,
+   "t1": 108,
+   "line": "Closest approach does something else. It speeds Earth."
+  },
+  {
+   "shot": "S74",
+   "a": 6276,
+   "b": 6345,
+   "t0": 0,
+   "t1": 69,
+   "line": "Gravity pulls harder when you are nearer."
+  },
+  {
+   "shot": "S75",
+   "a": 6345,
+   "b": 6420,
+   "t0": 0,
+   "t1": 75,
+   "line": "Earth falls around the Sun, faster."
+  },
+  {
+   "shot": "S76",
+   "a": 6420,
+   "b": 6506,
+   "t0": 0,
+   "t1": 86,
+   "line": "Thirty point three kilometres every second."
+  },
+  {
+   "shot": "S77",
+   "a": 6506,
+   "b": 6588,
+   "t0": 0,
+   "t1": 82,
+   "line": "In July, nearer twenty nine point three."
+  },
+  {
+   "shot": "S78",
+   "a": 6588,
+   "b": 6662,
+   "t0": 0,
+   "t1": 74,
+   "line": "About a kilometre per second faster."
+  },
+  {
+   "shot": "S79",
+   "a": 6662,
+   "b": 6740,
+   "t0": 0,
+   "t1": 78,
+   "line": "Kepler noticed this pattern centuries ago."
+  },
+  {
+   "shot": "S80",
+   "a": 6740,
+   "b": 6859,
+   "t0": 0,
+   "t1": 119,
+   "line": "Near the Sun, planets hurry. Far away, linger."
+  },
+  {
+   "shot": "S81",
+   "a": 6859,
+   "b": 6927,
+   "t0": 0,
+   "t1": 68,
+   "line": "You are riding the fastest stretch now."
+  },
+  {
+   "shot": "S82",
+   "a": 6927,
+   "b": 7025,
+   "t0": 0,
+   "t1": 98,
+   "line": "No wind. No shake. Just speed."
+  },
+  {
+   "shot": "S83",
+   "a": 7025,
+   "b": 7098,
+   "t0": 0,
+   "t1": 73,
+   "line": "And speed quietly edits your calendar."
+  },
+  {
+   "shot": "S84",
+   "a": 7098,
+   "b": 7192,
+   "t0": 0,
+   "t1": 94,
+   "line": "It makes winter the shortest season."
+  },
+  {
+   "shot": "S85",
+   "a": 7192,
+   "b": 7271,
+   "t0": 0,
+   "t1": 79,
+   "line": "Northern winter lasts about eighty nine days."
+  },
+  {
+   "shot": "S86",
+   "a": 7271,
+   "b": 7368,
+   "t0": 0,
+   "t1": 97,
+   "line": "Solstice to equinox. Done, fast."
+  },
+  {
+   "shot": "S87",
+   "a": 7368,
+   "b": 7444,
+   "t0": 0,
+   "t1": 76,
+   "line": "Northern summer lasts nearly ninety four."
+  },
+  {
+   "shot": "S88",
+   "a": 7444,
+   "b": 7514,
+   "t0": 0,
+   "t1": 70,
+   "line": "Spring takes about ninety three days."
+  },
+  {
+   "shot": "S89",
+   "a": 7514,
+   "b": 7607,
+   "t0": 0,
+   "t1": 93,
+   "line": "Autumn, about ninety. Winter wins shortest."
+  },
+  {
+   "shot": "S90",
+   "a": 7607,
+   "b": 7682,
+   "t0": 0,
+   "t1": 75,
+   "line": "Summer gets almost five extra days."
+  },
+  {
+   "shot": "S91",
+   "a": 7682,
+   "b": 7749,
+   "t0": 0,
+   "t1": 67,
+   "line": "Because Earth dawdles far from the Sun."
+  },
+  {
+   "shot": "S92",
+   "a": 7749,
+   "b": 7809,
+   "t0": 0,
+   "t1": 60,
+   "line": "And hurries through your coldest weeks."
+  },
+  {
+   "shot": "S93",
+   "a": 7809,
+   "b": 7899,
+   "t0": 0,
+   "t1": 90,
+   "line": "Cold, but brief. That is the trade."
+  },
+  {
+   "shot": "S94",
+   "a": 7899,
+   "b": 7962,
+   "t0": 0,
+   "t1": 63,
+   "line": "The south gets the opposite bargain."
+  },
+  {
+   "shot": "S95",
+   "a": 7962,
+   "b": 8082,
+   "t0": 0,
+   "t1": 120,
+   "line": "Short, stronger summers. Long, weaker winters."
+  },
+  {
+   "shot": "S96",
+   "a": 8082,
+   "b": 8213,
+   "t0": 0,
+   "t1": 131,
+   "line": "Same orbit. Two calendars. One lean."
+  },
+  {
+   "shot": "S97",
+   "a": 8213,
+   "b": 8278,
+   "t0": 0,
+   "t1": 65,
+   "line": "What if Earth moved much closer still?"
+  },
+  {
+   "shot": "S98",
+   "a": 8278,
+   "b": 8354,
+   "t0": 0,
+   "t1": 76,
+   "line": "Half the distance means four times the light."
+  },
+  {
+   "shot": "S99",
+   "a": 8354,
+   "b": 8416,
+   "t0": 0,
+   "t1": 62,
+   "line": "That is the inverse square rule."
+  },
+  {
+   "shot": "S100",
+   "a": 8416,
+   "b": 8497,
+   "t0": 0,
+   "t1": 81,
+   "line": "Oceans would feel it. Ice would surrender."
+  },
+  {
+   "shot": "S101",
+   "a": 8497,
+   "b": 8576,
+   "t0": 0,
+   "t1": 79,
+   "line": "But five million kilometres is not half."
+  },
+  {
+   "shot": "S102",
+   "a": 8576,
+   "b": 8679,
+   "t0": 0,
+   "t1": 103,
+   "line": "It is a nudge. Seven percent, not fourfold."
+  },
+  {
+   "shot": "S103",
+   "a": 8679,
+   "b": 8748,
+   "t0": 0,
+   "t1": 69,
+   "line": "What if the orbit stretched far wider?"
+  },
+  {
+   "shot": "S104",
+   "a": 8748,
+   "b": 8815,
+   "t0": 0,
+   "t1": 67,
+   "line": "Then distance could rival the tilt."
+  },
+  {
+   "shot": "S105",
+   "a": 8815,
+   "b": 8880,
+   "t0": 0,
+   "t1": 65,
+   "line": "Seasons could flip with the calendar."
+  },
+  {
+   "shot": "S106",
+   "a": 8880,
+   "b": 8980,
+   "t0": 0,
+   "t1": 100,
+   "line": "Both hemispheres, summer together. Then winter."
+  },
+  {
+   "shot": "S107",
+   "a": 8980,
+   "b": 9059,
+   "t0": 0,
+   "t1": 79,
+   "line": "Our orbit is too round for that drama."
+  },
+  {
+   "shot": "S108",
+   "a": 9059,
+   "b": 9133,
+   "t0": 0,
+   "t1": 74,
+   "line": "Nearly circular. Nearly fair. Still strange."
+  },
+  {
+   "shot": "S108",
+   "a": 9133,
+   "b": 9208,
+   "t0": 74,
+   "t1": 149,
+   "line": "Nearly circular. Nearly fair. Still strange."
+  },
+  {
+   "shot": "S109",
+   "a": 9208,
+   "b": 9263,
+   "t0": 0,
+   "t1": 55,
+   "line": "What if Earth had no lean at all?"
+  },
+  {
+   "shot": "S110",
+   "a": 9263,
+   "b": 9375,
+   "t0": 0,
+   "t1": 112,
+   "line": "No seasons. No solstice. No shortest day."
+  },
+  {
+   "shot": "S111",
+   "a": 9375,
+   "b": 9445,
+   "t0": 0,
+   "t1": 70,
+   "line": "Then distance would whisper the only rhythm."
+  },
+  {
+   "shot": "S112",
+   "a": 9445,
+   "b": 9549,
+   "t0": 0,
+   "t1": 104,
+   "line": "Seven percent stronger in January. Worldwide."
+  },
+  {
+   "shot": "S113",
+   "a": 9549,
+   "b": 9634,
+   "t0": 0,
+   "t1": 85,
+   "line": "A gentle global summer, every January."
+  },
+  {
+   "shot": "S114",
+   "a": 9634,
+   "b": 9712,
+   "t0": 0,
+   "t1": 78,
+   "line": "A gentle global winter, every July."
+  },
+  {
+   "shot": "S115",
+   "a": 9712,
+   "b": 9803,
+   "t0": 0,
+   "t1": 91,
+   "line": "No snow season. No long June evenings."
+  },
+  {
+   "shot": "S116",
+   "a": 9803,
+   "b": 9874,
+   "t0": 0,
+   "t1": 71,
+   "line": "The lean that freezes you also gifts summer."
+  },
+  {
+   "shot": "S117",
+   "a": 9874,
+   "b": 9956,
+   "t0": 0,
+   "t1": 82,
+   "line": "Long light. High Sun. Warm ground."
+  },
+  {
+   "shot": "S118",
+   "a": 9956,
+   "b": 10015,
+   "t0": 0,
+   "t1": 59,
+   "line": "You do not get one without the other."
+  },
+  {
+   "shot": "S119",
+   "a": 10015,
+   "b": 10081,
+   "t0": 0,
+   "t1": 66,
+   "line": "Closest in winter is the price tag."
+  },
+  {
+   "shot": "S120",
+   "a": 10081,
+   "b": 10211,
+   "t0": 0,
+   "t1": 130,
+   "line": "Five million kilometres closer. Still shivering."
+  },
+  {
+   "shot": "S121",
+   "a": 10211,
+   "b": 10297,
+   "t0": 0,
+   "t1": 86,
+   "line": "So here is your countdown. Eleven days."
+  },
+  {
+   "shot": "S122",
+   "a": 10297,
+   "b": 10392,
+   "t0": 0,
+   "t1": 95,
+   "line": "The third of January. Closest approach."
+  },
+  {
+   "shot": "S123",
+   "a": 10392,
+   "b": 10485,
+   "t0": 0,
+   "t1": 93,
+   "line": "Earth at its fastest. Sun at its biggest."
+  },
+  {
+   "shot": "S124",
+   "a": 10485,
+   "b": 10582,
+   "t0": 0,
+   "t1": 97,
+   "line": "Sunlight at its strongest. Coat still on."
+  },
+  {
+   "shot": "S125",
+   "a": 10582,
+   "b": 10676,
+   "t0": 0,
+   "t1": 94,
+   "line": "Watch the Sun, safely, with proper filters."
+  },
+  {
+   "shot": "S126",
+   "a": 10676,
+   "b": 10755,
+   "t0": 0,
+   "t1": 79,
+   "line": "Never stare at it. Not even in winter."
+  },
+  {
+   "shot": "S127",
+   "a": 10755,
+   "b": 10833,
+   "t0": 0,
+   "t1": 78,
+   "line": "Its disc is over three percent wider."
+  },
+  {
+   "shot": "S128",
+   "a": 10833,
+   "b": 10903,
+   "t0": 0,
+   "t1": 70,
+   "line": "Its light is seven percent stronger."
+  },
+  {
+   "shot": "S129",
+   "a": 10903,
+   "b": 10972,
+   "t0": 0,
+   "t1": 69,
+   "line": "And your winter is already the shortest."
+  },
+  {
+   "shot": "S130",
+   "a": 10972,
+   "b": 11062,
+   "t0": 0,
+   "t1": 90,
+   "line": "Hurrying past, at thirty kilometres a second."
+  },
+  {
+   "shot": "S131",
+   "a": 11062,
+   "b": 11187,
+   "t0": 0,
+   "t1": 125,
+   "line": "Closest, fastest, strongest. Coldest, too."
+  },
+  {
+   "shot": "S132",
+   "a": 11187,
+   "b": 11305,
+   "t0": 0,
+   "t1": 118,
+   "line": "Four superlatives. One freezing morning."
+  },
+  {
+   "shot": "S133",
+   "a": 11305,
+   "b": 11375,
+   "t0": 0,
+   "t1": 70,
+   "line": "Would you trade the lean for steady seasons?"
+  },
+  {
+   "shot": "S134",
+   "a": 11375,
+   "b": 11471,
+   "t0": 0,
+   "t1": 96,
+   "line": "No winter freeze. No long summer evenings."
+  },
+  {
+   "shot": "S135",
+   "a": 11471,
+   "b": 11548,
+   "t0": 0,
+   "t1": 77,
+   "line": "Or keep the lean, and shiver closest?"
+  },
+  {
+   "shot": "S136",
+   "a": 11548,
+   "b": 11651,
+   "t0": 0,
+   "t1": 103,
+   "line": "Tell me in the comments. Lean, or no lean?"
+  },
+  {
+   "shot": "S137",
+   "a": 11651,
+   "b": 11725,
+   "t0": 0,
+   "t1": 74,
+   "line": "Tomorrow: what if the Sun switched off?"
+  },
+  {
+   "shot": "S138",
+   "a": 11725,
+   "b": 11828,
+   "t0": 0,
+   "t1": 103,
+   "line": "Not closer. Gone. For a whole week."
+  },
+  {
+   "shot": "S139",
+   "a": 11828,
+   "b": 11892,
+   "t0": 0,
+   "t1": 64,
+   "line": "How long would you actually survive?"
+  },
+  {
+   "shot": "S140",
+   "a": 11892,
+   "b": 11951,
+   "t0": 0,
+   "t1": 59,
+   "line": "Until then, count down with me."
+  },
+  {
+   "shot": "S141",
+   "a": 11951,
+   "b": 12016,
+   "t0": 0,
+   "t1": 65,
+   "line": "Eleven days to closest approach."
+  },
+  {
+   "shot": "S142",
+   "a": 12016,
+   "b": 12099,
+   "t0": 0,
+   "t1": 83,
+   "line": "Five million kilometres closer than July."
+  },
+  {
+   "shot": "S143",
+   "a": 12099,
+   "b": 12171,
+   "t0": 0,
+   "t1": 72,
+   "line": "Seven percent more sunlight overhead."
+  },
+  {
+   "shot": "S144",
+   "a": 12171,
+   "b": 12258,
+   "t0": 0,
+   "t1": 87,
+   "line": "And you will still need your coat."
+  }
+ ],
+ "shots": [
+  {
+   "id": "S1",
+   "size": "medium",
+   "key": 55,
+   "len": 88,
+   "first": 0,
+   "line": "In eleven days, you will be closest to the Sun.",
+   "note": "ch0"
+  },
+  {
+   "id": "S2",
+   "size": "close",
+   "key": 29,
+   "len": 47,
+   "first": 88,
+   "line": "You will still be freezing.",
+   "note": "ch0"
+  },
+  {
+   "id": "S3",
+   "size": "wide",
+   "key": 50,
+   "len": 81,
+   "first": 135,
+   "line": "Five million kilometres closer than July.",
+   "note": "ch0"
+  },
+  {
+   "id": "S4",
+   "size": "medium",
+   "key": 41,
+   "len": 66,
+   "first": 216,
+   "line": "Seven percent more sunlight, too.",
+   "note": "ch0"
+  },
+  {
+   "id": "S5",
+   "size": "close",
+   "key": 56,
+   "len": 91,
+   "first": 282,
+   "line": "Closest to the Sun. In your coldest weeks.",
+   "note": "ch0"
+  },
+  {
+   "id": "S6",
+   "size": "insert",
+   "key": 53,
+   "len": 85,
+   "first": 373,
+   "line": "That sounds backwards. It is backwards.",
+   "note": "ch0"
+  },
+  {
+   "id": "S7",
+   "size": "medium",
+   "key": 45,
+   "len": 73,
+   "first": 458,
+   "line": "Summer gets the farthest Earth of the year.",
+   "note": "ch0"
+  },
+  {
+   "id": "S8",
+   "size": "wide",
+   "key": 50,
+   "len": 81,
+   "first": 531,
+   "line": "Winter gets the closest. And the cold.",
+   "note": "ch0"
+  },
+  {
+   "id": "S9",
+   "size": "close",
+   "key": 29,
+   "len": 47,
+   "first": 612,
+   "line": "So who stole the warmth?",
+   "note": "ch0"
+  },
+  {
+   "id": "S10",
+   "size": "medium",
+   "key": 49,
+   "len": 79,
+   "first": 659,
+   "line": "Stay with me. The answer is a lean.",
+   "note": "ch0"
+  },
+  {
+   "id": "S11",
+   "size": "medium",
+   "key": 38,
+   "len": 62,
+   "first": 738,
+   "line": "And a race Earth is about to win.",
+   "note": "ch0"
+  },
+  {
+   "id": "S12",
+   "size": "close",
+   "key": 94,
+   "len": 152,
+   "first": 800,
+   "line": "Your fastest, closest, coldest weeks. Together.",
+   "note": "ch0"
+  },
+  {
+   "id": "S13",
+   "size": "wide",
+   "key": 61,
+   "len": 98,
+   "first": 952,
+   "line": "First, the date. The third of January.",
+   "note": "ch1"
+  },
+  {
+   "id": "S14",
+   "size": "medium",
+   "key": 57,
+   "len": 92,
+   "first": 1050,
+   "line": "About half past two in the morning, UK time.",
+   "note": "ch1"
+  },
+  {
+   "id": "S15",
+   "size": "close",
+   "key": 61,
+   "len": 99,
+   "first": 1142,
+   "line": "Earth reaches perihelion. Its closest point.",
+   "note": "ch1"
+  },
+  {
+   "id": "S16",
+   "size": "insert",
+   "key": 56,
+   "len": 91,
+   "first": 1241,
+   "line": "Peri means near. Helios means Sun.",
+   "note": "ch1"
+  },
+  {
+   "id": "S17",
+   "size": "medium",
+   "key": 53,
+   "len": 86,
+   "first": 1332,
+   "line": "One hundred forty seven million kilometres away.",
+   "note": "ch1"
+  },
+  {
+   "id": "S18",
+   "size": "wide",
+   "key": 44,
+   "len": 71,
+   "first": 1418,
+   "line": "That is the nearest the Sun gets all year.",
+   "note": "ch1"
+  },
+  {
+   "id": "S19",
+   "size": "close",
+   "key": 48,
+   "len": 77,
+   "first": 1489,
+   "line": "Eleven days from now. Counting down.",
+   "note": "ch1"
+  },
+  {
+   "id": "S20",
+   "size": "medium",
+   "key": 58,
+   "len": 94,
+   "first": 1566,
+   "line": "Christmas, New Year, then closest approach.",
+   "note": "ch1"
+  },
+  {
+   "id": "S21",
+   "size": "medium",
+   "key": 71,
+   "len": 114,
+   "first": 1660,
+   "line": "No fireball. No heatwave. Just geometry.",
+   "note": "ch1"
+  },
+  {
+   "id": "S22",
+   "size": "close",
+   "key": 49,
+   "len": 79,
+   "first": 1774,
+   "line": "The Sun will look almost exactly the same.",
+   "note": "ch1"
+  },
+  {
+   "id": "S23",
+   "size": "wide",
+   "key": 59,
+   "len": 95,
+   "first": 1853,
+   "line": "Almost. Look closer, and it changes.",
+   "note": "ch1"
+  },
+  {
+   "id": "S24",
+   "size": "medium",
+   "key": 89,
+   "len": 143,
+   "first": 1948,
+   "line": "Bigger disc. Stronger light. Faster Earth.",
+   "note": "ch1"
+  },
+  {
+   "id": "S25",
+   "size": "close",
+   "key": 55,
+   "len": 89,
+   "first": 2091,
+   "line": "Now the gap. Five million kilometres.",
+   "note": "ch2"
+  },
+  {
+   "id": "S26",
+   "size": "insert",
+   "key": 55,
+   "len": 89,
+   "first": 2180,
+   "line": "July takes Earth to one hundred fifty two million.",
+   "note": "ch2"
+  },
+  {
+   "id": "S27",
+   "size": "medium",
+   "key": 55,
+   "len": 89,
+   "first": 2269,
+   "line": "January brings it to one hundred forty seven.",
+   "note": "ch2"
+  },
+  {
+   "id": "S28",
+   "size": "wide",
+   "key": 59,
+   "len": 95,
+   "first": 2358,
+   "line": "Same planet. Same Sun. Different distance.",
+   "note": "ch2"
+  },
+  {
+   "id": "S29",
+   "size": "close",
+   "key": 44,
+   "len": 71,
+   "first": 2453,
+   "line": "Five million kilometres is not small.",
+   "note": "ch2"
+  },
+  {
+   "id": "S30",
+   "size": "medium",
+   "key": 53,
+   "len": 86,
+   "first": 2524,
+   "line": "It is thirteen trips to the Moon, roughly.",
+   "note": "ch2"
+  },
+  {
+   "id": "S31",
+   "size": "medium",
+   "key": 45,
+   "len": 72,
+   "first": 2610,
+   "line": "Stacked end to end, in empty space.",
+   "note": "ch2"
+  },
+  {
+   "id": "S32",
+   "size": "close",
+   "key": 49,
+   "len": 79,
+   "first": 2682,
+   "line": "Yet against the whole distance, it is tiny.",
+   "note": "ch2"
+  },
+  {
+   "id": "S33",
+   "size": "wide",
+   "key": 55,
+   "len": 89,
+   "first": 2761,
+   "line": "About three percent closer. That is all.",
+   "note": "ch2"
+  },
+  {
+   "id": "S34",
+   "size": "medium",
+   "key": 53,
+   "len": 85,
+   "first": 2850,
+   "line": "Earth's orbit is nearly a perfect circle.",
+   "note": "ch2"
+  },
+  {
+   "id": "S35",
+   "size": "close",
+   "key": 42,
+   "len": 68,
+   "first": 2935,
+   "line": "Drawn to scale, you could not tell.",
+   "note": "ch2"
+  },
+  {
+   "id": "S36",
+   "size": "insert",
+   "key": 60,
+   "len": 97,
+   "first": 3003,
+   "line": "But three percent is enough to measure.",
+   "note": "ch2"
+  },
+  {
+   "id": "S37",
+   "size": "medium",
+   "key": 55,
+   "len": 88,
+   "first": 3100,
+   "line": "Light spreads as it travels. Always thinning.",
+   "note": "ch3"
+  },
+  {
+   "id": "S38",
+   "size": "wide",
+   "key": 45,
+   "len": 73,
+   "first": 3188,
+   "line": "Move closer, and the thinning slows.",
+   "note": "ch3"
+  },
+  {
+   "id": "S39",
+   "size": "close",
+   "key": 58,
+   "len": 93,
+   "first": 3261,
+   "line": "Three percent closer means seven percent stronger.",
+   "note": "ch3"
+  },
+  {
+   "id": "S40",
+   "size": "medium",
+   "key": 48,
+   "len": 77,
+   "first": 3354,
+   "line": "Seven percent more sunlight reaches Earth.",
+   "note": "ch3"
+  },
+  {
+   "id": "S41",
+   "size": "medium",
+   "key": 48,
+   "len": 77,
+   "first": 3431,
+   "line": "In January. In the middle of winter.",
+   "note": "ch3"
+  },
+  {
+   "id": "S42",
+   "size": "close",
+   "key": 41,
+   "len": 66,
+   "first": 3508,
+   "line": "The Sun's disc grows a little, too.",
+   "note": "ch3"
+  },
+  {
+   "id": "S43",
+   "size": "wide",
+   "key": 42,
+   "len": 68,
+   "first": 3574,
+   "line": "Over three percent wider than in July.",
+   "note": "ch3"
+  },
+  {
+   "id": "S44",
+   "size": "medium",
+   "key": 46,
+   "len": 75,
+   "first": 3642,
+   "line": "Its light arrives a touch sooner, as well.",
+   "note": "ch3"
+  },
+  {
+   "id": "S45",
+   "size": "close",
+   "key": 51,
+   "len": 82,
+   "first": 3717,
+   "line": "About eight minutes, eleven seconds of travel.",
+   "note": "ch3"
+  },
+  {
+   "id": "S46",
+   "size": "insert",
+   "key": 60,
+   "len": 96,
+   "first": 3799,
+   "line": "Stronger light. Bigger Sun. Sooner arrival.",
+   "note": "ch3"
+  },
+  {
+   "id": "S47",
+   "size": "medium",
+   "key": 57,
+   "len": 92,
+   "first": 3895,
+   "line": "Everything says warmer. Your coat disagrees.",
+   "note": "ch3"
+  },
+  {
+   "id": "S48",
+   "size": "wide",
+   "key": 64,
+   "len": 104,
+   "first": 3987,
+   "line": "Because distance is not running your seasons.",
+   "note": "ch3"
+  },
+  {
+   "id": "S49",
+   "size": "close",
+   "key": 61,
+   "len": 99,
+   "first": 4091,
+   "line": "Earth leans. Twenty three point four degrees.",
+   "note": "ch4"
+  },
+  {
+   "id": "S50",
+   "size": "medium",
+   "key": 41,
+   "len": 66,
+   "first": 4190,
+   "line": "That lean never flips during the year.",
+   "note": "ch4"
+  },
+  {
+   "id": "S51",
+   "size": "medium",
+   "key": 46,
+   "len": 75,
+   "first": 4256,
+   "line": "In January, your half leans away.",
+   "note": "ch4"
+  },
+  {
+   "id": "S52",
+   "size": "close",
+   "key": 52,
+   "len": 84,
+   "first": 4331,
+   "line": "The Sun stays low. Days stay short.",
+   "note": "ch4"
+  },
+  {
+   "id": "S53",
+   "size": "wide",
+   "key": 47,
+   "len": 76,
+   "first": 4415,
+   "line": "Low sunlight spreads thin over the ground.",
+   "note": "ch4"
+  },
+  {
+   "id": "S54",
+   "size": "medium",
+   "key": 44,
+   "len": 71,
+   "first": 4491,
+   "line": "Like a torch aimed almost sideways.",
+   "note": "ch4"
+  },
+  {
+   "id": "S55",
+   "size": "close",
+   "key": 68,
+   "len": 110,
+   "first": 4562,
+   "line": "Same beam. Longer patch. Weaker warmth.",
+   "note": "ch4"
+  },
+  {
+   "id": "S56",
+   "size": "insert",
+   "key": 48,
+   "len": 77,
+   "first": 4672,
+   "line": "Tilt swings your sunlight by roughly half.",
+   "note": "ch4"
+  },
+  {
+   "id": "S57",
+   "size": "medium",
+   "key": 61,
+   "len": 98,
+   "first": 4749,
+   "line": "Distance adds seven percent. Tilt decides.",
+   "note": "ch4"
+  },
+  {
+   "id": "S58",
+   "size": "wide",
+   "key": 45,
+   "len": 72,
+   "first": 4847,
+   "line": "That is why closest still means cold.",
+   "note": "ch4"
+  },
+  {
+   "id": "S59",
+   "size": "close",
+   "key": 60,
+   "len": 96,
+   "first": 4919,
+   "line": "The lean beats the distance. Every January.",
+   "note": "ch4"
+  },
+  {
+   "id": "S60",
+   "size": "medium",
+   "key": 71,
+   "len": 115,
+   "first": 5015,
+   "line": "But wait. Someone else gets your sunlight.",
+   "note": "ch4"
+  },
+  {
+   "id": "S61",
+   "size": "medium",
+   "key": 42,
+   "len": 67,
+   "first": 5130,
+   "line": "Australia is in summer right now.",
+   "note": "ch5"
+  },
+  {
+   "id": "S62",
+   "size": "close",
+   "key": 71,
+   "len": 115,
+   "first": 5197,
+   "line": "Argentina too. Same Earth. Same distance.",
+   "note": "ch5"
+  },
+  {
+   "id": "S63",
+   "size": "wide",
+   "key": 48,
+   "len": 77,
+   "first": 5312,
+   "line": "One planet cannot be close and far.",
+   "note": "ch5"
+  },
+  {
+   "id": "S64",
+   "size": "medium",
+   "key": 58,
+   "len": 93,
+   "first": 5389,
+   "line": "So distance cannot explain opposite seasons.",
+   "note": "ch5"
+  },
+  {
+   "id": "S65",
+   "size": "close",
+   "key": 33,
+   "len": 53,
+   "first": 5482,
+   "line": "The southern half leans toward the Sun.",
+   "note": "ch5"
+  },
+  {
+   "id": "S66",
+   "size": "insert",
+   "key": 55,
+   "len": 89,
+   "first": 5535,
+   "line": "High Sun. Long days. Summer heat.",
+   "note": "ch5"
+  },
+  {
+   "id": "S67",
+   "size": "medium",
+   "key": 47,
+   "len": 76,
+   "first": 5624,
+   "line": "Your half leans away. Winter bites.",
+   "note": "ch5"
+  },
+  {
+   "id": "S68",
+   "size": "wide",
+   "key": 68,
+   "len": 109,
+   "first": 5700,
+   "line": "Same five million kilometres. Opposite worlds.",
+   "note": "ch5"
+  },
+  {
+   "id": "S69",
+   "size": "close",
+   "key": 45,
+   "len": 72,
+   "first": 5809,
+   "line": "And the south gets the stronger sunlight.",
+   "note": "ch5"
+  },
+  {
+   "id": "S70",
+   "size": "medium",
+   "key": 52,
+   "len": 84,
+   "first": 5881,
+   "line": "Southern summers receive that seven percent.",
+   "note": "ch5"
+  },
+  {
+   "id": "S71",
+   "size": "medium",
+   "key": 53,
+   "len": 85,
+   "first": 5965,
+   "line": "Northern summers get the weaker, farther Sun.",
+   "note": "ch5"
+  },
+  {
+   "id": "S72",
+   "size": "close",
+   "key": 73,
+   "len": 118,
+   "first": 6050,
+   "line": "Yet your July still wins. Because tilt.",
+   "note": "ch5"
+  },
+  {
+   "id": "S73",
+   "size": "wide",
+   "key": 67,
+   "len": 108,
+   "first": 6168,
+   "line": "Closest approach does something else. It speeds Earth.",
+   "note": "ch6"
+  },
+  {
+   "id": "S74",
+   "size": "medium",
+   "key": 43,
+   "len": 69,
+   "first": 6276,
+   "line": "Gravity pulls harder when you are nearer.",
+   "note": "ch6"
+  },
+  {
+   "id": "S75",
+   "size": "close",
+   "key": 46,
+   "len": 75,
+   "first": 6345,
+   "line": "Earth falls around the Sun, faster.",
+   "note": "ch6"
+  },
+  {
+   "id": "S76",
+   "size": "insert",
+   "key": 53,
+   "len": 86,
+   "first": 6420,
+   "line": "Thirty point three kilometres every second.",
+   "note": "ch6"
+  },
+  {
+   "id": "S77",
+   "size": "medium",
+   "key": 51,
+   "len": 82,
+   "first": 6506,
+   "line": "In July, nearer twenty nine point three.",
+   "note": "ch6"
+  },
+  {
+   "id": "S78",
+   "size": "wide",
+   "key": 46,
+   "len": 74,
+   "first": 6588,
+   "line": "About a kilometre per second faster.",
+   "note": "ch6"
+  },
+  {
+   "id": "S79",
+   "size": "close",
+   "key": 48,
+   "len": 78,
+   "first": 6662,
+   "line": "Kepler noticed this pattern centuries ago.",
+   "note": "ch6"
+  },
+  {
+   "id": "S80",
+   "size": "medium",
+   "key": 74,
+   "len": 119,
+   "first": 6740,
+   "line": "Near the Sun, planets hurry. Far away, linger.",
+   "note": "ch6"
+  },
+  {
+   "id": "S81",
+   "size": "medium",
+   "key": 42,
+   "len": 68,
+   "first": 6859,
+   "line": "You are riding the fastest stretch now.",
+   "note": "ch6"
+  },
+  {
+   "id": "S82",
+   "size": "close",
+   "key": 61,
+   "len": 98,
+   "first": 6927,
+   "line": "No wind. No shake. Just speed.",
+   "note": "ch6"
+  },
+  {
+   "id": "S83",
+   "size": "wide",
+   "key": 45,
+   "len": 73,
+   "first": 7025,
+   "line": "And speed quietly edits your calendar.",
+   "note": "ch6"
+  },
+  {
+   "id": "S84",
+   "size": "medium",
+   "key": 58,
+   "len": 94,
+   "first": 7098,
+   "line": "It makes winter the shortest season.",
+   "note": "ch6"
+  },
+  {
+   "id": "S85",
+   "size": "close",
+   "key": 49,
+   "len": 79,
+   "first": 7192,
+   "line": "Northern winter lasts about eighty nine days.",
+   "note": "ch7"
+  },
+  {
+   "id": "S86",
+   "size": "insert",
+   "key": 60,
+   "len": 97,
+   "first": 7271,
+   "line": "Solstice to equinox. Done, fast.",
+   "note": "ch7"
+  },
+  {
+   "id": "S87",
+   "size": "medium",
+   "key": 47,
+   "len": 76,
+   "first": 7368,
+   "line": "Northern summer lasts nearly ninety four.",
+   "note": "ch7"
+  },
+  {
+   "id": "S88",
+   "size": "wide",
+   "key": 43,
+   "len": 70,
+   "first": 7444,
+   "line": "Spring takes about ninety three days.",
+   "note": "ch7"
+  },
+  {
+   "id": "S89",
+   "size": "close",
+   "key": 58,
+   "len": 93,
+   "first": 7514,
+   "line": "Autumn, about ninety. Winter wins shortest.",
+   "note": "ch7"
+  },
+  {
+   "id": "S90",
+   "size": "medium",
+   "key": 46,
+   "len": 75,
+   "first": 7607,
+   "line": "Summer gets almost five extra days.",
+   "note": "ch7"
+  },
+  {
+   "id": "S91",
+   "size": "medium",
+   "key": 42,
+   "len": 67,
+   "first": 7682,
+   "line": "Because Earth dawdles far from the Sun.",
+   "note": "ch7"
+  },
+  {
+   "id": "S92",
+   "size": "close",
+   "key": 37,
+   "len": 60,
+   "first": 7749,
+   "line": "And hurries through your coldest weeks.",
+   "note": "ch7"
+  },
+  {
+   "id": "S93",
+   "size": "wide",
+   "key": 56,
+   "len": 90,
+   "first": 7809,
+   "line": "Cold, but brief. That is the trade.",
+   "note": "ch7"
+  },
+  {
+   "id": "S94",
+   "size": "medium",
+   "key": 39,
+   "len": 63,
+   "first": 7899,
+   "line": "The south gets the opposite bargain.",
+   "note": "ch7"
+  },
+  {
+   "id": "S95",
+   "size": "close",
+   "key": 74,
+   "len": 120,
+   "first": 7962,
+   "line": "Short, stronger summers. Long, weaker winters.",
+   "note": "ch7"
+  },
+  {
+   "id": "S96",
+   "size": "insert",
+   "key": 81,
+   "len": 131,
+   "first": 8082,
+   "line": "Same orbit. Two calendars. One lean.",
+   "note": "ch7"
+  },
+  {
+   "id": "S97",
+   "size": "medium",
+   "key": 40,
+   "len": 65,
+   "first": 8213,
+   "line": "What if Earth moved much closer still?",
+   "note": "ch8"
+  },
+  {
+   "id": "S98",
+   "size": "wide",
+   "key": 47,
+   "len": 76,
+   "first": 8278,
+   "line": "Half the distance means four times the light.",
+   "note": "ch8"
+  },
+  {
+   "id": "S99",
+   "size": "close",
+   "key": 38,
+   "len": 62,
+   "first": 8354,
+   "line": "That is the inverse square rule.",
+   "note": "ch8"
+  },
+  {
+   "id": "S100",
+   "size": "medium",
+   "key": 50,
+   "len": 81,
+   "first": 8416,
+   "line": "Oceans would feel it. Ice would surrender.",
+   "note": "ch8"
+  },
+  {
+   "id": "S101",
+   "size": "medium",
+   "key": 49,
+   "len": 79,
+   "first": 8497,
+   "line": "But five million kilometres is not half.",
+   "note": "ch8"
+  },
+  {
+   "id": "S102",
+   "size": "close",
+   "key": 64,
+   "len": 103,
+   "first": 8576,
+   "line": "It is a nudge. Seven percent, not fourfold.",
+   "note": "ch8"
+  },
+  {
+   "id": "S103",
+   "size": "wide",
+   "key": 43,
+   "len": 69,
+   "first": 8679,
+   "line": "What if the orbit stretched far wider?",
+   "note": "ch8"
+  },
+  {
+   "id": "S104",
+   "size": "medium",
+   "key": 42,
+   "len": 67,
+   "first": 8748,
+   "line": "Then distance could rival the tilt.",
+   "note": "ch8"
+  },
+  {
+   "id": "S105",
+   "size": "close",
+   "key": 40,
+   "len": 65,
+   "first": 8815,
+   "line": "Seasons could flip with the calendar.",
+   "note": "ch8"
+  },
+  {
+   "id": "S106",
+   "size": "insert",
+   "key": 62,
+   "len": 100,
+   "first": 8880,
+   "line": "Both hemispheres, summer together. Then winter.",
+   "note": "ch8"
+  },
+  {
+   "id": "S107",
+   "size": "medium",
+   "key": 49,
+   "len": 79,
+   "first": 8980,
+   "line": "Our orbit is too round for that drama.",
+   "note": "ch8"
+  },
+  {
+   "id": "S108",
+   "size": "wide",
+   "key": 92,
+   "len": 149,
+   "first": 9059,
+   "line": "Nearly circular. Nearly fair. Still strange.",
+   "note": "ch8"
+  },
+  {
+   "id": "S109",
+   "size": "close",
+   "key": 34,
+   "len": 55,
+   "first": 9208,
+   "line": "What if Earth had no lean at all?",
+   "note": "ch9"
+  },
+  {
+   "id": "S110",
+   "size": "medium",
+   "key": 69,
+   "len": 112,
+   "first": 9263,
+   "line": "No seasons. No solstice. No shortest day.",
+   "note": "ch9"
+  },
+  {
+   "id": "S111",
+   "size": "medium",
+   "key": 43,
+   "len": 70,
+   "first": 9375,
+   "line": "Then distance would whisper the only rhythm.",
+   "note": "ch9"
+  },
+  {
+   "id": "S112",
+   "size": "close",
+   "key": 64,
+   "len": 104,
+   "first": 9445,
+   "line": "Seven percent stronger in January. Worldwide.",
+   "note": "ch9"
+  },
+  {
+   "id": "S113",
+   "size": "wide",
+   "key": 53,
+   "len": 85,
+   "first": 9549,
+   "line": "A gentle global summer, every January.",
+   "note": "ch9"
+  },
+  {
+   "id": "S114",
+   "size": "medium",
+   "key": 48,
+   "len": 78,
+   "first": 9634,
+   "line": "A gentle global winter, every July.",
+   "note": "ch9"
+  },
+  {
+   "id": "S115",
+   "size": "close",
+   "key": 56,
+   "len": 91,
+   "first": 9712,
+   "line": "No snow season. No long June evenings.",
+   "note": "ch9"
+  },
+  {
+   "id": "S116",
+   "size": "insert",
+   "key": 44,
+   "len": 71,
+   "first": 9803,
+   "line": "The lean that freezes you also gifts summer.",
+   "note": "ch9"
+  },
+  {
+   "id": "S117",
+   "size": "medium",
+   "key": 51,
+   "len": 82,
+   "first": 9874,
+   "line": "Long light. High Sun. Warm ground.",
+   "note": "ch9"
+  },
+  {
+   "id": "S118",
+   "size": "wide",
+   "key": 37,
+   "len": 59,
+   "first": 9956,
+   "line": "You do not get one without the other.",
+   "note": "ch9"
+  },
+  {
+   "id": "S119",
+   "size": "close",
+   "key": 41,
+   "len": 66,
+   "first": 10015,
+   "line": "Closest in winter is the price tag.",
+   "note": "ch9"
+  },
+  {
+   "id": "S120",
+   "size": "medium",
+   "key": 81,
+   "len": 130,
+   "first": 10081,
+   "line": "Five million kilometres closer. Still shivering.",
+   "note": "ch9"
+  },
+  {
+   "id": "S121",
+   "size": "medium",
+   "key": 53,
+   "len": 86,
+   "first": 10211,
+   "line": "So here is your countdown. Eleven days.",
+   "note": "ch10"
+  },
+  {
+   "id": "S122",
+   "size": "close",
+   "key": 59,
+   "len": 95,
+   "first": 10297,
+   "line": "The third of January. Closest approach.",
+   "note": "ch10"
+  },
+  {
+   "id": "S123",
+   "size": "wide",
+   "key": 58,
+   "len": 93,
+   "first": 10392,
+   "line": "Earth at its fastest. Sun at its biggest.",
+   "note": "ch10"
+  },
+  {
+   "id": "S124",
+   "size": "medium",
+   "key": 60,
+   "len": 97,
+   "first": 10485,
+   "line": "Sunlight at its strongest. Coat still on.",
+   "note": "ch10"
+  },
+  {
+   "id": "S125",
+   "size": "close",
+   "key": 58,
+   "len": 94,
+   "first": 10582,
+   "line": "Watch the Sun, safely, with proper filters.",
+   "note": "ch10"
+  },
+  {
+   "id": "S126",
+   "size": "insert",
+   "key": 49,
+   "len": 79,
+   "first": 10676,
+   "line": "Never stare at it. Not even in winter.",
+   "note": "ch10"
+  },
+  {
+   "id": "S127",
+   "size": "medium",
+   "key": 48,
+   "len": 78,
+   "first": 10755,
+   "line": "Its disc is over three percent wider.",
+   "note": "ch10"
+  },
+  {
+   "id": "S128",
+   "size": "wide",
+   "key": 43,
+   "len": 70,
+   "first": 10833,
+   "line": "Its light is seven percent stronger.",
+   "note": "ch10"
+  },
+  {
+   "id": "S129",
+   "size": "close",
+   "key": 43,
+   "len": 69,
+   "first": 10903,
+   "line": "And your winter is already the shortest.",
+   "note": "ch10"
+  },
+  {
+   "id": "S130",
+   "size": "medium",
+   "key": 56,
+   "len": 90,
+   "first": 10972,
+   "line": "Hurrying past, at thirty kilometres a second.",
+   "note": "ch10"
+  },
+  {
+   "id": "S131",
+   "size": "medium",
+   "key": 78,
+   "len": 125,
+   "first": 11062,
+   "line": "Closest, fastest, strongest. Coldest, too.",
+   "note": "ch10"
+  },
+  {
+   "id": "S132",
+   "size": "close",
+   "key": 73,
+   "len": 118,
+   "first": 11187,
+   "line": "Four superlatives. One freezing morning.",
+   "note": "ch10"
+  },
+  {
+   "id": "S133",
+   "size": "wide",
+   "key": 43,
+   "len": 70,
+   "first": 11305,
+   "line": "Would you trade the lean for steady seasons?",
+   "note": "ch11"
+  },
+  {
+   "id": "S134",
+   "size": "medium",
+   "key": 60,
+   "len": 96,
+   "first": 11375,
+   "line": "No winter freeze. No long summer evenings.",
+   "note": "ch11"
+  },
+  {
+   "id": "S135",
+   "size": "close",
+   "key": 48,
+   "len": 77,
+   "first": 11471,
+   "line": "Or keep the lean, and shiver closest?",
+   "note": "ch11"
+  },
+  {
+   "id": "S136",
+   "size": "insert",
+   "key": 64,
+   "len": 103,
+   "first": 11548,
+   "line": "Tell me in the comments. Lean, or no lean?",
+   "note": "ch11"
+  },
+  {
+   "id": "S137",
+   "size": "medium",
+   "key": 46,
+   "len": 74,
+   "first": 11651,
+   "line": "Tomorrow: what if the Sun switched off?",
+   "note": "ch11"
+  },
+  {
+   "id": "S138",
+   "size": "wide",
+   "key": 64,
+   "len": 103,
+   "first": 11725,
+   "line": "Not closer. Gone. For a whole week.",
+   "note": "ch11"
+  },
+  {
+   "id": "S139",
+   "size": "close",
+   "key": 40,
+   "len": 64,
+   "first": 11828,
+   "line": "How long would you actually survive?",
+   "note": "ch11"
+  },
+  {
+   "id": "S140",
+   "size": "medium",
+   "key": 37,
+   "len": 59,
+   "first": 11892,
+   "line": "Until then, count down with me.",
+   "note": "ch11"
+  },
+  {
+   "id": "S141",
+   "size": "medium",
+   "key": 40,
+   "len": 65,
+   "first": 11951,
+   "line": "Eleven days to closest approach.",
+   "note": "ch11"
+  },
+  {
+   "id": "S142",
+   "size": "close",
+   "key": 51,
+   "len": 83,
+   "first": 12016,
+   "line": "Five million kilometres closer than July.",
+   "note": "ch11"
+  },
+  {
+   "id": "S143",
+   "size": "wide",
+   "key": 45,
+   "len": 72,
+   "first": 12099,
+   "line": "Seven percent more sunlight overhead.",
+   "note": "ch11"
+  },
+  {
+   "id": "S144",
+   "size": "medium",
+   "key": 54,
+   "len": 87,
+   "first": 12171,
+   "line": "And you will still need your coat.",
+   "note": "ch11"
+  }
+ ],
+ "fx": [],
+ "audio": {
+  "voice": "closest5/voice.wav",
+  "sfx": "closest5/sfx.wav",
+  "music": "closest5/music.wav",
+  "voiceVol": 1,
+  "sfxVol": 1,
+  "musicVol": 1
+ }
+}
