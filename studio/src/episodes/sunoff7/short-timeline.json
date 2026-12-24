@@ -1,0 +1,257 @@
+{
+ "slug": "sunoff7",
+ "title": "WHAT IF YOU LOST THE SUN FOR 7 DAYS?",
+ "fps": 30,
+ "total": 912,
+ "segments": [
+  {
+   "shot": "S1",
+   "a": 0,
+   "b": 85,
+   "t0": 0,
+   "t1": 85,
+   "line": "The Sun switches off. Seven days."
+  },
+  {
+   "shot": "S2",
+   "a": 85,
+   "b": 139,
+   "t0": 0,
+   "t1": 54,
+   "line": "You get eight minutes of daylight."
+  },
+  {
+   "shot": "S3",
+   "a": 139,
+   "b": 210,
+   "t0": 0,
+   "t1": 71,
+   "line": "By day seven, below minus eighteen."
+  },
+  {
+   "shot": "S4",
+   "a": 210,
+   "b": 278,
+   "t0": 0,
+   "t1": 68,
+   "line": "Oceans start icing over completely."
+  },
+  {
+   "shot": "S5",
+   "a": 278,
+   "b": 350,
+   "t0": 0,
+   "t1": 72,
+   "line": "Stars at noon. Moon gone dark."
+  },
+  {
+   "shot": "S6",
+   "a": 350,
+   "b": 440,
+   "t0": 0,
+   "t1": 90,
+   "line": "Photosynthesis stops. Crops start dying."
+  },
+  {
+   "shot": "S7",
+   "a": 440,
+   "b": 485,
+   "t0": 0,
+   "t1": 45,
+   "line": "But you will not suffocate."
+  },
+  {
+   "shot": "S8",
+   "a": 485,
+   "b": 552,
+   "t0": 0,
+   "t1": 67,
+   "line": "Oxygen lasts thousands of years."
+  },
+  {
+   "shot": "S9",
+   "a": 552,
+   "b": 608,
+   "t0": 0,
+   "t1": 56,
+   "line": "The cold is the real killer."
+  },
+  {
+   "shot": "S10",
+   "a": 608,
+   "b": 673,
+   "t0": 0,
+   "t1": 65,
+   "line": "Ice caps protect the deep oceans."
+  },
+  {
+   "shot": "S11",
+   "a": 673,
+   "b": 728,
+   "t0": 0,
+   "t1": 55,
+   "line": "Then the Sun switches back on."
+  },
+  {
+   "shot": "S12",
+   "a": 728,
+   "b": 796,
+   "t0": 0,
+   "t1": 68,
+   "line": "Eight minutes later, light returns."
+  },
+  {
+   "shot": "S13",
+   "a": 796,
+   "b": 843,
+   "t0": 0,
+   "t1": 47,
+   "line": "Do you survive day seven?"
+  },
+  {
+   "shot": "S14",
+   "a": 843,
+   "b": 912,
+   "t0": 0,
+   "t1": 69,
+   "line": "Full story is in the film."
+  }
+ ],
+ "shots": [
+  {
+   "id": "S1",
+   "size": "medium",
+   "key": 53,
+   "len": 85,
+   "first": 0,
+   "line": "The Sun switches off. Seven days.",
+   "note": "ch0"
+  },
+  {
+   "id": "S2",
+   "size": "close",
+   "key": 33,
+   "len": 54,
+   "first": 85,
+   "line": "You get eight minutes of daylight.",
+   "note": "ch0"
+  },
+  {
+   "id": "S3",
+   "size": "wide",
+   "key": 44,
+   "len": 71,
+   "first": 139,
+   "line": "By day seven, below minus eighteen.",
+   "note": "ch0"
+  },
+  {
+   "id": "S4",
+   "size": "medium",
+   "key": 42,
+   "len": 68,
+   "first": 210,
+   "line": "Oceans start icing over completely.",
+   "note": "ch0"
+  },
+  {
+   "id": "S5",
+   "size": "close",
+   "key": 45,
+   "len": 72,
+   "first": 278,
+   "line": "Stars at noon. Moon gone dark.",
+   "note": "ch0"
+  },
+  {
+   "id": "S6",
+   "size": "insert",
+   "key": 56,
+   "len": 90,
+   "first": 350,
+   "line": "Photosynthesis stops. Crops start dying.",
+   "note": "ch0"
+  },
+  {
+   "id": "S7",
+   "size": "medium",
+   "key": 28,
+   "len": 45,
+   "first": 440,
+   "line": "But you will not suffocate.",
+   "note": "ch0"
+  },
+  {
+   "id": "S8",
+   "size": "wide",
+   "key": 42,
+   "len": 67,
+   "first": 485,
+   "line": "Oxygen lasts thousands of years.",
+   "note": "ch0"
+  },
+  {
+   "id": "S9",
+   "size": "close",
+   "key": 35,
+   "len": 56,
+   "first": 552,
+   "line": "The cold is the real killer.",
+   "note": "ch0"
+  },
+  {
+   "id": "S10",
+   "size": "medium",
+   "key": 40,
+   "len": 65,
+   "first": 608,
+   "line": "Ice caps protect the deep oceans.",
+   "note": "ch0"
+  },
+  {
+   "id": "S11",
+   "size": "medium",
+   "key": 34,
+   "len": 55,
+   "first": 673,
+   "line": "Then the Sun switches back on.",
+   "note": "ch0"
+  },
+  {
+   "id": "S12",
+   "size": "close",
+   "key": 42,
+   "len": 68,
+   "first": 728,
+   "line": "Eight minutes later, light returns.",
+   "note": "ch0"
+  },
+  {
+   "id": "S13",
+   "size": "wide",
+   "key": 29,
+   "len": 47,
+   "first": 796,
+   "line": "Do you survive day seven?",
+   "note": "ch0"
+  },
+  {
+   "id": "S14",
+   "size": "medium",
+   "key": 43,
+   "len": 69,
+   "first": 843,
+   "line": "Full story is in the film.",
+   "note": "ch0"
+  }
+ ],
+ "fx": [],
+ "audio": {
+  "voice": "sunoff7/short-voice.wav",
+  "sfx": "sunoff7/short-sfx.wav",
+  "music": "sunoff7/short-music.wav",
+  "voiceVol": 1,
+  "sfxVol": 1,
+  "musicVol": 1
+ }
+}
