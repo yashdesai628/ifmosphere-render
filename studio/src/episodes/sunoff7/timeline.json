@@ -1,0 +1,2483 @@
+{
+ "slug": "sunoff7",
+ "title": "WHAT IF YOU LOST THE SUN FOR 7 DAYS?",
+ "fps": 30,
+ "total": 11752,
+ "segments": [
+  {
+   "shot": "S1",
+   "a": 0,
+   "b": 97,
+   "t0": 0,
+   "t1": 97,
+   "line": "The Sun switches off tonight. Completely."
+  },
+  {
+   "shot": "S2",
+   "a": 97,
+   "b": 155,
+   "t0": 0,
+   "t1": 58,
+   "line": "You get eight minutes of daylight."
+  },
+  {
+   "shot": "S3",
+   "a": 155,
+   "b": 246,
+   "t0": 0,
+   "t1": 91,
+   "line": "Then noon goes black. Stars everywhere."
+  },
+  {
+   "shot": "S4",
+   "a": 246,
+   "b": 341,
+   "t0": 0,
+   "t1": 95,
+   "line": "Seven days of darkness. Then it returns."
+  },
+  {
+   "shot": "S5",
+   "a": 341,
+   "b": 427,
+   "t0": 0,
+   "t1": 86,
+   "line": "By day seven, oceans start icing over."
+  },
+  {
+   "shot": "S6",
+   "a": 427,
+   "b": 524,
+   "t0": 0,
+   "t1": 97,
+   "line": "Average temperature below minus eighteen degrees."
+  },
+  {
+   "shot": "S7",
+   "a": 524,
+   "b": 572,
+   "t0": 0,
+   "t1": 48,
+   "line": "So do you survive the week?"
+  },
+  {
+   "shot": "S8",
+   "a": 572,
+   "b": 643,
+   "t0": 0,
+   "t1": 71,
+   "line": "Your first guess is probably wrong."
+  },
+  {
+   "shot": "S9",
+   "a": 643,
+   "b": 703,
+   "t0": 0,
+   "t1": 60,
+   "line": "You will not suffocate first."
+  },
+  {
+   "shot": "S10",
+   "a": 703,
+   "b": 763,
+   "t0": 0,
+   "t1": 60,
+   "line": "The cold gets you long before."
+  },
+  {
+   "shot": "S11",
+   "a": 763,
+   "b": 828,
+   "t0": 0,
+   "t1": 65,
+   "line": "This is your seven day countdown."
+  },
+  {
+   "shot": "S12",
+   "a": 828,
+   "b": 943,
+   "t0": 0,
+   "t1": 115,
+   "line": "Minute by minute. Degree by degree."
+  },
+  {
+   "shot": "S13",
+   "a": 943,
+   "b": 1041,
+   "t0": 0,
+   "t1": 98,
+   "line": "First, the strangest part. The delay."
+  },
+  {
+   "shot": "S14",
+   "a": 1041,
+   "b": 1130,
+   "t0": 0,
+   "t1": 89,
+   "line": "Sunlight takes eight minutes, twenty seconds."
+  },
+  {
+   "shot": "S15",
+   "a": 1130,
+   "b": 1186,
+   "t0": 0,
+   "t1": 56,
+   "line": "That is the trip from Sun to you."
+  },
+  {
+   "shot": "S16",
+   "a": 1186,
+   "b": 1269,
+   "t0": 0,
+   "t1": 83,
+   "line": "So the Sun dies, and nothing changes."
+  },
+  {
+   "shot": "S17",
+   "a": 1269,
+   "b": 1375,
+   "t0": 0,
+   "t1": 106,
+   "line": "Blue sky. Warm ground. Birds singing."
+  },
+  {
+   "shot": "S18",
+   "a": 1375,
+   "b": 1456,
+   "t0": 0,
+   "t1": 81,
+   "line": "For eight minutes, you are living history."
+  },
+  {
+   "shot": "S19",
+   "a": 1456,
+   "b": 1527,
+   "t0": 0,
+   "t1": 71,
+   "line": "Light already on its way keeps arriving."
+  },
+  {
+   "shot": "S20",
+   "a": 1527,
+   "b": 1620,
+   "t0": 0,
+   "t1": 93,
+   "line": "Then the last photon lands. Darkness."
+  },
+  {
+   "shot": "S21",
+   "a": 1620,
+   "b": 1737,
+   "t0": 0,
+   "t1": 117,
+   "line": "Not sunset. No orange. No warning glow."
+  },
+  {
+   "shot": "S22",
+   "a": 1737,
+   "b": 1818,
+   "t0": 0,
+   "t1": 81,
+   "line": "Midday becomes midnight in one second."
+  },
+  {
+   "shot": "S23",
+   "a": 1818,
+   "b": 1908,
+   "t0": 0,
+   "t1": 90,
+   "line": "But Earth keeps orbiting. Gravity stays."
+  },
+  {
+   "shot": "S24",
+   "a": 1908,
+   "b": 2016,
+   "t0": 0,
+   "t1": 108,
+   "line": "The Sun is off. Not gone."
+  },
+  {
+   "shot": "S25",
+   "a": 2016,
+   "b": 2083,
+   "t0": 0,
+   "t1": 67,
+   "line": "Look up. The stars are out."
+  },
+  {
+   "shot": "S26",
+   "a": 2083,
+   "b": 2158,
+   "t0": 0,
+   "t1": 75,
+   "line": "Thousands of them. At lunchtime."
+  },
+  {
+   "shot": "S27",
+   "a": 2158,
+   "b": 2228,
+   "t0": 0,
+   "t1": 70,
+   "line": "The Milky Way arcs over your street."
+  },
+  {
+   "shot": "S28",
+   "a": 2228,
+   "b": 2288,
+   "t0": 0,
+   "t1": 60,
+   "line": "But something familiar is missing."
+  },
+  {
+   "shot": "S29",
+   "a": 2288,
+   "b": 2344,
+   "t0": 0,
+   "t1": 56,
+   "line": "The Moon has gone dark too."
+  },
+  {
+   "shot": "S30",
+   "a": 2344,
+   "b": 2423,
+   "t0": 0,
+   "t1": 79,
+   "line": "Moonlight is only reflected sunlight."
+  },
+  {
+   "shot": "S31",
+   "a": 2423,
+   "b": 2531,
+   "t0": 0,
+   "t1": 108,
+   "line": "No sunlight, no moonlight. Simple as that."
+  },
+  {
+   "shot": "S32",
+   "a": 2531,
+   "b": 2603,
+   "t0": 0,
+   "t1": 72,
+   "line": "Planets vanish from the sky as well."
+  },
+  {
+   "shot": "S33",
+   "a": 2603,
+   "b": 2719,
+   "t0": 0,
+   "t1": 116,
+   "line": "Venus, Mars, Jupiter. All switched off."
+  },
+  {
+   "shot": "S34",
+   "a": 2719,
+   "b": 2796,
+   "t0": 0,
+   "t1": 77,
+   "line": "Only stars and city lights remain."
+  },
+  {
+   "shot": "S35",
+   "a": 2796,
+   "b": 2876,
+   "t0": 0,
+   "t1": 80,
+   "line": "Streetlights become your artificial suns."
+  },
+  {
+   "shot": "S36",
+   "a": 2876,
+   "b": 2982,
+   "t0": 0,
+   "t1": 106,
+   "line": "And every solar panel on Earth stops."
+  },
+  {
+   "shot": "S37",
+   "a": 2982,
+   "b": 3075,
+   "t0": 0,
+   "t1": 93,
+   "line": "Day one. Photosynthesis stops instantly."
+  },
+  {
+   "shot": "S38",
+   "a": 3075,
+   "b": 3149,
+   "t0": 0,
+   "t1": 74,
+   "line": "Every leaf on Earth stops making food."
+  },
+  {
+   "shot": "S39",
+   "a": 3149,
+   "b": 3208,
+   "t0": 0,
+   "t1": 59,
+   "line": "But plants do not die that day."
+  },
+  {
+   "shot": "S40",
+   "a": 3208,
+   "b": 3281,
+   "t0": 0,
+   "t1": 73,
+   "line": "They live on stored energy reserves."
+  },
+  {
+   "shot": "S41",
+   "a": 3281,
+   "b": 3342,
+   "t0": 0,
+   "t1": 61,
+   "line": "Like a phone running on battery."
+  },
+  {
+   "shot": "S42",
+   "a": 3342,
+   "b": 3413,
+   "t0": 0,
+   "t1": 71,
+   "line": "Crops and grasses have days to weeks."
+  },
+  {
+   "shot": "S43",
+   "a": 3413,
+   "b": 3490,
+   "t0": 0,
+   "t1": 77,
+   "line": "Big trees hold far bigger reserves."
+  },
+  {
+   "shot": "S44",
+   "a": 3490,
+   "b": 3558,
+   "t0": 0,
+   "t1": 68,
+   "line": "A great oak could outlast this week."
+  },
+  {
+   "shot": "S45",
+   "a": 3558,
+   "b": 3634,
+   "t0": 0,
+   "t1": 76,
+   "line": "Animals notice darkness before hunger."
+  },
+  {
+   "shot": "S46",
+   "a": 3634,
+   "b": 3743,
+   "t0": 0,
+   "t1": 109,
+   "line": "Birds roost. Bees stay home. Confused."
+  },
+  {
+   "shot": "S47",
+   "a": 3743,
+   "b": 3814,
+   "t0": 0,
+   "t1": 71,
+   "line": "Your body clock loses its anchor too."
+  },
+  {
+   "shot": "S48",
+   "a": 3814,
+   "b": 3913,
+   "t0": 0,
+   "t1": 99,
+   "line": "But the real enemy is already moving."
+  },
+  {
+   "shot": "S49",
+   "a": 3913,
+   "b": 3990,
+   "t0": 0,
+   "t1": 77,
+   "line": "Earth starts radiating its heat away."
+  },
+  {
+   "shot": "S50",
+   "a": 3990,
+   "b": 4075,
+   "t0": 0,
+   "t1": 85,
+   "line": "Nothing replaces it. Nothing at all."
+  },
+  {
+   "shot": "S51",
+   "a": 4075,
+   "b": 4177,
+   "t0": 0,
+   "t1": 102,
+   "line": "Average surface temperature: fifteen degrees."
+  },
+  {
+   "shot": "S52",
+   "a": 4177,
+   "b": 4248,
+   "t0": 0,
+   "t1": 71,
+   "line": "That warmth was almost all sunlight."
+  },
+  {
+   "shot": "S53",
+   "a": 4248,
+   "b": 4356,
+   "t0": 0,
+   "t1": 108,
+   "line": "Land cools fastest. Oceans hold heat longer."
+  },
+  {
+   "shot": "S54",
+   "a": 4356,
+   "b": 4436,
+   "t0": 0,
+   "t1": 80,
+   "line": "Continents freeze first, deep inland."
+  },
+  {
+   "shot": "S55",
+   "a": 4436,
+   "b": 4521,
+   "t0": 0,
+   "t1": 85,
+   "line": "Within days, frost claims the fields."
+  },
+  {
+   "shot": "S56",
+   "a": 4521,
+   "b": 4643,
+   "t0": 0,
+   "t1": 122,
+   "line": "Pipes burst. Roads ice. Rivers skin over."
+  },
+  {
+   "shot": "S57",
+   "a": 4643,
+   "b": 4721,
+   "t0": 0,
+   "t1": 78,
+   "line": "By day seven, the average crashes."
+  },
+  {
+   "shot": "S58",
+   "a": 4721,
+   "b": 4821,
+   "t0": 0,
+   "t1": 100,
+   "line": "Below minus eighteen degrees, worldwide."
+  },
+  {
+   "shot": "S59",
+   "a": 4821,
+   "b": 4881,
+   "t0": 0,
+   "t1": 60,
+   "line": "That is colder than your freezer."
+  },
+  {
+   "shot": "S60",
+   "a": 4881,
+   "b": 4980,
+   "t0": 0,
+   "t1": 99,
+   "line": "And some places fall far colder."
+  },
+  {
+   "shot": "S61",
+   "a": 4980,
+   "b": 5061,
+   "t0": 0,
+   "t1": 81,
+   "line": "Now the oceans. They fight back."
+  },
+  {
+   "shot": "S62",
+   "a": 5061,
+   "b": 5136,
+   "t0": 0,
+   "t1": 75,
+   "line": "Water stores enormous amounts of heat."
+  },
+  {
+   "shot": "S63",
+   "a": 5136,
+   "b": 5214,
+   "t0": 0,
+   "t1": 78,
+   "line": "Coasts stay milder, a little longer."
+  },
+  {
+   "shot": "S64",
+   "a": 5214,
+   "b": 5282,
+   "t0": 0,
+   "t1": 68,
+   "line": "But the surface starts to freeze."
+  },
+  {
+   "shot": "S65",
+   "a": 5282,
+   "b": 5368,
+   "t0": 0,
+   "t1": 86,
+   "line": "Within the week, ice caps begin forming."
+  },
+  {
+   "shot": "S66",
+   "a": 5368,
+   "b": 5460,
+   "t0": 0,
+   "t1": 92,
+   "line": "A complete cap, spreading over the seas."
+  },
+  {
+   "shot": "S67",
+   "a": 5460,
+   "b": 5540,
+   "t0": 0,
+   "t1": 80,
+   "line": "Here is the twist. Ice protects."
+  },
+  {
+   "shot": "S68",
+   "a": 5540,
+   "b": 5617,
+   "t0": 0,
+   "t1": 77,
+   "line": "The frozen lid insulates water below."
+  },
+  {
+   "shot": "S69",
+   "a": 5617,
+   "b": 5689,
+   "t0": 0,
+   "t1": 72,
+   "line": "Deep oceans stay liquid underneath."
+  },
+  {
+   "shot": "S70",
+   "a": 5689,
+   "b": 5757,
+   "t0": 0,
+   "t1": 68,
+   "line": "Fish survive under the ice roof."
+  },
+  {
+   "shot": "S71",
+   "a": 5757,
+   "b": 5837,
+   "t0": 0,
+   "t1": 80,
+   "line": "The deepest water takes a thousand years."
+  },
+  {
+   "shot": "S72",
+   "a": 5837,
+   "b": 5969,
+   "t0": 0,
+   "t1": 132,
+   "line": "To freeze solid. One week barely scratches."
+  },
+  {
+   "shot": "S73",
+   "a": 5969,
+   "b": 6022,
+   "t0": 0,
+   "t1": 53,
+   "line": "So what about your oxygen?"
+  },
+  {
+   "shot": "S74",
+   "a": 6022,
+   "b": 6124,
+   "t0": 0,
+   "t1": 102,
+   "line": "Everyone guesses suffocation. Everyone is wrong."
+  },
+  {
+   "shot": "S75",
+   "a": 6124,
+   "b": 6216,
+   "t0": 0,
+   "t1": 92,
+   "line": "The air holds a gigantic oxygen reservoir."
+  },
+  {
+   "shot": "S76",
+   "a": 6216,
+   "b": 6297,
+   "t0": 0,
+   "t1": 81,
+   "line": "Enough for thousands of years, easily."
+  },
+  {
+   "shot": "S77",
+   "a": 6297,
+   "b": 6370,
+   "t0": 0,
+   "t1": 73,
+   "line": "Even rotting forests barely dent it."
+  },
+  {
+   "shot": "S78",
+   "a": 6370,
+   "b": 6447,
+   "t0": 0,
+   "t1": 77,
+   "line": "About one percent. That is all."
+  },
+  {
+   "shot": "S79",
+   "a": 6447,
+   "b": 6517,
+   "t0": 0,
+   "t1": 70,
+   "line": "Deep sea vents never notice anything."
+  },
+  {
+   "shot": "S80",
+   "a": 6517,
+   "b": 6600,
+   "t0": 0,
+   "t1": 83,
+   "line": "Black smokers boil on, two miles down."
+  },
+  {
+   "shot": "S81",
+   "a": 6600,
+   "b": 6687,
+   "t0": 0,
+   "t1": 87,
+   "line": "Their creatures eat chemicals, not sunlight."
+  },
+  {
+   "shot": "S82",
+   "a": 6687,
+   "b": 6741,
+   "t0": 0,
+   "t1": 54,
+   "line": "Life down there never needed the Sun."
+  },
+  {
+   "shot": "S83",
+   "a": 6741,
+   "b": 6810,
+   "t0": 0,
+   "t1": 69,
+   "line": "Earth's core keeps its own furnace."
+  },
+  {
+   "shot": "S84",
+   "a": 6810,
+   "b": 6935,
+   "t0": 0,
+   "t1": 125,
+   "line": "Geothermal heat flows on, regardless."
+  },
+  {
+   "shot": "S85",
+   "a": 6935,
+   "b": 7003,
+   "t0": 0,
+   "t1": 68,
+   "line": "Your week, then. How do you live?"
+  },
+  {
+   "shot": "S86",
+   "a": 7003,
+   "b": 7072,
+   "t0": 0,
+   "t1": 69,
+   "line": "Shelter and heating decide everything."
+  },
+  {
+   "shot": "S87",
+   "a": 7072,
+   "b": 7138,
+   "t0": 0,
+   "t1": 66,
+   "line": "A heated home becomes a lifeboat."
+  },
+  {
+   "shot": "S88",
+   "a": 7138,
+   "b": 7225,
+   "t0": 0,
+   "t1": 87,
+   "line": "Outside, minus eighteen and falling."
+  },
+  {
+   "shot": "S89",
+   "a": 7225,
+   "b": 7297,
+   "t0": 0,
+   "t1": 72,
+   "line": "Exposed skin freezes in minutes."
+  },
+  {
+   "shot": "S90",
+   "a": 7297,
+   "b": 7375,
+   "t0": 0,
+   "t1": 78,
+   "line": "Stored food is plenty for seven days."
+  },
+  {
+   "shot": "S91",
+   "a": 7375,
+   "b": 7433,
+   "t0": 0,
+   "t1": 58,
+   "line": "Water is the trickier problem."
+  },
+  {
+   "shot": "S92",
+   "a": 7433,
+   "b": 7559,
+   "t0": 0,
+   "t1": 126,
+   "line": "Frozen pipes. Frozen rivers. Frozen reservoirs."
+  },
+  {
+   "shot": "S93",
+   "a": 7559,
+   "b": 7635,
+   "t0": 0,
+   "t1": 76,
+   "line": "Power grids strain under heating demand."
+  },
+  {
+   "shot": "S94",
+   "a": 7635,
+   "b": 7717,
+   "t0": 0,
+   "t1": 82,
+   "line": "Solar generation is exactly zero."
+  },
+  {
+   "shot": "S95",
+   "a": 7717,
+   "b": 7819,
+   "t0": 0,
+   "t1": 102,
+   "line": "But nuclear, gas, geothermal keep running."
+  },
+  {
+   "shot": "S96",
+   "a": 7819,
+   "b": 7892,
+   "t0": 0,
+   "t1": 73,
+   "line": "Seven days is survivable. Barely, but yes."
+  },
+  {
+   "shot": "S96",
+   "a": 7892,
+   "b": 7965,
+   "t0": 73,
+   "t1": 146,
+   "line": "Seven days is survivable. Barely, but yes."
+  },
+  {
+   "shot": "S97",
+   "a": 7965,
+   "b": 8049,
+   "t0": 0,
+   "t1": 84,
+   "line": "Day seven. The darkest morning yet."
+  },
+  {
+   "shot": "S98",
+   "a": 8049,
+   "b": 8107,
+   "t0": 0,
+   "t1": 58,
+   "line": "No dawn has come for a week."
+  },
+  {
+   "shot": "S99",
+   "a": 8107,
+   "b": 8187,
+   "t0": 0,
+   "t1": 80,
+   "line": "Fields are frozen. Crops are dying."
+  },
+  {
+   "shot": "S100",
+   "a": 8187,
+   "b": 8242,
+   "t0": 0,
+   "t1": 55,
+   "line": "Lakes wear thick ice lids."
+  },
+  {
+   "shot": "S101",
+   "a": 8242,
+   "b": 8315,
+   "t0": 0,
+   "t1": 73,
+   "line": "The oceans wear a growing white cap."
+  },
+  {
+   "shot": "S102",
+   "a": 8315,
+   "b": 8389,
+   "t0": 0,
+   "t1": 74,
+   "line": "If this continued, it gets brutal."
+  },
+  {
+   "shot": "S103",
+   "a": 8389,
+   "b": 8480,
+   "t0": 0,
+   "t1": 91,
+   "line": "A year of darkness: minus seventy three."
+  },
+  {
+   "shot": "S104",
+   "a": 8480,
+   "b": 8564,
+   "t0": 0,
+   "t1": 84,
+   "line": "Carbon dioxide would snow from the sky."
+  },
+  {
+   "shot": "S105",
+   "a": 8564,
+   "b": 8643,
+   "t0": 0,
+   "t1": 79,
+   "line": "Eventually, the air itself would freeze."
+  },
+  {
+   "shot": "S106",
+   "a": 8643,
+   "b": 8715,
+   "t0": 0,
+   "t1": 72,
+   "line": "But our Sun is not gone forever."
+  },
+  {
+   "shot": "S107",
+   "a": 8715,
+   "b": 8801,
+   "t0": 0,
+   "t1": 86,
+   "line": "It is switched off. For seven days."
+  },
+  {
+   "shot": "S108",
+   "a": 8801,
+   "b": 8890,
+   "t0": 0,
+   "t1": 89,
+   "line": "And the timer is about to end."
+  },
+  {
+   "shot": "S109",
+   "a": 8890,
+   "b": 8976,
+   "t0": 0,
+   "t1": 86,
+   "line": "The Sun switches back on. Somewhere."
+  },
+  {
+   "shot": "S110",
+   "a": 8976,
+   "b": 9044,
+   "t0": 0,
+   "t1": 68,
+   "line": "But you see nothing. Not yet."
+  },
+  {
+   "shot": "S111",
+   "a": 9044,
+   "b": 9118,
+   "t0": 0,
+   "t1": 74,
+   "line": "Eight minutes, twenty seconds of waiting."
+  },
+  {
+   "shot": "S112",
+   "a": 9118,
+   "b": 9191,
+   "t0": 0,
+   "t1": 73,
+   "line": "The first new photons are travelling."
+  },
+  {
+   "shot": "S113",
+   "a": 9191,
+   "b": 9267,
+   "t0": 0,
+   "t1": 76,
+   "line": "Then, midday midnight ends instantly."
+  },
+  {
+   "shot": "S114",
+   "a": 9267,
+   "b": 9356,
+   "t0": 0,
+   "t1": 89,
+   "line": "Blue sky slams back over frozen fields."
+  },
+  {
+   "shot": "S115",
+   "a": 9356,
+   "b": 9414,
+   "t0": 0,
+   "t1": 58,
+   "line": "The Moon lights up again that night."
+  },
+  {
+   "shot": "S116",
+   "a": 9414,
+   "b": 9507,
+   "t0": 0,
+   "t1": 93,
+   "line": "Photosynthesis restarts in surviving leaves."
+  },
+  {
+   "shot": "S117",
+   "a": 9507,
+   "b": 9587,
+   "t0": 0,
+   "t1": 80,
+   "line": "Temperatures climb from below minus eighteen."
+  },
+  {
+   "shot": "S118",
+   "a": 9587,
+   "b": 9645,
+   "t0": 0,
+   "t1": 58,
+   "line": "Ice starts melting from the top."
+  },
+  {
+   "shot": "S119",
+   "a": 9645,
+   "b": 9733,
+   "t0": 0,
+   "t1": 88,
+   "line": "Rivers crack, groan, and flow again."
+  },
+  {
+   "shot": "S120",
+   "a": 9733,
+   "b": 9834,
+   "t0": 0,
+   "t1": 101,
+   "line": "The thaw is violent, but welcome."
+  },
+  {
+   "shot": "S121",
+   "a": 9834,
+   "b": 9888,
+   "t0": 0,
+   "t1": 54,
+   "line": "So what did one week cost?"
+  },
+  {
+   "shot": "S122",
+   "a": 9888,
+   "b": 9958,
+   "t0": 0,
+   "t1": 70,
+   "line": "Crops frozen mid growth are lost."
+  },
+  {
+   "shot": "S123",
+   "a": 9958,
+   "b": 10035,
+   "t0": 0,
+   "t1": 77,
+   "line": "A season of food, gone in days."
+  },
+  {
+   "shot": "S124",
+   "a": 10035,
+   "b": 10116,
+   "t0": 0,
+   "t1": 81,
+   "line": "Young plants and seedlings mostly die."
+  },
+  {
+   "shot": "S125",
+   "a": 10116,
+   "b": 10217,
+   "t0": 0,
+   "t1": 101,
+   "line": "Big trees, with reserves, mostly survive."
+  },
+  {
+   "shot": "S126",
+   "a": 10217,
+   "b": 10290,
+   "t0": 0,
+   "t1": 73,
+   "line": "Animals that froze do not return."
+  },
+  {
+   "shot": "S127",
+   "a": 10290,
+   "b": 10418,
+   "t0": 0,
+   "t1": 128,
+   "line": "Insects, birds, livestock. Heavy losses."
+  },
+  {
+   "shot": "S128",
+   "a": 10418,
+   "b": 10485,
+   "t0": 0,
+   "t1": 67,
+   "line": "Burst pipes flood thawing cities."
+  },
+  {
+   "shot": "S129",
+   "a": 10485,
+   "b": 10561,
+   "t0": 0,
+   "t1": 76,
+   "line": "Ice damage scars coasts and harbours."
+  },
+  {
+   "shot": "S130",
+   "a": 10561,
+   "b": 10657,
+   "t0": 0,
+   "t1": 96,
+   "line": "But oceans, air, and forests endure."
+  },
+  {
+   "shot": "S131",
+   "a": 10657,
+   "b": 10721,
+   "t0": 0,
+   "t1": 64,
+   "line": "Earth shrugs off one dark week."
+  },
+  {
+   "shot": "S132",
+   "a": 10721,
+   "b": 10796,
+   "t0": 0,
+   "t1": 75,
+   "line": "Humans survive it. Bruised, frozen, alive."
+  },
+  {
+   "shot": "S132",
+   "a": 10796,
+   "b": 10872,
+   "t0": 75,
+   "t1": 151,
+   "line": "Humans survive it. Bruised, frozen, alive."
+  },
+  {
+   "shot": "S133",
+   "a": 10872,
+   "b": 10924,
+   "t0": 0,
+   "t1": 52,
+   "line": "Here is your verdict, then."
+  },
+  {
+   "shot": "S134",
+   "a": 10924,
+   "b": 10968,
+   "t0": 0,
+   "t1": 44,
+   "line": "Seven days without the Sun."
+  },
+  {
+   "shot": "S135",
+   "a": 10968,
+   "b": 11048,
+   "t0": 0,
+   "t1": 80,
+   "line": "Stars at noon. Moon gone dark."
+  },
+  {
+   "shot": "S136",
+   "a": 11048,
+   "b": 11137,
+   "t0": 0,
+   "t1": 89,
+   "line": "Oxygen fine. Cold the real killer."
+  },
+  {
+   "shot": "S137",
+   "a": 11137,
+   "b": 11212,
+   "t0": 0,
+   "t1": 75,
+   "line": "Below minus eighteen by day seven."
+  },
+  {
+   "shot": "S138",
+   "a": 11212,
+   "b": 11281,
+   "t0": 0,
+   "t1": 69,
+   "line": "And the return delayed eight minutes."
+  },
+  {
+   "shot": "S139",
+   "a": 11281,
+   "b": 11330,
+   "t0": 0,
+   "t1": 49,
+   "line": "Would you last the whole week?"
+  },
+  {
+   "shot": "S140",
+   "a": 11330,
+   "b": 11409,
+   "t0": 0,
+   "t1": 79,
+   "line": "Tell me in the comments. Honestly."
+  },
+  {
+   "shot": "S141",
+   "a": 11409,
+   "b": 11490,
+   "t0": 0,
+   "t1": 81,
+   "line": "Tomorrow: swap your Moon for Europa."
+  },
+  {
+   "shot": "S142",
+   "a": 11490,
+   "b": 11570,
+   "t0": 0,
+   "t1": 80,
+   "line": "An ocean moon, hanging over your street."
+  },
+  {
+   "shot": "S143",
+   "a": 11570,
+   "b": 11650,
+   "t0": 0,
+   "t1": 80,
+   "line": "Until then, enjoy your eight minutes."
+  },
+  {
+   "shot": "S144",
+   "a": 11650,
+   "b": 11752,
+   "t0": 0,
+   "t1": 102,
+   "line": "The Sun is on. For now."
+  }
+ ],
+ "shots": [
+  {
+   "id": "S1",
+   "size": "medium",
+   "key": 60,
+   "len": 97,
+   "first": 0,
+   "line": "The Sun switches off tonight. Completely.",
+   "note": "ch0"
+  },
+  {
+   "id": "S2",
+   "size": "close",
+   "key": 36,
+   "len": 58,
+   "first": 97,
+   "line": "You get eight minutes of daylight.",
+   "note": "ch0"
+  },
+  {
+   "id": "S3",
+   "size": "wide",
+   "key": 56,
+   "len": 91,
+   "first": 155,
+   "line": "Then noon goes black. Stars everywhere.",
+   "note": "ch0"
+  },
+  {
+   "id": "S4",
+   "size": "medium",
+   "key": 59,
+   "len": 95,
+   "first": 246,
+   "line": "Seven days of darkness. Then it returns.",
+   "note": "ch0"
+  },
+  {
+   "id": "S5",
+   "size": "close",
+   "key": 53,
+   "len": 86,
+   "first": 341,
+   "line": "By day seven, oceans start icing over.",
+   "note": "ch0"
+  },
+  {
+   "id": "S6",
+   "size": "insert",
+   "key": 60,
+   "len": 97,
+   "first": 427,
+   "line": "Average temperature below minus eighteen degrees.",
+   "note": "ch0"
+  },
+  {
+   "id": "S7",
+   "size": "medium",
+   "key": 30,
+   "len": 48,
+   "first": 524,
+   "line": "So do you survive the week?",
+   "note": "ch0"
+  },
+  {
+   "id": "S8",
+   "size": "wide",
+   "key": 44,
+   "len": 71,
+   "first": 572,
+   "line": "Your first guess is probably wrong.",
+   "note": "ch0"
+  },
+  {
+   "id": "S9",
+   "size": "close",
+   "key": 37,
+   "len": 60,
+   "first": 643,
+   "line": "You will not suffocate first.",
+   "note": "ch0"
+  },
+  {
+   "id": "S10",
+   "size": "medium",
+   "key": 37,
+   "len": 60,
+   "first": 703,
+   "line": "The cold gets you long before.",
+   "note": "ch0"
+  },
+  {
+   "id": "S11",
+   "size": "medium",
+   "key": 40,
+   "len": 65,
+   "first": 763,
+   "line": "This is your seven day countdown.",
+   "note": "ch0"
+  },
+  {
+   "id": "S12",
+   "size": "close",
+   "key": 71,
+   "len": 115,
+   "first": 828,
+   "line": "Minute by minute. Degree by degree.",
+   "note": "ch0"
+  },
+  {
+   "id": "S13",
+   "size": "wide",
+   "key": 61,
+   "len": 98,
+   "first": 943,
+   "line": "First, the strangest part. The delay.",
+   "note": "ch1"
+  },
+  {
+   "id": "S14",
+   "size": "medium",
+   "key": 55,
+   "len": 89,
+   "first": 1041,
+   "line": "Sunlight takes eight minutes, twenty seconds.",
+   "note": "ch1"
+  },
+  {
+   "id": "S15",
+   "size": "close",
+   "key": 35,
+   "len": 56,
+   "first": 1130,
+   "line": "That is the trip from Sun to you.",
+   "note": "ch1"
+  },
+  {
+   "id": "S16",
+   "size": "insert",
+   "key": 51,
+   "len": 83,
+   "first": 1186,
+   "line": "So the Sun dies, and nothing changes.",
+   "note": "ch1"
+  },
+  {
+   "id": "S17",
+   "size": "medium",
+   "key": 66,
+   "len": 106,
+   "first": 1269,
+   "line": "Blue sky. Warm ground. Birds singing.",
+   "note": "ch1"
+  },
+  {
+   "id": "S18",
+   "size": "wide",
+   "key": 50,
+   "len": 81,
+   "first": 1375,
+   "line": "For eight minutes, you are living history.",
+   "note": "ch1"
+  },
+  {
+   "id": "S19",
+   "size": "close",
+   "key": 44,
+   "len": 71,
+   "first": 1456,
+   "line": "Light already on its way keeps arriving.",
+   "note": "ch1"
+  },
+  {
+   "id": "S20",
+   "size": "medium",
+   "key": 58,
+   "len": 93,
+   "first": 1527,
+   "line": "Then the last photon lands. Darkness.",
+   "note": "ch1"
+  },
+  {
+   "id": "S21",
+   "size": "medium",
+   "key": 73,
+   "len": 117,
+   "first": 1620,
+   "line": "Not sunset. No orange. No warning glow.",
+   "note": "ch1"
+  },
+  {
+   "id": "S22",
+   "size": "close",
+   "key": 50,
+   "len": 81,
+   "first": 1737,
+   "line": "Midday becomes midnight in one second.",
+   "note": "ch1"
+  },
+  {
+   "id": "S23",
+   "size": "wide",
+   "key": 56,
+   "len": 90,
+   "first": 1818,
+   "line": "But Earth keeps orbiting. Gravity stays.",
+   "note": "ch1"
+  },
+  {
+   "id": "S24",
+   "size": "medium",
+   "key": 67,
+   "len": 108,
+   "first": 1908,
+   "line": "The Sun is off. Not gone.",
+   "note": "ch1"
+  },
+  {
+   "id": "S25",
+   "size": "close",
+   "key": 42,
+   "len": 67,
+   "first": 2016,
+   "line": "Look up. The stars are out.",
+   "note": "ch2"
+  },
+  {
+   "id": "S26",
+   "size": "insert",
+   "key": 46,
+   "len": 75,
+   "first": 2083,
+   "line": "Thousands of them. At lunchtime.",
+   "note": "ch2"
+  },
+  {
+   "id": "S27",
+   "size": "medium",
+   "key": 43,
+   "len": 70,
+   "first": 2158,
+   "line": "The Milky Way arcs over your street.",
+   "note": "ch2"
+  },
+  {
+   "id": "S28",
+   "size": "wide",
+   "key": 37,
+   "len": 60,
+   "first": 2228,
+   "line": "But something familiar is missing.",
+   "note": "ch2"
+  },
+  {
+   "id": "S29",
+   "size": "close",
+   "key": 35,
+   "len": 56,
+   "first": 2288,
+   "line": "The Moon has gone dark too.",
+   "note": "ch2"
+  },
+  {
+   "id": "S30",
+   "size": "medium",
+   "key": 49,
+   "len": 79,
+   "first": 2344,
+   "line": "Moonlight is only reflected sunlight.",
+   "note": "ch2"
+  },
+  {
+   "id": "S31",
+   "size": "medium",
+   "key": 67,
+   "len": 108,
+   "first": 2423,
+   "line": "No sunlight, no moonlight. Simple as that.",
+   "note": "ch2"
+  },
+  {
+   "id": "S32",
+   "size": "close",
+   "key": 45,
+   "len": 72,
+   "first": 2531,
+   "line": "Planets vanish from the sky as well.",
+   "note": "ch2"
+  },
+  {
+   "id": "S33",
+   "size": "wide",
+   "key": 72,
+   "len": 116,
+   "first": 2603,
+   "line": "Venus, Mars, Jupiter. All switched off.",
+   "note": "ch2"
+  },
+  {
+   "id": "S34",
+   "size": "medium",
+   "key": 48,
+   "len": 77,
+   "first": 2719,
+   "line": "Only stars and city lights remain.",
+   "note": "ch2"
+  },
+  {
+   "id": "S35",
+   "size": "close",
+   "key": 50,
+   "len": 80,
+   "first": 2796,
+   "line": "Streetlights become your artificial suns.",
+   "note": "ch2"
+  },
+  {
+   "id": "S36",
+   "size": "insert",
+   "key": 66,
+   "len": 106,
+   "first": 2876,
+   "line": "And every solar panel on Earth stops.",
+   "note": "ch2"
+  },
+  {
+   "id": "S37",
+   "size": "medium",
+   "key": 58,
+   "len": 93,
+   "first": 2982,
+   "line": "Day one. Photosynthesis stops instantly.",
+   "note": "ch3"
+  },
+  {
+   "id": "S38",
+   "size": "wide",
+   "key": 46,
+   "len": 74,
+   "first": 3075,
+   "line": "Every leaf on Earth stops making food.",
+   "note": "ch3"
+  },
+  {
+   "id": "S39",
+   "size": "close",
+   "key": 37,
+   "len": 59,
+   "first": 3149,
+   "line": "But plants do not die that day.",
+   "note": "ch3"
+  },
+  {
+   "id": "S40",
+   "size": "medium",
+   "key": 45,
+   "len": 73,
+   "first": 3208,
+   "line": "They live on stored energy reserves.",
+   "note": "ch3"
+  },
+  {
+   "id": "S41",
+   "size": "medium",
+   "key": 38,
+   "len": 61,
+   "first": 3281,
+   "line": "Like a phone running on battery.",
+   "note": "ch3"
+  },
+  {
+   "id": "S42",
+   "size": "close",
+   "key": 44,
+   "len": 71,
+   "first": 3342,
+   "line": "Crops and grasses have days to weeks.",
+   "note": "ch3"
+  },
+  {
+   "id": "S43",
+   "size": "wide",
+   "key": 48,
+   "len": 77,
+   "first": 3413,
+   "line": "Big trees hold far bigger reserves.",
+   "note": "ch3"
+  },
+  {
+   "id": "S44",
+   "size": "medium",
+   "key": 42,
+   "len": 68,
+   "first": 3490,
+   "line": "A great oak could outlast this week.",
+   "note": "ch3"
+  },
+  {
+   "id": "S45",
+   "size": "close",
+   "key": 47,
+   "len": 76,
+   "first": 3558,
+   "line": "Animals notice darkness before hunger.",
+   "note": "ch3"
+  },
+  {
+   "id": "S46",
+   "size": "insert",
+   "key": 68,
+   "len": 109,
+   "first": 3634,
+   "line": "Birds roost. Bees stay home. Confused.",
+   "note": "ch3"
+  },
+  {
+   "id": "S47",
+   "size": "medium",
+   "key": 44,
+   "len": 71,
+   "first": 3743,
+   "line": "Your body clock loses its anchor too.",
+   "note": "ch3"
+  },
+  {
+   "id": "S48",
+   "size": "wide",
+   "key": 61,
+   "len": 99,
+   "first": 3814,
+   "line": "But the real enemy is already moving.",
+   "note": "ch3"
+  },
+  {
+   "id": "S49",
+   "size": "close",
+   "key": 48,
+   "len": 77,
+   "first": 3913,
+   "line": "Earth starts radiating its heat away.",
+   "note": "ch4"
+  },
+  {
+   "id": "S50",
+   "size": "medium",
+   "key": 53,
+   "len": 85,
+   "first": 3990,
+   "line": "Nothing replaces it. Nothing at all.",
+   "note": "ch4"
+  },
+  {
+   "id": "S51",
+   "size": "medium",
+   "key": 63,
+   "len": 102,
+   "first": 4075,
+   "line": "Average surface temperature: fifteen degrees.",
+   "note": "ch4"
+  },
+  {
+   "id": "S52",
+   "size": "close",
+   "key": 44,
+   "len": 71,
+   "first": 4177,
+   "line": "That warmth was almost all sunlight.",
+   "note": "ch4"
+  },
+  {
+   "id": "S53",
+   "size": "wide",
+   "key": 67,
+   "len": 108,
+   "first": 4248,
+   "line": "Land cools fastest. Oceans hold heat longer.",
+   "note": "ch4"
+  },
+  {
+   "id": "S54",
+   "size": "medium",
+   "key": 50,
+   "len": 80,
+   "first": 4356,
+   "line": "Continents freeze first, deep inland.",
+   "note": "ch4"
+  },
+  {
+   "id": "S55",
+   "size": "close",
+   "key": 53,
+   "len": 85,
+   "first": 4436,
+   "line": "Within days, frost claims the fields.",
+   "note": "ch4"
+  },
+  {
+   "id": "S56",
+   "size": "insert",
+   "key": 76,
+   "len": 122,
+   "first": 4521,
+   "line": "Pipes burst. Roads ice. Rivers skin over.",
+   "note": "ch4"
+  },
+  {
+   "id": "S57",
+   "size": "medium",
+   "key": 48,
+   "len": 78,
+   "first": 4643,
+   "line": "By day seven, the average crashes.",
+   "note": "ch4"
+  },
+  {
+   "id": "S58",
+   "size": "wide",
+   "key": 62,
+   "len": 100,
+   "first": 4721,
+   "line": "Below minus eighteen degrees, worldwide.",
+   "note": "ch4"
+  },
+  {
+   "id": "S59",
+   "size": "close",
+   "key": 37,
+   "len": 60,
+   "first": 4821,
+   "line": "That is colder than your freezer.",
+   "note": "ch4"
+  },
+  {
+   "id": "S60",
+   "size": "medium",
+   "key": 61,
+   "len": 99,
+   "first": 4881,
+   "line": "And some places fall far colder.",
+   "note": "ch4"
+  },
+  {
+   "id": "S61",
+   "size": "medium",
+   "key": 50,
+   "len": 81,
+   "first": 4980,
+   "line": "Now the oceans. They fight back.",
+   "note": "ch5"
+  },
+  {
+   "id": "S62",
+   "size": "close",
+   "key": 46,
+   "len": 75,
+   "first": 5061,
+   "line": "Water stores enormous amounts of heat.",
+   "note": "ch5"
+  },
+  {
+   "id": "S63",
+   "size": "wide",
+   "key": 48,
+   "len": 78,
+   "first": 5136,
+   "line": "Coasts stay milder, a little longer.",
+   "note": "ch5"
+  },
+  {
+   "id": "S64",
+   "size": "medium",
+   "key": 42,
+   "len": 68,
+   "first": 5214,
+   "line": "But the surface starts to freeze.",
+   "note": "ch5"
+  },
+  {
+   "id": "S65",
+   "size": "close",
+   "key": 53,
+   "len": 86,
+   "first": 5282,
+   "line": "Within the week, ice caps begin forming.",
+   "note": "ch5"
+  },
+  {
+   "id": "S66",
+   "size": "insert",
+   "key": 57,
+   "len": 92,
+   "first": 5368,
+   "line": "A complete cap, spreading over the seas.",
+   "note": "ch5"
+  },
+  {
+   "id": "S67",
+   "size": "medium",
+   "key": 50,
+   "len": 80,
+   "first": 5460,
+   "line": "Here is the twist. Ice protects.",
+   "note": "ch5"
+  },
+  {
+   "id": "S68",
+   "size": "wide",
+   "key": 48,
+   "len": 77,
+   "first": 5540,
+   "line": "The frozen lid insulates water below.",
+   "note": "ch5"
+  },
+  {
+   "id": "S69",
+   "size": "close",
+   "key": 45,
+   "len": 72,
+   "first": 5617,
+   "line": "Deep oceans stay liquid underneath.",
+   "note": "ch5"
+  },
+  {
+   "id": "S70",
+   "size": "medium",
+   "key": 42,
+   "len": 68,
+   "first": 5689,
+   "line": "Fish survive under the ice roof.",
+   "note": "ch5"
+  },
+  {
+   "id": "S71",
+   "size": "medium",
+   "key": 50,
+   "len": 80,
+   "first": 5757,
+   "line": "The deepest water takes a thousand years.",
+   "note": "ch5"
+  },
+  {
+   "id": "S72",
+   "size": "close",
+   "key": 82,
+   "len": 132,
+   "first": 5837,
+   "line": "To freeze solid. One week barely scratches.",
+   "note": "ch5"
+  },
+  {
+   "id": "S73",
+   "size": "wide",
+   "key": 33,
+   "len": 53,
+   "first": 5969,
+   "line": "So what about your oxygen?",
+   "note": "ch6"
+  },
+  {
+   "id": "S74",
+   "size": "medium",
+   "key": 63,
+   "len": 102,
+   "first": 6022,
+   "line": "Everyone guesses suffocation. Everyone is wrong.",
+   "note": "ch6"
+  },
+  {
+   "id": "S75",
+   "size": "close",
+   "key": 57,
+   "len": 92,
+   "first": 6124,
+   "line": "The air holds a gigantic oxygen reservoir.",
+   "note": "ch6"
+  },
+  {
+   "id": "S76",
+   "size": "insert",
+   "key": 50,
+   "len": 81,
+   "first": 6216,
+   "line": "Enough for thousands of years, easily.",
+   "note": "ch6"
+  },
+  {
+   "id": "S77",
+   "size": "medium",
+   "key": 45,
+   "len": 73,
+   "first": 6297,
+   "line": "Even rotting forests barely dent it.",
+   "note": "ch6"
+  },
+  {
+   "id": "S78",
+   "size": "wide",
+   "key": 48,
+   "len": 77,
+   "first": 6370,
+   "line": "About one percent. That is all.",
+   "note": "ch6"
+  },
+  {
+   "id": "S79",
+   "size": "close",
+   "key": 43,
+   "len": 70,
+   "first": 6447,
+   "line": "Deep sea vents never notice anything.",
+   "note": "ch6"
+  },
+  {
+   "id": "S80",
+   "size": "medium",
+   "key": 51,
+   "len": 83,
+   "first": 6517,
+   "line": "Black smokers boil on, two miles down.",
+   "note": "ch6"
+  },
+  {
+   "id": "S81",
+   "size": "medium",
+   "key": 54,
+   "len": 87,
+   "first": 6600,
+   "line": "Their creatures eat chemicals, not sunlight.",
+   "note": "ch6"
+  },
+  {
+   "id": "S82",
+   "size": "close",
+   "key": 33,
+   "len": 54,
+   "first": 6687,
+   "line": "Life down there never needed the Sun.",
+   "note": "ch6"
+  },
+  {
+   "id": "S83",
+   "size": "wide",
+   "key": 43,
+   "len": 69,
+   "first": 6741,
+   "line": "Earth's core keeps its own furnace.",
+   "note": "ch6"
+  },
+  {
+   "id": "S84",
+   "size": "medium",
+   "key": 78,
+   "len": 125,
+   "first": 6810,
+   "line": "Geothermal heat flows on, regardless.",
+   "note": "ch6"
+  },
+  {
+   "id": "S85",
+   "size": "close",
+   "key": 42,
+   "len": 68,
+   "first": 6935,
+   "line": "Your week, then. How do you live?",
+   "note": "ch7"
+  },
+  {
+   "id": "S86",
+   "size": "insert",
+   "key": 43,
+   "len": 69,
+   "first": 7003,
+   "line": "Shelter and heating decide everything.",
+   "note": "ch7"
+  },
+  {
+   "id": "S87",
+   "size": "medium",
+   "key": 41,
+   "len": 66,
+   "first": 7072,
+   "line": "A heated home becomes a lifeboat.",
+   "note": "ch7"
+  },
+  {
+   "id": "S88",
+   "size": "wide",
+   "key": 54,
+   "len": 87,
+   "first": 7138,
+   "line": "Outside, minus eighteen and falling.",
+   "note": "ch7"
+  },
+  {
+   "id": "S89",
+   "size": "close",
+   "key": 45,
+   "len": 72,
+   "first": 7225,
+   "line": "Exposed skin freezes in minutes.",
+   "note": "ch7"
+  },
+  {
+   "id": "S90",
+   "size": "medium",
+   "key": 48,
+   "len": 78,
+   "first": 7297,
+   "line": "Stored food is plenty for seven days.",
+   "note": "ch7"
+  },
+  {
+   "id": "S91",
+   "size": "medium",
+   "key": 36,
+   "len": 58,
+   "first": 7375,
+   "line": "Water is the trickier problem.",
+   "note": "ch7"
+  },
+  {
+   "id": "S92",
+   "size": "close",
+   "key": 78,
+   "len": 126,
+   "first": 7433,
+   "line": "Frozen pipes. Frozen rivers. Frozen reservoirs.",
+   "note": "ch7"
+  },
+  {
+   "id": "S93",
+   "size": "wide",
+   "key": 47,
+   "len": 76,
+   "first": 7559,
+   "line": "Power grids strain under heating demand.",
+   "note": "ch7"
+  },
+  {
+   "id": "S94",
+   "size": "medium",
+   "key": 51,
+   "len": 82,
+   "first": 7635,
+   "line": "Solar generation is exactly zero.",
+   "note": "ch7"
+  },
+  {
+   "id": "S95",
+   "size": "close",
+   "key": 63,
+   "len": 102,
+   "first": 7717,
+   "line": "But nuclear, gas, geothermal keep running.",
+   "note": "ch7"
+  },
+  {
+   "id": "S96",
+   "size": "insert",
+   "key": 91,
+   "len": 146,
+   "first": 7819,
+   "line": "Seven days is survivable. Barely, but yes.",
+   "note": "ch7"
+  },
+  {
+   "id": "S97",
+   "size": "medium",
+   "key": 52,
+   "len": 84,
+   "first": 7965,
+   "line": "Day seven. The darkest morning yet.",
+   "note": "ch8"
+  },
+  {
+   "id": "S98",
+   "size": "wide",
+   "key": 36,
+   "len": 58,
+   "first": 8049,
+   "line": "No dawn has come for a week.",
+   "note": "ch8"
+  },
+  {
+   "id": "S99",
+   "size": "close",
+   "key": 50,
+   "len": 80,
+   "first": 8107,
+   "line": "Fields are frozen. Crops are dying.",
+   "note": "ch8"
+  },
+  {
+   "id": "S100",
+   "size": "medium",
+   "key": 34,
+   "len": 55,
+   "first": 8187,
+   "line": "Lakes wear thick ice lids.",
+   "note": "ch8"
+  },
+  {
+   "id": "S101",
+   "size": "medium",
+   "key": 45,
+   "len": 73,
+   "first": 8242,
+   "line": "The oceans wear a growing white cap.",
+   "note": "ch8"
+  },
+  {
+   "id": "S102",
+   "size": "close",
+   "key": 46,
+   "len": 74,
+   "first": 8315,
+   "line": "If this continued, it gets brutal.",
+   "note": "ch8"
+  },
+  {
+   "id": "S103",
+   "size": "wide",
+   "key": 56,
+   "len": 91,
+   "first": 8389,
+   "line": "A year of darkness: minus seventy three.",
+   "note": "ch8"
+  },
+  {
+   "id": "S104",
+   "size": "medium",
+   "key": 52,
+   "len": 84,
+   "first": 8480,
+   "line": "Carbon dioxide would snow from the sky.",
+   "note": "ch8"
+  },
+  {
+   "id": "S105",
+   "size": "close",
+   "key": 49,
+   "len": 79,
+   "first": 8564,
+   "line": "Eventually, the air itself would freeze.",
+   "note": "ch8"
+  },
+  {
+   "id": "S106",
+   "size": "insert",
+   "key": 45,
+   "len": 72,
+   "first": 8643,
+   "line": "But our Sun is not gone forever.",
+   "note": "ch8"
+  },
+  {
+   "id": "S107",
+   "size": "medium",
+   "key": 53,
+   "len": 86,
+   "first": 8715,
+   "line": "It is switched off. For seven days.",
+   "note": "ch8"
+  },
+  {
+   "id": "S108",
+   "size": "wide",
+   "key": 55,
+   "len": 89,
+   "first": 8801,
+   "line": "And the timer is about to end.",
+   "note": "ch8"
+  },
+  {
+   "id": "S109",
+   "size": "close",
+   "key": 53,
+   "len": 86,
+   "first": 8890,
+   "line": "The Sun switches back on. Somewhere.",
+   "note": "ch9"
+  },
+  {
+   "id": "S110",
+   "size": "medium",
+   "key": 42,
+   "len": 68,
+   "first": 8976,
+   "line": "But you see nothing. Not yet.",
+   "note": "ch9"
+  },
+  {
+   "id": "S111",
+   "size": "medium",
+   "key": 46,
+   "len": 74,
+   "first": 9044,
+   "line": "Eight minutes, twenty seconds of waiting.",
+   "note": "ch9"
+  },
+  {
+   "id": "S112",
+   "size": "close",
+   "key": 45,
+   "len": 73,
+   "first": 9118,
+   "line": "The first new photons are travelling.",
+   "note": "ch9"
+  },
+  {
+   "id": "S113",
+   "size": "wide",
+   "key": 47,
+   "len": 76,
+   "first": 9191,
+   "line": "Then, midday midnight ends instantly.",
+   "note": "ch9"
+  },
+  {
+   "id": "S114",
+   "size": "medium",
+   "key": 55,
+   "len": 89,
+   "first": 9267,
+   "line": "Blue sky slams back over frozen fields.",
+   "note": "ch9"
+  },
+  {
+   "id": "S115",
+   "size": "close",
+   "key": 36,
+   "len": 58,
+   "first": 9356,
+   "line": "The Moon lights up again that night.",
+   "note": "ch9"
+  },
+  {
+   "id": "S116",
+   "size": "insert",
+   "key": 58,
+   "len": 93,
+   "first": 9414,
+   "line": "Photosynthesis restarts in surviving leaves.",
+   "note": "ch9"
+  },
+  {
+   "id": "S117",
+   "size": "medium",
+   "key": 50,
+   "len": 80,
+   "first": 9507,
+   "line": "Temperatures climb from below minus eighteen.",
+   "note": "ch9"
+  },
+  {
+   "id": "S118",
+   "size": "wide",
+   "key": 36,
+   "len": 58,
+   "first": 9587,
+   "line": "Ice starts melting from the top.",
+   "note": "ch9"
+  },
+  {
+   "id": "S119",
+   "size": "close",
+   "key": 55,
+   "len": 88,
+   "first": 9645,
+   "line": "Rivers crack, groan, and flow again.",
+   "note": "ch9"
+  },
+  {
+   "id": "S120",
+   "size": "medium",
+   "key": 63,
+   "len": 101,
+   "first": 9733,
+   "line": "The thaw is violent, but welcome.",
+   "note": "ch9"
+  },
+  {
+   "id": "S121",
+   "size": "medium",
+   "key": 33,
+   "len": 54,
+   "first": 9834,
+   "line": "So what did one week cost?",
+   "note": "ch10"
+  },
+  {
+   "id": "S122",
+   "size": "close",
+   "key": 43,
+   "len": 70,
+   "first": 9888,
+   "line": "Crops frozen mid growth are lost.",
+   "note": "ch10"
+  },
+  {
+   "id": "S123",
+   "size": "wide",
+   "key": 48,
+   "len": 77,
+   "first": 9958,
+   "line": "A season of food, gone in days.",
+   "note": "ch10"
+  },
+  {
+   "id": "S124",
+   "size": "medium",
+   "key": 50,
+   "len": 81,
+   "first": 10035,
+   "line": "Young plants and seedlings mostly die.",
+   "note": "ch10"
+  },
+  {
+   "id": "S125",
+   "size": "close",
+   "key": 63,
+   "len": 101,
+   "first": 10116,
+   "line": "Big trees, with reserves, mostly survive.",
+   "note": "ch10"
+  },
+  {
+   "id": "S126",
+   "size": "insert",
+   "key": 45,
+   "len": 73,
+   "first": 10217,
+   "line": "Animals that froze do not return.",
+   "note": "ch10"
+  },
+  {
+   "id": "S127",
+   "size": "medium",
+   "key": 79,
+   "len": 128,
+   "first": 10290,
+   "line": "Insects, birds, livestock. Heavy losses.",
+   "note": "ch10"
+  },
+  {
+   "id": "S128",
+   "size": "wide",
+   "key": 42,
+   "len": 67,
+   "first": 10418,
+   "line": "Burst pipes flood thawing cities.",
+   "note": "ch10"
+  },
+  {
+   "id": "S129",
+   "size": "close",
+   "key": 47,
+   "len": 76,
+   "first": 10485,
+   "line": "Ice damage scars coasts and harbours.",
+   "note": "ch10"
+  },
+  {
+   "id": "S130",
+   "size": "medium",
+   "key": 60,
+   "len": 96,
+   "first": 10561,
+   "line": "But oceans, air, and forests endure.",
+   "note": "ch10"
+  },
+  {
+   "id": "S131",
+   "size": "medium",
+   "key": 40,
+   "len": 64,
+   "first": 10657,
+   "line": "Earth shrugs off one dark week.",
+   "note": "ch10"
+  },
+  {
+   "id": "S132",
+   "size": "close",
+   "key": 94,
+   "len": 151,
+   "first": 10721,
+   "line": "Humans survive it. Bruised, frozen, alive.",
+   "note": "ch10"
+  },
+  {
+   "id": "S133",
+   "size": "wide",
+   "key": 32,
+   "len": 52,
+   "first": 10872,
+   "line": "Here is your verdict, then.",
+   "note": "ch11"
+  },
+  {
+   "id": "S134",
+   "size": "medium",
+   "key": 27,
+   "len": 44,
+   "first": 10924,
+   "line": "Seven days without the Sun.",
+   "note": "ch11"
+  },
+  {
+   "id": "S135",
+   "size": "close",
+   "key": 50,
+   "len": 80,
+   "first": 10968,
+   "line": "Stars at noon. Moon gone dark.",
+   "note": "ch11"
+  },
+  {
+   "id": "S136",
+   "size": "insert",
+   "key": 55,
+   "len": 89,
+   "first": 11048,
+   "line": "Oxygen fine. Cold the real killer.",
+   "note": "ch11"
+  },
+  {
+   "id": "S137",
+   "size": "medium",
+   "key": 46,
+   "len": 75,
+   "first": 11137,
+   "line": "Below minus eighteen by day seven.",
+   "note": "ch11"
+  },
+  {
+   "id": "S138",
+   "size": "wide",
+   "key": 43,
+   "len": 69,
+   "first": 11212,
+   "line": "And the return delayed eight minutes.",
+   "note": "ch11"
+  },
+  {
+   "id": "S139",
+   "size": "close",
+   "key": 30,
+   "len": 49,
+   "first": 11281,
+   "line": "Would you last the whole week?",
+   "note": "ch11"
+  },
+  {
+   "id": "S140",
+   "size": "medium",
+   "key": 49,
+   "len": 79,
+   "first": 11330,
+   "line": "Tell me in the comments. Honestly.",
+   "note": "ch11"
+  },
+  {
+   "id": "S141",
+   "size": "medium",
+   "key": 50,
+   "len": 81,
+   "first": 11409,
+   "line": "Tomorrow: swap your Moon for Europa.",
+   "note": "ch11"
+  },
+  {
+   "id": "S142",
+   "size": "close",
+   "key": 50,
+   "len": 80,
+   "first": 11490,
+   "line": "An ocean moon, hanging over your street.",
+   "note": "ch11"
+  },
+  {
+   "id": "S143",
+   "size": "wide",
+   "key": 50,
+   "len": 80,
+   "first": 11570,
+   "line": "Until then, enjoy your eight minutes.",
+   "note": "ch11"
+  },
+  {
+   "id": "S144",
+   "size": "medium",
+   "key": 63,
+   "len": 102,
+   "first": 11650,
+   "line": "The Sun is on. For now.",
+   "note": "ch11"
+  }
+ ],
+ "fx": [],
+ "audio": {
+  "voice": "sunoff7/voice.wav",
+  "sfx": "sunoff7/sfx.wav",
+  "music": "sunoff7/music.wav",
+  "voiceVol": 1,
+  "sfxVol": 1,
+  "musicVol": 1
+ }
+}
