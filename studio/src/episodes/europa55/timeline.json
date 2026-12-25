@@ -1,0 +1,2475 @@
+{
+ "slug": "europa55",
+ "title": "WHAT IF YOU SWAPPED YOUR MOON FOR EUROPA?",
+ "fps": 30,
+ "total": 11209,
+ "segments": [
+  {
+   "shot": "S1",
+   "a": 0,
+   "b": 85,
+   "t0": 0,
+   "t1": 85,
+   "line": "Your Moon is gone tonight. Completely."
+  },
+  {
+   "shot": "S2",
+   "a": 85,
+   "b": 156,
+   "t0": 0,
+   "t1": 71,
+   "line": "Europa hangs over your street instead."
+  },
+  {
+   "shot": "S3",
+   "a": 156,
+   "b": 243,
+   "t0": 0,
+   "t1": 87,
+   "line": "Same size moon. Five times brighter."
+  },
+  {
+   "shot": "S4",
+   "a": 243,
+   "b": 298,
+   "t0": 0,
+   "t1": 55,
+   "line": "Night never really gets dark now."
+  },
+  {
+   "shot": "S5",
+   "a": 298,
+   "b": 352,
+   "t0": 0,
+   "t1": 54,
+   "line": "And the tides start shrinking."
+  },
+  {
+   "shot": "S6",
+   "a": 352,
+   "b": 426,
+   "t0": 0,
+   "t1": 74,
+   "line": "A smaller moon. A brighter night."
+  },
+  {
+   "shot": "S7",
+   "a": 426,
+   "b": 484,
+   "t0": 0,
+   "t1": 58,
+   "line": "So can you actually live under it?"
+  },
+  {
+   "shot": "S8",
+   "a": 484,
+   "b": 553,
+   "t0": 0,
+   "t1": 69,
+   "line": "Your first guess is probably wrong."
+  },
+  {
+   "shot": "S9",
+   "a": 553,
+   "b": 618,
+   "t0": 0,
+   "t1": 65,
+   "line": "The danger is not giant waves."
+  },
+  {
+   "shot": "S10",
+   "a": 618,
+   "b": 686,
+   "t0": 0,
+   "t1": 68,
+   "line": "It is light, and weaker gravity."
+  },
+  {
+   "shot": "S11",
+   "a": 686,
+   "b": 742,
+   "t0": 0,
+   "t1": 56,
+   "line": "This is your Europa countdown."
+  },
+  {
+   "shot": "S12",
+   "a": 742,
+   "b": 811,
+   "t0": 0,
+   "t1": 69,
+   "line": "Brightness first. Then tides. Then melting."
+  },
+  {
+   "shot": "S12",
+   "a": 811,
+   "b": 880,
+   "t0": 69,
+   "t1": 138,
+   "line": "Brightness first. Then tides. Then melting."
+  },
+  {
+   "shot": "S13",
+   "a": 880,
+   "b": 979,
+   "t0": 0,
+   "t1": 99,
+   "line": "First, the strangest part. The size."
+  },
+  {
+   "shot": "S14",
+   "a": 979,
+   "b": 1053,
+   "t0": 0,
+   "t1": 74,
+   "line": "Europa is ninety percent as wide."
+  },
+  {
+   "shot": "S15",
+   "a": 1053,
+   "b": 1147,
+   "t0": 0,
+   "t1": 94,
+   "line": "Three thousand, one hundred kilometres across."
+  },
+  {
+   "shot": "S16",
+   "a": 1147,
+   "b": 1215,
+   "t0": 0,
+   "t1": 68,
+   "line": "Our Moon is barely wider than that."
+  },
+  {
+   "shot": "S17",
+   "a": 1215,
+   "b": 1297,
+   "t0": 0,
+   "t1": 82,
+   "line": "So Europa looks almost familiar overhead."
+  },
+  {
+   "shot": "S18",
+   "a": 1297,
+   "b": 1374,
+   "t0": 0,
+   "t1": 77,
+   "line": "Almost. Until you look closer."
+  },
+  {
+   "shot": "S19",
+   "a": 1374,
+   "b": 1465,
+   "t0": 0,
+   "t1": 91,
+   "line": "No grey craters. No familiar face."
+  },
+  {
+   "shot": "S20",
+   "a": 1465,
+   "b": 1554,
+   "t0": 0,
+   "t1": 89,
+   "line": "White ice. Red brown cracks everywhere."
+  },
+  {
+   "shot": "S21",
+   "a": 1554,
+   "b": 1622,
+   "t0": 0,
+   "t1": 68,
+   "line": "The smoothest surface known anywhere."
+  },
+  {
+   "shot": "S22",
+   "a": 1622,
+   "b": 1699,
+   "t0": 0,
+   "t1": 77,
+   "line": "Like a frozen ocean, freshly polished."
+  },
+  {
+   "shot": "S23",
+   "a": 1699,
+   "b": 1752,
+   "t0": 0,
+   "t1": 53,
+   "line": "It is Jupiter's ocean moon."
+  },
+  {
+   "shot": "S24",
+   "a": 1752,
+   "b": 1872,
+   "t0": 0,
+   "t1": 120,
+   "line": "Borrowed. Hung exactly where ours was."
+  },
+  {
+   "shot": "S25",
+   "a": 1872,
+   "b": 1944,
+   "t0": 0,
+   "t1": 72,
+   "line": "Look up. Your street is floodlit."
+  },
+  {
+   "shot": "S26",
+   "a": 1944,
+   "b": 2027,
+   "t0": 0,
+   "t1": 83,
+   "line": "Europa reflects five times more sunlight."
+  },
+  {
+   "shot": "S27",
+   "a": 2027,
+   "b": 2111,
+   "t0": 0,
+   "t1": 84,
+   "line": "Ice is bright. Moon rock is dark."
+  },
+  {
+   "shot": "S28",
+   "a": 2111,
+   "b": 2177,
+   "t0": 0,
+   "t1": 66,
+   "line": "Our Moon reflects barely a tenth."
+  },
+  {
+   "shot": "S29",
+   "a": 2177,
+   "b": 2240,
+   "t0": 0,
+   "t1": 63,
+   "line": "Europa throws back most of it."
+  },
+  {
+   "shot": "S30",
+   "a": 2240,
+   "b": 2316,
+   "t0": 0,
+   "t1": 76,
+   "line": "Full Europa outshines every streetlight."
+  },
+  {
+   "shot": "S31",
+   "a": 2316,
+   "b": 2383,
+   "t0": 0,
+   "t1": 67,
+   "line": "Shadows stay sharp at midnight."
+  },
+  {
+   "shot": "S32",
+   "a": 2383,
+   "b": 2450,
+   "t0": 0,
+   "t1": 67,
+   "line": "You could read outside, no lamp."
+  },
+  {
+   "shot": "S33",
+   "a": 2450,
+   "b": 2531,
+   "t0": 0,
+   "t1": 81,
+   "line": "Sunglasses at night. Not a joke."
+  },
+  {
+   "shot": "S34",
+   "a": 2531,
+   "b": 2615,
+   "t0": 0,
+   "t1": 84,
+   "line": "Bedroom curtains suddenly matter enormously."
+  },
+  {
+   "shot": "S35",
+   "a": 2615,
+   "b": 2680,
+   "t0": 0,
+   "t1": 65,
+   "line": "A floodlight outside your window."
+  },
+  {
+   "shot": "S36",
+   "a": 2680,
+   "b": 2774,
+   "t0": 0,
+   "t1": 94,
+   "line": "Every single night, for weeks."
+  },
+  {
+   "shot": "S37",
+   "a": 2774,
+   "b": 2852,
+   "t0": 0,
+   "t1": 78,
+   "line": "Night one. Sleep becomes the battle."
+  },
+  {
+   "shot": "S38",
+   "a": 2852,
+   "b": 2927,
+   "t0": 0,
+   "t1": 75,
+   "line": "Your body clock expects real darkness."
+  },
+  {
+   "shot": "S39",
+   "a": 2927,
+   "b": 2996,
+   "t0": 0,
+   "t1": 69,
+   "line": "Melatonin rises when light falls."
+  },
+  {
+   "shot": "S40",
+   "a": 2996,
+   "b": 3052,
+   "t0": 0,
+   "t1": 56,
+   "line": "Now light never fully falls."
+  },
+  {
+   "shot": "S41",
+   "a": 3052,
+   "b": 3110,
+   "t0": 0,
+   "t1": 58,
+   "line": "Animals notice before you do."
+  },
+  {
+   "shot": "S42",
+   "a": 3110,
+   "b": 3178,
+   "t0": 0,
+   "t1": 68,
+   "line": "Rodents hide when moonlight is strong."
+  },
+  {
+   "shot": "S43",
+   "a": 3178,
+   "b": 3249,
+   "t0": 0,
+   "t1": 71,
+   "line": "Predators hunt easier in bright nights."
+  },
+  {
+   "shot": "S44",
+   "a": 3249,
+   "b": 3320,
+   "t0": 0,
+   "t1": 71,
+   "line": "Prey stay hidden. Then starve."
+  },
+  {
+   "shot": "S45",
+   "a": 3320,
+   "b": 3389,
+   "t0": 0,
+   "t1": 69,
+   "line": "Moths lose the dark they navigate by."
+  },
+  {
+   "shot": "S46",
+   "a": 3389,
+   "b": 3466,
+   "t0": 0,
+   "t1": 77,
+   "line": "Astronomers lose the stars entirely."
+  },
+  {
+   "shot": "S47",
+   "a": 3466,
+   "b": 3544,
+   "t0": 0,
+   "t1": 78,
+   "line": "Only the brightest survive Europa's glare."
+  },
+  {
+   "shot": "S48",
+   "a": 3544,
+   "b": 3630,
+   "t0": 0,
+   "t1": 86,
+   "line": "But light is only problem one."
+  },
+  {
+   "shot": "S49",
+   "a": 3630,
+   "b": 3699,
+   "t0": 0,
+   "t1": 69,
+   "line": "Europa weighs two thirds of our Moon."
+  },
+  {
+   "shot": "S50",
+   "a": 3699,
+   "b": 3793,
+   "t0": 0,
+   "t1": 94,
+   "line": "Less mass. Weaker gravitational pull."
+  },
+  {
+   "shot": "S51",
+   "a": 3793,
+   "b": 3854,
+   "t0": 0,
+   "t1": 61,
+   "line": "Tides shrink to about two thirds."
+  },
+  {
+   "shot": "S52",
+   "a": 3854,
+   "b": 3942,
+   "t0": 0,
+   "t1": 88,
+   "line": "Everyone expects giant waves. Wrong."
+  },
+  {
+   "shot": "S53",
+   "a": 3942,
+   "b": 4018,
+   "t0": 0,
+   "t1": 76,
+   "line": "Harbour walls suddenly look oversized."
+  },
+  {
+   "shot": "S54",
+   "a": 4018,
+   "b": 4099,
+   "t0": 0,
+   "t1": 81,
+   "line": "Mudflats stay flooded, or stay dry."
+  },
+  {
+   "shot": "S55",
+   "a": 4099,
+   "b": 4174,
+   "t0": 0,
+   "t1": 75,
+   "line": "Tidal pools stop refreshing properly."
+  },
+  {
+   "shot": "S56",
+   "a": 4174,
+   "b": 4260,
+   "t0": 0,
+   "t1": 86,
+   "line": "Nutrients stop circulating through estuaries."
+  },
+  {
+   "shot": "S57",
+   "a": 4260,
+   "b": 4327,
+   "t0": 0,
+   "t1": 67,
+   "line": "Pollutants linger where tides cleaned."
+  },
+  {
+   "shot": "S58",
+   "a": 4327,
+   "b": 4393,
+   "t0": 0,
+   "t1": 66,
+   "line": "Shellfish beds feel it within weeks."
+  },
+  {
+   "shot": "S59",
+   "a": 4393,
+   "b": 4476,
+   "t0": 0,
+   "t1": 83,
+   "line": "Coastal ecosystems run on tidal rhythm."
+  },
+  {
+   "shot": "S60",
+   "a": 4476,
+   "b": 4575,
+   "t0": 0,
+   "t1": 99,
+   "line": "Break the rhythm, break the coast."
+  },
+  {
+   "shot": "S61",
+   "a": 4575,
+   "b": 4629,
+   "t0": 0,
+   "t1": 54,
+   "line": "Now look inside your new moon."
+  },
+  {
+   "shot": "S62",
+   "a": 4629,
+   "b": 4696,
+   "t0": 0,
+   "t1": 67,
+   "line": "Under the ice, a global ocean."
+  },
+  {
+   "shot": "S63",
+   "a": 4696,
+   "b": 4781,
+   "t0": 0,
+   "t1": 85,
+   "line": "Sixty to one hundred fifty kilometres deep."
+  },
+  {
+   "shot": "S64",
+   "a": 4781,
+   "b": 4845,
+   "t0": 0,
+   "t1": 64,
+   "line": "Twice the water of Earth's oceans."
+  },
+  {
+   "shot": "S65",
+   "a": 4845,
+   "b": 4912,
+   "t0": 0,
+   "t1": 67,
+   "line": "All of it, hanging over your street."
+  },
+  {
+   "shot": "S66",
+   "a": 4912,
+   "b": 5005,
+   "t0": 0,
+   "t1": 93,
+   "line": "Ice shell: fifteen to twenty five kilometres."
+  },
+  {
+   "shot": "S67",
+   "a": 5005,
+   "b": 5062,
+   "t0": 0,
+   "t1": 57,
+   "line": "Thicker than Everest is tall."
+  },
+  {
+   "shot": "S68",
+   "a": 5062,
+   "b": 5166,
+   "t0": 0,
+   "t1": 104,
+   "line": "Salt water. Dark. Possibly alive."
+  },
+  {
+   "shot": "S69",
+   "a": 5166,
+   "b": 5258,
+   "t0": 0,
+   "t1": 92,
+   "line": "Europa has water, chemistry, energy."
+  },
+  {
+   "shot": "S70",
+   "a": 5258,
+   "b": 5327,
+   "t0": 0,
+   "t1": 69,
+   "line": "The three ingredients life needs."
+  },
+  {
+   "shot": "S71",
+   "a": 5327,
+   "b": 5391,
+   "t0": 0,
+   "t1": 64,
+   "line": "Plumes spray from cracks already."
+  },
+  {
+   "shot": "S72",
+   "a": 5391,
+   "b": 5494,
+   "t0": 0,
+   "t1": 103,
+   "line": "At Jupiter, that ocean stays hidden."
+  },
+  {
+   "shot": "S73",
+   "a": 5494,
+   "b": 5562,
+   "t0": 0,
+   "t1": 68,
+   "line": "But Europa is not at Jupiter now."
+  },
+  {
+   "shot": "S74",
+   "a": 5562,
+   "b": 5647,
+   "t0": 0,
+   "t1": 85,
+   "line": "Sunlight here is twenty five times stronger."
+  },
+  {
+   "shot": "S75",
+   "a": 5647,
+   "b": 5720,
+   "t0": 0,
+   "t1": 73,
+   "line": "Jupiter sits five times farther out."
+  },
+  {
+   "shot": "S76",
+   "a": 5720,
+   "b": 5784,
+   "t0": 0,
+   "t1": 64,
+   "line": "Light weakens with distance squared."
+  },
+  {
+   "shot": "S77",
+   "a": 5784,
+   "b": 5872,
+   "t0": 0,
+   "t1": 88,
+   "line": "Europa's surface sits near minus one sixty."
+  },
+  {
+   "shot": "S78",
+   "a": 5872,
+   "b": 5945,
+   "t0": 0,
+   "t1": 73,
+   "line": "Here, that ice starts warming fast."
+  },
+  {
+   "shot": "S79",
+   "a": 5945,
+   "b": 6039,
+   "t0": 0,
+   "t1": 94,
+   "line": "Ice sublimates. Vapour escapes to space."
+  },
+  {
+   "shot": "S80",
+   "a": 6039,
+   "b": 6119,
+   "t0": 0,
+   "t1": 80,
+   "line": "Cracks widen. Plumes grow taller."
+  },
+  {
+   "shot": "S81",
+   "a": 6119,
+   "b": 6195,
+   "t0": 0,
+   "t1": 76,
+   "line": "A thin atmosphere may form overhead."
+  },
+  {
+   "shot": "S82",
+   "a": 6195,
+   "b": 6272,
+   "t0": 0,
+   "t1": 77,
+   "line": "Water vapour, glowing in sunlight."
+  },
+  {
+   "shot": "S83",
+   "a": 6272,
+   "b": 6345,
+   "t0": 0,
+   "t1": 73,
+   "line": "Your moon starts slowly evaporating."
+  },
+  {
+   "shot": "S84",
+   "a": 6345,
+   "b": 6469,
+   "t0": 0,
+   "t1": 124,
+   "line": "Not overnight. But measurably, yearly."
+  },
+  {
+   "shot": "S85",
+   "a": 6469,
+   "b": 6547,
+   "t0": 0,
+   "t1": 78,
+   "line": "Something else stops, quietly, inside."
+  },
+  {
+   "shot": "S86",
+   "a": 6547,
+   "b": 6627,
+   "t0": 0,
+   "t1": 80,
+   "line": "Jupiter's gravity flexed Europa constantly."
+  },
+  {
+   "shot": "S87",
+   "a": 6627,
+   "b": 6692,
+   "t0": 0,
+   "t1": 65,
+   "line": "That flexing heated the ocean below."
+  },
+  {
+   "shot": "S88",
+   "a": 6692,
+   "b": 6748,
+   "t0": 0,
+   "t1": 56,
+   "line": "Earth's pull is far gentler."
+  },
+  {
+   "shot": "S89",
+   "a": 6748,
+   "b": 6807,
+   "t0": 0,
+   "t1": 59,
+   "line": "The deep heat engine winds down."
+  },
+  {
+   "shot": "S90",
+   "a": 6807,
+   "b": 6881,
+   "t0": 0,
+   "t1": 74,
+   "line": "Solar heat warms the surface instead."
+  },
+  {
+   "shot": "S91",
+   "a": 6881,
+   "b": 6994,
+   "t0": 0,
+   "t1": 113,
+   "line": "Warm top. Cooling depths. Strange sandwich."
+  },
+  {
+   "shot": "S92",
+   "a": 6994,
+   "b": 7061,
+   "t0": 0,
+   "t1": 67,
+   "line": "Ice thins where sunlight hits hardest."
+  },
+  {
+   "shot": "S93",
+   "a": 7061,
+   "b": 7123,
+   "t0": 0,
+   "t1": 62,
+   "line": "Thickens where shadow keeps it cold."
+  },
+  {
+   "shot": "S94",
+   "a": 7123,
+   "b": 7191,
+   "t0": 0,
+   "t1": 68,
+   "line": "Europa becomes two moons at once."
+  },
+  {
+   "shot": "S95",
+   "a": 7191,
+   "b": 7265,
+   "t0": 0,
+   "t1": 74,
+   "line": "Melting face. Freezing heart."
+  },
+  {
+   "shot": "S96",
+   "a": 7265,
+   "b": 7358,
+   "t0": 0,
+   "t1": 93,
+   "line": "Nobody has ever watched this happen."
+  },
+  {
+   "shot": "S97",
+   "a": 7358,
+   "b": 7435,
+   "t0": 0,
+   "t1": 77,
+   "line": "Month by month, deeper changes build."
+  },
+  {
+   "shot": "S98",
+   "a": 7435,
+   "b": 7522,
+   "t0": 0,
+   "t1": 87,
+   "line": "Our Moon stabilises Earth's tilted axis."
+  },
+  {
+   "shot": "S99",
+   "a": 7522,
+   "b": 7609,
+   "t0": 0,
+   "t1": 87,
+   "line": "Europa pulls weaker. Anchor loosens."
+  },
+  {
+   "shot": "S100",
+   "a": 7609,
+   "b": 7696,
+   "t0": 0,
+   "t1": 87,
+   "line": "Not this year. Over geological time."
+  },
+  {
+   "shot": "S101",
+   "a": 7696,
+   "b": 7752,
+   "t0": 0,
+   "t1": 56,
+   "line": "Tilt could wander far wider."
+  },
+  {
+   "shot": "S102",
+   "a": 7752,
+   "b": 7829,
+   "t0": 0,
+   "t1": 77,
+   "line": "Seasons swing extreme, then mild."
+  },
+  {
+   "shot": "S103",
+   "a": 7829,
+   "b": 7904,
+   "t0": 0,
+   "t1": 75,
+   "line": "Ice ages come easier, leave harder."
+  },
+  {
+   "shot": "S104",
+   "a": 7904,
+   "b": 7961,
+   "t0": 0,
+   "t1": 57,
+   "line": "Days lengthen more slowly now."
+  },
+  {
+   "shot": "S105",
+   "a": 7961,
+   "b": 8027,
+   "t0": 0,
+   "t1": 66,
+   "line": "Our Moon braked Earth's spin daily."
+  },
+  {
+   "shot": "S106",
+   "a": 8027,
+   "b": 8094,
+   "t0": 0,
+   "t1": 67,
+   "line": "Europa brakes it a third less."
+  },
+  {
+   "shot": "S107",
+   "a": 8094,
+   "b": 8209,
+   "t0": 0,
+   "t1": 115,
+   "line": "Small numbers. Enormous consequences, eventually."
+  },
+  {
+   "shot": "S108",
+   "a": 8209,
+   "b": 8317,
+   "t0": 0,
+   "t1": 108,
+   "line": "The swap rewrites Earth's long future."
+  },
+  {
+   "shot": "S109",
+   "a": 8317,
+   "b": 8390,
+   "t0": 0,
+   "t1": 73,
+   "line": "Then comes your first Europa eclipse."
+  },
+  {
+   "shot": "S110",
+   "a": 8390,
+   "b": 8456,
+   "t0": 0,
+   "t1": 66,
+   "line": "Earth's shadow crosses bright ice."
+  },
+  {
+   "shot": "S111",
+   "a": 8456,
+   "b": 8516,
+   "t0": 0,
+   "t1": 60,
+   "line": "The floodlight dims to deep red."
+  },
+  {
+   "shot": "S112",
+   "a": 8516,
+   "b": 8591,
+   "t0": 0,
+   "t1": 75,
+   "line": "For minutes, real darkness returns."
+  },
+  {
+   "shot": "S113",
+   "a": 8591,
+   "b": 8682,
+   "t0": 0,
+   "t1": 91,
+   "line": "Animals stir. Stars briefly reappear."
+  },
+  {
+   "shot": "S114",
+   "a": 8682,
+   "b": 8745,
+   "t0": 0,
+   "t1": 63,
+   "line": "Phases still cycle every month."
+  },
+  {
+   "shot": "S115",
+   "a": 8745,
+   "b": 8849,
+   "t0": 0,
+   "t1": 104,
+   "line": "Crescent Europa. Half Europa. Full glare."
+  },
+  {
+   "shot": "S116",
+   "a": 8849,
+   "b": 8905,
+   "t0": 0,
+   "t1": 56,
+   "line": "New Europa vanishes against the Sun."
+  },
+  {
+   "shot": "S117",
+   "a": 8905,
+   "b": 8975,
+   "t0": 0,
+   "t1": 70,
+   "line": "Tides peak weaker, even aligned."
+  },
+  {
+   "shot": "S118",
+   "a": 8975,
+   "b": 9039,
+   "t0": 0,
+   "t1": 64,
+   "line": "Spring tides become neap tides."
+  },
+  {
+   "shot": "S119",
+   "a": 9039,
+   "b": 9106,
+   "t0": 0,
+   "t1": 67,
+   "line": "Fishermen rewrite every tide table."
+  },
+  {
+   "shot": "S120",
+   "a": 9106,
+   "b": 9231,
+   "t0": 0,
+   "t1": 125,
+   "line": "Calendars survive. Coastlines adjust slowly."
+  },
+  {
+   "shot": "S121",
+   "a": 9231,
+   "b": 9286,
+   "t0": 0,
+   "t1": 55,
+   "line": "So what did one swap cost?"
+  },
+  {
+   "shot": "S122",
+   "a": 9286,
+   "b": 9371,
+   "t0": 0,
+   "t1": 85,
+   "line": "Real darkness, most nights, gone."
+  },
+  {
+   "shot": "S123",
+   "a": 9371,
+   "b": 9483,
+   "t0": 0,
+   "t1": 112,
+   "line": "Sleep, wildlife, stars: all disrupted."
+  },
+  {
+   "shot": "S124",
+   "a": 9483,
+   "b": 9540,
+   "t0": 0,
+   "t1": 57,
+   "line": "Tides weakened by a third."
+  },
+  {
+   "shot": "S125",
+   "a": 9540,
+   "b": 9611,
+   "t0": 0,
+   "t1": 71,
+   "line": "Coasts and estuaries feel it first."
+  },
+  {
+   "shot": "S126",
+   "a": 9611,
+   "b": 9702,
+   "t0": 0,
+   "t1": 91,
+   "line": "But no giant waves. No catastrophe."
+  },
+  {
+   "shot": "S127",
+   "a": 9702,
+   "b": 9790,
+   "t0": 0,
+   "t1": 88,
+   "line": "Earth keeps orbiting. Seasons continue."
+  },
+  {
+   "shot": "S128",
+   "a": 9790,
+   "b": 9871,
+   "t0": 0,
+   "t1": 81,
+   "line": "And overhead, an ocean world melts."
+  },
+  {
+   "shot": "S129",
+   "a": 9871,
+   "b": 9954,
+   "t0": 0,
+   "t1": 83,
+   "line": "Twice Earth's water, slowly escaping."
+  },
+  {
+   "shot": "S130",
+   "a": 9954,
+   "b": 10031,
+   "t0": 0,
+   "t1": 77,
+   "line": "Possibly life, warming in sunlight."
+  },
+  {
+   "shot": "S131",
+   "a": 10031,
+   "b": 10139,
+   "t0": 0,
+   "t1": 108,
+   "line": "Beautiful. Bright. Quietly destabilising."
+  },
+  {
+   "shot": "S132",
+   "a": 10139,
+   "b": 10274,
+   "t0": 0,
+   "t1": 135,
+   "line": "Humans adapt. Curtains first, then everything."
+  },
+  {
+   "shot": "S133",
+   "a": 10274,
+   "b": 10322,
+   "t0": 0,
+   "t1": 48,
+   "line": "Here is your verdict, then."
+  },
+  {
+   "shot": "S134",
+   "a": 10322,
+   "b": 10411,
+   "t0": 0,
+   "t1": 89,
+   "line": "Same size moon. Five times brighter."
+  },
+  {
+   "shot": "S135",
+   "a": 10411,
+   "b": 10490,
+   "t0": 0,
+   "t1": 79,
+   "line": "Tides shrink. Nights flood with light."
+  },
+  {
+   "shot": "S136",
+   "a": 10490,
+   "b": 10578,
+   "t0": 0,
+   "t1": 88,
+   "line": "An ocean overhead, slowly evaporating."
+  },
+  {
+   "shot": "S137",
+   "a": 10578,
+   "b": 10641,
+   "t0": 0,
+   "t1": 63,
+   "line": "Weaker anchor on Earth's axis."
+  },
+  {
+   "shot": "S138",
+   "a": 10641,
+   "b": 10730,
+   "t0": 0,
+   "t1": 89,
+   "line": "And sunglasses, at midnight, forever."
+  },
+  {
+   "shot": "S139",
+   "a": 10730,
+   "b": 10804,
+   "t0": 0,
+   "t1": 74,
+   "line": "Would you keep Europa, or swap back?"
+  },
+  {
+   "shot": "S140",
+   "a": 10804,
+   "b": 10879,
+   "t0": 0,
+   "t1": 75,
+   "line": "Tell me in the comments. Honestly."
+  },
+  {
+   "shot": "S141",
+   "a": 10879,
+   "b": 10954,
+   "t0": 0,
+   "t1": 75,
+   "line": "Tomorrow: what if every human vanished?"
+  },
+  {
+   "shot": "S142",
+   "a": 10954,
+   "b": 11028,
+   "t0": 0,
+   "t1": 74,
+   "line": "Earth, empty, by tomorrow morning."
+  },
+  {
+   "shot": "S143",
+   "a": 11028,
+   "b": 11103,
+   "t0": 0,
+   "t1": 75,
+   "line": "Until then, enjoy real darkness."
+  },
+  {
+   "shot": "S144",
+   "a": 11103,
+   "b": 11209,
+   "t0": 0,
+   "t1": 106,
+   "line": "Your Moon is still there. For now."
+  }
+ ],
+ "shots": [
+  {
+   "id": "S1",
+   "size": "medium",
+   "key": 53,
+   "len": 85,
+   "first": 0,
+   "line": "Your Moon is gone tonight. Completely.",
+   "note": "ch0"
+  },
+  {
+   "id": "S2",
+   "size": "close",
+   "key": 44,
+   "len": 71,
+   "first": 85,
+   "line": "Europa hangs over your street instead.",
+   "note": "ch0"
+  },
+  {
+   "id": "S3",
+   "size": "wide",
+   "key": 54,
+   "len": 87,
+   "first": 156,
+   "line": "Same size moon. Five times brighter.",
+   "note": "ch0"
+  },
+  {
+   "id": "S4",
+   "size": "medium",
+   "key": 34,
+   "len": 55,
+   "first": 243,
+   "line": "Night never really gets dark now.",
+   "note": "ch0"
+  },
+  {
+   "id": "S5",
+   "size": "close",
+   "key": 33,
+   "len": 54,
+   "first": 298,
+   "line": "And the tides start shrinking.",
+   "note": "ch0"
+  },
+  {
+   "id": "S6",
+   "size": "insert",
+   "key": 46,
+   "len": 74,
+   "first": 352,
+   "line": "A smaller moon. A brighter night.",
+   "note": "ch0"
+  },
+  {
+   "id": "S7",
+   "size": "medium",
+   "key": 36,
+   "len": 58,
+   "first": 426,
+   "line": "So can you actually live under it?",
+   "note": "ch0"
+  },
+  {
+   "id": "S8",
+   "size": "wide",
+   "key": 43,
+   "len": 69,
+   "first": 484,
+   "line": "Your first guess is probably wrong.",
+   "note": "ch0"
+  },
+  {
+   "id": "S9",
+   "size": "close",
+   "key": 40,
+   "len": 65,
+   "first": 553,
+   "line": "The danger is not giant waves.",
+   "note": "ch0"
+  },
+  {
+   "id": "S10",
+   "size": "medium",
+   "key": 42,
+   "len": 68,
+   "first": 618,
+   "line": "It is light, and weaker gravity.",
+   "note": "ch0"
+  },
+  {
+   "id": "S11",
+   "size": "medium",
+   "key": 35,
+   "len": 56,
+   "first": 686,
+   "line": "This is your Europa countdown.",
+   "note": "ch0"
+  },
+  {
+   "id": "S12",
+   "size": "close",
+   "key": 86,
+   "len": 138,
+   "first": 742,
+   "line": "Brightness first. Then tides. Then melting.",
+   "note": "ch0"
+  },
+  {
+   "id": "S13",
+   "size": "wide",
+   "key": 61,
+   "len": 99,
+   "first": 880,
+   "line": "First, the strangest part. The size.",
+   "note": "ch1"
+  },
+  {
+   "id": "S14",
+   "size": "medium",
+   "key": 46,
+   "len": 74,
+   "first": 979,
+   "line": "Europa is ninety percent as wide.",
+   "note": "ch1"
+  },
+  {
+   "id": "S15",
+   "size": "close",
+   "key": 58,
+   "len": 94,
+   "first": 1053,
+   "line": "Three thousand, one hundred kilometres across.",
+   "note": "ch1"
+  },
+  {
+   "id": "S16",
+   "size": "insert",
+   "key": 42,
+   "len": 68,
+   "first": 1147,
+   "line": "Our Moon is barely wider than that.",
+   "note": "ch1"
+  },
+  {
+   "id": "S17",
+   "size": "medium",
+   "key": 51,
+   "len": 82,
+   "first": 1215,
+   "line": "So Europa looks almost familiar overhead.",
+   "note": "ch1"
+  },
+  {
+   "id": "S18",
+   "size": "wide",
+   "key": 48,
+   "len": 77,
+   "first": 1297,
+   "line": "Almost. Until you look closer.",
+   "note": "ch1"
+  },
+  {
+   "id": "S19",
+   "size": "close",
+   "key": 56,
+   "len": 91,
+   "first": 1374,
+   "line": "No grey craters. No familiar face.",
+   "note": "ch1"
+  },
+  {
+   "id": "S20",
+   "size": "medium",
+   "key": 55,
+   "len": 89,
+   "first": 1465,
+   "line": "White ice. Red brown cracks everywhere.",
+   "note": "ch1"
+  },
+  {
+   "id": "S21",
+   "size": "medium",
+   "key": 42,
+   "len": 68,
+   "first": 1554,
+   "line": "The smoothest surface known anywhere.",
+   "note": "ch1"
+  },
+  {
+   "id": "S22",
+   "size": "close",
+   "key": 48,
+   "len": 77,
+   "first": 1622,
+   "line": "Like a frozen ocean, freshly polished.",
+   "note": "ch1"
+  },
+  {
+   "id": "S23",
+   "size": "wide",
+   "key": 33,
+   "len": 53,
+   "first": 1699,
+   "line": "It is Jupiter's ocean moon.",
+   "note": "ch1"
+  },
+  {
+   "id": "S24",
+   "size": "medium",
+   "key": 74,
+   "len": 120,
+   "first": 1752,
+   "line": "Borrowed. Hung exactly where ours was.",
+   "note": "ch1"
+  },
+  {
+   "id": "S25",
+   "size": "close",
+   "key": 45,
+   "len": 72,
+   "first": 1872,
+   "line": "Look up. Your street is floodlit.",
+   "note": "ch2"
+  },
+  {
+   "id": "S26",
+   "size": "insert",
+   "key": 51,
+   "len": 83,
+   "first": 1944,
+   "line": "Europa reflects five times more sunlight.",
+   "note": "ch2"
+  },
+  {
+   "id": "S27",
+   "size": "medium",
+   "key": 52,
+   "len": 84,
+   "first": 2027,
+   "line": "Ice is bright. Moon rock is dark.",
+   "note": "ch2"
+  },
+  {
+   "id": "S28",
+   "size": "wide",
+   "key": 41,
+   "len": 66,
+   "first": 2111,
+   "line": "Our Moon reflects barely a tenth.",
+   "note": "ch2"
+  },
+  {
+   "id": "S29",
+   "size": "close",
+   "key": 39,
+   "len": 63,
+   "first": 2177,
+   "line": "Europa throws back most of it.",
+   "note": "ch2"
+  },
+  {
+   "id": "S30",
+   "size": "medium",
+   "key": 47,
+   "len": 76,
+   "first": 2240,
+   "line": "Full Europa outshines every streetlight.",
+   "note": "ch2"
+  },
+  {
+   "id": "S31",
+   "size": "medium",
+   "key": 42,
+   "len": 67,
+   "first": 2316,
+   "line": "Shadows stay sharp at midnight.",
+   "note": "ch2"
+  },
+  {
+   "id": "S32",
+   "size": "close",
+   "key": 42,
+   "len": 67,
+   "first": 2383,
+   "line": "You could read outside, no lamp.",
+   "note": "ch2"
+  },
+  {
+   "id": "S33",
+   "size": "wide",
+   "key": 50,
+   "len": 81,
+   "first": 2450,
+   "line": "Sunglasses at night. Not a joke.",
+   "note": "ch2"
+  },
+  {
+   "id": "S34",
+   "size": "medium",
+   "key": 52,
+   "len": 84,
+   "first": 2531,
+   "line": "Bedroom curtains suddenly matter enormously.",
+   "note": "ch2"
+  },
+  {
+   "id": "S35",
+   "size": "close",
+   "key": 40,
+   "len": 65,
+   "first": 2615,
+   "line": "A floodlight outside your window.",
+   "note": "ch2"
+  },
+  {
+   "id": "S36",
+   "size": "insert",
+   "key": 58,
+   "len": 94,
+   "first": 2680,
+   "line": "Every single night, for weeks.",
+   "note": "ch2"
+  },
+  {
+   "id": "S37",
+   "size": "medium",
+   "key": 48,
+   "len": 78,
+   "first": 2774,
+   "line": "Night one. Sleep becomes the battle.",
+   "note": "ch3"
+  },
+  {
+   "id": "S38",
+   "size": "wide",
+   "key": 46,
+   "len": 75,
+   "first": 2852,
+   "line": "Your body clock expects real darkness.",
+   "note": "ch3"
+  },
+  {
+   "id": "S39",
+   "size": "close",
+   "key": 43,
+   "len": 69,
+   "first": 2927,
+   "line": "Melatonin rises when light falls.",
+   "note": "ch3"
+  },
+  {
+   "id": "S40",
+   "size": "medium",
+   "key": 35,
+   "len": 56,
+   "first": 2996,
+   "line": "Now light never fully falls.",
+   "note": "ch3"
+  },
+  {
+   "id": "S41",
+   "size": "medium",
+   "key": 36,
+   "len": 58,
+   "first": 3052,
+   "line": "Animals notice before you do.",
+   "note": "ch3"
+  },
+  {
+   "id": "S42",
+   "size": "close",
+   "key": 42,
+   "len": 68,
+   "first": 3110,
+   "line": "Rodents hide when moonlight is strong.",
+   "note": "ch3"
+  },
+  {
+   "id": "S43",
+   "size": "wide",
+   "key": 44,
+   "len": 71,
+   "first": 3178,
+   "line": "Predators hunt easier in bright nights.",
+   "note": "ch3"
+  },
+  {
+   "id": "S44",
+   "size": "medium",
+   "key": 44,
+   "len": 71,
+   "first": 3249,
+   "line": "Prey stay hidden. Then starve.",
+   "note": "ch3"
+  },
+  {
+   "id": "S45",
+   "size": "close",
+   "key": 43,
+   "len": 69,
+   "first": 3320,
+   "line": "Moths lose the dark they navigate by.",
+   "note": "ch3"
+  },
+  {
+   "id": "S46",
+   "size": "insert",
+   "key": 48,
+   "len": 77,
+   "first": 3389,
+   "line": "Astronomers lose the stars entirely.",
+   "note": "ch3"
+  },
+  {
+   "id": "S47",
+   "size": "medium",
+   "key": 48,
+   "len": 78,
+   "first": 3466,
+   "line": "Only the brightest survive Europa's glare.",
+   "note": "ch3"
+  },
+  {
+   "id": "S48",
+   "size": "wide",
+   "key": 53,
+   "len": 86,
+   "first": 3544,
+   "line": "But light is only problem one.",
+   "note": "ch3"
+  },
+  {
+   "id": "S49",
+   "size": "close",
+   "key": 43,
+   "len": 69,
+   "first": 3630,
+   "line": "Europa weighs two thirds of our Moon.",
+   "note": "ch4"
+  },
+  {
+   "id": "S50",
+   "size": "medium",
+   "key": 58,
+   "len": 94,
+   "first": 3699,
+   "line": "Less mass. Weaker gravitational pull.",
+   "note": "ch4"
+  },
+  {
+   "id": "S51",
+   "size": "medium",
+   "key": 38,
+   "len": 61,
+   "first": 3793,
+   "line": "Tides shrink to about two thirds.",
+   "note": "ch4"
+  },
+  {
+   "id": "S52",
+   "size": "close",
+   "key": 55,
+   "len": 88,
+   "first": 3854,
+   "line": "Everyone expects giant waves. Wrong.",
+   "note": "ch4"
+  },
+  {
+   "id": "S53",
+   "size": "wide",
+   "key": 47,
+   "len": 76,
+   "first": 3942,
+   "line": "Harbour walls suddenly look oversized.",
+   "note": "ch4"
+  },
+  {
+   "id": "S54",
+   "size": "medium",
+   "key": 50,
+   "len": 81,
+   "first": 4018,
+   "line": "Mudflats stay flooded, or stay dry.",
+   "note": "ch4"
+  },
+  {
+   "id": "S55",
+   "size": "close",
+   "key": 46,
+   "len": 75,
+   "first": 4099,
+   "line": "Tidal pools stop refreshing properly.",
+   "note": "ch4"
+  },
+  {
+   "id": "S56",
+   "size": "insert",
+   "key": 53,
+   "len": 86,
+   "first": 4174,
+   "line": "Nutrients stop circulating through estuaries.",
+   "note": "ch4"
+  },
+  {
+   "id": "S57",
+   "size": "medium",
+   "key": 42,
+   "len": 67,
+   "first": 4260,
+   "line": "Pollutants linger where tides cleaned.",
+   "note": "ch4"
+  },
+  {
+   "id": "S58",
+   "size": "wide",
+   "key": 41,
+   "len": 66,
+   "first": 4327,
+   "line": "Shellfish beds feel it within weeks.",
+   "note": "ch4"
+  },
+  {
+   "id": "S59",
+   "size": "close",
+   "key": 51,
+   "len": 83,
+   "first": 4393,
+   "line": "Coastal ecosystems run on tidal rhythm.",
+   "note": "ch4"
+  },
+  {
+   "id": "S60",
+   "size": "medium",
+   "key": 61,
+   "len": 99,
+   "first": 4476,
+   "line": "Break the rhythm, break the coast.",
+   "note": "ch4"
+  },
+  {
+   "id": "S61",
+   "size": "medium",
+   "key": 33,
+   "len": 54,
+   "first": 4575,
+   "line": "Now look inside your new moon.",
+   "note": "ch5"
+  },
+  {
+   "id": "S62",
+   "size": "close",
+   "key": 42,
+   "len": 67,
+   "first": 4629,
+   "line": "Under the ice, a global ocean.",
+   "note": "ch5"
+  },
+  {
+   "id": "S63",
+   "size": "wide",
+   "key": 53,
+   "len": 85,
+   "first": 4696,
+   "line": "Sixty to one hundred fifty kilometres deep.",
+   "note": "ch5"
+  },
+  {
+   "id": "S64",
+   "size": "medium",
+   "key": 40,
+   "len": 64,
+   "first": 4781,
+   "line": "Twice the water of Earth's oceans.",
+   "note": "ch5"
+  },
+  {
+   "id": "S65",
+   "size": "close",
+   "key": 42,
+   "len": 67,
+   "first": 4845,
+   "line": "All of it, hanging over your street.",
+   "note": "ch5"
+  },
+  {
+   "id": "S66",
+   "size": "insert",
+   "key": 58,
+   "len": 93,
+   "first": 4912,
+   "line": "Ice shell: fifteen to twenty five kilometres.",
+   "note": "ch5"
+  },
+  {
+   "id": "S67",
+   "size": "medium",
+   "key": 35,
+   "len": 57,
+   "first": 5005,
+   "line": "Thicker than Everest is tall.",
+   "note": "ch5"
+  },
+  {
+   "id": "S68",
+   "size": "wide",
+   "key": 64,
+   "len": 104,
+   "first": 5062,
+   "line": "Salt water. Dark. Possibly alive.",
+   "note": "ch5"
+  },
+  {
+   "id": "S69",
+   "size": "close",
+   "key": 57,
+   "len": 92,
+   "first": 5166,
+   "line": "Europa has water, chemistry, energy.",
+   "note": "ch5"
+  },
+  {
+   "id": "S70",
+   "size": "medium",
+   "key": 43,
+   "len": 69,
+   "first": 5258,
+   "line": "The three ingredients life needs.",
+   "note": "ch5"
+  },
+  {
+   "id": "S71",
+   "size": "medium",
+   "key": 40,
+   "len": 64,
+   "first": 5327,
+   "line": "Plumes spray from cracks already.",
+   "note": "ch5"
+  },
+  {
+   "id": "S72",
+   "size": "close",
+   "key": 64,
+   "len": 103,
+   "first": 5391,
+   "line": "At Jupiter, that ocean stays hidden.",
+   "note": "ch5"
+  },
+  {
+   "id": "S73",
+   "size": "wide",
+   "key": 42,
+   "len": 68,
+   "first": 5494,
+   "line": "But Europa is not at Jupiter now.",
+   "note": "ch6"
+  },
+  {
+   "id": "S74",
+   "size": "medium",
+   "key": 53,
+   "len": 85,
+   "first": 5562,
+   "line": "Sunlight here is twenty five times stronger.",
+   "note": "ch6"
+  },
+  {
+   "id": "S75",
+   "size": "close",
+   "key": 45,
+   "len": 73,
+   "first": 5647,
+   "line": "Jupiter sits five times farther out.",
+   "note": "ch6"
+  },
+  {
+   "id": "S76",
+   "size": "insert",
+   "key": 40,
+   "len": 64,
+   "first": 5720,
+   "line": "Light weakens with distance squared.",
+   "note": "ch6"
+  },
+  {
+   "id": "S77",
+   "size": "medium",
+   "key": 55,
+   "len": 88,
+   "first": 5784,
+   "line": "Europa's surface sits near minus one sixty.",
+   "note": "ch6"
+  },
+  {
+   "id": "S78",
+   "size": "wide",
+   "key": 45,
+   "len": 73,
+   "first": 5872,
+   "line": "Here, that ice starts warming fast.",
+   "note": "ch6"
+  },
+  {
+   "id": "S79",
+   "size": "close",
+   "key": 58,
+   "len": 94,
+   "first": 5945,
+   "line": "Ice sublimates. Vapour escapes to space.",
+   "note": "ch6"
+  },
+  {
+   "id": "S80",
+   "size": "medium",
+   "key": 50,
+   "len": 80,
+   "first": 6039,
+   "line": "Cracks widen. Plumes grow taller.",
+   "note": "ch6"
+  },
+  {
+   "id": "S81",
+   "size": "medium",
+   "key": 47,
+   "len": 76,
+   "first": 6119,
+   "line": "A thin atmosphere may form overhead.",
+   "note": "ch6"
+  },
+  {
+   "id": "S82",
+   "size": "close",
+   "key": 48,
+   "len": 77,
+   "first": 6195,
+   "line": "Water vapour, glowing in sunlight.",
+   "note": "ch6"
+  },
+  {
+   "id": "S83",
+   "size": "wide",
+   "key": 45,
+   "len": 73,
+   "first": 6272,
+   "line": "Your moon starts slowly evaporating.",
+   "note": "ch6"
+  },
+  {
+   "id": "S84",
+   "size": "medium",
+   "key": 77,
+   "len": 124,
+   "first": 6345,
+   "line": "Not overnight. But measurably, yearly.",
+   "note": "ch6"
+  },
+  {
+   "id": "S85",
+   "size": "close",
+   "key": 48,
+   "len": 78,
+   "first": 6469,
+   "line": "Something else stops, quietly, inside.",
+   "note": "ch7"
+  },
+  {
+   "id": "S86",
+   "size": "insert",
+   "key": 50,
+   "len": 80,
+   "first": 6547,
+   "line": "Jupiter's gravity flexed Europa constantly.",
+   "note": "ch7"
+  },
+  {
+   "id": "S87",
+   "size": "medium",
+   "key": 40,
+   "len": 65,
+   "first": 6627,
+   "line": "That flexing heated the ocean below.",
+   "note": "ch7"
+  },
+  {
+   "id": "S88",
+   "size": "wide",
+   "key": 35,
+   "len": 56,
+   "first": 6692,
+   "line": "Earth's pull is far gentler.",
+   "note": "ch7"
+  },
+  {
+   "id": "S89",
+   "size": "close",
+   "key": 37,
+   "len": 59,
+   "first": 6748,
+   "line": "The deep heat engine winds down.",
+   "note": "ch7"
+  },
+  {
+   "id": "S90",
+   "size": "medium",
+   "key": 46,
+   "len": 74,
+   "first": 6807,
+   "line": "Solar heat warms the surface instead.",
+   "note": "ch7"
+  },
+  {
+   "id": "S91",
+   "size": "medium",
+   "key": 70,
+   "len": 113,
+   "first": 6881,
+   "line": "Warm top. Cooling depths. Strange sandwich.",
+   "note": "ch7"
+  },
+  {
+   "id": "S92",
+   "size": "close",
+   "key": 42,
+   "len": 67,
+   "first": 6994,
+   "line": "Ice thins where sunlight hits hardest.",
+   "note": "ch7"
+  },
+  {
+   "id": "S93",
+   "size": "wide",
+   "key": 38,
+   "len": 62,
+   "first": 7061,
+   "line": "Thickens where shadow keeps it cold.",
+   "note": "ch7"
+  },
+  {
+   "id": "S94",
+   "size": "medium",
+   "key": 42,
+   "len": 68,
+   "first": 7123,
+   "line": "Europa becomes two moons at once.",
+   "note": "ch7"
+  },
+  {
+   "id": "S95",
+   "size": "close",
+   "key": 46,
+   "len": 74,
+   "first": 7191,
+   "line": "Melting face. Freezing heart.",
+   "note": "ch7"
+  },
+  {
+   "id": "S96",
+   "size": "insert",
+   "key": 58,
+   "len": 93,
+   "first": 7265,
+   "line": "Nobody has ever watched this happen.",
+   "note": "ch7"
+  },
+  {
+   "id": "S97",
+   "size": "medium",
+   "key": 48,
+   "len": 77,
+   "first": 7358,
+   "line": "Month by month, deeper changes build.",
+   "note": "ch8"
+  },
+  {
+   "id": "S98",
+   "size": "wide",
+   "key": 54,
+   "len": 87,
+   "first": 7435,
+   "line": "Our Moon stabilises Earth's tilted axis.",
+   "note": "ch8"
+  },
+  {
+   "id": "S99",
+   "size": "close",
+   "key": 54,
+   "len": 87,
+   "first": 7522,
+   "line": "Europa pulls weaker. Anchor loosens.",
+   "note": "ch8"
+  },
+  {
+   "id": "S100",
+   "size": "medium",
+   "key": 54,
+   "len": 87,
+   "first": 7609,
+   "line": "Not this year. Over geological time.",
+   "note": "ch8"
+  },
+  {
+   "id": "S101",
+   "size": "medium",
+   "key": 35,
+   "len": 56,
+   "first": 7696,
+   "line": "Tilt could wander far wider.",
+   "note": "ch8"
+  },
+  {
+   "id": "S102",
+   "size": "close",
+   "key": 48,
+   "len": 77,
+   "first": 7752,
+   "line": "Seasons swing extreme, then mild.",
+   "note": "ch8"
+  },
+  {
+   "id": "S103",
+   "size": "wide",
+   "key": 46,
+   "len": 75,
+   "first": 7829,
+   "line": "Ice ages come easier, leave harder.",
+   "note": "ch8"
+  },
+  {
+   "id": "S104",
+   "size": "medium",
+   "key": 35,
+   "len": 57,
+   "first": 7904,
+   "line": "Days lengthen more slowly now.",
+   "note": "ch8"
+  },
+  {
+   "id": "S105",
+   "size": "close",
+   "key": 41,
+   "len": 66,
+   "first": 7961,
+   "line": "Our Moon braked Earth's spin daily.",
+   "note": "ch8"
+  },
+  {
+   "id": "S106",
+   "size": "insert",
+   "key": 42,
+   "len": 67,
+   "first": 8027,
+   "line": "Europa brakes it a third less.",
+   "note": "ch8"
+  },
+  {
+   "id": "S107",
+   "size": "medium",
+   "key": 71,
+   "len": 115,
+   "first": 8094,
+   "line": "Small numbers. Enormous consequences, eventually.",
+   "note": "ch8"
+  },
+  {
+   "id": "S108",
+   "size": "wide",
+   "key": 67,
+   "len": 108,
+   "first": 8209,
+   "line": "The swap rewrites Earth's long future.",
+   "note": "ch8"
+  },
+  {
+   "id": "S109",
+   "size": "close",
+   "key": 45,
+   "len": 73,
+   "first": 8317,
+   "line": "Then comes your first Europa eclipse.",
+   "note": "ch9"
+  },
+  {
+   "id": "S110",
+   "size": "medium",
+   "key": 41,
+   "len": 66,
+   "first": 8390,
+   "line": "Earth's shadow crosses bright ice.",
+   "note": "ch9"
+  },
+  {
+   "id": "S111",
+   "size": "medium",
+   "key": 37,
+   "len": 60,
+   "first": 8456,
+   "line": "The floodlight dims to deep red.",
+   "note": "ch9"
+  },
+  {
+   "id": "S112",
+   "size": "close",
+   "key": 46,
+   "len": 75,
+   "first": 8516,
+   "line": "For minutes, real darkness returns.",
+   "note": "ch9"
+  },
+  {
+   "id": "S113",
+   "size": "wide",
+   "key": 56,
+   "len": 91,
+   "first": 8591,
+   "line": "Animals stir. Stars briefly reappear.",
+   "note": "ch9"
+  },
+  {
+   "id": "S114",
+   "size": "medium",
+   "key": 39,
+   "len": 63,
+   "first": 8682,
+   "line": "Phases still cycle every month.",
+   "note": "ch9"
+  },
+  {
+   "id": "S115",
+   "size": "close",
+   "key": 64,
+   "len": 104,
+   "first": 8745,
+   "line": "Crescent Europa. Half Europa. Full glare.",
+   "note": "ch9"
+  },
+  {
+   "id": "S116",
+   "size": "insert",
+   "key": 35,
+   "len": 56,
+   "first": 8849,
+   "line": "New Europa vanishes against the Sun.",
+   "note": "ch9"
+  },
+  {
+   "id": "S117",
+   "size": "medium",
+   "key": 43,
+   "len": 70,
+   "first": 8905,
+   "line": "Tides peak weaker, even aligned.",
+   "note": "ch9"
+  },
+  {
+   "id": "S118",
+   "size": "wide",
+   "key": 40,
+   "len": 64,
+   "first": 8975,
+   "line": "Spring tides become neap tides.",
+   "note": "ch9"
+  },
+  {
+   "id": "S119",
+   "size": "close",
+   "key": 42,
+   "len": 67,
+   "first": 9039,
+   "line": "Fishermen rewrite every tide table.",
+   "note": "ch9"
+  },
+  {
+   "id": "S120",
+   "size": "medium",
+   "key": 78,
+   "len": 125,
+   "first": 9106,
+   "line": "Calendars survive. Coastlines adjust slowly.",
+   "note": "ch9"
+  },
+  {
+   "id": "S121",
+   "size": "medium",
+   "key": 34,
+   "len": 55,
+   "first": 9231,
+   "line": "So what did one swap cost?",
+   "note": "ch10"
+  },
+  {
+   "id": "S122",
+   "size": "close",
+   "key": 53,
+   "len": 85,
+   "first": 9286,
+   "line": "Real darkness, most nights, gone.",
+   "note": "ch10"
+  },
+  {
+   "id": "S123",
+   "size": "wide",
+   "key": 69,
+   "len": 112,
+   "first": 9371,
+   "line": "Sleep, wildlife, stars: all disrupted.",
+   "note": "ch10"
+  },
+  {
+   "id": "S124",
+   "size": "medium",
+   "key": 35,
+   "len": 57,
+   "first": 9483,
+   "line": "Tides weakened by a third.",
+   "note": "ch10"
+  },
+  {
+   "id": "S125",
+   "size": "close",
+   "key": 44,
+   "len": 71,
+   "first": 9540,
+   "line": "Coasts and estuaries feel it first.",
+   "note": "ch10"
+  },
+  {
+   "id": "S126",
+   "size": "insert",
+   "key": 56,
+   "len": 91,
+   "first": 9611,
+   "line": "But no giant waves. No catastrophe.",
+   "note": "ch10"
+  },
+  {
+   "id": "S127",
+   "size": "medium",
+   "key": 55,
+   "len": 88,
+   "first": 9702,
+   "line": "Earth keeps orbiting. Seasons continue.",
+   "note": "ch10"
+  },
+  {
+   "id": "S128",
+   "size": "wide",
+   "key": 50,
+   "len": 81,
+   "first": 9790,
+   "line": "And overhead, an ocean world melts.",
+   "note": "ch10"
+  },
+  {
+   "id": "S129",
+   "size": "close",
+   "key": 51,
+   "len": 83,
+   "first": 9871,
+   "line": "Twice Earth's water, slowly escaping.",
+   "note": "ch10"
+  },
+  {
+   "id": "S130",
+   "size": "medium",
+   "key": 48,
+   "len": 77,
+   "first": 9954,
+   "line": "Possibly life, warming in sunlight.",
+   "note": "ch10"
+  },
+  {
+   "id": "S131",
+   "size": "medium",
+   "key": 67,
+   "len": 108,
+   "first": 10031,
+   "line": "Beautiful. Bright. Quietly destabilising.",
+   "note": "ch10"
+  },
+  {
+   "id": "S132",
+   "size": "close",
+   "key": 84,
+   "len": 135,
+   "first": 10139,
+   "line": "Humans adapt. Curtains first, then everything.",
+   "note": "ch10"
+  },
+  {
+   "id": "S133",
+   "size": "wide",
+   "key": 30,
+   "len": 48,
+   "first": 10274,
+   "line": "Here is your verdict, then.",
+   "note": "ch11"
+  },
+  {
+   "id": "S134",
+   "size": "medium",
+   "key": 55,
+   "len": 89,
+   "first": 10322,
+   "line": "Same size moon. Five times brighter.",
+   "note": "ch11"
+  },
+  {
+   "id": "S135",
+   "size": "close",
+   "key": 49,
+   "len": 79,
+   "first": 10411,
+   "line": "Tides shrink. Nights flood with light.",
+   "note": "ch11"
+  },
+  {
+   "id": "S136",
+   "size": "insert",
+   "key": 55,
+   "len": 88,
+   "first": 10490,
+   "line": "An ocean overhead, slowly evaporating.",
+   "note": "ch11"
+  },
+  {
+   "id": "S137",
+   "size": "medium",
+   "key": 39,
+   "len": 63,
+   "first": 10578,
+   "line": "Weaker anchor on Earth's axis.",
+   "note": "ch11"
+  },
+  {
+   "id": "S138",
+   "size": "wide",
+   "key": 55,
+   "len": 89,
+   "first": 10641,
+   "line": "And sunglasses, at midnight, forever.",
+   "note": "ch11"
+  },
+  {
+   "id": "S139",
+   "size": "close",
+   "key": 46,
+   "len": 74,
+   "first": 10730,
+   "line": "Would you keep Europa, or swap back?",
+   "note": "ch11"
+  },
+  {
+   "id": "S140",
+   "size": "medium",
+   "key": 46,
+   "len": 75,
+   "first": 10804,
+   "line": "Tell me in the comments. Honestly.",
+   "note": "ch11"
+  },
+  {
+   "id": "S141",
+   "size": "medium",
+   "key": 46,
+   "len": 75,
+   "first": 10879,
+   "line": "Tomorrow: what if every human vanished?",
+   "note": "ch11"
+  },
+  {
+   "id": "S142",
+   "size": "close",
+   "key": 46,
+   "len": 74,
+   "first": 10954,
+   "line": "Earth, empty, by tomorrow morning.",
+   "note": "ch11"
+  },
+  {
+   "id": "S143",
+   "size": "wide",
+   "key": 46,
+   "len": 75,
+   "first": 11028,
+   "line": "Until then, enjoy real darkness.",
+   "note": "ch11"
+  },
+  {
+   "id": "S144",
+   "size": "medium",
+   "key": 66,
+   "len": 106,
+   "first": 11103,
+   "line": "Your Moon is still there. For now.",
+   "note": "ch11"
+  }
+ ],
+ "fx": [],
+ "audio": {
+  "voice": "europa55/voice.wav",
+  "sfx": "europa55/sfx.wav",
+  "music": "europa55/music.wav",
+  "voiceVol": 1,
+  "sfxVol": 1,
+  "musicVol": 1
+ }
+}
