@@ -1,0 +1,257 @@
+{
+ "slug": "europa55",
+ "title": "WHAT IF YOU SWAPPED YOUR MOON FOR EUROPA?",
+ "fps": 30,
+ "total": 944,
+ "segments": [
+  {
+   "shot": "S1",
+   "a": 0,
+   "b": 71,
+   "t0": 0,
+   "t1": 71,
+   "line": "Moon swapped. Night is floodlit."
+  },
+  {
+   "shot": "S2",
+   "a": 71,
+   "b": 125,
+   "t0": 0,
+   "t1": 54,
+   "line": "Europa hangs over your street."
+  },
+  {
+   "shot": "S3",
+   "a": 125,
+   "b": 179,
+   "t0": 0,
+   "t1": 54,
+   "line": "Five times brighter than our Moon."
+  },
+  {
+   "shot": "S4",
+   "a": 179,
+   "b": 263,
+   "t0": 0,
+   "t1": 84,
+   "line": "Same size. Sunglasses at midnight."
+  },
+  {
+   "shot": "S5",
+   "a": 263,
+   "b": 313,
+   "t0": 0,
+   "t1": 50,
+   "line": "Tides shrink by a third."
+  },
+  {
+   "shot": "S6",
+   "a": 313,
+   "b": 384,
+   "t0": 0,
+   "t1": 71,
+   "line": "An ocean moon, overhead, melting."
+  },
+  {
+   "shot": "S7",
+   "a": 384,
+   "b": 436,
+   "t0": 0,
+   "t1": 52,
+   "line": "Twice Earth's water up there."
+  },
+  {
+   "shot": "S8",
+   "a": 436,
+   "b": 519,
+   "t0": 0,
+   "t1": 83,
+   "line": "Sunlight here: twenty five times stronger."
+  },
+  {
+   "shot": "S9",
+   "a": 519,
+   "b": 638,
+   "t0": 0,
+   "t1": 119,
+   "line": "Sleep? Wildlife? Stars? All disrupted."
+  },
+  {
+   "shot": "S10",
+   "a": 638,
+   "b": 703,
+   "t0": 0,
+   "t1": 65,
+   "line": "But no giant waves. Ever."
+  },
+  {
+   "shot": "S11",
+   "a": 703,
+   "b": 775,
+   "t0": 0,
+   "t1": 72,
+   "line": "How bright is full Europa, exactly?"
+  },
+  {
+   "shot": "S12",
+   "a": 775,
+   "b": 824,
+   "t0": 0,
+   "t1": 49,
+   "line": "And do the tides survive it?"
+  },
+  {
+   "shot": "S13",
+   "a": 824,
+   "b": 882,
+   "t0": 0,
+   "t1": 58,
+   "line": "Keep Europa, or swap back?"
+  },
+  {
+   "shot": "S14",
+   "a": 882,
+   "b": 944,
+   "t0": 0,
+   "t1": 62,
+   "line": "Full story is in the film."
+  }
+ ],
+ "shots": [
+  {
+   "id": "S1",
+   "size": "medium",
+   "key": 44,
+   "len": 71,
+   "first": 0,
+   "line": "Moon swapped. Night is floodlit.",
+   "note": "ch0"
+  },
+  {
+   "id": "S2",
+   "size": "close",
+   "key": 33,
+   "len": 54,
+   "first": 71,
+   "line": "Europa hangs over your street.",
+   "note": "ch0"
+  },
+  {
+   "id": "S3",
+   "size": "wide",
+   "key": 33,
+   "len": 54,
+   "first": 125,
+   "line": "Five times brighter than our Moon.",
+   "note": "ch0"
+  },
+  {
+   "id": "S4",
+   "size": "medium",
+   "key": 52,
+   "len": 84,
+   "first": 179,
+   "line": "Same size. Sunglasses at midnight.",
+   "note": "ch0"
+  },
+  {
+   "id": "S5",
+   "size": "close",
+   "key": 31,
+   "len": 50,
+   "first": 263,
+   "line": "Tides shrink by a third.",
+   "note": "ch0"
+  },
+  {
+   "id": "S6",
+   "size": "insert",
+   "key": 44,
+   "len": 71,
+   "first": 313,
+   "line": "An ocean moon, overhead, melting.",
+   "note": "ch0"
+  },
+  {
+   "id": "S7",
+   "size": "medium",
+   "key": 32,
+   "len": 52,
+   "first": 384,
+   "line": "Twice Earth's water up there.",
+   "note": "ch0"
+  },
+  {
+   "id": "S8",
+   "size": "wide",
+   "key": 51,
+   "len": 83,
+   "first": 436,
+   "line": "Sunlight here: twenty five times stronger.",
+   "note": "ch0"
+  },
+  {
+   "id": "S9",
+   "size": "close",
+   "key": 74,
+   "len": 119,
+   "first": 519,
+   "line": "Sleep? Wildlife? Stars? All disrupted.",
+   "note": "ch0"
+  },
+  {
+   "id": "S10",
+   "size": "medium",
+   "key": 40,
+   "len": 65,
+   "first": 638,
+   "line": "But no giant waves. Ever.",
+   "note": "ch0"
+  },
+  {
+   "id": "S11",
+   "size": "medium",
+   "key": 45,
+   "len": 72,
+   "first": 703,
+   "line": "How bright is full Europa, exactly?",
+   "note": "ch0"
+  },
+  {
+   "id": "S12",
+   "size": "close",
+   "key": 30,
+   "len": 49,
+   "first": 775,
+   "line": "And do the tides survive it?",
+   "note": "ch0"
+  },
+  {
+   "id": "S13",
+   "size": "wide",
+   "key": 36,
+   "len": 58,
+   "first": 824,
+   "line": "Keep Europa, or swap back?",
+   "note": "ch0"
+  },
+  {
+   "id": "S14",
+   "size": "medium",
+   "key": 38,
+   "len": 62,
+   "first": 882,
+   "line": "Full story is in the film.",
+   "note": "ch0"
+  }
+ ],
+ "fx": [],
+ "audio": {
+  "voice": "europa55/short-voice.wav",
+  "sfx": "europa55/short-sfx.wav",
+  "music": "europa55/short-music.wav",
+  "voiceVol": 1,
+  "sfxVol": 1,
+  "musicVol": 1
+ }
+}
