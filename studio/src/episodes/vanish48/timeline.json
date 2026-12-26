@@ -1,0 +1,2475 @@
+{
+ "slug": "vanish48",
+ "title": "WHAT IF 8 BILLION HUMANS VANISHED TONIGHT?",
+ "fps": 30,
+ "total": 10910,
+ "segments": [
+  {
+   "shot": "S1",
+   "a": 0,
+   "b": 102,
+   "t0": 0,
+   "t1": 102,
+   "line": "Eight billion people vanish tonight. Completely."
+  },
+  {
+   "shot": "S2",
+   "a": 102,
+   "b": 156,
+   "t0": 0,
+   "t1": 54,
+   "line": "You are the only witness left."
+  },
+  {
+   "shot": "S3",
+   "a": 156,
+   "b": 236,
+   "t0": 0,
+   "t1": 80,
+   "line": "Within forty eight hours, cities flood."
+  },
+  {
+   "shot": "S4",
+   "a": 236,
+   "b": 321,
+   "t0": 0,
+   "t1": 85,
+   "line": "Not crumble. Flood. First."
+  },
+  {
+   "shot": "S5",
+   "a": 321,
+   "b": 394,
+   "t0": 0,
+   "t1": 73,
+   "line": "Earth, empty, by tomorrow morning."
+  },
+  {
+   "shot": "S6",
+   "a": 394,
+   "b": 488,
+   "t0": 0,
+   "t1": 94,
+   "line": "No war. No plague. Just gone."
+  },
+  {
+   "shot": "S7",
+   "a": 488,
+   "b": 559,
+   "t0": 0,
+   "t1": 71,
+   "line": "So what breaks first, exactly?"
+  },
+  {
+   "shot": "S8",
+   "a": 559,
+   "b": 627,
+   "t0": 0,
+   "t1": 68,
+   "line": "Your first guess is probably wrong."
+  },
+  {
+   "shot": "S9",
+   "a": 627,
+   "b": 683,
+   "t0": 0,
+   "t1": 56,
+   "line": "It is not the skyscrapers."
+  },
+  {
+   "shot": "S10",
+   "a": 683,
+   "b": 734,
+   "t0": 0,
+   "t1": 51,
+   "line": "It is the pumps underneath them."
+  },
+  {
+   "shot": "S11",
+   "a": 734,
+   "b": 794,
+   "t0": 0,
+   "t1": 60,
+   "line": "This is your empty Earth countdown."
+  },
+  {
+   "shot": "S12",
+   "a": 794,
+   "b": 862,
+   "t0": 0,
+   "t1": 68,
+   "line": "Hours first. Then years. Then millennia."
+  },
+  {
+   "shot": "S12",
+   "a": 862,
+   "b": 930,
+   "t0": 68,
+   "t1": 136,
+   "line": "Hours first. Then years. Then millennia."
+  },
+  {
+   "shot": "S13",
+   "a": 930,
+   "b": 1004,
+   "t0": 0,
+   "t1": 74,
+   "line": "Minute one. Everything looks normal."
+  },
+  {
+   "shot": "S14",
+   "a": 1004,
+   "b": 1118,
+   "t0": 0,
+   "t1": 114,
+   "line": "Kettles boil. Screens glow. Doors stand open."
+  },
+  {
+   "shot": "S15",
+   "a": 1118,
+   "b": 1180,
+   "t0": 0,
+   "t1": 62,
+   "line": "Cars roll until they hit something."
+  },
+  {
+   "shot": "S16",
+   "a": 1180,
+   "b": 1245,
+   "t0": 0,
+   "t1": 65,
+   "line": "Trains brake, or they do not."
+  },
+  {
+   "shot": "S17",
+   "a": 1245,
+   "b": 1310,
+   "t0": 0,
+   "t1": 65,
+   "line": "Planes keep flying on autopilot."
+  },
+  {
+   "shot": "S18",
+   "a": 1310,
+   "b": 1376,
+   "t0": 0,
+   "t1": 66,
+   "line": "Until their fuel finally runs out."
+  },
+  {
+   "shot": "S19",
+   "a": 1376,
+   "b": 1440,
+   "t0": 0,
+   "t1": 64,
+   "line": "Ships drift with nobody steering."
+  },
+  {
+   "shot": "S20",
+   "a": 1440,
+   "b": 1505,
+   "t0": 0,
+   "t1": 65,
+   "line": "Fires start with nobody watching."
+  },
+  {
+   "shot": "S21",
+   "a": 1505,
+   "b": 1574,
+   "t0": 0,
+   "t1": 69,
+   "line": "Pets wait by doors that stay shut."
+  },
+  {
+   "shot": "S22",
+   "a": 1574,
+   "b": 1644,
+   "t0": 0,
+   "t1": 70,
+   "line": "Livestock stand in silent barns."
+  },
+  {
+   "shot": "S23",
+   "a": 1644,
+   "b": 1702,
+   "t0": 0,
+   "t1": 58,
+   "line": "The world has not ended yet."
+  },
+  {
+   "shot": "S24",
+   "a": 1702,
+   "b": 1809,
+   "t0": 0,
+   "t1": 107,
+   "line": "It is just unattended. Everywhere."
+  },
+  {
+   "shot": "S25",
+   "a": 1809,
+   "b": 1870,
+   "t0": 0,
+   "t1": 61,
+   "line": "Then the power grid starts dying."
+  },
+  {
+   "shot": "S26",
+   "a": 1870,
+   "b": 1949,
+   "t0": 0,
+   "t1": 79,
+   "line": "Power stations need fuel and people."
+  },
+  {
+   "shot": "S27",
+   "a": 1949,
+   "b": 2030,
+   "t0": 0,
+   "t1": 81,
+   "line": "Fail safes trip them offline, safely."
+  },
+  {
+   "shot": "S28",
+   "a": 2030,
+   "b": 2101,
+   "t0": 0,
+   "t1": 71,
+   "line": "One failure dumps load on the next."
+  },
+  {
+   "shot": "S29",
+   "a": 2101,
+   "b": 2178,
+   "t0": 0,
+   "t1": 77,
+   "line": "Within days, most cities go dark."
+  },
+  {
+   "shot": "S30",
+   "a": 2178,
+   "b": 2247,
+   "t0": 0,
+   "t1": 69,
+   "line": "Night Earth looks like eighteen hundred."
+  },
+  {
+   "shot": "S31",
+   "a": 2247,
+   "b": 2312,
+   "t0": 0,
+   "t1": 65,
+   "line": "A few dams keep spinning longer."
+  },
+  {
+   "shot": "S32",
+   "a": 2312,
+   "b": 2379,
+   "t0": 0,
+   "t1": 67,
+   "line": "Gravity needs no fuel delivery."
+  },
+  {
+   "shot": "S33",
+   "a": 2379,
+   "b": 2438,
+   "t0": 0,
+   "t1": 59,
+   "line": "Hoover Dam could run for years."
+  },
+  {
+   "shot": "S34",
+   "a": 2438,
+   "b": 2519,
+   "t0": 0,
+   "t1": 81,
+   "line": "Solar panels charge batteries for nobody."
+  },
+  {
+   "shot": "S35",
+   "a": 2519,
+   "b": 2591,
+   "t0": 0,
+   "t1": 72,
+   "line": "The last lights are lightning and fire."
+  },
+  {
+   "shot": "S36",
+   "a": 2591,
+   "b": 2680,
+   "t0": 0,
+   "t1": 89,
+   "line": "And the pumps have already stopped."
+  },
+  {
+   "shot": "S37",
+   "a": 2680,
+   "b": 2739,
+   "t0": 0,
+   "t1": 59,
+   "line": "Here is the number nobody guesses."
+  },
+  {
+   "shot": "S38",
+   "a": 2739,
+   "b": 2823,
+   "t0": 0,
+   "t1": 84,
+   "line": "New York pumps thirteen million gallons daily."
+  },
+  {
+   "shot": "S39",
+   "a": 2823,
+   "b": 2897,
+   "t0": 0,
+   "t1": 74,
+   "line": "Eight hundred pumps, fighting groundwater."
+  },
+  {
+   "shot": "S40",
+   "a": 2897,
+   "b": 2989,
+   "t0": 0,
+   "t1": 92,
+   "line": "Every sunny day. Constantly. Forever."
+  },
+  {
+   "shot": "S41",
+   "a": 2989,
+   "b": 3093,
+   "t0": 0,
+   "t1": 104,
+   "line": "Power off. Pumps stop. Water rises."
+  },
+  {
+   "shot": "S42",
+   "a": 3093,
+   "b": 3174,
+   "t0": 0,
+   "t1": 81,
+   "line": "Within forty eight hours, subways flood."
+  },
+  {
+   "shot": "S43",
+   "a": 3174,
+   "b": 3251,
+   "t0": 0,
+   "t1": 77,
+   "line": "Sewers overflow onto empty streets."
+  },
+  {
+   "shot": "S44",
+   "a": 3251,
+   "b": 3317,
+   "t0": 0,
+   "t1": 66,
+   "line": "London tunnels face the same fight."
+  },
+  {
+   "shot": "S45",
+   "a": 3317,
+   "b": 3395,
+   "t0": 0,
+   "t1": 78,
+   "line": "Cities were never dry. They were pumped."
+  },
+  {
+   "shot": "S46",
+   "a": 3395,
+   "b": 3465,
+   "t0": 0,
+   "t1": 70,
+   "line": "Winter freeze cracks the flooded streets."
+  },
+  {
+   "shot": "S47",
+   "a": 3465,
+   "b": 3522,
+   "t0": 0,
+   "t1": 57,
+   "line": "Streets become streams again."
+  },
+  {
+   "shot": "S48",
+   "a": 3522,
+   "b": 3623,
+   "t0": 0,
+   "t1": 101,
+   "line": "Civilisation leaks before it falls."
+  },
+  {
+   "shot": "S49",
+   "a": 3623,
+   "b": 3702,
+   "t0": 0,
+   "t1": 79,
+   "line": "Animals notice before anything crumbles."
+  },
+  {
+   "shot": "S50",
+   "a": 3702,
+   "b": 3769,
+   "t0": 0,
+   "t1": 67,
+   "line": "Dogs escape, or they do not."
+  },
+  {
+   "shot": "S51",
+   "a": 3769,
+   "b": 3836,
+   "t0": 0,
+   "t1": 67,
+   "line": "Cats go feral far more easily."
+  },
+  {
+   "shot": "S52",
+   "a": 3836,
+   "b": 3903,
+   "t0": 0,
+   "t1": 67,
+   "line": "Cattle and pigs face locked gates."
+  },
+  {
+   "shot": "S53",
+   "a": 3903,
+   "b": 3986,
+   "t0": 0,
+   "t1": 83,
+   "line": "Chickens by the billions, suddenly free."
+  },
+  {
+   "shot": "S54",
+   "a": 3986,
+   "b": 4052,
+   "t0": 0,
+   "t1": 66,
+   "line": "Deer move into quiet suburbs."
+  },
+  {
+   "shot": "S55",
+   "a": 4052,
+   "b": 4122,
+   "t0": 0,
+   "t1": 70,
+   "line": "Wolves follow the deer, eventually."
+  },
+  {
+   "shot": "S56",
+   "a": 4122,
+   "b": 4192,
+   "t0": 0,
+   "t1": 70,
+   "line": "Rats feast, then their feast ends."
+  },
+  {
+   "shot": "S57",
+   "a": 4192,
+   "b": 4264,
+   "t0": 0,
+   "t1": 72,
+   "line": "Birds reclaim silent rooftops."
+  },
+  {
+   "shot": "S58",
+   "a": 4264,
+   "b": 4333,
+   "t0": 0,
+   "t1": 69,
+   "line": "Chernobyl already previewed this."
+  },
+  {
+   "shot": "S59",
+   "a": 4333,
+   "b": 4404,
+   "t0": 0,
+   "t1": 71,
+   "line": "Wildlife returned within years there."
+  },
+  {
+   "shot": "S60",
+   "a": 4404,
+   "b": 4497,
+   "t0": 0,
+   "t1": 93,
+   "line": "Nature does not wait for permission."
+  },
+  {
+   "shot": "S61",
+   "a": 4497,
+   "b": 4558,
+   "t0": 0,
+   "t1": 61,
+   "line": "Now the question everyone asks."
+  },
+  {
+   "shot": "S62",
+   "a": 4558,
+   "b": 4623,
+   "t0": 0,
+   "t1": 65,
+   "line": "Do four hundred reactors explode?"
+  },
+  {
+   "shot": "S63",
+   "a": 4623,
+   "b": 4697,
+   "t0": 0,
+   "t1": 74,
+   "line": "No. They shut down first."
+  },
+  {
+   "shot": "S64",
+   "a": 4697,
+   "b": 4763,
+   "t0": 0,
+   "t1": 66,
+   "line": "Control rods drop in seconds."
+  },
+  {
+   "shot": "S65",
+   "a": 4763,
+   "b": 4843,
+   "t0": 0,
+   "t1": 80,
+   "line": "The chain reaction stops, as designed."
+  },
+  {
+   "shot": "S66",
+   "a": 4843,
+   "b": 4912,
+   "t0": 0,
+   "t1": 69,
+   "line": "But spent fuel stays hot for years."
+  },
+  {
+   "shot": "S67",
+   "a": 4912,
+   "b": 4986,
+   "t0": 0,
+   "t1": 74,
+   "line": "Cooling pools need water and power."
+  },
+  {
+   "shot": "S68",
+   "a": 4986,
+   "b": 5053,
+   "t0": 0,
+   "t1": 67,
+   "line": "Backup generators run for days."
+  },
+  {
+   "shot": "S69",
+   "a": 5053,
+   "b": 5123,
+   "t0": 0,
+   "t1": 70,
+   "line": "Some pools could boil dry in weeks."
+  },
+  {
+   "shot": "S70",
+   "a": 5123,
+   "b": 5210,
+   "t0": 0,
+   "t1": 87,
+   "line": "Local contamination, around some plants."
+  },
+  {
+   "shot": "S71",
+   "a": 5210,
+   "b": 5286,
+   "t0": 0,
+   "t1": 76,
+   "line": "Not everywhere. Not all at once."
+  },
+  {
+   "shot": "S72",
+   "a": 5286,
+   "b": 5394,
+   "t0": 0,
+   "t1": 108,
+   "line": "The danger is slow, not cinematic."
+  },
+  {
+   "shot": "S73",
+   "a": 5394,
+   "b": 5488,
+   "t0": 0,
+   "t1": 94,
+   "line": "Months pass. Roads crack and buckle."
+  },
+  {
+   "shot": "S74",
+   "a": 5488,
+   "b": 5596,
+   "t0": 0,
+   "t1": 108,
+   "line": "No crews. No repairs. No mercy."
+  },
+  {
+   "shot": "S75",
+   "a": 5596,
+   "b": 5654,
+   "t0": 0,
+   "t1": 58,
+   "line": "Seeds blow into every crack."
+  },
+  {
+   "shot": "S76",
+   "a": 5654,
+   "b": 5717,
+   "t0": 0,
+   "t1": 63,
+   "line": "Weeds split pavements from below."
+  },
+  {
+   "shot": "S77",
+   "a": 5717,
+   "b": 5792,
+   "t0": 0,
+   "t1": 75,
+   "line": "Gardens escape over garden fences."
+  },
+  {
+   "shot": "S78",
+   "a": 5792,
+   "b": 5867,
+   "t0": 0,
+   "t1": 75,
+   "line": "Farms revert to scrub and saplings."
+  },
+  {
+   "shot": "S79",
+   "a": 5867,
+   "b": 5937,
+   "t0": 0,
+   "t1": 70,
+   "line": "Fires burn until rain stops them."
+  },
+  {
+   "shot": "S80",
+   "a": 5937,
+   "b": 6014,
+   "t0": 0,
+   "t1": 77,
+   "line": "Dams clog with debris and mussels."
+  },
+  {
+   "shot": "S81",
+   "a": 6014,
+   "b": 6080,
+   "t0": 0,
+   "t1": 66,
+   "line": "Rivers test every weakened bank."
+  },
+  {
+   "shot": "S82",
+   "a": 6080,
+   "b": 6162,
+   "t0": 0,
+   "t1": 82,
+   "line": "Windows break. Rain gets inside."
+  },
+  {
+   "shot": "S83",
+   "a": 6162,
+   "b": 6236,
+   "t0": 0,
+   "t1": 74,
+   "line": "Mould and insects move in permanently."
+  },
+  {
+   "shot": "S84",
+   "a": 6236,
+   "b": 6342,
+   "t0": 0,
+   "t1": 106,
+   "line": "Your house is being unbuilt, quietly."
+  },
+  {
+   "shot": "S85",
+   "a": 6342,
+   "b": 6419,
+   "t0": 0,
+   "t1": 77,
+   "line": "Years pass. Roofs start failing."
+  },
+  {
+   "shot": "S86",
+   "a": 6419,
+   "b": 6475,
+   "t0": 0,
+   "t1": 56,
+   "line": "Water rots what water touches."
+  },
+  {
+   "shot": "S87",
+   "a": 6475,
+   "b": 6554,
+   "t0": 0,
+   "t1": 79,
+   "line": "A roof lasts fifty years, unattended."
+  },
+  {
+   "shot": "S88",
+   "a": 6554,
+   "b": 6611,
+   "t0": 0,
+   "t1": 57,
+   "line": "A hundred, if it is lucky."
+  },
+  {
+   "shot": "S89",
+   "a": 6611,
+   "b": 6686,
+   "t0": 0,
+   "t1": 75,
+   "line": "Then walls sag. Trusses splay."
+  },
+  {
+   "shot": "S90",
+   "a": 6686,
+   "b": 6763,
+   "t0": 0,
+   "t1": 77,
+   "line": "After a century, chimneys stand alone."
+  },
+  {
+   "shot": "S91",
+   "a": 6763,
+   "b": 6824,
+   "t0": 0,
+   "t1": 61,
+   "line": "Cars corrode beyond recognition."
+  },
+  {
+   "shot": "S92",
+   "a": 6824,
+   "b": 6890,
+   "t0": 0,
+   "t1": 66,
+   "line": "Bridges rust where paint once protected."
+  },
+  {
+   "shot": "S93",
+   "a": 6890,
+   "b": 6954,
+   "t0": 0,
+   "t1": 64,
+   "line": "Steel towers corrode at every joint."
+  },
+  {
+   "shot": "S94",
+   "a": 6954,
+   "b": 7018,
+   "t0": 0,
+   "t1": 64,
+   "line": "Subway columns give way underground."
+  },
+  {
+   "shot": "S95",
+   "a": 7018,
+   "b": 7082,
+   "t0": 0,
+   "t1": 64,
+   "line": "Avenues cave into flooded tunnels."
+  },
+  {
+   "shot": "S96",
+   "a": 7082,
+   "b": 7167,
+   "t0": 0,
+   "t1": 85,
+   "line": "The skyline is on a timer."
+  },
+  {
+   "shot": "S97",
+   "a": 7167,
+   "b": 7256,
+   "t0": 0,
+   "t1": 89,
+   "line": "Centuries pass. Most buildings fall."
+  },
+  {
+   "shot": "S98",
+   "a": 7256,
+   "b": 7382,
+   "t0": 0,
+   "t1": 126,
+   "line": "Concrete cracks. Steel expands. Gravity wins."
+  },
+  {
+   "shot": "S99",
+   "a": 7382,
+   "b": 7453,
+   "t0": 0,
+   "t1": 71,
+   "line": "Forests swallow whole city blocks."
+  },
+  {
+   "shot": "S100",
+   "a": 7453,
+   "b": 7536,
+   "t0": 0,
+   "t1": 83,
+   "line": "Angkor was devoured in four hundred years."
+  },
+  {
+   "shot": "S101",
+   "a": 7536,
+   "b": 7602,
+   "t0": 0,
+   "t1": 66,
+   "line": "Dams leak, then break apart."
+  },
+  {
+   "shot": "S102",
+   "a": 7602,
+   "b": 7671,
+   "t0": 0,
+   "t1": 69,
+   "line": "Rivers reclaim their old paths."
+  },
+  {
+   "shot": "S103",
+   "a": 7671,
+   "b": 7750,
+   "t0": 0,
+   "t1": 79,
+   "line": "After five hundred years, from space..."
+  },
+  {
+   "shot": "S104",
+   "a": 7750,
+   "b": 7810,
+   "t0": 0,
+   "t1": 60,
+   "line": "Only plants would be visible."
+  },
+  {
+   "shot": "S105",
+   "a": 7810,
+   "b": 7912,
+   "t0": 0,
+   "t1": 102,
+   "line": "No cities. No lights. No sign."
+  },
+  {
+   "shot": "S106",
+   "a": 7912,
+   "b": 7986,
+   "t0": 0,
+   "t1": 74,
+   "line": "On the ground, ruins still whisper."
+  },
+  {
+   "shot": "S107",
+   "a": 7986,
+   "b": 8064,
+   "t0": 0,
+   "t1": 78,
+   "line": "Bronze statues outlast steel towers."
+  },
+  {
+   "shot": "S108",
+   "a": 8064,
+   "b": 8168,
+   "t0": 0,
+   "t1": 104,
+   "line": "Glass and ceramics wait in the soil."
+  },
+  {
+   "shot": "S109",
+   "a": 8168,
+   "b": 8222,
+   "t0": 0,
+   "t1": 54,
+   "line": "So what lasts longest of all?"
+  },
+  {
+   "shot": "S110",
+   "a": 8222,
+   "b": 8330,
+   "t0": 0,
+   "t1": 108,
+   "line": "Not skyscrapers. Not bridges. Not us."
+  },
+  {
+   "shot": "S111",
+   "a": 8330,
+   "b": 8407,
+   "t0": 0,
+   "t1": 77,
+   "line": "Plastics persist for hundreds of millennia."
+  },
+  {
+   "shot": "S112",
+   "a": 8407,
+   "b": 8485,
+   "t0": 0,
+   "t1": 78,
+   "line": "Broken smaller. Never truly gone."
+  },
+  {
+   "shot": "S113",
+   "a": 8485,
+   "b": 8570,
+   "t0": 0,
+   "t1": 85,
+   "line": "Extra carbon dioxide lingers for millennia."
+  },
+  {
+   "shot": "S114",
+   "a": 8570,
+   "b": 8644,
+   "t0": 0,
+   "t1": 74,
+   "line": "Pyramids outlast every modern tower."
+  },
+  {
+   "shot": "S115",
+   "a": 8644,
+   "b": 8722,
+   "t0": 0,
+   "t1": 78,
+   "line": "Dry desert protects what rain destroys."
+  },
+  {
+   "shot": "S116",
+   "a": 8722,
+   "b": 8798,
+   "t0": 0,
+   "t1": 76,
+   "line": "Satellites circle for millions of years."
+  },
+  {
+   "shot": "S117",
+   "a": 8798,
+   "b": 8864,
+   "t0": 0,
+   "t1": 66,
+   "line": "High orbits decay almost never."
+  },
+  {
+   "shot": "S118",
+   "a": 8864,
+   "b": 8938,
+   "t0": 0,
+   "t1": 74,
+   "line": "Moon footprints outlast Earth cities."
+  },
+  {
+   "shot": "S119",
+   "a": 8938,
+   "b": 9030,
+   "t0": 0,
+   "t1": 92,
+   "line": "No wind. No rain. No erasing."
+  },
+  {
+   "shot": "S120",
+   "a": 9030,
+   "b": 9128,
+   "t0": 0,
+   "t1": 98,
+   "line": "Our last trace is not on Earth."
+  },
+  {
+   "shot": "S121",
+   "a": 9128,
+   "b": 9189,
+   "t0": 0,
+   "t1": 61,
+   "line": "Earth heals faster than you think."
+  },
+  {
+   "shot": "S122",
+   "a": 9189,
+   "b": 9273,
+   "t0": 0,
+   "t1": 84,
+   "line": "Cities flood in days, fall in centuries."
+  },
+  {
+   "shot": "S123",
+   "a": 9273,
+   "b": 9356,
+   "t0": 0,
+   "t1": 83,
+   "line": "Wildlife returns in years, not eons."
+  },
+  {
+   "shot": "S124",
+   "a": 9356,
+   "b": 9420,
+   "t0": 0,
+   "t1": 64,
+   "line": "But extinctions never come back."
+  },
+  {
+   "shot": "S125",
+   "a": 9420,
+   "b": 9501,
+   "t0": 0,
+   "t1": 81,
+   "line": "Biodiversity needs millions of years."
+  },
+  {
+   "shot": "S126",
+   "a": 9501,
+   "b": 9566,
+   "t0": 0,
+   "t1": 65,
+   "line": "Three to seven million, roughly."
+  },
+  {
+   "shot": "S127",
+   "a": 9566,
+   "b": 9627,
+   "t0": 0,
+   "t1": 61,
+   "line": "That is the real scar we leave."
+  },
+  {
+   "shot": "S128",
+   "a": 9627,
+   "b": 9727,
+   "t0": 0,
+   "t1": 100,
+   "line": "Not ruins. Missing species, forever."
+  },
+  {
+   "shot": "S129",
+   "a": 9727,
+   "b": 9820,
+   "t0": 0,
+   "t1": 93,
+   "line": "Eight billion gone. Earth barely pauses."
+  },
+  {
+   "shot": "S130",
+   "a": 9820,
+   "b": 9929,
+   "t0": 0,
+   "t1": 109,
+   "line": "Pumps stop. Forests start. Plastic waits."
+  },
+  {
+   "shot": "S131",
+   "a": 9929,
+   "b": 9987,
+   "t0": 0,
+   "t1": 58,
+   "line": "Would Earth miss us, honestly?"
+  },
+  {
+   "shot": "S132",
+   "a": 9987,
+   "b": 10094,
+   "t0": 0,
+   "t1": 107,
+   "line": "Tell me in the comments. Honestly."
+  },
+  {
+   "shot": "S133",
+   "a": 10094,
+   "b": 10176,
+   "t0": 0,
+   "t1": 82,
+   "line": "Tomorrow: Earth's oceans, on one moon."
+  },
+  {
+   "shot": "S134",
+   "a": 10176,
+   "b": 10244,
+   "t0": 0,
+   "t1": 68,
+   "line": "All that water, hanging overhead."
+  },
+  {
+   "shot": "S135",
+   "a": 10244,
+   "b": 10313,
+   "t0": 0,
+   "t1": 69,
+   "line": "Until then, enjoy the pumps."
+  },
+  {
+   "shot": "S136",
+   "a": 10313,
+   "b": 10374,
+   "t0": 0,
+   "t1": 61,
+   "line": "Enjoy the lights while they answer."
+  },
+  {
+   "shot": "S137",
+   "a": 10374,
+   "b": 10452,
+   "t0": 0,
+   "t1": 78,
+   "line": "Eight billion people, still here tonight."
+  },
+  {
+   "shot": "S138",
+   "a": 10452,
+   "b": 10479,
+   "t0": 0,
+   "t1": 27,
+   "line": "For now."
+  },
+  {
+   "shot": "S139",
+   "a": 10479,
+   "b": 10547,
+   "t0": 0,
+   "t1": 68,
+   "line": "Wait. One more number for you."
+  },
+  {
+   "shot": "S140",
+   "a": 10547,
+   "b": 10633,
+   "t0": 0,
+   "t1": 86,
+   "line": "Thirteen million gallons. Every day."
+  },
+  {
+   "shot": "S141",
+   "a": 10633,
+   "b": 10713,
+   "t0": 0,
+   "t1": 80,
+   "line": "That is what civilisation quietly does."
+  },
+  {
+   "shot": "S142",
+   "a": 10713,
+   "b": 10762,
+   "t0": 0,
+   "t1": 49,
+   "line": "It holds the water back."
+  },
+  {
+   "shot": "S143",
+   "a": 10762,
+   "b": 10814,
+   "t0": 0,
+   "t1": 52,
+   "line": "And it holds the dark back."
+  },
+  {
+   "shot": "S144",
+   "a": 10814,
+   "b": 10910,
+   "t0": 0,
+   "t1": 96,
+   "line": "You are still here. For now."
+  }
+ ],
+ "shots": [
+  {
+   "id": "S1",
+   "size": "medium",
+   "key": 63,
+   "len": 102,
+   "first": 0,
+   "line": "Eight billion people vanish tonight. Completely.",
+   "note": "ch0"
+  },
+  {
+   "id": "S2",
+   "size": "close",
+   "key": 33,
+   "len": 54,
+   "first": 102,
+   "line": "You are the only witness left.",
+   "note": "ch0"
+  },
+  {
+   "id": "S3",
+   "size": "wide",
+   "key": 50,
+   "len": 80,
+   "first": 156,
+   "line": "Within forty eight hours, cities flood.",
+   "note": "ch0"
+  },
+  {
+   "id": "S4",
+   "size": "medium",
+   "key": 53,
+   "len": 85,
+   "first": 236,
+   "line": "Not crumble. Flood. First.",
+   "note": "ch0"
+  },
+  {
+   "id": "S5",
+   "size": "close",
+   "key": 45,
+   "len": 73,
+   "first": 321,
+   "line": "Earth, empty, by tomorrow morning.",
+   "note": "ch0"
+  },
+  {
+   "id": "S6",
+   "size": "insert",
+   "key": 58,
+   "len": 94,
+   "first": 394,
+   "line": "No war. No plague. Just gone.",
+   "note": "ch0"
+  },
+  {
+   "id": "S7",
+   "size": "medium",
+   "key": 44,
+   "len": 71,
+   "first": 488,
+   "line": "So what breaks first, exactly?",
+   "note": "ch0"
+  },
+  {
+   "id": "S8",
+   "size": "wide",
+   "key": 42,
+   "len": 68,
+   "first": 559,
+   "line": "Your first guess is probably wrong.",
+   "note": "ch0"
+  },
+  {
+   "id": "S9",
+   "size": "close",
+   "key": 35,
+   "len": 56,
+   "first": 627,
+   "line": "It is not the skyscrapers.",
+   "note": "ch0"
+  },
+  {
+   "id": "S10",
+   "size": "medium",
+   "key": 32,
+   "len": 51,
+   "first": 683,
+   "line": "It is the pumps underneath them.",
+   "note": "ch0"
+  },
+  {
+   "id": "S11",
+   "size": "medium",
+   "key": 37,
+   "len": 60,
+   "first": 734,
+   "line": "This is your empty Earth countdown.",
+   "note": "ch0"
+  },
+  {
+   "id": "S12",
+   "size": "close",
+   "key": 84,
+   "len": 136,
+   "first": 794,
+   "line": "Hours first. Then years. Then millennia.",
+   "note": "ch0"
+  },
+  {
+   "id": "S13",
+   "size": "wide",
+   "key": 46,
+   "len": 74,
+   "first": 930,
+   "line": "Minute one. Everything looks normal.",
+   "note": "ch1"
+  },
+  {
+   "id": "S14",
+   "size": "medium",
+   "key": 71,
+   "len": 114,
+   "first": 1004,
+   "line": "Kettles boil. Screens glow. Doors stand open.",
+   "note": "ch1"
+  },
+  {
+   "id": "S15",
+   "size": "close",
+   "key": 38,
+   "len": 62,
+   "first": 1118,
+   "line": "Cars roll until they hit something.",
+   "note": "ch1"
+  },
+  {
+   "id": "S16",
+   "size": "insert",
+   "key": 40,
+   "len": 65,
+   "first": 1180,
+   "line": "Trains brake, or they do not.",
+   "note": "ch1"
+  },
+  {
+   "id": "S17",
+   "size": "medium",
+   "key": 40,
+   "len": 65,
+   "first": 1245,
+   "line": "Planes keep flying on autopilot.",
+   "note": "ch1"
+  },
+  {
+   "id": "S18",
+   "size": "wide",
+   "key": 41,
+   "len": 66,
+   "first": 1310,
+   "line": "Until their fuel finally runs out.",
+   "note": "ch1"
+  },
+  {
+   "id": "S19",
+   "size": "close",
+   "key": 40,
+   "len": 64,
+   "first": 1376,
+   "line": "Ships drift with nobody steering.",
+   "note": "ch1"
+  },
+  {
+   "id": "S20",
+   "size": "medium",
+   "key": 40,
+   "len": 65,
+   "first": 1440,
+   "line": "Fires start with nobody watching.",
+   "note": "ch1"
+  },
+  {
+   "id": "S21",
+   "size": "medium",
+   "key": 43,
+   "len": 69,
+   "first": 1505,
+   "line": "Pets wait by doors that stay shut.",
+   "note": "ch1"
+  },
+  {
+   "id": "S22",
+   "size": "close",
+   "key": 43,
+   "len": 70,
+   "first": 1574,
+   "line": "Livestock stand in silent barns.",
+   "note": "ch1"
+  },
+  {
+   "id": "S23",
+   "size": "wide",
+   "key": 36,
+   "len": 58,
+   "first": 1644,
+   "line": "The world has not ended yet.",
+   "note": "ch1"
+  },
+  {
+   "id": "S24",
+   "size": "medium",
+   "key": 66,
+   "len": 107,
+   "first": 1702,
+   "line": "It is just unattended. Everywhere.",
+   "note": "ch1"
+  },
+  {
+   "id": "S25",
+   "size": "close",
+   "key": 38,
+   "len": 61,
+   "first": 1809,
+   "line": "Then the power grid starts dying.",
+   "note": "ch2"
+  },
+  {
+   "id": "S26",
+   "size": "insert",
+   "key": 49,
+   "len": 79,
+   "first": 1870,
+   "line": "Power stations need fuel and people.",
+   "note": "ch2"
+  },
+  {
+   "id": "S27",
+   "size": "medium",
+   "key": 50,
+   "len": 81,
+   "first": 1949,
+   "line": "Fail safes trip them offline, safely.",
+   "note": "ch2"
+  },
+  {
+   "id": "S28",
+   "size": "wide",
+   "key": 44,
+   "len": 71,
+   "first": 2030,
+   "line": "One failure dumps load on the next.",
+   "note": "ch2"
+  },
+  {
+   "id": "S29",
+   "size": "close",
+   "key": 48,
+   "len": 77,
+   "first": 2101,
+   "line": "Within days, most cities go dark.",
+   "note": "ch2"
+  },
+  {
+   "id": "S30",
+   "size": "medium",
+   "key": 43,
+   "len": 69,
+   "first": 2178,
+   "line": "Night Earth looks like eighteen hundred.",
+   "note": "ch2"
+  },
+  {
+   "id": "S31",
+   "size": "medium",
+   "key": 40,
+   "len": 65,
+   "first": 2247,
+   "line": "A few dams keep spinning longer.",
+   "note": "ch2"
+  },
+  {
+   "id": "S32",
+   "size": "close",
+   "key": 42,
+   "len": 67,
+   "first": 2312,
+   "line": "Gravity needs no fuel delivery.",
+   "note": "ch2"
+  },
+  {
+   "id": "S33",
+   "size": "wide",
+   "key": 37,
+   "len": 59,
+   "first": 2379,
+   "line": "Hoover Dam could run for years.",
+   "note": "ch2"
+  },
+  {
+   "id": "S34",
+   "size": "medium",
+   "key": 50,
+   "len": 81,
+   "first": 2438,
+   "line": "Solar panels charge batteries for nobody.",
+   "note": "ch2"
+  },
+  {
+   "id": "S35",
+   "size": "close",
+   "key": 45,
+   "len": 72,
+   "first": 2519,
+   "line": "The last lights are lightning and fire.",
+   "note": "ch2"
+  },
+  {
+   "id": "S36",
+   "size": "insert",
+   "key": 55,
+   "len": 89,
+   "first": 2591,
+   "line": "And the pumps have already stopped.",
+   "note": "ch2"
+  },
+  {
+   "id": "S37",
+   "size": "medium",
+   "key": 37,
+   "len": 59,
+   "first": 2680,
+   "line": "Here is the number nobody guesses.",
+   "note": "ch3"
+  },
+  {
+   "id": "S38",
+   "size": "wide",
+   "key": 52,
+   "len": 84,
+   "first": 2739,
+   "line": "New York pumps thirteen million gallons daily.",
+   "note": "ch3"
+  },
+  {
+   "id": "S39",
+   "size": "close",
+   "key": 46,
+   "len": 74,
+   "first": 2823,
+   "line": "Eight hundred pumps, fighting groundwater.",
+   "note": "ch3"
+  },
+  {
+   "id": "S40",
+   "size": "medium",
+   "key": 57,
+   "len": 92,
+   "first": 2897,
+   "line": "Every sunny day. Constantly. Forever.",
+   "note": "ch3"
+  },
+  {
+   "id": "S41",
+   "size": "medium",
+   "key": 64,
+   "len": 104,
+   "first": 2989,
+   "line": "Power off. Pumps stop. Water rises.",
+   "note": "ch3"
+  },
+  {
+   "id": "S42",
+   "size": "close",
+   "key": 50,
+   "len": 81,
+   "first": 3093,
+   "line": "Within forty eight hours, subways flood.",
+   "note": "ch3"
+  },
+  {
+   "id": "S43",
+   "size": "wide",
+   "key": 48,
+   "len": 77,
+   "first": 3174,
+   "line": "Sewers overflow onto empty streets.",
+   "note": "ch3"
+  },
+  {
+   "id": "S44",
+   "size": "medium",
+   "key": 41,
+   "len": 66,
+   "first": 3251,
+   "line": "London tunnels face the same fight.",
+   "note": "ch3"
+  },
+  {
+   "id": "S45",
+   "size": "close",
+   "key": 48,
+   "len": 78,
+   "first": 3317,
+   "line": "Cities were never dry. They were pumped.",
+   "note": "ch3"
+  },
+  {
+   "id": "S46",
+   "size": "insert",
+   "key": 43,
+   "len": 70,
+   "first": 3395,
+   "line": "Winter freeze cracks the flooded streets.",
+   "note": "ch3"
+  },
+  {
+   "id": "S47",
+   "size": "medium",
+   "key": 35,
+   "len": 57,
+   "first": 3465,
+   "line": "Streets become streams again.",
+   "note": "ch3"
+  },
+  {
+   "id": "S48",
+   "size": "wide",
+   "key": 63,
+   "len": 101,
+   "first": 3522,
+   "line": "Civilisation leaks before it falls.",
+   "note": "ch3"
+  },
+  {
+   "id": "S49",
+   "size": "close",
+   "key": 49,
+   "len": 79,
+   "first": 3623,
+   "line": "Animals notice before anything crumbles.",
+   "note": "ch4"
+  },
+  {
+   "id": "S50",
+   "size": "medium",
+   "key": 42,
+   "len": 67,
+   "first": 3702,
+   "line": "Dogs escape, or they do not.",
+   "note": "ch4"
+  },
+  {
+   "id": "S51",
+   "size": "medium",
+   "key": 42,
+   "len": 67,
+   "first": 3769,
+   "line": "Cats go feral far more easily.",
+   "note": "ch4"
+  },
+  {
+   "id": "S52",
+   "size": "close",
+   "key": 42,
+   "len": 67,
+   "first": 3836,
+   "line": "Cattle and pigs face locked gates.",
+   "note": "ch4"
+  },
+  {
+   "id": "S53",
+   "size": "wide",
+   "key": 51,
+   "len": 83,
+   "first": 3903,
+   "line": "Chickens by the billions, suddenly free.",
+   "note": "ch4"
+  },
+  {
+   "id": "S54",
+   "size": "medium",
+   "key": 41,
+   "len": 66,
+   "first": 3986,
+   "line": "Deer move into quiet suburbs.",
+   "note": "ch4"
+  },
+  {
+   "id": "S55",
+   "size": "close",
+   "key": 43,
+   "len": 70,
+   "first": 4052,
+   "line": "Wolves follow the deer, eventually.",
+   "note": "ch4"
+  },
+  {
+   "id": "S56",
+   "size": "insert",
+   "key": 43,
+   "len": 70,
+   "first": 4122,
+   "line": "Rats feast, then their feast ends.",
+   "note": "ch4"
+  },
+  {
+   "id": "S57",
+   "size": "medium",
+   "key": 45,
+   "len": 72,
+   "first": 4192,
+   "line": "Birds reclaim silent rooftops.",
+   "note": "ch4"
+  },
+  {
+   "id": "S58",
+   "size": "wide",
+   "key": 43,
+   "len": 69,
+   "first": 4264,
+   "line": "Chernobyl already previewed this.",
+   "note": "ch4"
+  },
+  {
+   "id": "S59",
+   "size": "close",
+   "key": 44,
+   "len": 71,
+   "first": 4333,
+   "line": "Wildlife returned within years there.",
+   "note": "ch4"
+  },
+  {
+   "id": "S60",
+   "size": "medium",
+   "key": 58,
+   "len": 93,
+   "first": 4404,
+   "line": "Nature does not wait for permission.",
+   "note": "ch4"
+  },
+  {
+   "id": "S61",
+   "size": "medium",
+   "key": 38,
+   "len": 61,
+   "first": 4497,
+   "line": "Now the question everyone asks.",
+   "note": "ch5"
+  },
+  {
+   "id": "S62",
+   "size": "close",
+   "key": 40,
+   "len": 65,
+   "first": 4558,
+   "line": "Do four hundred reactors explode?",
+   "note": "ch5"
+  },
+  {
+   "id": "S63",
+   "size": "wide",
+   "key": 46,
+   "len": 74,
+   "first": 4623,
+   "line": "No. They shut down first.",
+   "note": "ch5"
+  },
+  {
+   "id": "S64",
+   "size": "medium",
+   "key": 41,
+   "len": 66,
+   "first": 4697,
+   "line": "Control rods drop in seconds.",
+   "note": "ch5"
+  },
+  {
+   "id": "S65",
+   "size": "close",
+   "key": 50,
+   "len": 80,
+   "first": 4763,
+   "line": "The chain reaction stops, as designed.",
+   "note": "ch5"
+  },
+  {
+   "id": "S66",
+   "size": "insert",
+   "key": 43,
+   "len": 69,
+   "first": 4843,
+   "line": "But spent fuel stays hot for years.",
+   "note": "ch5"
+  },
+  {
+   "id": "S67",
+   "size": "medium",
+   "key": 46,
+   "len": 74,
+   "first": 4912,
+   "line": "Cooling pools need water and power.",
+   "note": "ch5"
+  },
+  {
+   "id": "S68",
+   "size": "wide",
+   "key": 42,
+   "len": 67,
+   "first": 4986,
+   "line": "Backup generators run for days.",
+   "note": "ch5"
+  },
+  {
+   "id": "S69",
+   "size": "close",
+   "key": 43,
+   "len": 70,
+   "first": 5053,
+   "line": "Some pools could boil dry in weeks.",
+   "note": "ch5"
+  },
+  {
+   "id": "S70",
+   "size": "medium",
+   "key": 54,
+   "len": 87,
+   "first": 5123,
+   "line": "Local contamination, around some plants.",
+   "note": "ch5"
+  },
+  {
+   "id": "S71",
+   "size": "medium",
+   "key": 47,
+   "len": 76,
+   "first": 5210,
+   "line": "Not everywhere. Not all at once.",
+   "note": "ch5"
+  },
+  {
+   "id": "S72",
+   "size": "close",
+   "key": 67,
+   "len": 108,
+   "first": 5286,
+   "line": "The danger is slow, not cinematic.",
+   "note": "ch5"
+  },
+  {
+   "id": "S73",
+   "size": "wide",
+   "key": 58,
+   "len": 94,
+   "first": 5394,
+   "line": "Months pass. Roads crack and buckle.",
+   "note": "ch6"
+  },
+  {
+   "id": "S74",
+   "size": "medium",
+   "key": 67,
+   "len": 108,
+   "first": 5488,
+   "line": "No crews. No repairs. No mercy.",
+   "note": "ch6"
+  },
+  {
+   "id": "S75",
+   "size": "close",
+   "key": 36,
+   "len": 58,
+   "first": 5596,
+   "line": "Seeds blow into every crack.",
+   "note": "ch6"
+  },
+  {
+   "id": "S76",
+   "size": "insert",
+   "key": 39,
+   "len": 63,
+   "first": 5654,
+   "line": "Weeds split pavements from below.",
+   "note": "ch6"
+  },
+  {
+   "id": "S77",
+   "size": "medium",
+   "key": 46,
+   "len": 75,
+   "first": 5717,
+   "line": "Gardens escape over garden fences.",
+   "note": "ch6"
+  },
+  {
+   "id": "S78",
+   "size": "wide",
+   "key": 46,
+   "len": 75,
+   "first": 5792,
+   "line": "Farms revert to scrub and saplings.",
+   "note": "ch6"
+  },
+  {
+   "id": "S79",
+   "size": "close",
+   "key": 43,
+   "len": 70,
+   "first": 5867,
+   "line": "Fires burn until rain stops them.",
+   "note": "ch6"
+  },
+  {
+   "id": "S80",
+   "size": "medium",
+   "key": 48,
+   "len": 77,
+   "first": 5937,
+   "line": "Dams clog with debris and mussels.",
+   "note": "ch6"
+  },
+  {
+   "id": "S81",
+   "size": "medium",
+   "key": 41,
+   "len": 66,
+   "first": 6014,
+   "line": "Rivers test every weakened bank.",
+   "note": "ch6"
+  },
+  {
+   "id": "S82",
+   "size": "close",
+   "key": 51,
+   "len": 82,
+   "first": 6080,
+   "line": "Windows break. Rain gets inside.",
+   "note": "ch6"
+  },
+  {
+   "id": "S83",
+   "size": "wide",
+   "key": 46,
+   "len": 74,
+   "first": 6162,
+   "line": "Mould and insects move in permanently.",
+   "note": "ch6"
+  },
+  {
+   "id": "S84",
+   "size": "medium",
+   "key": 66,
+   "len": 106,
+   "first": 6236,
+   "line": "Your house is being unbuilt, quietly.",
+   "note": "ch6"
+  },
+  {
+   "id": "S85",
+   "size": "close",
+   "key": 48,
+   "len": 77,
+   "first": 6342,
+   "line": "Years pass. Roofs start failing.",
+   "note": "ch7"
+  },
+  {
+   "id": "S86",
+   "size": "insert",
+   "key": 35,
+   "len": 56,
+   "first": 6419,
+   "line": "Water rots what water touches.",
+   "note": "ch7"
+  },
+  {
+   "id": "S87",
+   "size": "medium",
+   "key": 49,
+   "len": 79,
+   "first": 6475,
+   "line": "A roof lasts fifty years, unattended.",
+   "note": "ch7"
+  },
+  {
+   "id": "S88",
+   "size": "wide",
+   "key": 35,
+   "len": 57,
+   "first": 6554,
+   "line": "A hundred, if it is lucky.",
+   "note": "ch7"
+  },
+  {
+   "id": "S89",
+   "size": "close",
+   "key": 46,
+   "len": 75,
+   "first": 6611,
+   "line": "Then walls sag. Trusses splay.",
+   "note": "ch7"
+  },
+  {
+   "id": "S90",
+   "size": "medium",
+   "key": 48,
+   "len": 77,
+   "first": 6686,
+   "line": "After a century, chimneys stand alone.",
+   "note": "ch7"
+  },
+  {
+   "id": "S91",
+   "size": "medium",
+   "key": 38,
+   "len": 61,
+   "first": 6763,
+   "line": "Cars corrode beyond recognition.",
+   "note": "ch7"
+  },
+  {
+   "id": "S92",
+   "size": "close",
+   "key": 41,
+   "len": 66,
+   "first": 6824,
+   "line": "Bridges rust where paint once protected.",
+   "note": "ch7"
+  },
+  {
+   "id": "S93",
+   "size": "wide",
+   "key": 40,
+   "len": 64,
+   "first": 6890,
+   "line": "Steel towers corrode at every joint.",
+   "note": "ch7"
+  },
+  {
+   "id": "S94",
+   "size": "medium",
+   "key": 40,
+   "len": 64,
+   "first": 6954,
+   "line": "Subway columns give way underground.",
+   "note": "ch7"
+  },
+  {
+   "id": "S95",
+   "size": "close",
+   "key": 40,
+   "len": 64,
+   "first": 7018,
+   "line": "Avenues cave into flooded tunnels.",
+   "note": "ch7"
+  },
+  {
+   "id": "S96",
+   "size": "insert",
+   "key": 53,
+   "len": 85,
+   "first": 7082,
+   "line": "The skyline is on a timer.",
+   "note": "ch7"
+  },
+  {
+   "id": "S97",
+   "size": "medium",
+   "key": 55,
+   "len": 89,
+   "first": 7167,
+   "line": "Centuries pass. Most buildings fall.",
+   "note": "ch8"
+  },
+  {
+   "id": "S98",
+   "size": "wide",
+   "key": 78,
+   "len": 126,
+   "first": 7256,
+   "line": "Concrete cracks. Steel expands. Gravity wins.",
+   "note": "ch8"
+  },
+  {
+   "id": "S99",
+   "size": "close",
+   "key": 44,
+   "len": 71,
+   "first": 7382,
+   "line": "Forests swallow whole city blocks.",
+   "note": "ch8"
+  },
+  {
+   "id": "S100",
+   "size": "medium",
+   "key": 51,
+   "len": 83,
+   "first": 7453,
+   "line": "Angkor was devoured in four hundred years.",
+   "note": "ch8"
+  },
+  {
+   "id": "S101",
+   "size": "medium",
+   "key": 41,
+   "len": 66,
+   "first": 7536,
+   "line": "Dams leak, then break apart.",
+   "note": "ch8"
+  },
+  {
+   "id": "S102",
+   "size": "close",
+   "key": 43,
+   "len": 69,
+   "first": 7602,
+   "line": "Rivers reclaim their old paths.",
+   "note": "ch8"
+  },
+  {
+   "id": "S103",
+   "size": "wide",
+   "key": 49,
+   "len": 79,
+   "first": 7671,
+   "line": "After five hundred years, from space...",
+   "note": "ch8"
+  },
+  {
+   "id": "S104",
+   "size": "medium",
+   "key": 37,
+   "len": 60,
+   "first": 7750,
+   "line": "Only plants would be visible.",
+   "note": "ch8"
+  },
+  {
+   "id": "S105",
+   "size": "close",
+   "key": 63,
+   "len": 102,
+   "first": 7810,
+   "line": "No cities. No lights. No sign.",
+   "note": "ch8"
+  },
+  {
+   "id": "S106",
+   "size": "insert",
+   "key": 46,
+   "len": 74,
+   "first": 7912,
+   "line": "On the ground, ruins still whisper.",
+   "note": "ch8"
+  },
+  {
+   "id": "S107",
+   "size": "medium",
+   "key": 48,
+   "len": 78,
+   "first": 7986,
+   "line": "Bronze statues outlast steel towers.",
+   "note": "ch8"
+  },
+  {
+   "id": "S108",
+   "size": "wide",
+   "key": 64,
+   "len": 104,
+   "first": 8064,
+   "line": "Glass and ceramics wait in the soil.",
+   "note": "ch8"
+  },
+  {
+   "id": "S109",
+   "size": "close",
+   "key": 33,
+   "len": 54,
+   "first": 8168,
+   "line": "So what lasts longest of all?",
+   "note": "ch9"
+  },
+  {
+   "id": "S110",
+   "size": "medium",
+   "key": 67,
+   "len": 108,
+   "first": 8222,
+   "line": "Not skyscrapers. Not bridges. Not us.",
+   "note": "ch9"
+  },
+  {
+   "id": "S111",
+   "size": "medium",
+   "key": 48,
+   "len": 77,
+   "first": 8330,
+   "line": "Plastics persist for hundreds of millennia.",
+   "note": "ch9"
+  },
+  {
+   "id": "S112",
+   "size": "close",
+   "key": 48,
+   "len": 78,
+   "first": 8407,
+   "line": "Broken smaller. Never truly gone.",
+   "note": "ch9"
+  },
+  {
+   "id": "S113",
+   "size": "wide",
+   "key": 53,
+   "len": 85,
+   "first": 8485,
+   "line": "Extra carbon dioxide lingers for millennia.",
+   "note": "ch9"
+  },
+  {
+   "id": "S114",
+   "size": "medium",
+   "key": 46,
+   "len": 74,
+   "first": 8570,
+   "line": "Pyramids outlast every modern tower.",
+   "note": "ch9"
+  },
+  {
+   "id": "S115",
+   "size": "close",
+   "key": 48,
+   "len": 78,
+   "first": 8644,
+   "line": "Dry desert protects what rain destroys.",
+   "note": "ch9"
+  },
+  {
+   "id": "S116",
+   "size": "insert",
+   "key": 47,
+   "len": 76,
+   "first": 8722,
+   "line": "Satellites circle for millions of years.",
+   "note": "ch9"
+  },
+  {
+   "id": "S117",
+   "size": "medium",
+   "key": 41,
+   "len": 66,
+   "first": 8798,
+   "line": "High orbits decay almost never.",
+   "note": "ch9"
+  },
+  {
+   "id": "S118",
+   "size": "wide",
+   "key": 46,
+   "len": 74,
+   "first": 8864,
+   "line": "Moon footprints outlast Earth cities.",
+   "note": "ch9"
+  },
+  {
+   "id": "S119",
+   "size": "close",
+   "key": 57,
+   "len": 92,
+   "first": 8938,
+   "line": "No wind. No rain. No erasing.",
+   "note": "ch9"
+  },
+  {
+   "id": "S120",
+   "size": "medium",
+   "key": 61,
+   "len": 98,
+   "first": 9030,
+   "line": "Our last trace is not on Earth.",
+   "note": "ch9"
+  },
+  {
+   "id": "S121",
+   "size": "medium",
+   "key": 38,
+   "len": 61,
+   "first": 9128,
+   "line": "Earth heals faster than you think.",
+   "note": "ch10"
+  },
+  {
+   "id": "S122",
+   "size": "close",
+   "key": 52,
+   "len": 84,
+   "first": 9189,
+   "line": "Cities flood in days, fall in centuries.",
+   "note": "ch10"
+  },
+  {
+   "id": "S123",
+   "size": "wide",
+   "key": 51,
+   "len": 83,
+   "first": 9273,
+   "line": "Wildlife returns in years, not eons.",
+   "note": "ch10"
+  },
+  {
+   "id": "S124",
+   "size": "medium",
+   "key": 40,
+   "len": 64,
+   "first": 9356,
+   "line": "But extinctions never come back.",
+   "note": "ch10"
+  },
+  {
+   "id": "S125",
+   "size": "close",
+   "key": 50,
+   "len": 81,
+   "first": 9420,
+   "line": "Biodiversity needs millions of years.",
+   "note": "ch10"
+  },
+  {
+   "id": "S126",
+   "size": "insert",
+   "key": 40,
+   "len": 65,
+   "first": 9501,
+   "line": "Three to seven million, roughly.",
+   "note": "ch10"
+  },
+  {
+   "id": "S127",
+   "size": "medium",
+   "key": 38,
+   "len": 61,
+   "first": 9566,
+   "line": "That is the real scar we leave.",
+   "note": "ch10"
+  },
+  {
+   "id": "S128",
+   "size": "wide",
+   "key": 62,
+   "len": 100,
+   "first": 9627,
+   "line": "Not ruins. Missing species, forever.",
+   "note": "ch10"
+  },
+  {
+   "id": "S129",
+   "size": "close",
+   "key": 58,
+   "len": 93,
+   "first": 9727,
+   "line": "Eight billion gone. Earth barely pauses.",
+   "note": "ch10"
+  },
+  {
+   "id": "S130",
+   "size": "medium",
+   "key": 68,
+   "len": 109,
+   "first": 9820,
+   "line": "Pumps stop. Forests start. Plastic waits.",
+   "note": "ch10"
+  },
+  {
+   "id": "S131",
+   "size": "medium",
+   "key": 36,
+   "len": 58,
+   "first": 9929,
+   "line": "Would Earth miss us, honestly?",
+   "note": "ch10"
+  },
+  {
+   "id": "S132",
+   "size": "close",
+   "key": 66,
+   "len": 107,
+   "first": 9987,
+   "line": "Tell me in the comments. Honestly.",
+   "note": "ch10"
+  },
+  {
+   "id": "S133",
+   "size": "wide",
+   "key": 51,
+   "len": 82,
+   "first": 10094,
+   "line": "Tomorrow: Earth's oceans, on one moon.",
+   "note": "ch11"
+  },
+  {
+   "id": "S134",
+   "size": "medium",
+   "key": 42,
+   "len": 68,
+   "first": 10176,
+   "line": "All that water, hanging overhead.",
+   "note": "ch11"
+  },
+  {
+   "id": "S135",
+   "size": "close",
+   "key": 43,
+   "len": 69,
+   "first": 10244,
+   "line": "Until then, enjoy the pumps.",
+   "note": "ch11"
+  },
+  {
+   "id": "S136",
+   "size": "insert",
+   "key": 38,
+   "len": 61,
+   "first": 10313,
+   "line": "Enjoy the lights while they answer.",
+   "note": "ch11"
+  },
+  {
+   "id": "S137",
+   "size": "medium",
+   "key": 48,
+   "len": 78,
+   "first": 10374,
+   "line": "Eight billion people, still here tonight.",
+   "note": "ch11"
+  },
+  {
+   "id": "S138",
+   "size": "wide",
+   "key": 17,
+   "len": 27,
+   "first": 10452,
+   "line": "For now.",
+   "note": "ch11"
+  },
+  {
+   "id": "S139",
+   "size": "close",
+   "key": 42,
+   "len": 68,
+   "first": 10479,
+   "line": "Wait. One more number for you.",
+   "note": "ch11"
+  },
+  {
+   "id": "S140",
+   "size": "medium",
+   "key": 53,
+   "len": 86,
+   "first": 10547,
+   "line": "Thirteen million gallons. Every day.",
+   "note": "ch11"
+  },
+  {
+   "id": "S141",
+   "size": "medium",
+   "key": 50,
+   "len": 80,
+   "first": 10633,
+   "line": "That is what civilisation quietly does.",
+   "note": "ch11"
+  },
+  {
+   "id": "S142",
+   "size": "close",
+   "key": 30,
+   "len": 49,
+   "first": 10713,
+   "line": "It holds the water back.",
+   "note": "ch11"
+  },
+  {
+   "id": "S143",
+   "size": "wide",
+   "key": 32,
+   "len": 52,
+   "first": 10762,
+   "line": "And it holds the dark back.",
+   "note": "ch11"
+  },
+  {
+   "id": "S144",
+   "size": "medium",
+   "key": 60,
+   "len": 96,
+   "first": 10814,
+   "line": "You are still here. For now.",
+   "note": "ch11"
+  }
+ ],
+ "fx": [],
+ "audio": {
+  "voice": "vanish48/voice.wav",
+  "sfx": "vanish48/sfx.wav",
+  "music": "vanish48/music.wav",
+  "voiceVol": 1,
+  "sfxVol": 1,
+  "musicVol": 1
+ }
+}
