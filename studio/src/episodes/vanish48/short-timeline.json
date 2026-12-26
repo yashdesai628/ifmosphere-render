@@ -1,0 +1,257 @@
+{
+ "slug": "vanish48",
+ "title": "WHAT IF 8 BILLION HUMANS VANISHED TONIGHT?",
+ "fps": 30,
+ "total": 916,
+ "segments": [
+  {
+   "shot": "S1",
+   "a": 0,
+   "b": 89,
+   "t0": 0,
+   "t1": 89,
+   "line": "Humans gone. Tonight. All of us."
+  },
+  {
+   "shot": "S2",
+   "a": 89,
+   "b": 150,
+   "t0": 0,
+   "t1": 61,
+   "line": "Eight billion people, vanished."
+  },
+  {
+   "shot": "S3",
+   "a": 150,
+   "b": 226,
+   "t0": 0,
+   "t1": 76,
+   "line": "Within forty eight hours, cities flood."
+  },
+  {
+   "shot": "S4",
+   "a": 226,
+   "b": 302,
+   "t0": 0,
+   "t1": 76,
+   "line": "Pumps stop. Subways fill with water."
+  },
+  {
+   "shot": "S5",
+   "a": 302,
+   "b": 369,
+   "t0": 0,
+   "t1": 67,
+   "line": "Lights die within days, everywhere."
+  },
+  {
+   "shot": "S6",
+   "a": 369,
+   "b": 413,
+   "t0": 0,
+   "t1": 44,
+   "line": "Deer move into your street."
+  },
+  {
+   "shot": "S7",
+   "a": 413,
+   "b": 489,
+   "t0": 0,
+   "t1": 76,
+   "line": "Reactors shut down. Pools heat up."
+  },
+  {
+   "shot": "S8",
+   "a": 489,
+   "b": 548,
+   "t0": 0,
+   "t1": 59,
+   "line": "Roofs fail within a hundred years."
+  },
+  {
+   "shot": "S9",
+   "a": 548,
+   "b": 605,
+   "t0": 0,
+   "t1": 57,
+   "line": "Forests swallow the skyline."
+  },
+  {
+   "shot": "S10",
+   "a": 605,
+   "b": 675,
+   "t0": 0,
+   "t1": 70,
+   "line": "Plastic outlasts every skyscraper."
+  },
+  {
+   "shot": "S11",
+   "a": 675,
+   "b": 737,
+   "t0": 0,
+   "t1": 62,
+   "line": "What still stands in a thousand years?"
+  },
+  {
+   "shot": "S12",
+   "a": 737,
+   "b": 798,
+   "t0": 0,
+   "t1": 61,
+   "line": "And what lasts millions of years?"
+  },
+  {
+   "shot": "S13",
+   "a": 798,
+   "b": 853,
+   "t0": 0,
+   "t1": 55,
+   "line": "Would Earth miss us, honestly?"
+  },
+  {
+   "shot": "S14",
+   "a": 853,
+   "b": 916,
+   "t0": 0,
+   "t1": 63,
+   "line": "Full story is in the film."
+  }
+ ],
+ "shots": [
+  {
+   "id": "S1",
+   "size": "medium",
+   "key": 55,
+   "len": 89,
+   "first": 0,
+   "line": "Humans gone. Tonight. All of us.",
+   "note": "ch0"
+  },
+  {
+   "id": "S2",
+   "size": "close",
+   "key": 38,
+   "len": 61,
+   "first": 89,
+   "line": "Eight billion people, vanished.",
+   "note": "ch0"
+  },
+  {
+   "id": "S3",
+   "size": "wide",
+   "key": 47,
+   "len": 76,
+   "first": 150,
+   "line": "Within forty eight hours, cities flood.",
+   "note": "ch0"
+  },
+  {
+   "id": "S4",
+   "size": "medium",
+   "key": 47,
+   "len": 76,
+   "first": 226,
+   "line": "Pumps stop. Subways fill with water.",
+   "note": "ch0"
+  },
+  {
+   "id": "S5",
+   "size": "close",
+   "key": 42,
+   "len": 67,
+   "first": 302,
+   "line": "Lights die within days, everywhere.",
+   "note": "ch0"
+  },
+  {
+   "id": "S6",
+   "size": "insert",
+   "key": 27,
+   "len": 44,
+   "first": 369,
+   "line": "Deer move into your street.",
+   "note": "ch0"
+  },
+  {
+   "id": "S7",
+   "size": "medium",
+   "key": 47,
+   "len": 76,
+   "first": 413,
+   "line": "Reactors shut down. Pools heat up.",
+   "note": "ch0"
+  },
+  {
+   "id": "S8",
+   "size": "wide",
+   "key": 37,
+   "len": 59,
+   "first": 489,
+   "line": "Roofs fail within a hundred years.",
+   "note": "ch0"
+  },
+  {
+   "id": "S9",
+   "size": "close",
+   "key": 35,
+   "len": 57,
+   "first": 548,
+   "line": "Forests swallow the skyline.",
+   "note": "ch0"
+  },
+  {
+   "id": "S10",
+   "size": "medium",
+   "key": 43,
+   "len": 70,
+   "first": 605,
+   "line": "Plastic outlasts every skyscraper.",
+   "note": "ch0"
+  },
+  {
+   "id": "S11",
+   "size": "medium",
+   "key": 38,
+   "len": 62,
+   "first": 675,
+   "line": "What still stands in a thousand years?",
+   "note": "ch0"
+  },
+  {
+   "id": "S12",
+   "size": "close",
+   "key": 38,
+   "len": 61,
+   "first": 737,
+   "line": "And what lasts millions of years?",
+   "note": "ch0"
+  },
+  {
+   "id": "S13",
+   "size": "wide",
+   "key": 34,
+   "len": 55,
+   "first": 798,
+   "line": "Would Earth miss us, honestly?",
+   "note": "ch0"
+  },
+  {
+   "id": "S14",
+   "size": "medium",
+   "key": 39,
+   "len": 63,
+   "first": 853,
+   "line": "Full story is in the film.",
+   "note": "ch0"
+  }
+ ],
+ "fx": [],
+ "audio": {
+  "voice": "vanish48/short-voice.wav",
+  "sfx": "vanish48/short-sfx.wav",
+  "music": "vanish48/short-music.wav",
+  "voiceVol": 1,
+  "sfxVol": 1,
+  "musicVol": 1
+ }
+}
