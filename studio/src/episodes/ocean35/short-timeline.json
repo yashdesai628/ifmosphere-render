@@ -1,0 +1,257 @@
+{
+ "slug": "ocean35",
+ "title": "WHAT IF YOU POURED EARTH'S OCEANS ON THE MOON?",
+ "fps": 30,
+ "total": 946,
+ "segments": [
+  {
+   "shot": "S1",
+   "a": 0,
+   "b": 83,
+   "t0": 0,
+   "t1": 83,
+   "line": "Every ocean. On the Moon. Tonight."
+  },
+  {
+   "shot": "S2",
+   "a": 83,
+   "b": 131,
+   "t0": 0,
+   "t1": 48,
+   "line": "You pour them all overhead."
+  },
+  {
+   "shot": "S3",
+   "a": 131,
+   "b": 217,
+   "t0": 0,
+   "t1": 86,
+   "line": "Thirty five kilometres deep. Everywhere."
+  },
+  {
+   "shot": "S4",
+   "a": 217,
+   "b": 284,
+   "t0": 0,
+   "t1": 67,
+   "line": "Four Everests, stacked underwater."
+  },
+  {
+   "shot": "S5",
+   "a": 284,
+   "b": 378,
+   "t0": 0,
+   "t1": 94,
+   "line": "No islands. No beaches. Nothing."
+  },
+  {
+   "shot": "S6",
+   "a": 378,
+   "b": 441,
+   "t0": 0,
+   "t1": 63,
+   "line": "It boils and freezes at once."
+  },
+  {
+   "shot": "S7",
+   "a": 441,
+   "b": 514,
+   "t0": 0,
+   "t1": 73,
+   "line": "Ice lid on top. Liquid below."
+  },
+  {
+   "shot": "S8",
+   "a": 514,
+   "b": 565,
+   "t0": 0,
+   "t1": 51,
+   "line": "Earth goes dry beneath it."
+  },
+  {
+   "shot": "S9",
+   "a": 565,
+   "b": 620,
+   "t0": 0,
+   "t1": 55,
+   "line": "Your beach becomes salt desert."
+  },
+  {
+   "shot": "S10",
+   "a": 620,
+   "b": 678,
+   "t0": 0,
+   "t1": 58,
+   "line": "But one moon already holds more."
+  },
+  {
+   "shot": "S11",
+   "a": 678,
+   "b": 734,
+   "t0": 0,
+   "t1": 56,
+   "line": "How much more, exactly?"
+  },
+  {
+   "shot": "S12",
+   "a": 734,
+   "b": 826,
+   "t0": 0,
+   "t1": 92,
+   "line": "Two times? Three times? More?"
+  },
+  {
+   "shot": "S13",
+   "a": 826,
+   "b": 876,
+   "t0": 0,
+   "t1": 50,
+   "line": "Would you trade oceans for that?"
+  },
+  {
+   "shot": "S14",
+   "a": 876,
+   "b": 946,
+   "t0": 0,
+   "t1": 70,
+   "line": "Full story is in the film."
+  }
+ ],
+ "shots": [
+  {
+   "id": "S1",
+   "size": "medium",
+   "key": 51,
+   "len": 83,
+   "first": 0,
+   "line": "Every ocean. On the Moon. Tonight.",
+   "note": "ch0"
+  },
+  {
+   "id": "S2",
+   "size": "close",
+   "key": 30,
+   "len": 48,
+   "first": 83,
+   "line": "You pour them all overhead.",
+   "note": "ch0"
+  },
+  {
+   "id": "S3",
+   "size": "wide",
+   "key": 53,
+   "len": 86,
+   "first": 131,
+   "line": "Thirty five kilometres deep. Everywhere.",
+   "note": "ch0"
+  },
+  {
+   "id": "S4",
+   "size": "medium",
+   "key": 42,
+   "len": 67,
+   "first": 217,
+   "line": "Four Everests, stacked underwater.",
+   "note": "ch0"
+  },
+  {
+   "id": "S5",
+   "size": "close",
+   "key": 58,
+   "len": 94,
+   "first": 284,
+   "line": "No islands. No beaches. Nothing.",
+   "note": "ch0"
+  },
+  {
+   "id": "S6",
+   "size": "insert",
+   "key": 39,
+   "len": 63,
+   "first": 378,
+   "line": "It boils and freezes at once.",
+   "note": "ch0"
+  },
+  {
+   "id": "S7",
+   "size": "medium",
+   "key": 45,
+   "len": 73,
+   "first": 441,
+   "line": "Ice lid on top. Liquid below.",
+   "note": "ch0"
+  },
+  {
+   "id": "S8",
+   "size": "wide",
+   "key": 32,
+   "len": 51,
+   "first": 514,
+   "line": "Earth goes dry beneath it.",
+   "note": "ch0"
+  },
+  {
+   "id": "S9",
+   "size": "close",
+   "key": 34,
+   "len": 55,
+   "first": 565,
+   "line": "Your beach becomes salt desert.",
+   "note": "ch0"
+  },
+  {
+   "id": "S10",
+   "size": "medium",
+   "key": 36,
+   "len": 58,
+   "first": 620,
+   "line": "But one moon already holds more.",
+   "note": "ch0"
+  },
+  {
+   "id": "S11",
+   "size": "medium",
+   "key": 35,
+   "len": 56,
+   "first": 678,
+   "line": "How much more, exactly?",
+   "note": "ch0"
+  },
+  {
+   "id": "S12",
+   "size": "close",
+   "key": 57,
+   "len": 92,
+   "first": 734,
+   "line": "Two times? Three times? More?",
+   "note": "ch0"
+  },
+  {
+   "id": "S13",
+   "size": "wide",
+   "key": 31,
+   "len": 50,
+   "first": 826,
+   "line": "Would you trade oceans for that?",
+   "note": "ch0"
+  },
+  {
+   "id": "S14",
+   "size": "medium",
+   "key": 43,
+   "len": 70,
+   "first": 876,
+   "line": "Full story is in the film.",
+   "note": "ch0"
+  }
+ ],
+ "fx": [],
+ "audio": {
+  "voice": "ocean35/short-voice.wav",
+  "sfx": "ocean35/short-sfx.wav",
+  "music": "ocean35/short-music.wav",
+  "voiceVol": 1,
+  "sfxVol": 1,
+  "musicVol": 1
+ }
+}
