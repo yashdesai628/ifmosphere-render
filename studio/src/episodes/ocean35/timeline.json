@@ -1,0 +1,2475 @@
+{
+ "slug": "ocean35",
+ "title": "WHAT IF YOU POURED EARTH'S OCEANS ON THE MOON?",
+ "fps": 30,
+ "total": 10663,
+ "segments": [
+  {
+   "shot": "S1",
+   "a": 0,
+   "b": 61,
+   "t0": 0,
+   "t1": 61,
+   "line": "Pour every ocean onto the Moon."
+  },
+  {
+   "shot": "S2",
+   "a": 61,
+   "b": 141,
+   "t0": 0,
+   "t1": 80,
+   "line": "All of them. Tonight. By you."
+  },
+  {
+   "shot": "S3",
+   "a": 141,
+   "b": 226,
+   "t0": 0,
+   "t1": 85,
+   "line": "The Moon drowns thirty five kilometres deep."
+  },
+  {
+   "shot": "S4",
+   "a": 226,
+   "b": 306,
+   "t0": 0,
+   "t1": 80,
+   "line": "Not a puddle. A planet wide sea."
+  },
+  {
+   "shot": "S5",
+   "a": 306,
+   "b": 366,
+   "t0": 0,
+   "t1": 60,
+   "line": "Earth's oceans, on one moon."
+  },
+  {
+   "shot": "S6",
+   "a": 366,
+   "b": 424,
+   "t0": 0,
+   "t1": 58,
+   "line": "Your beach is suddenly dry."
+  },
+  {
+   "shot": "S7",
+   "a": 424,
+   "b": 503,
+   "t0": 0,
+   "t1": 79,
+   "line": "So how deep is thirty five kilometres?"
+  },
+  {
+   "shot": "S8",
+   "a": 503,
+   "b": 572,
+   "t0": 0,
+   "t1": 69,
+   "line": "Your first guess is too shallow."
+  },
+  {
+   "shot": "S9",
+   "a": 572,
+   "b": 644,
+   "t0": 0,
+   "t1": 72,
+   "line": "Four Everests, stacked underwater."
+  },
+  {
+   "shot": "S10",
+   "a": 644,
+   "b": 705,
+   "t0": 0,
+   "t1": 61,
+   "line": "And the top still is not reached."
+  },
+  {
+   "shot": "S11",
+   "a": 705,
+   "b": 770,
+   "t0": 0,
+   "t1": 65,
+   "line": "This is your ocean Moon countdown."
+  },
+  {
+   "shot": "S12",
+   "a": 770,
+   "b": 839,
+   "t0": 0,
+   "t1": 69,
+   "line": "Depth first. Then boiling. Then loss."
+  },
+  {
+   "shot": "S12",
+   "a": 839,
+   "b": 908,
+   "t0": 69,
+   "t1": 138,
+   "line": "Depth first. Then boiling. Then loss."
+  },
+  {
+   "shot": "S13",
+   "a": 908,
+   "b": 972,
+   "t0": 0,
+   "t1": 64,
+   "line": "Here is the number nobody guesses."
+  },
+  {
+   "shot": "S14",
+   "a": 972,
+   "b": 1052,
+   "t0": 0,
+   "t1": 80,
+   "line": "Earth's oceans hold a staggering volume."
+  },
+  {
+   "shot": "S15",
+   "a": 1052,
+   "b": 1141,
+   "t0": 0,
+   "t1": 89,
+   "line": "One point three billion cubic kilometres."
+  },
+  {
+   "shot": "S16",
+   "a": 1141,
+   "b": 1220,
+   "t0": 0,
+   "t1": 79,
+   "line": "Spread over Earth, four kilometres deep."
+  },
+  {
+   "shot": "S17",
+   "a": 1220,
+   "b": 1320,
+   "t0": 0,
+   "t1": 100,
+   "line": "Average depth, roughly. Not maximum."
+  },
+  {
+   "shot": "S18",
+   "a": 1320,
+   "b": 1377,
+   "t0": 0,
+   "t1": 57,
+   "line": "The Moon is far smaller."
+  },
+  {
+   "shot": "S19",
+   "a": 1377,
+   "b": 1468,
+   "t0": 0,
+   "t1": 91,
+   "line": "Thirty eight million square kilometres, total."
+  },
+  {
+   "shot": "S20",
+   "a": 1468,
+   "b": 1560,
+   "t0": 0,
+   "t1": 92,
+   "line": "Divide volume by area. Carefully."
+  },
+  {
+   "shot": "S21",
+   "a": 1560,
+   "b": 1628,
+   "t0": 0,
+   "t1": 68,
+   "line": "You get thirty five kilometres."
+  },
+  {
+   "shot": "S22",
+   "a": 1628,
+   "b": 1734,
+   "t0": 0,
+   "t1": 106,
+   "line": "Everywhere. Pole to pole. No shores."
+  },
+  {
+   "shot": "S23",
+   "a": 1734,
+   "b": 1847,
+   "t0": 0,
+   "t1": 113,
+   "line": "No islands. No beaches. No land."
+  },
+  {
+   "shot": "S24",
+   "a": 1847,
+   "b": 1945,
+   "t0": 0,
+   "t1": 98,
+   "line": "Just water, wrapped around rock."
+  },
+  {
+   "shot": "S25",
+   "a": 1945,
+   "b": 2028,
+   "t0": 0,
+   "t1": 83,
+   "line": "Everest rises under nine kilometres."
+  },
+  {
+   "shot": "S26",
+   "a": 2028,
+   "b": 2094,
+   "t0": 0,
+   "t1": 66,
+   "line": "It vanishes, with room above."
+  },
+  {
+   "shot": "S27",
+   "a": 2094,
+   "b": 2174,
+   "t0": 0,
+   "t1": 80,
+   "line": "The Mariana Trench drops eleven down."
+  },
+  {
+   "shot": "S28",
+   "a": 2174,
+   "b": 2227,
+   "t0": 0,
+   "t1": 53,
+   "line": "Still less than one third."
+  },
+  {
+   "shot": "S29",
+   "a": 2227,
+   "b": 2304,
+   "t0": 0,
+   "t1": 77,
+   "line": "Planes cruise near ten kilometres up."
+  },
+  {
+   "shot": "S30",
+   "a": 2304,
+   "b": 2381,
+   "t0": 0,
+   "t1": 77,
+   "line": "Your ocean swallows cruising altitude."
+  },
+  {
+   "shot": "S31",
+   "a": 2381,
+   "b": 2463,
+   "t0": 0,
+   "t1": 82,
+   "line": "Three Mariana Trenches, stacked deep."
+  },
+  {
+   "shot": "S32",
+   "a": 2463,
+   "b": 2525,
+   "t0": 0,
+   "t1": 62,
+   "line": "That is the shallow comparison."
+  },
+  {
+   "shot": "S33",
+   "a": 2525,
+   "b": 2592,
+   "t0": 0,
+   "t1": 67,
+   "line": "Apollo footprints sit far below."
+  },
+  {
+   "shot": "S34",
+   "a": 2592,
+   "b": 2661,
+   "t0": 0,
+   "t1": 69,
+   "line": "Every crater becomes a drowned bowl."
+  },
+  {
+   "shot": "S35",
+   "a": 2661,
+   "b": 2726,
+   "t0": 0,
+   "t1": 65,
+   "line": "Every mountain becomes a seamount."
+  },
+  {
+   "shot": "S36",
+   "a": 2726,
+   "b": 2834,
+   "t0": 0,
+   "t1": 108,
+   "line": "Nothing pokes through. Nothing at all."
+  },
+  {
+   "shot": "S37",
+   "a": 2834,
+   "b": 2908,
+   "t0": 0,
+   "t1": 74,
+   "line": "But wait. The Moon has no air."
+  },
+  {
+   "shot": "S38",
+   "a": 2908,
+   "b": 2979,
+   "t0": 0,
+   "t1": 71,
+   "line": "Almost none. A near vacuum."
+  },
+  {
+   "shot": "S39",
+   "a": 2979,
+   "b": 3047,
+   "t0": 0,
+   "t1": 68,
+   "line": "Exposed water boils in vacuum."
+  },
+  {
+   "shot": "S40",
+   "a": 3047,
+   "b": 3125,
+   "t0": 0,
+   "t1": 78,
+   "line": "Even cold water. Even instantly."
+  },
+  {
+   "shot": "S41",
+   "a": 3125,
+   "b": 3186,
+   "t0": 0,
+   "t1": 61,
+   "line": "Sunlight heats the surface hard."
+  },
+  {
+   "shot": "S42",
+   "a": 3186,
+   "b": 3262,
+   "t0": 0,
+   "t1": 76,
+   "line": "Day side, above boiling point."
+  },
+  {
+   "shot": "S43",
+   "a": 3262,
+   "b": 3333,
+   "t0": 0,
+   "t1": 71,
+   "line": "Night side plunges far below freezing."
+  },
+  {
+   "shot": "S44",
+   "a": 3333,
+   "b": 3404,
+   "t0": 0,
+   "t1": 71,
+   "line": "So it boils and freezes together."
+  },
+  {
+   "shot": "S45",
+   "a": 3404,
+   "b": 3467,
+   "t0": 0,
+   "t1": 63,
+   "line": "Boiling steals heat from itself."
+  },
+  {
+   "shot": "S46",
+   "a": 3467,
+   "b": 3551,
+   "t0": 0,
+   "t1": 84,
+   "line": "Evaporation chills what remains behind."
+  },
+  {
+   "shot": "S47",
+   "a": 3551,
+   "b": 3616,
+   "t0": 0,
+   "t1": 65,
+   "line": "Steam rises into black sky."
+  },
+  {
+   "shot": "S48",
+   "a": 3616,
+   "b": 3714,
+   "t0": 0,
+   "t1": 98,
+   "line": "And the surface starts skinning over."
+  },
+  {
+   "shot": "S49",
+   "a": 3714,
+   "b": 3773,
+   "t0": 0,
+   "t1": 59,
+   "line": "Ice forms a lid on top."
+  },
+  {
+   "shot": "S50",
+   "a": 3773,
+   "b": 3840,
+   "t0": 0,
+   "t1": 67,
+   "line": "That lid insulates everything below."
+  },
+  {
+   "shot": "S51",
+   "a": 3840,
+   "b": 3915,
+   "t0": 0,
+   "t1": 75,
+   "line": "Salt water resists freezing longer."
+  },
+  {
+   "shot": "S52",
+   "a": 3915,
+   "b": 3983,
+   "t0": 0,
+   "t1": 68,
+   "line": "Your oceans brought their salt along."
+  },
+  {
+   "shot": "S53",
+   "a": 3983,
+   "b": 4056,
+   "t0": 0,
+   "t1": 73,
+   "line": "Under the ice, liquid survives."
+  },
+  {
+   "shot": "S54",
+   "a": 4056,
+   "b": 4152,
+   "t0": 0,
+   "t1": 96,
+   "line": "Dark. Pressured. Slowly moving."
+  },
+  {
+   "shot": "S55",
+   "a": 4152,
+   "b": 4207,
+   "t0": 0,
+   "t1": 55,
+   "line": "Earth pulls a giant tide."
+  },
+  {
+   "shot": "S56",
+   "a": 4207,
+   "b": 4266,
+   "t0": 0,
+   "t1": 59,
+   "line": "A bulge leans toward home."
+  },
+  {
+   "shot": "S57",
+   "a": 4266,
+   "b": 4331,
+   "t0": 0,
+   "t1": 65,
+   "line": "Cracks groan across the ice."
+  },
+  {
+   "shot": "S58",
+   "a": 4331,
+   "b": 4390,
+   "t0": 0,
+   "t1": 59,
+   "line": "Vapour leaks through every crack."
+  },
+  {
+   "shot": "S59",
+   "a": 4390,
+   "b": 4458,
+   "t0": 0,
+   "t1": 68,
+   "line": "From Earth, the Moon looks blue."
+  },
+  {
+   "shot": "S60",
+   "a": 4458,
+   "b": 4561,
+   "t0": 0,
+   "t1": 103,
+   "line": "A blue marble, hanging overhead."
+  },
+  {
+   "shot": "S61",
+   "a": 4561,
+   "b": 4609,
+   "t0": 0,
+   "t1": 48,
+   "line": "Now look back at Earth."
+  },
+  {
+   "shot": "S62",
+   "a": 4609,
+   "b": 4667,
+   "t0": 0,
+   "t1": 58,
+   "line": "That is the real disaster."
+  },
+  {
+   "shot": "S63",
+   "a": 4667,
+   "b": 4739,
+   "t0": 0,
+   "t1": 72,
+   "line": "Continents joined by salt flats."
+  },
+  {
+   "shot": "S64",
+   "a": 4739,
+   "b": 4827,
+   "t0": 0,
+   "t1": 88,
+   "line": "The Mariana Trench, dry and dusty."
+  },
+  {
+   "shot": "S65",
+   "a": 4827,
+   "b": 4901,
+   "t0": 0,
+   "t1": 74,
+   "line": "Ships stranded on cracked seabeds."
+  },
+  {
+   "shot": "S66",
+   "a": 4901,
+   "b": 4969,
+   "t0": 0,
+   "t1": 68,
+   "line": "Ports staring at empty basins."
+  },
+  {
+   "shot": "S67",
+   "a": 4969,
+   "b": 5035,
+   "t0": 0,
+   "t1": 66,
+   "line": "No ocean means no rain engine."
+  },
+  {
+   "shot": "S68",
+   "a": 5035,
+   "b": 5104,
+   "t0": 0,
+   "t1": 69,
+   "line": "Weather collapses within seasons."
+  },
+  {
+   "shot": "S69",
+   "a": 5104,
+   "b": 5218,
+   "t0": 0,
+   "t1": 114,
+   "line": "Fisheries gone. Currents gone. Clouds thinning."
+  },
+  {
+   "shot": "S70",
+   "a": 5218,
+   "b": 5276,
+   "t0": 0,
+   "t1": 58,
+   "line": "Your beach is a salt desert."
+  },
+  {
+   "shot": "S71",
+   "a": 5276,
+   "b": 5327,
+   "t0": 0,
+   "t1": 51,
+   "line": "You did not move water."
+  },
+  {
+   "shot": "S72",
+   "a": 5327,
+   "b": 5420,
+   "t0": 0,
+   "t1": 93,
+   "line": "You moved the planet's thermostat."
+  },
+  {
+   "shot": "S73",
+   "a": 5420,
+   "b": 5473,
+   "t0": 0,
+   "t1": 53,
+   "line": "Down at the lunar seabed..."
+  },
+  {
+   "shot": "S74",
+   "a": 5473,
+   "b": 5551,
+   "t0": 0,
+   "t1": 78,
+   "line": "Pressure crushes beyond imagination."
+  },
+  {
+   "shot": "S75",
+   "a": 5551,
+   "b": 5631,
+   "t0": 0,
+   "t1": 80,
+   "line": "Thirty five kilometres of water weighs."
+  },
+  {
+   "shot": "S76",
+   "a": 5631,
+   "b": 5699,
+   "t0": 0,
+   "t1": 68,
+   "line": "About five hundred seventy bar."
+  },
+  {
+   "shot": "S77",
+   "a": 5699,
+   "b": 5766,
+   "t0": 0,
+   "t1": 67,
+   "line": "Moon gravity is one sixth."
+  },
+  {
+   "shot": "S78",
+   "a": 5766,
+   "b": 5848,
+   "t0": 0,
+   "t1": 82,
+   "line": "That mercy keeps it survivable maths."
+  },
+  {
+   "shot": "S79",
+   "a": 5848,
+   "b": 5916,
+   "t0": 0,
+   "t1": 68,
+   "line": "On Earth, triple that pressure."
+  },
+  {
+   "shot": "S80",
+   "a": 5916,
+   "b": 5982,
+   "t0": 0,
+   "t1": 66,
+   "line": "Rock pores flood with seawater."
+  },
+  {
+   "shot": "S81",
+   "a": 5982,
+   "b": 6041,
+   "t0": 0,
+   "t1": 59,
+   "line": "Regolith drinks what it can."
+  },
+  {
+   "shot": "S82",
+   "a": 6041,
+   "b": 6099,
+   "t0": 0,
+   "t1": 58,
+   "line": "Chemistry starts in the dark."
+  },
+  {
+   "shot": "S83",
+   "a": 6099,
+   "b": 6190,
+   "t0": 0,
+   "t1": 91,
+   "line": "Minerals leach. Salts concentrate."
+  },
+  {
+   "shot": "S84",
+   "a": 6190,
+   "b": 6281,
+   "t0": 0,
+   "t1": 91,
+   "line": "A new ocean floor is born."
+  },
+  {
+   "shot": "S85",
+   "a": 6281,
+   "b": 6329,
+   "t0": 0,
+   "t1": 48,
+   "line": "Could anything live down there?"
+  },
+  {
+   "shot": "S86",
+   "a": 6329,
+   "b": 6401,
+   "t0": 0,
+   "t1": 72,
+   "line": "You brought passengers, accidentally."
+  },
+  {
+   "shot": "S87",
+   "a": 6401,
+   "b": 6463,
+   "t0": 0,
+   "t1": 62,
+   "line": "Microbes in every litre poured."
+  },
+  {
+   "shot": "S88",
+   "a": 6463,
+   "b": 6516,
+   "t0": 0,
+   "t1": 53,
+   "line": "Plankton near the ice lid."
+  },
+  {
+   "shot": "S89",
+   "a": 6516,
+   "b": 6590,
+   "t0": 0,
+   "t1": 74,
+   "line": "Sunlight barely reaches below ice."
+  },
+  {
+   "shot": "S90",
+   "a": 6590,
+   "b": 6653,
+   "t0": 0,
+   "t1": 63,
+   "line": "Most life starves within years."
+  },
+  {
+   "shot": "S91",
+   "a": 6653,
+   "b": 6719,
+   "t0": 0,
+   "t1": 66,
+   "line": "Deep microbes last far longer."
+  },
+  {
+   "shot": "S92",
+   "a": 6719,
+   "b": 6790,
+   "t0": 0,
+   "t1": 71,
+   "line": "Chemical energy replaces sunlight."
+  },
+  {
+   "shot": "S93",
+   "a": 6790,
+   "b": 6853,
+   "t0": 0,
+   "t1": 63,
+   "line": "Like vents on Earth's deep floor."
+  },
+  {
+   "shot": "S94",
+   "a": 6853,
+   "b": 6946,
+   "t0": 0,
+   "t1": 93,
+   "line": "A refugee ecosystem, slowly shrinking."
+  },
+  {
+   "shot": "S95",
+   "a": 6946,
+   "b": 6996,
+   "t0": 0,
+   "t1": 50,
+   "line": "Unless cracks feed it light."
+  },
+  {
+   "shot": "S96",
+   "a": 6996,
+   "b": 7122,
+   "t0": 0,
+   "t1": 126,
+   "line": "Life hangs on. Barely. Quietly."
+  },
+  {
+   "shot": "S97",
+   "a": 7122,
+   "b": 7194,
+   "t0": 0,
+   "t1": 72,
+   "line": "Here is the twist nobody expects."
+  },
+  {
+   "shot": "S98",
+   "a": 7194,
+   "b": 7260,
+   "t0": 0,
+   "t1": 66,
+   "line": "One moon already beats your pour."
+  },
+  {
+   "shot": "S99",
+   "a": 7260,
+   "b": 7333,
+   "t0": 0,
+   "t1": 73,
+   "line": "Europa hides an ocean under ice."
+  },
+  {
+   "shot": "S100",
+   "a": 7333,
+   "b": 7421,
+   "t0": 0,
+   "t1": 88,
+   "line": "Sixty to one hundred fifty kilometres deep."
+  },
+  {
+   "shot": "S101",
+   "a": 7421,
+   "b": 7489,
+   "t0": 0,
+   "t1": 68,
+   "line": "Two to three times Earth's oceans."
+  },
+  {
+   "shot": "S102",
+   "a": 7489,
+   "b": 7579,
+   "t0": 0,
+   "t1": 90,
+   "line": "Your thirty five kilometres? Shallow."
+  },
+  {
+   "shot": "S103",
+   "a": 7579,
+   "b": 7654,
+   "t0": 0,
+   "t1": 75,
+   "line": "By Europa standards, a puddle."
+  },
+  {
+   "shot": "S104",
+   "a": 7654,
+   "b": 7708,
+   "t0": 0,
+   "t1": 54,
+   "line": "Its ice shell seals it in."
+  },
+  {
+   "shot": "S105",
+   "a": 7708,
+   "b": 7791,
+   "t0": 0,
+   "t1": 83,
+   "line": "Fifteen to twenty five kilometres thick."
+  },
+  {
+   "shot": "S106",
+   "a": 7791,
+   "b": 7855,
+   "t0": 0,
+   "t1": 64,
+   "line": "Jupiter kneads it warm inside."
+  },
+  {
+   "shot": "S107",
+   "a": 7855,
+   "b": 7909,
+   "t0": 0,
+   "t1": 54,
+   "line": "That is why it stays liquid."
+  },
+  {
+   "shot": "S108",
+   "a": 7909,
+   "b": 8019,
+   "t0": 0,
+   "t1": 110,
+   "line": "Nature poured first. Bigger."
+  },
+  {
+   "shot": "S109",
+   "a": 8019,
+   "b": 8064,
+   "t0": 0,
+   "t1": 45,
+   "line": "So would your ocean stay?"
+  },
+  {
+   "shot": "S110",
+   "a": 8064,
+   "b": 8141,
+   "t0": 0,
+   "t1": 77,
+   "line": "Not forever. Not even close."
+  },
+  {
+   "shot": "S111",
+   "a": 8141,
+   "b": 8206,
+   "t0": 0,
+   "t1": 65,
+   "line": "Vapour escapes the Moon's weak grip."
+  },
+  {
+   "shot": "S112",
+   "a": 8206,
+   "b": 8303,
+   "t0": 0,
+   "t1": 97,
+   "line": "Escape speed, under three kilometres a second."
+  },
+  {
+   "shot": "S113",
+   "a": 8303,
+   "b": 8380,
+   "t0": 0,
+   "t1": 77,
+   "line": "Sunlight splits water molecules apart."
+  },
+  {
+   "shot": "S114",
+   "a": 8380,
+   "b": 8465,
+   "t0": 0,
+   "t1": 85,
+   "line": "Hydrogen drifts away first, fastest."
+  },
+  {
+   "shot": "S115",
+   "a": 8465,
+   "b": 8531,
+   "t0": 0,
+   "t1": 66,
+   "line": "Oxygen lingers a little longer."
+  },
+  {
+   "shot": "S116",
+   "a": 8531,
+   "b": 8595,
+   "t0": 0,
+   "t1": 64,
+   "line": "Polar craters trap some ice."
+  },
+  {
+   "shot": "S117",
+   "a": 8595,
+   "b": 8684,
+   "t0": 0,
+   "t1": 89,
+   "line": "Permanent shadow. Permanent cold storage."
+  },
+  {
+   "shot": "S118",
+   "a": 8684,
+   "b": 8754,
+   "t0": 0,
+   "t1": 70,
+   "line": "Over ages, the sea thins."
+  },
+  {
+   "shot": "S119",
+   "a": 8754,
+   "b": 8839,
+   "t0": 0,
+   "t1": 85,
+   "line": "Ice thickens. Liquid retreats below."
+  },
+  {
+   "shot": "S120",
+   "a": 8839,
+   "b": 8950,
+   "t0": 0,
+   "t1": 111,
+   "line": "Eventually, a frozen shell remains."
+  },
+  {
+   "shot": "S121",
+   "a": 8950,
+   "b": 9035,
+   "t0": 0,
+   "t1": 85,
+   "line": "Thirty five kilometres deep, briefly."
+  },
+  {
+   "shot": "S122",
+   "a": 9035,
+   "b": 9117,
+   "t0": 0,
+   "t1": 82,
+   "line": "Boiling on top. Freezing above."
+  },
+  {
+   "shot": "S123",
+   "a": 9117,
+   "b": 9194,
+   "t0": 0,
+   "t1": 77,
+   "line": "Blue from Earth. Dry at home."
+  },
+  {
+   "shot": "S124",
+   "a": 9194,
+   "b": 9262,
+   "t0": 0,
+   "t1": 68,
+   "line": "Europa still holds far more."
+  },
+  {
+   "shot": "S125",
+   "a": 9262,
+   "b": 9322,
+   "t0": 0,
+   "t1": 60,
+   "line": "Earth's oceans are not small."
+  },
+  {
+   "shot": "S126",
+   "a": 9322,
+   "b": 9383,
+   "t0": 0,
+   "t1": 61,
+   "line": "They are just spread very thin."
+  },
+  {
+   "shot": "S127",
+   "a": 9383,
+   "b": 9460,
+   "t0": 0,
+   "t1": 77,
+   "line": "That thinness is why beaches exist."
+  },
+  {
+   "shot": "S128",
+   "a": 9460,
+   "b": 9543,
+   "t0": 0,
+   "t1": 83,
+   "line": "Why rain falls. Why you exist."
+  },
+  {
+   "shot": "S129",
+   "a": 9543,
+   "b": 9611,
+   "t0": 0,
+   "t1": 68,
+   "line": "Pour them away, everything ends."
+  },
+  {
+   "shot": "S130",
+   "a": 9611,
+   "b": 9679,
+   "t0": 0,
+   "t1": 68,
+   "line": "Keep them, and life keeps going."
+  },
+  {
+   "shot": "S131",
+   "a": 9679,
+   "b": 9742,
+   "t0": 0,
+   "t1": 63,
+   "line": "Would you trade oceans for a blue Moon?"
+  },
+  {
+   "shot": "S132",
+   "a": 9742,
+   "b": 9852,
+   "t0": 0,
+   "t1": 110,
+   "line": "Tell me in the comments. Honestly."
+  },
+  {
+   "shot": "S133",
+   "a": 9852,
+   "b": 9943,
+   "t0": 0,
+   "t1": 91,
+   "line": "Tomorrow: a planet sized animal falls."
+  },
+  {
+   "shot": "S134",
+   "a": 9943,
+   "b": 10007,
+   "t0": 0,
+   "t1": 64,
+   "line": "To Earth. All at once."
+  },
+  {
+   "shot": "S135",
+   "a": 10007,
+   "b": 10068,
+   "t0": 0,
+   "t1": 61,
+   "line": "Until then, keep oceans here."
+  },
+  {
+   "shot": "S136",
+   "a": 10068,
+   "b": 10133,
+   "t0": 0,
+   "t1": 65,
+   "line": "Enjoy the tide while it answers."
+  },
+  {
+   "shot": "S137",
+   "a": 10133,
+   "b": 10194,
+   "t0": 0,
+   "t1": 61,
+   "line": "The Moon stays grey tonight."
+  },
+  {
+   "shot": "S138",
+   "a": 10194,
+   "b": 10222,
+   "t0": 0,
+   "t1": 28,
+   "line": "For now."
+  },
+  {
+   "shot": "S139",
+   "a": 10222,
+   "b": 10293,
+   "t0": 0,
+   "t1": 71,
+   "line": "Wait. One more number for you."
+  },
+  {
+   "shot": "S140",
+   "a": 10293,
+   "b": 10383,
+   "t0": 0,
+   "t1": 90,
+   "line": "Thirty five kilometres. Everywhere."
+  },
+  {
+   "shot": "S141",
+   "a": 10383,
+   "b": 10441,
+   "t0": 0,
+   "t1": 58,
+   "line": "Four Everests under one sea."
+  },
+  {
+   "shot": "S142",
+   "a": 10441,
+   "b": 10505,
+   "t0": 0,
+   "t1": 64,
+   "line": "And Europa still goes deeper."
+  },
+  {
+   "shot": "S143",
+   "a": 10505,
+   "b": 10563,
+   "t0": 0,
+   "t1": 58,
+   "line": "Nature is showing off again."
+  },
+  {
+   "shot": "S144",
+   "a": 10563,
+   "b": 10663,
+   "t0": 0,
+   "t1": 100,
+   "line": "Keep your oceans. For now."
+  }
+ ],
+ "shots": [
+  {
+   "id": "S1",
+   "size": "medium",
+   "key": 38,
+   "len": 61,
+   "first": 0,
+   "line": "Pour every ocean onto the Moon.",
+   "note": "ch0"
+  },
+  {
+   "id": "S2",
+   "size": "close",
+   "key": 50,
+   "len": 80,
+   "first": 61,
+   "line": "All of them. Tonight. By you.",
+   "note": "ch0"
+  },
+  {
+   "id": "S3",
+   "size": "wide",
+   "key": 53,
+   "len": 85,
+   "first": 141,
+   "line": "The Moon drowns thirty five kilometres deep.",
+   "note": "ch0"
+  },
+  {
+   "id": "S4",
+   "size": "medium",
+   "key": 50,
+   "len": 80,
+   "first": 226,
+   "line": "Not a puddle. A planet wide sea.",
+   "note": "ch0"
+  },
+  {
+   "id": "S5",
+   "size": "close",
+   "key": 37,
+   "len": 60,
+   "first": 306,
+   "line": "Earth's oceans, on one moon.",
+   "note": "ch0"
+  },
+  {
+   "id": "S6",
+   "size": "insert",
+   "key": 36,
+   "len": 58,
+   "first": 366,
+   "line": "Your beach is suddenly dry.",
+   "note": "ch0"
+  },
+  {
+   "id": "S7",
+   "size": "medium",
+   "key": 49,
+   "len": 79,
+   "first": 424,
+   "line": "So how deep is thirty five kilometres?",
+   "note": "ch0"
+  },
+  {
+   "id": "S8",
+   "size": "wide",
+   "key": 43,
+   "len": 69,
+   "first": 503,
+   "line": "Your first guess is too shallow.",
+   "note": "ch0"
+  },
+  {
+   "id": "S9",
+   "size": "close",
+   "key": 45,
+   "len": 72,
+   "first": 572,
+   "line": "Four Everests, stacked underwater.",
+   "note": "ch0"
+  },
+  {
+   "id": "S10",
+   "size": "medium",
+   "key": 38,
+   "len": 61,
+   "first": 644,
+   "line": "And the top still is not reached.",
+   "note": "ch0"
+  },
+  {
+   "id": "S11",
+   "size": "medium",
+   "key": 40,
+   "len": 65,
+   "first": 705,
+   "line": "This is your ocean Moon countdown.",
+   "note": "ch0"
+  },
+  {
+   "id": "S12",
+   "size": "close",
+   "key": 86,
+   "len": 138,
+   "first": 770,
+   "line": "Depth first. Then boiling. Then loss.",
+   "note": "ch0"
+  },
+  {
+   "id": "S13",
+   "size": "wide",
+   "key": 40,
+   "len": 64,
+   "first": 908,
+   "line": "Here is the number nobody guesses.",
+   "note": "ch1"
+  },
+  {
+   "id": "S14",
+   "size": "medium",
+   "key": 50,
+   "len": 80,
+   "first": 972,
+   "line": "Earth's oceans hold a staggering volume.",
+   "note": "ch1"
+  },
+  {
+   "id": "S15",
+   "size": "close",
+   "key": 55,
+   "len": 89,
+   "first": 1052,
+   "line": "One point three billion cubic kilometres.",
+   "note": "ch1"
+  },
+  {
+   "id": "S16",
+   "size": "insert",
+   "key": 49,
+   "len": 79,
+   "first": 1141,
+   "line": "Spread over Earth, four kilometres deep.",
+   "note": "ch1"
+  },
+  {
+   "id": "S17",
+   "size": "medium",
+   "key": 62,
+   "len": 100,
+   "first": 1220,
+   "line": "Average depth, roughly. Not maximum.",
+   "note": "ch1"
+  },
+  {
+   "id": "S18",
+   "size": "wide",
+   "key": 35,
+   "len": 57,
+   "first": 1320,
+   "line": "The Moon is far smaller.",
+   "note": "ch1"
+  },
+  {
+   "id": "S19",
+   "size": "close",
+   "key": 56,
+   "len": 91,
+   "first": 1377,
+   "line": "Thirty eight million square kilometres, total.",
+   "note": "ch1"
+  },
+  {
+   "id": "S20",
+   "size": "medium",
+   "key": 57,
+   "len": 92,
+   "first": 1468,
+   "line": "Divide volume by area. Carefully.",
+   "note": "ch1"
+  },
+  {
+   "id": "S21",
+   "size": "medium",
+   "key": 42,
+   "len": 68,
+   "first": 1560,
+   "line": "You get thirty five kilometres.",
+   "note": "ch1"
+  },
+  {
+   "id": "S22",
+   "size": "close",
+   "key": 66,
+   "len": 106,
+   "first": 1628,
+   "line": "Everywhere. Pole to pole. No shores.",
+   "note": "ch1"
+  },
+  {
+   "id": "S23",
+   "size": "wide",
+   "key": 70,
+   "len": 113,
+   "first": 1734,
+   "line": "No islands. No beaches. No land.",
+   "note": "ch1"
+  },
+  {
+   "id": "S24",
+   "size": "medium",
+   "key": 61,
+   "len": 98,
+   "first": 1847,
+   "line": "Just water, wrapped around rock.",
+   "note": "ch1"
+  },
+  {
+   "id": "S25",
+   "size": "close",
+   "key": 51,
+   "len": 83,
+   "first": 1945,
+   "line": "Everest rises under nine kilometres.",
+   "note": "ch2"
+  },
+  {
+   "id": "S26",
+   "size": "insert",
+   "key": 41,
+   "len": 66,
+   "first": 2028,
+   "line": "It vanishes, with room above.",
+   "note": "ch2"
+  },
+  {
+   "id": "S27",
+   "size": "medium",
+   "key": 50,
+   "len": 80,
+   "first": 2094,
+   "line": "The Mariana Trench drops eleven down.",
+   "note": "ch2"
+  },
+  {
+   "id": "S28",
+   "size": "wide",
+   "key": 33,
+   "len": 53,
+   "first": 2174,
+   "line": "Still less than one third.",
+   "note": "ch2"
+  },
+  {
+   "id": "S29",
+   "size": "close",
+   "key": 48,
+   "len": 77,
+   "first": 2227,
+   "line": "Planes cruise near ten kilometres up.",
+   "note": "ch2"
+  },
+  {
+   "id": "S30",
+   "size": "medium",
+   "key": 48,
+   "len": 77,
+   "first": 2304,
+   "line": "Your ocean swallows cruising altitude.",
+   "note": "ch2"
+  },
+  {
+   "id": "S31",
+   "size": "medium",
+   "key": 51,
+   "len": 82,
+   "first": 2381,
+   "line": "Three Mariana Trenches, stacked deep.",
+   "note": "ch2"
+  },
+  {
+   "id": "S32",
+   "size": "close",
+   "key": 38,
+   "len": 62,
+   "first": 2463,
+   "line": "That is the shallow comparison.",
+   "note": "ch2"
+  },
+  {
+   "id": "S33",
+   "size": "wide",
+   "key": 42,
+   "len": 67,
+   "first": 2525,
+   "line": "Apollo footprints sit far below.",
+   "note": "ch2"
+  },
+  {
+   "id": "S34",
+   "size": "medium",
+   "key": 43,
+   "len": 69,
+   "first": 2592,
+   "line": "Every crater becomes a drowned bowl.",
+   "note": "ch2"
+  },
+  {
+   "id": "S35",
+   "size": "close",
+   "key": 40,
+   "len": 65,
+   "first": 2661,
+   "line": "Every mountain becomes a seamount.",
+   "note": "ch2"
+  },
+  {
+   "id": "S36",
+   "size": "insert",
+   "key": 67,
+   "len": 108,
+   "first": 2726,
+   "line": "Nothing pokes through. Nothing at all.",
+   "note": "ch2"
+  },
+  {
+   "id": "S37",
+   "size": "medium",
+   "key": 46,
+   "len": 74,
+   "first": 2834,
+   "line": "But wait. The Moon has no air.",
+   "note": "ch3"
+  },
+  {
+   "id": "S38",
+   "size": "wide",
+   "key": 44,
+   "len": 71,
+   "first": 2908,
+   "line": "Almost none. A near vacuum.",
+   "note": "ch3"
+  },
+  {
+   "id": "S39",
+   "size": "close",
+   "key": 42,
+   "len": 68,
+   "first": 2979,
+   "line": "Exposed water boils in vacuum.",
+   "note": "ch3"
+  },
+  {
+   "id": "S40",
+   "size": "medium",
+   "key": 48,
+   "len": 78,
+   "first": 3047,
+   "line": "Even cold water. Even instantly.",
+   "note": "ch3"
+  },
+  {
+   "id": "S41",
+   "size": "medium",
+   "key": 38,
+   "len": 61,
+   "first": 3125,
+   "line": "Sunlight heats the surface hard.",
+   "note": "ch3"
+  },
+  {
+   "id": "S42",
+   "size": "close",
+   "key": 47,
+   "len": 76,
+   "first": 3186,
+   "line": "Day side, above boiling point.",
+   "note": "ch3"
+  },
+  {
+   "id": "S43",
+   "size": "wide",
+   "key": 44,
+   "len": 71,
+   "first": 3262,
+   "line": "Night side plunges far below freezing.",
+   "note": "ch3"
+  },
+  {
+   "id": "S44",
+   "size": "medium",
+   "key": 44,
+   "len": 71,
+   "first": 3333,
+   "line": "So it boils and freezes together.",
+   "note": "ch3"
+  },
+  {
+   "id": "S45",
+   "size": "close",
+   "key": 39,
+   "len": 63,
+   "first": 3404,
+   "line": "Boiling steals heat from itself.",
+   "note": "ch3"
+  },
+  {
+   "id": "S46",
+   "size": "insert",
+   "key": 52,
+   "len": 84,
+   "first": 3467,
+   "line": "Evaporation chills what remains behind.",
+   "note": "ch3"
+  },
+  {
+   "id": "S47",
+   "size": "medium",
+   "key": 40,
+   "len": 65,
+   "first": 3551,
+   "line": "Steam rises into black sky.",
+   "note": "ch3"
+  },
+  {
+   "id": "S48",
+   "size": "wide",
+   "key": 61,
+   "len": 98,
+   "first": 3616,
+   "line": "And the surface starts skinning over.",
+   "note": "ch3"
+  },
+  {
+   "id": "S49",
+   "size": "close",
+   "key": 37,
+   "len": 59,
+   "first": 3714,
+   "line": "Ice forms a lid on top.",
+   "note": "ch4"
+  },
+  {
+   "id": "S50",
+   "size": "medium",
+   "key": 42,
+   "len": 67,
+   "first": 3773,
+   "line": "That lid insulates everything below.",
+   "note": "ch4"
+  },
+  {
+   "id": "S51",
+   "size": "medium",
+   "key": 46,
+   "len": 75,
+   "first": 3840,
+   "line": "Salt water resists freezing longer.",
+   "note": "ch4"
+  },
+  {
+   "id": "S52",
+   "size": "close",
+   "key": 42,
+   "len": 68,
+   "first": 3915,
+   "line": "Your oceans brought their salt along.",
+   "note": "ch4"
+  },
+  {
+   "id": "S53",
+   "size": "wide",
+   "key": 45,
+   "len": 73,
+   "first": 3983,
+   "line": "Under the ice, liquid survives.",
+   "note": "ch4"
+  },
+  {
+   "id": "S54",
+   "size": "medium",
+   "key": 60,
+   "len": 96,
+   "first": 4056,
+   "line": "Dark. Pressured. Slowly moving.",
+   "note": "ch4"
+  },
+  {
+   "id": "S55",
+   "size": "close",
+   "key": 34,
+   "len": 55,
+   "first": 4152,
+   "line": "Earth pulls a giant tide.",
+   "note": "ch4"
+  },
+  {
+   "id": "S56",
+   "size": "insert",
+   "key": 37,
+   "len": 59,
+   "first": 4207,
+   "line": "A bulge leans toward home.",
+   "note": "ch4"
+  },
+  {
+   "id": "S57",
+   "size": "medium",
+   "key": 40,
+   "len": 65,
+   "first": 4266,
+   "line": "Cracks groan across the ice.",
+   "note": "ch4"
+  },
+  {
+   "id": "S58",
+   "size": "wide",
+   "key": 37,
+   "len": 59,
+   "first": 4331,
+   "line": "Vapour leaks through every crack.",
+   "note": "ch4"
+  },
+  {
+   "id": "S59",
+   "size": "close",
+   "key": 42,
+   "len": 68,
+   "first": 4390,
+   "line": "From Earth, the Moon looks blue.",
+   "note": "ch4"
+  },
+  {
+   "id": "S60",
+   "size": "medium",
+   "key": 64,
+   "len": 103,
+   "first": 4458,
+   "line": "A blue marble, hanging overhead.",
+   "note": "ch4"
+  },
+  {
+   "id": "S61",
+   "size": "medium",
+   "key": 30,
+   "len": 48,
+   "first": 4561,
+   "line": "Now look back at Earth.",
+   "note": "ch5"
+  },
+  {
+   "id": "S62",
+   "size": "close",
+   "key": 36,
+   "len": 58,
+   "first": 4609,
+   "line": "That is the real disaster.",
+   "note": "ch5"
+  },
+  {
+   "id": "S63",
+   "size": "wide",
+   "key": 45,
+   "len": 72,
+   "first": 4667,
+   "line": "Continents joined by salt flats.",
+   "note": "ch5"
+  },
+  {
+   "id": "S64",
+   "size": "medium",
+   "key": 55,
+   "len": 88,
+   "first": 4739,
+   "line": "The Mariana Trench, dry and dusty.",
+   "note": "ch5"
+  },
+  {
+   "id": "S65",
+   "size": "close",
+   "key": 46,
+   "len": 74,
+   "first": 4827,
+   "line": "Ships stranded on cracked seabeds.",
+   "note": "ch5"
+  },
+  {
+   "id": "S66",
+   "size": "insert",
+   "key": 42,
+   "len": 68,
+   "first": 4901,
+   "line": "Ports staring at empty basins.",
+   "note": "ch5"
+  },
+  {
+   "id": "S67",
+   "size": "medium",
+   "key": 41,
+   "len": 66,
+   "first": 4969,
+   "line": "No ocean means no rain engine.",
+   "note": "ch5"
+  },
+  {
+   "id": "S68",
+   "size": "wide",
+   "key": 43,
+   "len": 69,
+   "first": 5035,
+   "line": "Weather collapses within seasons.",
+   "note": "ch5"
+  },
+  {
+   "id": "S69",
+   "size": "close",
+   "key": 71,
+   "len": 114,
+   "first": 5104,
+   "line": "Fisheries gone. Currents gone. Clouds thinning.",
+   "note": "ch5"
+  },
+  {
+   "id": "S70",
+   "size": "medium",
+   "key": 36,
+   "len": 58,
+   "first": 5218,
+   "line": "Your beach is a salt desert.",
+   "note": "ch5"
+  },
+  {
+   "id": "S71",
+   "size": "medium",
+   "key": 32,
+   "len": 51,
+   "first": 5276,
+   "line": "You did not move water.",
+   "note": "ch5"
+  },
+  {
+   "id": "S72",
+   "size": "close",
+   "key": 58,
+   "len": 93,
+   "first": 5327,
+   "line": "You moved the planet's thermostat.",
+   "note": "ch5"
+  },
+  {
+   "id": "S73",
+   "size": "wide",
+   "key": 33,
+   "len": 53,
+   "first": 5420,
+   "line": "Down at the lunar seabed...",
+   "note": "ch6"
+  },
+  {
+   "id": "S74",
+   "size": "medium",
+   "key": 48,
+   "len": 78,
+   "first": 5473,
+   "line": "Pressure crushes beyond imagination.",
+   "note": "ch6"
+  },
+  {
+   "id": "S75",
+   "size": "close",
+   "key": 50,
+   "len": 80,
+   "first": 5551,
+   "line": "Thirty five kilometres of water weighs.",
+   "note": "ch6"
+  },
+  {
+   "id": "S76",
+   "size": "insert",
+   "key": 42,
+   "len": 68,
+   "first": 5631,
+   "line": "About five hundred seventy bar.",
+   "note": "ch6"
+  },
+  {
+   "id": "S77",
+   "size": "medium",
+   "key": 42,
+   "len": 67,
+   "first": 5699,
+   "line": "Moon gravity is one sixth.",
+   "note": "ch6"
+  },
+  {
+   "id": "S78",
+   "size": "wide",
+   "key": 51,
+   "len": 82,
+   "first": 5766,
+   "line": "That mercy keeps it survivable maths.",
+   "note": "ch6"
+  },
+  {
+   "id": "S79",
+   "size": "close",
+   "key": 42,
+   "len": 68,
+   "first": 5848,
+   "line": "On Earth, triple that pressure.",
+   "note": "ch6"
+  },
+  {
+   "id": "S80",
+   "size": "medium",
+   "key": 41,
+   "len": 66,
+   "first": 5916,
+   "line": "Rock pores flood with seawater.",
+   "note": "ch6"
+  },
+  {
+   "id": "S81",
+   "size": "medium",
+   "key": 37,
+   "len": 59,
+   "first": 5982,
+   "line": "Regolith drinks what it can.",
+   "note": "ch6"
+  },
+  {
+   "id": "S82",
+   "size": "close",
+   "key": 36,
+   "len": 58,
+   "first": 6041,
+   "line": "Chemistry starts in the dark.",
+   "note": "ch6"
+  },
+  {
+   "id": "S83",
+   "size": "wide",
+   "key": 56,
+   "len": 91,
+   "first": 6099,
+   "line": "Minerals leach. Salts concentrate.",
+   "note": "ch6"
+  },
+  {
+   "id": "S84",
+   "size": "medium",
+   "key": 56,
+   "len": 91,
+   "first": 6190,
+   "line": "A new ocean floor is born.",
+   "note": "ch6"
+  },
+  {
+   "id": "S85",
+   "size": "close",
+   "key": 30,
+   "len": 48,
+   "first": 6281,
+   "line": "Could anything live down there?",
+   "note": "ch7"
+  },
+  {
+   "id": "S86",
+   "size": "insert",
+   "key": 45,
+   "len": 72,
+   "first": 6329,
+   "line": "You brought passengers, accidentally.",
+   "note": "ch7"
+  },
+  {
+   "id": "S87",
+   "size": "medium",
+   "key": 38,
+   "len": 62,
+   "first": 6401,
+   "line": "Microbes in every litre poured.",
+   "note": "ch7"
+  },
+  {
+   "id": "S88",
+   "size": "wide",
+   "key": 33,
+   "len": 53,
+   "first": 6463,
+   "line": "Plankton near the ice lid.",
+   "note": "ch7"
+  },
+  {
+   "id": "S89",
+   "size": "close",
+   "key": 46,
+   "len": 74,
+   "first": 6516,
+   "line": "Sunlight barely reaches below ice.",
+   "note": "ch7"
+  },
+  {
+   "id": "S90",
+   "size": "medium",
+   "key": 39,
+   "len": 63,
+   "first": 6590,
+   "line": "Most life starves within years.",
+   "note": "ch7"
+  },
+  {
+   "id": "S91",
+   "size": "medium",
+   "key": 41,
+   "len": 66,
+   "first": 6653,
+   "line": "Deep microbes last far longer.",
+   "note": "ch7"
+  },
+  {
+   "id": "S92",
+   "size": "close",
+   "key": 44,
+   "len": 71,
+   "first": 6719,
+   "line": "Chemical energy replaces sunlight.",
+   "note": "ch7"
+  },
+  {
+   "id": "S93",
+   "size": "wide",
+   "key": 39,
+   "len": 63,
+   "first": 6790,
+   "line": "Like vents on Earth's deep floor.",
+   "note": "ch7"
+  },
+  {
+   "id": "S94",
+   "size": "medium",
+   "key": 58,
+   "len": 93,
+   "first": 6853,
+   "line": "A refugee ecosystem, slowly shrinking.",
+   "note": "ch7"
+  },
+  {
+   "id": "S95",
+   "size": "close",
+   "key": 31,
+   "len": 50,
+   "first": 6946,
+   "line": "Unless cracks feed it light.",
+   "note": "ch7"
+  },
+  {
+   "id": "S96",
+   "size": "insert",
+   "key": 78,
+   "len": 126,
+   "first": 6996,
+   "line": "Life hangs on. Barely. Quietly.",
+   "note": "ch7"
+  },
+  {
+   "id": "S97",
+   "size": "medium",
+   "key": 45,
+   "len": 72,
+   "first": 7122,
+   "line": "Here is the twist nobody expects.",
+   "note": "ch8"
+  },
+  {
+   "id": "S98",
+   "size": "wide",
+   "key": 41,
+   "len": 66,
+   "first": 7194,
+   "line": "One moon already beats your pour.",
+   "note": "ch8"
+  },
+  {
+   "id": "S99",
+   "size": "close",
+   "key": 45,
+   "len": 73,
+   "first": 7260,
+   "line": "Europa hides an ocean under ice.",
+   "note": "ch8"
+  },
+  {
+   "id": "S100",
+   "size": "medium",
+   "key": 55,
+   "len": 88,
+   "first": 7333,
+   "line": "Sixty to one hundred fifty kilometres deep.",
+   "note": "ch8"
+  },
+  {
+   "id": "S101",
+   "size": "medium",
+   "key": 42,
+   "len": 68,
+   "first": 7421,
+   "line": "Two to three times Earth's oceans.",
+   "note": "ch8"
+  },
+  {
+   "id": "S102",
+   "size": "close",
+   "key": 56,
+   "len": 90,
+   "first": 7489,
+   "line": "Your thirty five kilometres? Shallow.",
+   "note": "ch8"
+  },
+  {
+   "id": "S103",
+   "size": "wide",
+   "key": 46,
+   "len": 75,
+   "first": 7579,
+   "line": "By Europa standards, a puddle.",
+   "note": "ch8"
+  },
+  {
+   "id": "S104",
+   "size": "medium",
+   "key": 33,
+   "len": 54,
+   "first": 7654,
+   "line": "Its ice shell seals it in.",
+   "note": "ch8"
+  },
+  {
+   "id": "S105",
+   "size": "close",
+   "key": 51,
+   "len": 83,
+   "first": 7708,
+   "line": "Fifteen to twenty five kilometres thick.",
+   "note": "ch8"
+  },
+  {
+   "id": "S106",
+   "size": "insert",
+   "key": 40,
+   "len": 64,
+   "first": 7791,
+   "line": "Jupiter kneads it warm inside.",
+   "note": "ch8"
+  },
+  {
+   "id": "S107",
+   "size": "medium",
+   "key": 33,
+   "len": 54,
+   "first": 7855,
+   "line": "That is why it stays liquid.",
+   "note": "ch8"
+  },
+  {
+   "id": "S108",
+   "size": "wide",
+   "key": 68,
+   "len": 110,
+   "first": 7909,
+   "line": "Nature poured first. Bigger.",
+   "note": "ch8"
+  },
+  {
+   "id": "S109",
+   "size": "close",
+   "key": 28,
+   "len": 45,
+   "first": 8019,
+   "line": "So would your ocean stay?",
+   "note": "ch9"
+  },
+  {
+   "id": "S110",
+   "size": "medium",
+   "key": 48,
+   "len": 77,
+   "first": 8064,
+   "line": "Not forever. Not even close.",
+   "note": "ch9"
+  },
+  {
+   "id": "S111",
+   "size": "medium",
+   "key": 40,
+   "len": 65,
+   "first": 8141,
+   "line": "Vapour escapes the Moon's weak grip.",
+   "note": "ch9"
+  },
+  {
+   "id": "S112",
+   "size": "close",
+   "key": 60,
+   "len": 97,
+   "first": 8206,
+   "line": "Escape speed, under three kilometres a second.",
+   "note": "ch9"
+  },
+  {
+   "id": "S113",
+   "size": "wide",
+   "key": 48,
+   "len": 77,
+   "first": 8303,
+   "line": "Sunlight splits water molecules apart.",
+   "note": "ch9"
+  },
+  {
+   "id": "S114",
+   "size": "medium",
+   "key": 53,
+   "len": 85,
+   "first": 8380,
+   "line": "Hydrogen drifts away first, fastest.",
+   "note": "ch9"
+  },
+  {
+   "id": "S115",
+   "size": "close",
+   "key": 41,
+   "len": 66,
+   "first": 8465,
+   "line": "Oxygen lingers a little longer.",
+   "note": "ch9"
+  },
+  {
+   "id": "S116",
+   "size": "insert",
+   "key": 40,
+   "len": 64,
+   "first": 8531,
+   "line": "Polar craters trap some ice.",
+   "note": "ch9"
+  },
+  {
+   "id": "S117",
+   "size": "medium",
+   "key": 55,
+   "len": 89,
+   "first": 8595,
+   "line": "Permanent shadow. Permanent cold storage.",
+   "note": "ch9"
+  },
+  {
+   "id": "S118",
+   "size": "wide",
+   "key": 43,
+   "len": 70,
+   "first": 8684,
+   "line": "Over ages, the sea thins.",
+   "note": "ch9"
+  },
+  {
+   "id": "S119",
+   "size": "close",
+   "key": 53,
+   "len": 85,
+   "first": 8754,
+   "line": "Ice thickens. Liquid retreats below.",
+   "note": "ch9"
+  },
+  {
+   "id": "S120",
+   "size": "medium",
+   "key": 69,
+   "len": 111,
+   "first": 8839,
+   "line": "Eventually, a frozen shell remains.",
+   "note": "ch9"
+  },
+  {
+   "id": "S121",
+   "size": "medium",
+   "key": 53,
+   "len": 85,
+   "first": 8950,
+   "line": "Thirty five kilometres deep, briefly.",
+   "note": "ch10"
+  },
+  {
+   "id": "S122",
+   "size": "close",
+   "key": 51,
+   "len": 82,
+   "first": 9035,
+   "line": "Boiling on top. Freezing above.",
+   "note": "ch10"
+  },
+  {
+   "id": "S123",
+   "size": "wide",
+   "key": 48,
+   "len": 77,
+   "first": 9117,
+   "line": "Blue from Earth. Dry at home.",
+   "note": "ch10"
+  },
+  {
+   "id": "S124",
+   "size": "medium",
+   "key": 42,
+   "len": 68,
+   "first": 9194,
+   "line": "Europa still holds far more.",
+   "note": "ch10"
+  },
+  {
+   "id": "S125",
+   "size": "close",
+   "key": 37,
+   "len": 60,
+   "first": 9262,
+   "line": "Earth's oceans are not small.",
+   "note": "ch10"
+  },
+  {
+   "id": "S126",
+   "size": "insert",
+   "key": 38,
+   "len": 61,
+   "first": 9322,
+   "line": "They are just spread very thin.",
+   "note": "ch10"
+  },
+  {
+   "id": "S127",
+   "size": "medium",
+   "key": 48,
+   "len": 77,
+   "first": 9383,
+   "line": "That thinness is why beaches exist.",
+   "note": "ch10"
+  },
+  {
+   "id": "S128",
+   "size": "wide",
+   "key": 51,
+   "len": 83,
+   "first": 9460,
+   "line": "Why rain falls. Why you exist.",
+   "note": "ch10"
+  },
+  {
+   "id": "S129",
+   "size": "close",
+   "key": 42,
+   "len": 68,
+   "first": 9543,
+   "line": "Pour them away, everything ends.",
+   "note": "ch10"
+  },
+  {
+   "id": "S130",
+   "size": "medium",
+   "key": 42,
+   "len": 68,
+   "first": 9611,
+   "line": "Keep them, and life keeps going.",
+   "note": "ch10"
+  },
+  {
+   "id": "S131",
+   "size": "medium",
+   "key": 39,
+   "len": 63,
+   "first": 9679,
+   "line": "Would you trade oceans for a blue Moon?",
+   "note": "ch10"
+  },
+  {
+   "id": "S132",
+   "size": "close",
+   "key": 68,
+   "len": 110,
+   "first": 9742,
+   "line": "Tell me in the comments. Honestly.",
+   "note": "ch10"
+  },
+  {
+   "id": "S133",
+   "size": "wide",
+   "key": 56,
+   "len": 91,
+   "first": 9852,
+   "line": "Tomorrow: a planet sized animal falls.",
+   "note": "ch11"
+  },
+  {
+   "id": "S134",
+   "size": "medium",
+   "key": 40,
+   "len": 64,
+   "first": 9943,
+   "line": "To Earth. All at once.",
+   "note": "ch11"
+  },
+  {
+   "id": "S135",
+   "size": "close",
+   "key": 38,
+   "len": 61,
+   "first": 10007,
+   "line": "Until then, keep oceans here.",
+   "note": "ch11"
+  },
+  {
+   "id": "S136",
+   "size": "insert",
+   "key": 40,
+   "len": 65,
+   "first": 10068,
+   "line": "Enjoy the tide while it answers.",
+   "note": "ch11"
+  },
+  {
+   "id": "S137",
+   "size": "medium",
+   "key": 38,
+   "len": 61,
+   "first": 10133,
+   "line": "The Moon stays grey tonight.",
+   "note": "ch11"
+  },
+  {
+   "id": "S138",
+   "size": "wide",
+   "key": 17,
+   "len": 28,
+   "first": 10194,
+   "line": "For now.",
+   "note": "ch11"
+  },
+  {
+   "id": "S139",
+   "size": "close",
+   "key": 44,
+   "len": 71,
+   "first": 10222,
+   "line": "Wait. One more number for you.",
+   "note": "ch11"
+  },
+  {
+   "id": "S140",
+   "size": "medium",
+   "key": 56,
+   "len": 90,
+   "first": 10293,
+   "line": "Thirty five kilometres. Everywhere.",
+   "note": "ch11"
+  },
+  {
+   "id": "S141",
+   "size": "medium",
+   "key": 36,
+   "len": 58,
+   "first": 10383,
+   "line": "Four Everests under one sea.",
+   "note": "ch11"
+  },
+  {
+   "id": "S142",
+   "size": "close",
+   "key": 40,
+   "len": 64,
+   "first": 10441,
+   "line": "And Europa still goes deeper.",
+   "note": "ch11"
+  },
+  {
+   "id": "S143",
+   "size": "wide",
+   "key": 36,
+   "len": 58,
+   "first": 10505,
+   "line": "Nature is showing off again.",
+   "note": "ch11"
+  },
+  {
+   "id": "S144",
+   "size": "medium",
+   "key": 62,
+   "len": 100,
+   "first": 10563,
+   "line": "Keep your oceans. For now.",
+   "note": "ch11"
+  }
+ ],
+ "fx": [],
+ "audio": {
+  "voice": "ocean35/voice.wav",
+  "sfx": "ocean35/sfx.wav",
+  "music": "ocean35/music.wav",
+  "voiceVol": 1,
+  "sfxVol": 1,
+  "musicVol": 1
+ }
+}
