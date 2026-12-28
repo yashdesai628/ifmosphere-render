@@ -1,0 +1,257 @@
+{
+ "slug": "snake162",
+ "title": "WHAT IF A PLANET-SIZED SNAKE FELL ON YOU?",
+ "fps": 30,
+ "total": 758,
+ "segments": [
+  {
+   "shot": "S1",
+   "a": 0,
+   "b": 85,
+   "t0": 0,
+   "t1": 85,
+   "line": "A planet sized snake. Falling on you."
+  },
+  {
+   "shot": "S2",
+   "a": 85,
+   "b": 134,
+   "t0": 0,
+   "t1": 49,
+   "line": "Coiled as wide as Earth."
+  },
+  {
+   "shot": "S3",
+   "a": 134,
+   "b": 190,
+   "t0": 0,
+   "t1": 56,
+   "line": "Fifteen Moons worth of animal."
+  },
+  {
+   "shot": "S4",
+   "a": 190,
+   "b": 237,
+   "t0": 0,
+   "t1": 47,
+   "line": "Your oceans lean toward it."
+  },
+  {
+   "shot": "S5",
+   "a": 237,
+   "b": 277,
+   "t0": 0,
+   "t1": 40,
+   "line": "You start falling up."
+  },
+  {
+   "shot": "S6",
+   "a": 277,
+   "b": 335,
+   "t0": 0,
+   "t1": 58,
+   "line": "It tears apart before landing."
+  },
+  {
+   "shot": "S7",
+   "a": 335,
+   "b": 384,
+   "t0": 0,
+   "t1": 49,
+   "line": "Chunks rain like mountains."
+  },
+  {
+   "shot": "S8",
+   "a": 384,
+   "b": 425,
+   "t0": 0,
+   "t1": 41,
+   "line": "Air cannot stop it."
+  },
+  {
+   "shot": "S9",
+   "a": 425,
+   "b": 466,
+   "t0": 0,
+   "t1": 41,
+   "line": "Earth falls to meet it."
+  },
+  {
+   "shot": "S10",
+   "a": 466,
+   "b": 524,
+   "t0": 0,
+   "t1": 58,
+   "line": "So count the dinosaur killers."
+  },
+  {
+   "shot": "S11",
+   "a": 524,
+   "b": 579,
+   "t0": 0,
+   "t1": 55,
+   "line": "How many Chicxulubs is that?"
+  },
+  {
+   "shot": "S12",
+   "a": 579,
+   "b": 652,
+   "t0": 0,
+   "t1": 73,
+   "line": "Ten? A million? More?"
+  },
+  {
+   "shot": "S13",
+   "a": 652,
+   "b": 689,
+   "t0": 0,
+   "t1": 37,
+   "line": "Would you watch it fall?"
+  },
+  {
+   "shot": "S14",
+   "a": 689,
+   "b": 758,
+   "t0": 0,
+   "t1": 69,
+   "line": "Full story is in the film."
+  }
+ ],
+ "shots": [
+  {
+   "id": "S1",
+   "size": "medium",
+   "key": 53,
+   "len": 85,
+   "first": 0,
+   "line": "A planet sized snake. Falling on you.",
+   "note": "ch0"
+  },
+  {
+   "id": "S2",
+   "size": "close",
+   "key": 30,
+   "len": 49,
+   "first": 85,
+   "line": "Coiled as wide as Earth.",
+   "note": "ch0"
+  },
+  {
+   "id": "S3",
+   "size": "wide",
+   "key": 35,
+   "len": 56,
+   "first": 134,
+   "line": "Fifteen Moons worth of animal.",
+   "note": "ch0"
+  },
+  {
+   "id": "S4",
+   "size": "medium",
+   "key": 29,
+   "len": 47,
+   "first": 190,
+   "line": "Your oceans lean toward it.",
+   "note": "ch0"
+  },
+  {
+   "id": "S5",
+   "size": "close",
+   "key": 25,
+   "len": 40,
+   "first": 237,
+   "line": "You start falling up.",
+   "note": "ch0"
+  },
+  {
+   "id": "S6",
+   "size": "insert",
+   "key": 36,
+   "len": 58,
+   "first": 277,
+   "line": "It tears apart before landing.",
+   "note": "ch0"
+  },
+  {
+   "id": "S7",
+   "size": "medium",
+   "key": 30,
+   "len": 49,
+   "first": 335,
+   "line": "Chunks rain like mountains.",
+   "note": "ch0"
+  },
+  {
+   "id": "S8",
+   "size": "wide",
+   "key": 25,
+   "len": 41,
+   "first": 384,
+   "line": "Air cannot stop it.",
+   "note": "ch0"
+  },
+  {
+   "id": "S9",
+   "size": "close",
+   "key": 25,
+   "len": 41,
+   "first": 425,
+   "line": "Earth falls to meet it.",
+   "note": "ch0"
+  },
+  {
+   "id": "S10",
+   "size": "medium",
+   "key": 36,
+   "len": 58,
+   "first": 466,
+   "line": "So count the dinosaur killers.",
+   "note": "ch0"
+  },
+  {
+   "id": "S11",
+   "size": "medium",
+   "key": 34,
+   "len": 55,
+   "first": 524,
+   "line": "How many Chicxulubs is that?",
+   "note": "ch0"
+  },
+  {
+   "id": "S12",
+   "size": "close",
+   "key": 45,
+   "len": 73,
+   "first": 579,
+   "line": "Ten? A million? More?",
+   "note": "ch0"
+  },
+  {
+   "id": "S13",
+   "size": "wide",
+   "key": 23,
+   "len": 37,
+   "first": 652,
+   "line": "Would you watch it fall?",
+   "note": "ch0"
+  },
+  {
+   "id": "S14",
+   "size": "medium",
+   "key": 43,
+   "len": 69,
+   "first": 689,
+   "line": "Full story is in the film.",
+   "note": "ch0"
+  }
+ ],
+ "fx": [],
+ "audio": {
+  "voice": "snake162/short-voice.wav",
+  "sfx": "snake162/short-sfx.wav",
+  "music": "snake162/short-music.wav",
+  "voiceVol": 1,
+  "sfxVol": 1,
+  "musicVol": 1
+ }
+}
