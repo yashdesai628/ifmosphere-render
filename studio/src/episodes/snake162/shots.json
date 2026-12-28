@@ -1,0 +1,6403 @@
+{
+ "slug": "snake162",
+ "id": "Snake162",
+ "title": [
+  "WHAT IF A PLANET-SIZED",
+  "SNAKE FELL ON YOU?"
+ ],
+ "accent": [
+  "SNAKE FELL ON YOU"
+ ],
+ "voice": {
+  "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+  "model": "eleven_multilingual_v2",
+  "settings": {
+   "stability": 0.45,
+   "similarity_boost": 0.8,
+   "style": 0.35,
+   "use_speaker_boost": true,
+   "speed": 1.0
+  }
+ },
+ "short_vo": {
+  "stability": 0.42,
+  "style": 0.4,
+  "speed": 1.03
+ },
+ "short_music": {
+  "mood": "mystery",
+  "energy": 0.8
+ },
+ "mix": {
+  "music_under": 19,
+  "sfx_under": 7,
+  "duck_db": 7
+ },
+ "sets": {
+  "fallhero": "Fall hero. far: dawn sky stars; mid: Earth-wide coiled snake silhouette filling sky above tiny town, Pip below; near: rooftops. Frame 0 reads planet snake falling on you. No face detail on snake.",
+  "coilsky": "Coil sky. far: sky; mid: giant snake coils horizon to horizon overhead, scales pattern; near: rooftops/trees.",
+  "moons15": "15 moons. far: space; mid: fifteen small Moons in grid beside coil ball scale; near: stars.",
+  "gravitypull": "Gravity pull. far: space; mid: Earth and coil ball with gravity arrows pulling together; near: stars.",
+  "fallup": "Fall up. far: sky coil above; mid: Pip and loose objects drifting upward toward coil; near: rooftops below.",
+  "countcal": "Count card. far: dark; mid: big counter/calendar card; near: GroundPlane.",
+  "guesscards": "Guess cards. far: dark stage; mid: number guess cards crossed out; near: GroundPlane.",
+  "coilball": "Coil ball. far: space; mid: snake coiled into perfect planet ball, scale texture, no face; near: stars.",
+  "earthcompare": "Earth compare. far: space; mid: Earth beside equal-width coil ball; near: stars.",
+  "fleshwater": "Flesh water. far: dark; mid: cross-section droplet/flesh water percentage; near: bubbles.",
+  "massscale": "Mass scale. far: dark stage; mid: giant balance scale Earth vs coil ball; near: GroundPlane.",
+  "bluewhale": "Blue whale. far: deep ocean; mid: blue whale silhouette with size ruler, no face detail; near: bubbles.",
+  "whalequint": "Whale quintillions. far: ocean/space; mid: endless tiny whale silhouettes fading to horizon; near: waves.",
+  "chicx": "Chicxulub. far: prehistoric sky; mid: asteroid streak over dinosaur silhouettes; near: ferns.",
+  "chicxrock": "Chicx rock. far: space; mid: 10km asteroid with ruler and speed streaks; near: stars.",
+  "teraton": "Teraton. far: dark; mid: energy bar / TNT stack counter; near: GroundPlane.",
+  "dinofall": "Dino fall. far: ash sky; mid: dinosaur silhouettes under falling ash; near: ferns.",
+  "compare": "Compare. far: dark stage; mid: tiny asteroid beside Earth-wide coil, scale bars; near: GroundPlane.",
+  "cube": "Cube law. far: dark; mid: cube scaling diagram x2 x8; near: GroundPlane.",
+  "energybar": "Energy bar. far: dark; mid: energy bar exploding off chart; near: sparks.",
+  "tides": "Tides. far: coast sky coil; mid: ocean bulge leaning toward sky coil; near: shore rocks.",
+  "sealean": "Sea lean. far: horizon coil; mid: sea surface tilted upward toward coil; near: boats.",
+  "floodcoast": "Flood coast. far: town sky; mid: flooded streets, water rising; near: rooftops.",
+  "earthpull": "Earth pull. far: space; mid: Earth stretched toward coil ball arrows; near: stars.",
+  "twoworlds": "Two worlds. far: space; mid: Earth and coil planet falling toward each other; near: stars.",
+  "moonwreck": "Moon wreck. far: space; mid: Moon orbit spiralling wobbly around Earth; near: stars.",
+  "daychange": "Day change. far: sky; mid: sun clock spinning faster/slower; near: rooftops.",
+  "scalesky": "Scale sky. far: sky fully scales; mid: scale pattern horizon to horizon, tiny town; near: trees.",
+  "birdsfall": "Birds fall. far: coil sky; mid: bird silhouettes drifting upward; near: branches.",
+  "loosedrift": "Loose drift. far: street sky; mid: hats/papers/cars lifting upward; near: street.",
+  "softsnake": "Soft snake. far: plain; mid: soft coil sagging under own weight, no face; near: grass.",
+  "tidestretch": "Tide stretch. far: space; mid: coil ball stretched into egg by Earth tides; near: stars.",
+  "roche": "Roche limit. far: space; mid: dashed Roche ring around Earth, coil crossing it; near: stars.",
+  "tearing": "Tearing. far: sky; mid: coil ripping into chunks with glowing seams; near: rooftops.",
+  "unwind": "Unwind. far: sky; mid: coils unwinding in ribbons across sky; near: clouds.",
+  "chunkrain": "Chunk rain. far: burning sky; mid: mountain chunks raining with fire trails; near: town.",
+  "chunkmountain": "Chunk mountain. far: sky; mid: single falling chunk beside mountain scale; near: peaks.",
+  "atmosphere": "Atmosphere. far: space; mid: thin atmosphere line, coil punching through; near: Earth limb.",
+  "skinburn": "Skin burn. far: sky; mid: coil surface glowing/burning thin layer; near: embers.",
+  "masscoming": "Mass coming. far: sky; mid: dark mass wall descending; near: town tiny.",
+  "animalocean": "Animal ocean. far: horizon; mid: wave-like flesh ocean descending; near: shore.",
+  "speed": "Speed. far: dark; mid: speedometer 11 km/s needle maxed; near: streaks.",
+  "escape": "Escape speed. far: space; mid: Earth escape arrow reversed falling in; near: stars.",
+  "bullet": "Bullet. far: dark; mid: bullet vs coil speed bars; near: streaks.",
+  "firsttouch": "First touch. far: horizon; mid: coil touching crust, flash ring; near: cracked ground.",
+  "vapourflash": "Vapour flash. far: white flash sky; mid: flesh and rock vapour plume; near: shock ring.",
+  "shockwave": "Shockwave. far: planet view; mid: shock rings racing through Earth; near: stars.",
+  "mountainfold": "Mountain fold. far: range; mid: mountains folding flat under pressure; near: rocks.",
+  "oceanboil": "Ocean boil. far: steam sky; mid: boiling ocean surface, steam columns; near: waves.",
+  "crustcrack": "Crust crack. far: space; mid: Earth crust cracked glowing lines; near: stars.",
+  "magma": "Magma. far: cracked plain; mid: magma flooding fractures; near: lava rocks.",
+  "earthgone": "Earth gone. far: space; mid: Earth half molten, coil merged; near: debris.",
+  "formula": "Formula. far: dark stage; mid: E equals half m v squared cards; near: GroundPlane.",
+  "calculator": "Calculator. far: dark stage; mid: calculator equation cards; near: GroundPlane.",
+  "number162": "162 million. far: dark; mid: giant 162,000,000 counter with asteroid icons; near: sparks.",
+  "verdict": "Verdict. far: dark stage; mid: verdict scales coil vs Earth; near: GroundPlane.",
+  "molten": "Molten world. far: space; mid: single molten planet glowing cracks; near: debris.",
+  "heavier": "Heavier world. far: space; mid: molten planet scale heavier marker; near: stars.",
+  "steamworld": "Steam world. far: space; mid: planet wrapped thick steam clouds; near: stars.",
+  "rockrain": "Rock rain. far: ash sky; mid: glowing rock rain over molten plain; near: lava.",
+  "newmoon": "New moon. far: space; mid: debris ring forming small new moon; near: stars.",
+  "debris": "Debris. far: space; mid: debris cloud orbiting molten Earth; near: rocks.",
+  "lifegone": "Life gone. far: barren plain; mid: empty cracked lifeless landscape; near: bones silhouette generic.",
+  "merger": "Merger. far: space; mid: two planets merging into one molten; near: debris.",
+  "livesnake": "Live snake. far: plain sky; mid: giant coil resting on plain, tiny trees, no face; near: grass.",
+  "gentle": "Gentle place. far: plain; mid: coil lowered gently by crane arrows; near: grass.",
+  "owncrush": "Own crush. far: plain; mid: coil flattening under own gravity arrows; near: cracked ground.",
+  "bones": "Bones. far: dark; mid: bone cross-section cracking under load diagram; near: GroundPlane.",
+  "heart": "Heart. far: dark red; mid: stylised heart pump with long vessels, no gore; near: pulse line.",
+  "bloodflow": "Blood flow. far: vessel tunnel; mid: blood cells drifting slow long tunnel; near: cells.",
+  "coreheat": "Core heat. far: cross-section; mid: coil cross-section hot glowing core; near: heat waves.",
+  "eateco": "Eat ecosystem. far: plain; mid: coil beside forest/fields scale, tiny; near: trees.",
+  "meetmid": "Meet halfway. far: sky; mid: Pip and ground rising to coil halfway marker; near: clouds.",
+  "secondearth": "Second Earth. far: space; mid: coil planet labelled second Earth beside Earth; near: stars.",
+  "physics": "Physics. far: dark stage; mid: physics equation cards mass speed; near: GroundPlane.",
+  "landteaser": "Land teaser. far: map sky; mid: world map with empty land fading, country shapes; near: GroundPlane.",
+  "ground": "Solid ground. far: calm sky; mid: Pip on solid ground, town peaceful; near: grass.",
+  "mooncalm": "Moon calm. far: night sky; mid: normal Moon over quiet town; near: rooftops."
+ },
+ "props": {
+  "earth": "Earth globe, blue/green, dark outline. p.label shown if given.",
+  "moon": "Moon globe grey, dark outline. p.label shown if given.",
+  "countcal": "Big number counter card, gold digits. p.n shown.",
+  "coil": "Coiled snake ball prop, scale pattern, no face, dark outline.",
+  "asteroid": "Asteroid rock prop, grey brown, dark outline, fire trail optional.",
+  "whale": "Blue whale silhouette prop, no face detail, dark outline."
+ },
+ "sfx_new": {},
+ "chapters": [
+  {
+   "n": 0,
+   "title": "THE FALL",
+   "sub": "",
+   "music": {
+    "mood": "mystery",
+    "energy": 0.7
+   },
+   "vo": {
+    "stability": 0.45,
+    "style": 0.35,
+    "speed": 0.98
+   },
+   "bed": {
+    "clip": "room_tone",
+    "gain": 0.05
+   }
+  },
+  {
+   "n": 1,
+   "title": "THE SIZE",
+   "sub": "",
+   "music": {
+    "mood": "quiet",
+    "energy": 0.5
+   },
+   "vo": {
+    "stability": 0.45,
+    "style": 0.35,
+    "speed": 0.98
+   },
+   "bed": {
+    "clip": "room_tone",
+    "gain": 0.05
+   }
+  },
+  {
+   "n": 2,
+   "title": "DINOSAUR MATH",
+   "sub": "",
+   "music": {
+    "mood": "wonder",
+    "energy": 0.6
+   },
+   "vo": {
+    "stability": 0.48,
+    "style": 0.33,
+    "speed": 0.96
+   },
+   "bed": {
+    "clip": "room_tone",
+    "gain": 0.05
+   }
+  },
+  {
+   "n": 3,
+   "title": "BEFORE IT LANDS",
+   "sub": "",
+   "music": {
+    "mood": "mystery",
+    "energy": 0.6
+   },
+   "vo": {
+    "stability": 0.45,
+    "style": 0.35,
+    "speed": 0.98
+   },
+   "bed": {
+    "clip": "room_tone",
+    "gain": 0.05
+   }
+  },
+  {
+   "n": 4,
+   "title": "IT TEARS ITSELF",
+   "sub": "",
+   "music": {
+    "mood": "tense",
+    "energy": 0.6
+   },
+   "vo": {
+    "stability": 0.4,
+    "style": 0.4,
+    "speed": 1.02
+   },
+   "bed": {
+    "clip": "room_tone",
+    "gain": 0.05
+   }
+  },
+  {
+   "n": 5,
+   "title": "FIRST CONTACT",
+   "sub": "",
+   "music": {
+    "mood": "tense",
+    "energy": 0.7
+   },
+   "vo": {
+    "stability": 0.4,
+    "style": 0.4,
+    "speed": 1.02
+   },
+   "bed": {
+    "clip": "room_tone",
+    "gain": 0.05
+   }
+  },
+  {
+   "n": 6,
+   "title": "THE NUMBER",
+   "sub": "",
+   "music": {
+    "mood": "quiet",
+    "energy": 0.5
+   },
+   "vo": {
+    "stability": 0.45,
+    "style": 0.35,
+    "speed": 0.98
+   },
+   "bed": {
+    "clip": "room_tone",
+    "gain": 0.05
+   }
+  },
+  {
+   "n": 7,
+   "title": "AFTERMATH",
+   "sub": "",
+   "music": {
+    "mood": "wonder",
+    "energy": 0.6
+   },
+   "vo": {
+    "stability": 0.48,
+    "style": 0.33,
+    "speed": 0.96
+   },
+   "bed": {
+    "clip": "room_tone",
+    "gain": 0.05
+   }
+  },
+  {
+   "n": 8,
+   "title": "COULD IT LIVE",
+   "sub": "",
+   "music": {
+    "mood": "quiet",
+    "energy": 0.5
+   },
+   "vo": {
+    "stability": 0.45,
+    "style": 0.35,
+    "speed": 0.98
+   },
+   "bed": {
+    "clip": "room_tone",
+    "gain": 0.05
+   }
+  },
+  {
+   "n": 9,
+   "title": "THE TWIST",
+   "sub": "",
+   "music": {
+    "mood": "mystery",
+    "energy": 0.6
+   },
+   "vo": {
+    "stability": 0.45,
+    "style": 0.35,
+    "speed": 0.98
+   },
+   "bed": {
+    "clip": "room_tone",
+    "gain": 0.05
+   }
+  },
+  {
+   "n": 10,
+   "title": "VERDICT",
+   "sub": "",
+   "music": {
+    "mood": "quiet",
+    "energy": 0.5
+   },
+   "vo": {
+    "stability": 0.45,
+    "style": 0.35,
+    "speed": 0.98
+   },
+   "bed": {
+    "clip": "room_tone",
+    "gain": 0.05
+   }
+  },
+  {
+   "n": 11,
+   "title": "ENDING",
+   "sub": "",
+   "music": {
+    "mood": "quiet",
+    "energy": 0.5
+   },
+   "vo": {
+    "stability": 0.45,
+    "style": 0.35,
+    "speed": 0.98
+   },
+   "bed": {
+    "clip": "room_tone",
+    "gain": 0.05
+   }
+  }
+ ],
+ "film": [
+  {
+   "id": "S1",
+   "ch": 0,
+   "size": "medium",
+   "vo": "A planet sized snake is falling.",
+   "dir": "big, direct",
+   "set": "fallhero",
+   "setp": {},
+   "cam": [
+    [
+     0.48,
+     0.55,
+     1.0
+    ],
+    [
+     0.52,
+     0.5,
+     1.12
+    ]
+   ],
+   "pip": {
+    "x": 0.28,
+    "pose": "stand",
+    "to": "shrug",
+    "expr": "neutral",
+    "rim": "rimR"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "PLANET SNAKE",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": [
+    {
+     "clip": "title_boom",
+     "at": 0.05,
+     "gain": 0.35
+    }
+   ]
+  },
+  {
+   "id": "S2",
+   "ch": 0,
+   "size": "close",
+   "vo": "Falling on you. Right now.",
+   "dir": "payoff, clear",
+   "set": "fallhero",
+   "setp": {},
+   "cam": [
+    [
+     0.45999999999999996,
+     0.55,
+     1.05
+    ],
+    [
+     0.5,
+     0.5,
+     1.1600000000000001
+    ]
+   ],
+   "pip": {
+    "x": 0.34,
+    "pose": "front",
+    "to": "crouch",
+    "expr": "shock",
+    "rim": "rimL"
+   },
+   "props": [],
+   "text": [],
+   "sfx": []
+  },
+  {
+   "id": "S3",
+   "ch": 0,
+   "size": "wide",
+   "vo": "Coiled as wide as Earth itself.",
+   "dir": "count it",
+   "set": "coilsky",
+   "setp": {},
+   "cam": [
+    [
+     0.44,
+     0.55,
+     1.1
+    ],
+    [
+     0.48000000000000004,
+     0.5,
+     1.2000000000000002
+    ]
+   ],
+   "pip": {
+    "x": 0.4,
+    "pose": "threeQuarter",
+    "to": "float",
+    "expr": "worried",
+    "rim": "rimR"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "EARTH WIDE",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": []
+  },
+  {
+   "id": "S4",
+   "ch": 0,
+   "size": "medium",
+   "vo": "It fills your entire sky.",
+   "dir": "stakes, low",
+   "set": "coilsky",
+   "setp": {},
+   "cam": [
+    [
+     0.42,
+     0.55,
+     1.15
+    ],
+    [
+     0.52,
+     0.5,
+     1.2400000000000002
+    ]
+   ],
+   "pip": {
+    "x": 0.46,
+    "pose": "point",
+    "to": "pointUp",
+    "expr": "smug",
+    "rim": "rimL"
+   },
+   "props": [],
+   "text": [],
+   "sfx": [
+    {
+     "clip": "gasp",
+     "at": 0.05,
+     "gain": 0.35
+    }
+   ]
+  },
+  {
+   "id": "S5",
+   "ch": 0,
+   "size": "close",
+   "vo": "Fifteen Moons worth of animal.",
+   "dir": "explain, calm",
+   "set": "moons15",
+   "setp": {},
+   "cam": [
+    [
+     0.48,
+     0.55,
+     1.2
+    ],
+    [
+     0.5,
+     0.5,
+     1.28
+    ]
+   ],
+   "pip": {
+    "x": 0.52,
+    "pose": "think",
+    "to": "cheer",
+    "expr": "oops",
+    "rim": "rimR"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "15 MOONS",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": []
+  },
+  {
+   "id": "S6",
+   "ch": 0,
+   "size": "insert",
+   "vo": "And gravity has already chosen.",
+   "dir": "punchy",
+   "set": "gravitypull",
+   "setp": {},
+   "cam": [
+    [
+     0.45999999999999996,
+     0.55,
+     1.25
+    ],
+    [
+     0.48000000000000004,
+     0.5,
+     1.12
+    ]
+   ],
+   "pip": {
+    "x": 0.5800000000000001,
+    "pose": "shrug",
+    "to": "wave",
+    "expr": "happy",
+    "rim": "rimL"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "GRAVITY CHOSE",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": []
+  },
+  {
+   "id": "S7",
+   "ch": 0,
+   "size": "medium",
+   "vo": "You are not watching it fall.",
+   "dir": "head fake, lift",
+   "set": "fallup",
+   "setp": {},
+   "cam": [
+    [
+     0.44,
+     0.55,
+     1.3
+    ],
+    [
+     0.52,
+     0.5,
+     1.1600000000000001
+    ]
+   ],
+   "pip": {
+    "x": 0.64,
+    "pose": "crouch",
+    "to": "jump",
+    "expr": "cool",
+    "rim": "rimR"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "YOU FALL UP",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": [
+    {
+     "clip": "sparkle",
+     "at": 0.05,
+     "gain": 0.35
+    }
+   ]
+  },
+  {
+   "id": "S8",
+   "ch": 0,
+   "size": "wide",
+   "vo": "You are falling up toward it.",
+   "dir": "quiet",
+   "set": "fallup",
+   "setp": {},
+   "cam": [
+    [
+     0.42,
+     0.55,
+     1.0
+    ],
+    [
+     0.5,
+     0.5,
+     1.2000000000000002
+    ]
+   ],
+   "pip": {
+    "x": 0.28,
+    "pose": "float",
+    "to": "hold",
+    "expr": "dizzy",
+    "rim": "rimL"
+   },
+   "props": [],
+   "text": [],
+   "sfx": []
+  },
+  {
+   "id": "S9",
+   "ch": 0,
+   "size": "close",
+   "vo": "This is your planet snake countdown.",
+   "dir": "big question, direct",
+   "set": "countcal",
+   "setp": {},
+   "cam": [
+    [
+     0.48,
+     0.55,
+     1.05
+    ],
+    [
+     0.48000000000000004,
+     0.5,
+     1.2400000000000002
+    ]
+   ],
+   "pip": {
+    "x": 0.34,
+    "pose": "pointUp",
+    "to": "stand",
+    "expr": "tired",
+    "rim": "rimR"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "THE COUNTDOWN",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": []
+  },
+  {
+   "id": "S10",
+   "ch": 0,
+   "size": "medium",
+   "vo": "Size first. Then tearing. Then impact.",
+   "dir": "payoff, slow",
+   "set": "countcal",
+   "setp": {},
+   "cam": [
+    [
+     0.45999999999999996,
+     0.55,
+     1.1
+    ],
+    [
+     0.52,
+     0.5,
+     1.28
+    ]
+   ],
+   "pip": {
+    "x": 0.4,
+    "pose": "cheer",
+    "to": "front",
+    "expr": "neutral",
+    "rim": "rimL"
+   },
+   "props": [],
+   "text": [],
+   "sfx": [
+    {
+     "clip": "drone_hit",
+     "at": 0.05,
+     "gain": 0.35
+    }
+   ]
+  },
+  {
+   "id": "S11",
+   "ch": 0,
+   "size": "medium",
+   "vo": "One number decides everything here.",
+   "dir": "forward",
+   "set": "guesscards",
+   "setp": {},
+   "cam": [
+    [
+     0.44,
+     0.55,
+     1.15
+    ],
+    [
+     0.5,
+     0.5,
+     1.12
+    ]
+   ],
+   "pip": {
+    "x": 0.46,
+    "pose": "wave",
+    "to": "threeQuarter",
+    "expr": "neutral",
+    "rim": "rimR"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "ONE NUMBER",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": []
+  },
+  {
+   "id": "S12",
+   "ch": 0,
+   "size": "close",
+   "vo": "How many dinosaur killers is it?",
+   "dir": "three beats",
+   "set": "guesscards",
+   "setp": {},
+   "cam": [
+    [
+     0.42,
+     0.55,
+     1.2
+    ],
+    [
+     0.48000000000000004,
+     0.5,
+     1.1600000000000001
+    ]
+   ],
+   "pip": {
+    "x": 0.52,
+    "pose": "jump",
+    "to": "point",
+    "expr": "shock",
+    "rim": "rimL"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "HOW MANY?",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": []
+  },
+  {
+   "id": "S13",
+   "ch": 1,
+   "size": "wide",
+   "vo": "First, define planet sized honestly.",
+   "dir": "big, direct",
+   "set": "coilsky",
+   "setp": {},
+   "cam": [
+    [
+     0.48,
+     0.55,
+     1.25
+    ],
+    [
+     0.52,
+     0.5,
+     1.2000000000000002
+    ]
+   ],
+   "pip": {
+    "x": 0.5800000000000001,
+    "pose": "hold",
+    "to": "think",
+    "expr": "worried",
+    "rim": "rimR"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "DEFINE IT",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": [
+    {
+     "clip": "land",
+     "at": 0.05,
+     "gain": 0.35
+    }
+   ]
+  },
+  {
+   "id": "S14",
+   "ch": 1,
+   "size": "medium",
+   "vo": "Coiled into one giant ball.",
+   "dir": "payoff, clear",
+   "set": "coilball",
+   "setp": {},
+   "cam": [
+    [
+     0.45999999999999996,
+     0.55,
+     1.3
+    ],
+    [
+     0.5,
+     0.5,
+     1.2400000000000002
+    ]
+   ],
+   "pip": {
+    "x": 0.64,
+    "pose": "stand",
+    "to": "shrug",
+    "expr": "smug",
+    "rim": "rimL"
+   },
+   "props": [],
+   "text": [],
+   "sfx": []
+  },
+  {
+   "id": "S15",
+   "ch": 1,
+   "size": "close",
+   "vo": "Twelve thousand seven hundred kilometres wide.",
+   "dir": "count it",
+   "set": "coilball",
+   "setp": {},
+   "cam": [
+    [
+     0.44,
+     0.55,
+     1.0
+    ],
+    [
+     0.48000000000000004,
+     0.5,
+     1.28
+    ]
+   ],
+   "pip": {
+    "x": 0.28,
+    "pose": "front",
+    "to": "crouch",
+    "expr": "oops",
+    "rim": "rimR"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "12,742 KM",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": []
+  },
+  {
+   "id": "S16",
+   "ch": 1,
+   "size": "insert",
+   "vo": "Exactly as wide as Earth.",
+   "dir": "stakes, low",
+   "set": "earthcompare",
+   "setp": {},
+   "cam": [
+    [
+     0.42,
+     0.55,
+     1.05
+    ],
+    [
+     0.52,
+     0.5,
+     1.12
+    ]
+   ],
+   "pip": {
+    "x": 0.34,
+    "pose": "threeQuarter",
+    "to": "float",
+    "expr": "happy",
+    "rim": "rimL"
+   },
+   "props": [],
+   "text": [],
+   "sfx": [
+    {
+     "clip": "buzzer",
+     "at": 0.05,
+     "gain": 0.35
+    }
+   ]
+  },
+  {
+   "id": "S17",
+   "ch": 1,
+   "size": "medium",
+   "vo": "Animal flesh is mostly water.",
+   "dir": "explain, calm",
+   "set": "fleshwater",
+   "setp": {},
+   "cam": [
+    [
+     0.48,
+     0.55,
+     1.1
+    ],
+    [
+     0.5,
+     0.5,
+     1.1600000000000001
+    ]
+   ],
+   "pip": {
+    "x": 0.4,
+    "pose": "point",
+    "to": "pointUp",
+    "expr": "cool",
+    "rim": "rimR"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "MOSTLY WATER",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": []
+  },
+  {
+   "id": "S18",
+   "ch": 1,
+   "size": "wide",
+   "vo": "So weigh it like water.",
+   "dir": "punchy",
+   "set": "fleshwater",
+   "setp": {},
+   "cam": [
+    [
+     0.45999999999999996,
+     0.55,
+     1.15
+    ],
+    [
+     0.48000000000000004,
+     0.5,
+     1.2000000000000002
+    ]
+   ],
+   "pip": {
+    "x": 0.46,
+    "pose": "think",
+    "to": "cheer",
+    "expr": "dizzy",
+    "rim": "rimL"
+   },
+   "props": [],
+   "text": [],
+   "sfx": []
+  },
+  {
+   "id": "S19",
+   "ch": 1,
+   "size": "close",
+   "vo": "That gives a staggering mass.",
+   "dir": "head fake, lift",
+   "set": "massscale",
+   "setp": {},
+   "cam": [
+    [
+     0.44,
+     0.55,
+     1.2
+    ],
+    [
+     0.52,
+     0.5,
+     1.2400000000000002
+    ]
+   ],
+   "pip": {
+    "x": 0.52,
+    "pose": "shrug",
+    "to": "wave",
+    "expr": "tired",
+    "rim": "rimR"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "THE MASS",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": [
+    {
+     "clip": "ding",
+     "at": 0.05,
+     "gain": 0.35
+    }
+   ]
+  },
+  {
+   "id": "S20",
+   "ch": 1,
+   "size": "medium",
+   "vo": "Eighteen percent of Earth itself.",
+   "dir": "quiet",
+   "set": "massscale",
+   "setp": {},
+   "cam": [
+    [
+     0.42,
+     0.55,
+     1.25
+    ],
+    [
+     0.5,
+     0.5,
+     1.28
+    ]
+   ],
+   "pip": {
+    "x": 0.5800000000000001,
+    "pose": "crouch",
+    "to": "jump",
+    "expr": "neutral",
+    "rim": "rimL"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "18% OF EARTH",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": []
+  },
+  {
+   "id": "S21",
+   "ch": 1,
+   "size": "medium",
+   "vo": "Fifteen times the Moon's mass.",
+   "dir": "big question, direct",
+   "set": "moons15",
+   "setp": {},
+   "cam": [
+    [
+     0.48,
+     0.55,
+     1.3
+    ],
+    [
+     0.48000000000000004,
+     0.5,
+     1.12
+    ]
+   ],
+   "pip": {
+    "x": 0.64,
+    "pose": "float",
+    "to": "hold",
+    "expr": "neutral",
+    "rim": "rimR"
+   },
+   "props": [],
+   "text": [],
+   "sfx": []
+  },
+  {
+   "id": "S22",
+   "ch": 1,
+   "size": "close",
+   "vo": "Blue whales are our biggest animal.",
+   "dir": "payoff, slow",
+   "set": "bluewhale",
+   "setp": {},
+   "cam": [
+    [
+     0.45999999999999996,
+     0.55,
+     1.0
+    ],
+    [
+     0.52,
+     0.5,
+     1.1600000000000001
+    ]
+   ],
+   "pip": {
+    "x": 0.28,
+    "pose": "pointUp",
+    "to": "stand",
+    "expr": "shock",
+    "rim": "rimL"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "BLUE WHALE",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": [
+    {
+     "clip": "crack",
+     "at": 0.05,
+     "gain": 0.35
+    }
+   ]
+  },
+  {
+   "id": "S23",
+   "ch": 1,
+   "size": "wide",
+   "vo": "One hundred ninety tonnes, maximum recorded.",
+   "dir": "forward",
+   "set": "bluewhale",
+   "setp": {},
+   "cam": [
+    [
+     0.44,
+     0.55,
+     1.05
+    ],
+    [
+     0.5,
+     0.5,
+     1.2000000000000002
+    ]
+   ],
+   "pip": {
+    "x": 0.34,
+    "pose": "cheer",
+    "to": "front",
+    "expr": "worried",
+    "rim": "rimR"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "190 TONNES",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": []
+  },
+  {
+   "id": "S24",
+   "ch": 1,
+   "size": "medium",
+   "vo": "You would need quintillions of them.",
+   "dir": "three beats",
+   "set": "whalequint",
+   "setp": {},
+   "cam": [
+    [
+     0.42,
+     0.55,
+     1.1
+    ],
+    [
+     0.48000000000000004,
+     0.5,
+     1.2400000000000002
+    ]
+   ],
+   "pip": {
+    "x": 0.4,
+    "pose": "wave",
+    "to": "threeQuarter",
+    "expr": "smug",
+    "rim": "rimL"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "QUINTILLIONS",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": []
+  },
+  {
+   "id": "S25",
+   "ch": 2,
+   "size": "close",
+   "vo": "Now the yardstick everyone knows.",
+   "dir": "big, direct",
+   "set": "chicx",
+   "setp": {},
+   "cam": [
+    [
+     0.48,
+     0.55,
+     1.15
+    ],
+    [
+     0.52,
+     0.5,
+     1.28
+    ]
+   ],
+   "pip": {
+    "x": 0.46,
+    "pose": "jump",
+    "to": "point",
+    "expr": "oops",
+    "rim": "rimR"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "THE YARDSTICK",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": [
+    {
+     "clip": "counter_tick",
+     "at": 0.05,
+     "gain": 0.35
+    }
+   ]
+  },
+  {
+   "id": "S26",
+   "ch": 2,
+   "size": "insert",
+   "vo": "The asteroid that ended the dinosaurs.",
+   "dir": "payoff, clear",
+   "set": "chicx",
+   "setp": {},
+   "cam": [
+    [
+     0.45999999999999996,
+     0.55,
+     1.2
+    ],
+    [
+     0.5,
+     0.5,
+     1.12
+    ]
+   ],
+   "pip": {
+    "x": 0.52,
+    "pose": "hold",
+    "to": "think",
+    "expr": "happy",
+    "rim": "rimL"
+   },
+   "props": [],
+   "text": [],
+   "sfx": []
+  },
+  {
+   "id": "S27",
+   "ch": 2,
+   "size": "medium",
+   "vo": "Nearly ten kilometres across.",
+   "dir": "count it",
+   "set": "chicxrock",
+   "setp": {},
+   "cam": [
+    [
+     0.44,
+     0.55,
+     1.25
+    ],
+    [
+     0.48000000000000004,
+     0.5,
+     1.1600000000000001
+    ]
+   ],
+   "pip": {
+    "x": 0.5800000000000001,
+    "pose": "stand",
+    "to": "shrug",
+    "expr": "cool",
+    "rim": "rimR"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "10 KM ROCK",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": []
+  },
+  {
+   "id": "S28",
+   "ch": 2,
+   "size": "wide",
+   "vo": "Hitting at twenty kilometres a second.",
+   "dir": "stakes, low",
+   "set": "chicxrock",
+   "setp": {},
+   "cam": [
+    [
+     0.42,
+     0.55,
+     1.3
+    ],
+    [
+     0.52,
+     0.5,
+     1.2000000000000002
+    ]
+   ],
+   "pip": {
+    "x": 0.64,
+    "pose": "front",
+    "to": "crouch",
+    "expr": "dizzy",
+    "rim": "rimL"
+   },
+   "props": [],
+   "text": [],
+   "sfx": [
+    {
+     "clip": "switch_off",
+     "at": 0.05,
+     "gain": 0.35
+    }
+   ]
+  },
+  {
+   "id": "S29",
+   "ch": 2,
+   "size": "close",
+   "vo": "One hundred teratons of energy.",
+   "dir": "explain, calm",
+   "set": "teraton",
+   "setp": {},
+   "cam": [
+    [
+     0.48,
+     0.55,
+     1.0
+    ],
+    [
+     0.5,
+     0.5,
+     1.2400000000000002
+    ]
+   ],
+   "pip": {
+    "x": 0.28,
+    "pose": "threeQuarter",
+    "to": "float",
+    "expr": "tired",
+    "rim": "rimR"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "100 TERATONS",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": []
+  },
+  {
+   "id": "S30",
+   "ch": 2,
+   "size": "medium",
+   "vo": "Sixty six million years ago.",
+   "dir": "punchy",
+   "set": "dinofall",
+   "setp": {},
+   "cam": [
+    [
+     0.45999999999999996,
+     0.55,
+     1.05
+    ],
+    [
+     0.48000000000000004,
+     0.5,
+     1.28
+    ]
+   ],
+   "pip": {
+    "x": 0.34,
+    "pose": "point",
+    "to": "pointUp",
+    "expr": "neutral",
+    "rim": "rimL"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "66M YEARS",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": []
+  },
+  {
+   "id": "S31",
+   "ch": 2,
+   "size": "medium",
+   "vo": "Seventy percent of species vanished.",
+   "dir": "head fake, lift",
+   "set": "dinofall",
+   "setp": {},
+   "cam": [
+    [
+     0.44,
+     0.55,
+     1.1
+    ],
+    [
+     0.52,
+     0.5,
+     1.12
+    ]
+   ],
+   "pip": {
+    "x": 0.4,
+    "pose": "think",
+    "to": "cheer",
+    "expr": "neutral",
+    "rim": "rimR"
+   },
+   "props": [],
+   "text": [],
+   "sfx": [
+    {
+     "clip": "rewind",
+     "at": 0.05,
+     "gain": 0.35
+    }
+   ]
+  },
+  {
+   "id": "S32",
+   "ch": 2,
+   "size": "close",
+   "vo": "Our snake dwarfs that rock completely.",
+   "dir": "quiet",
+   "set": "compare",
+   "setp": {},
+   "cam": [
+    [
+     0.42,
+     0.55,
+     1.15
+    ],
+    [
+     0.5,
+     0.5,
+     1.1600000000000001
+    ]
+   ],
+   "pip": {
+    "x": 0.46,
+    "pose": "shrug",
+    "to": "wave",
+    "expr": "shock",
+    "rim": "rimL"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "DWARFS IT",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": []
+  },
+  {
+   "id": "S33",
+   "ch": 2,
+   "size": "wide",
+   "vo": "A thousand times wider, roughly.",
+   "dir": "big question, direct",
+   "set": "compare",
+   "setp": {},
+   "cam": [
+    [
+     0.48,
+     0.55,
+     1.2
+    ],
+    [
+     0.48000000000000004,
+     0.5,
+     1.2000000000000002
+    ]
+   ],
+   "pip": {
+    "x": 0.52,
+    "pose": "crouch",
+    "to": "jump",
+    "expr": "worried",
+    "rim": "rimR"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "1000X WIDER",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": []
+  },
+  {
+   "id": "S34",
+   "ch": 2,
+   "size": "medium",
+   "vo": "Mass grows with the cube.",
+   "dir": "payoff, slow",
+   "set": "cube",
+   "setp": {},
+   "cam": [
+    [
+     0.45999999999999996,
+     0.55,
+     1.25
+    ],
+    [
+     0.52,
+     0.5,
+     1.2400000000000002
+    ]
+   ],
+   "pip": {
+    "x": 0.5800000000000001,
+    "pose": "float",
+    "to": "hold",
+    "expr": "smug",
+    "rim": "rimL"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "CUBE LAW",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": [
+    {
+     "clip": "pop",
+     "at": 0.05,
+     "gain": 0.35
+    }
+   ]
+  },
+  {
+   "id": "S35",
+   "ch": 2,
+   "size": "close",
+   "vo": "So the energy explodes upward.",
+   "dir": "forward",
+   "set": "energybar",
+   "setp": {},
+   "cam": [
+    [
+     0.44,
+     0.55,
+     1.3
+    ],
+    [
+     0.5,
+     0.5,
+     1.28
+    ]
+   ],
+   "pip": {
+    "x": 0.64,
+    "pose": "pointUp",
+    "to": "stand",
+    "expr": "oops",
+    "rim": "rimR"
+   },
+   "props": [],
+   "text": [],
+   "sfx": []
+  },
+  {
+   "id": "S36",
+   "ch": 2,
+   "size": "insert",
+   "vo": "Hold that thought. It gets worse.",
+   "dir": "three beats",
+   "set": "energybar",
+   "setp": {},
+   "cam": [
+    [
+     0.42,
+     0.55,
+     1.0
+    ],
+    [
+     0.48000000000000004,
+     0.5,
+     1.12
+    ]
+   ],
+   "pip": {
+    "x": 0.28,
+    "pose": "cheer",
+    "to": "front",
+    "expr": "happy",
+    "rim": "rimL"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "WORSE STILL",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": []
+  },
+  {
+   "id": "S37",
+   "ch": 3,
+   "size": "medium",
+   "vo": "Long before contact, tides arrive.",
+   "dir": "big, direct",
+   "set": "tides",
+   "setp": {},
+   "cam": [
+    [
+     0.48,
+     0.55,
+     1.05
+    ],
+    [
+     0.52,
+     0.5,
+     1.1600000000000001
+    ]
+   ],
+   "pip": {
+    "x": 0.34,
+    "pose": "wave",
+    "to": "threeQuarter",
+    "expr": "cool",
+    "rim": "rimR"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "TIDES FIRST",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": [
+    {
+     "clip": "fall_whoosh",
+     "at": 0.05,
+     "gain": 0.35
+    }
+   ]
+  },
+  {
+   "id": "S38",
+   "ch": 3,
+   "size": "wide",
+   "vo": "Its gravity pulls your oceans.",
+   "dir": "payoff, clear",
+   "set": "tides",
+   "setp": {},
+   "cam": [
+    [
+     0.45999999999999996,
+     0.55,
+     1.1
+    ],
+    [
+     0.5,
+     0.5,
+     1.2000000000000002
+    ]
+   ],
+   "pip": {
+    "x": 0.4,
+    "pose": "jump",
+    "to": "point",
+    "expr": "dizzy",
+    "rim": "rimL"
+   },
+   "props": [],
+   "text": [],
+   "sfx": []
+  },
+  {
+   "id": "S39",
+   "ch": 3,
+   "size": "close",
+   "vo": "Seas lean toward the snake.",
+   "dir": "count it",
+   "set": "sealean",
+   "setp": {},
+   "cam": [
+    [
+     0.44,
+     0.55,
+     1.15
+    ],
+    [
+     0.48000000000000004,
+     0.5,
+     1.2400000000000002
+    ]
+   ],
+   "pip": {
+    "x": 0.46,
+    "pose": "hold",
+    "to": "think",
+    "expr": "tired",
+    "rim": "rimR"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "SEAS LEAN",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": []
+  },
+  {
+   "id": "S40",
+   "ch": 3,
+   "size": "medium",
+   "vo": "Coasts flood on one side.",
+   "dir": "stakes, low",
+   "set": "floodcoast",
+   "setp": {},
+   "cam": [
+    [
+     0.42,
+     0.55,
+     1.2
+    ],
+    [
+     0.52,
+     0.5,
+     1.28
+    ]
+   ],
+   "pip": {
+    "x": 0.52,
+    "pose": "stand",
+    "to": "shrug",
+    "expr": "neutral",
+    "rim": "rimL"
+   },
+   "props": [],
+   "text": [],
+   "sfx": [
+    {
+     "clip": "clock_back",
+     "at": 0.05,
+     "gain": 0.35
+    }
+   ]
+  },
+  {
+   "id": "S41",
+   "ch": 3,
+   "size": "medium",
+   "vo": "Earth itself gets pulled too.",
+   "dir": "explain, calm",
+   "set": "earthpull",
+   "setp": {},
+   "cam": [
+    [
+     0.48,
+     0.55,
+     1.25
+    ],
+    [
+     0.5,
+     0.5,
+     1.12
+    ]
+   ],
+   "pip": {
+    "x": 0.5800000000000001,
+    "pose": "front",
+    "to": "crouch",
+    "expr": "neutral",
+    "rim": "rimR"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "EARTH PULLED",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": []
+  },
+  {
+   "id": "S42",
+   "ch": 3,
+   "size": "close",
+   "vo": "Two planets, falling together.",
+   "dir": "punchy",
+   "set": "twoworlds",
+   "setp": {},
+   "cam": [
+    [
+     0.45999999999999996,
+     0.55,
+     1.3
+    ],
+    [
+     0.48000000000000004,
+     0.5,
+     1.1600000000000001
+    ]
+   ],
+   "pip": {
+    "x": 0.64,
+    "pose": "threeQuarter",
+    "to": "float",
+    "expr": "shock",
+    "rim": "rimL"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "TWO WORLDS",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": []
+  },
+  {
+   "id": "S43",
+   "ch": 3,
+   "size": "wide",
+   "vo": "The Moon's orbit gets wrecked.",
+   "dir": "head fake, lift",
+   "set": "moonwreck",
+   "setp": {},
+   "cam": [
+    [
+     0.44,
+     0.55,
+     1.0
+    ],
+    [
+     0.52,
+     0.5,
+     1.2000000000000002
+    ]
+   ],
+   "pip": {
+    "x": 0.28,
+    "pose": "point",
+    "to": "pointUp",
+    "expr": "worried",
+    "rim": "rimR"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "MOON WRECKED",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": [
+    {
+     "clip": "glitch",
+     "at": 0.05,
+     "gain": 0.35
+    }
+   ]
+  },
+  {
+   "id": "S44",
+   "ch": 3,
+   "size": "medium",
+   "vo": "Days start changing length.",
+   "dir": "quiet",
+   "set": "daychange",
+   "setp": {},
+   "cam": [
+    [
+     0.42,
+     0.55,
+     1.05
+    ],
+    [
+     0.5,
+     0.5,
+     1.2400000000000002
+    ]
+   ],
+   "pip": {
+    "x": 0.34,
+    "pose": "think",
+    "to": "cheer",
+    "expr": "smug",
+    "rim": "rimL"
+   },
+   "props": [],
+   "text": [],
+   "sfx": []
+  },
+  {
+   "id": "S45",
+   "ch": 3,
+   "size": "close",
+   "vo": "Your sky has no blue left.",
+   "dir": "big question, direct",
+   "set": "coilsky",
+   "setp": {},
+   "cam": [
+    [
+     0.48,
+     0.55,
+     1.1
+    ],
+    [
+     0.48000000000000004,
+     0.5,
+     1.28
+    ]
+   ],
+   "pip": {
+    "x": 0.4,
+    "pose": "shrug",
+    "to": "wave",
+    "expr": "oops",
+    "rim": "rimR"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "NO BLUE SKY",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": []
+  },
+  {
+   "id": "S46",
+   "ch": 3,
+   "size": "insert",
+   "vo": "Just scales, horizon to horizon.",
+   "dir": "payoff, slow",
+   "set": "scalesky",
+   "setp": {},
+   "cam": [
+    [
+     0.45999999999999996,
+     0.55,
+     1.15
+    ],
+    [
+     0.52,
+     0.5,
+     1.12
+    ]
+   ],
+   "pip": {
+    "x": 0.46,
+    "pose": "crouch",
+    "to": "jump",
+    "expr": "happy",
+    "rim": "rimL"
+   },
+   "props": [],
+   "text": [],
+   "sfx": [
+    {
+     "clip": "tumble",
+     "at": 0.05,
+     "gain": 0.35
+    }
+   ]
+  },
+  {
+   "id": "S47",
+   "ch": 3,
+   "size": "medium",
+   "vo": "Birds fly toward the coil.",
+   "dir": "forward",
+   "set": "birdsfall",
+   "setp": {},
+   "cam": [
+    [
+     0.44,
+     0.55,
+     1.2
+    ],
+    [
+     0.5,
+     0.5,
+     1.1600000000000001
+    ]
+   ],
+   "pip": {
+    "x": 0.52,
+    "pose": "float",
+    "to": "hold",
+    "expr": "cool",
+    "rim": "rimR"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "BIRDS FALL UP",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": []
+  },
+  {
+   "id": "S48",
+   "ch": 3,
+   "size": "wide",
+   "vo": "Everything loose starts drifting upward.",
+   "dir": "three beats",
+   "set": "loosedrift",
+   "setp": {},
+   "cam": [
+    [
+     0.42,
+     0.55,
+     1.25
+    ],
+    [
+     0.48000000000000004,
+     0.5,
+     1.2000000000000002
+    ]
+   ],
+   "pip": {
+    "x": 0.5800000000000001,
+    "pose": "pointUp",
+    "to": "stand",
+    "expr": "dizzy",
+    "rim": "rimL"
+   },
+   "props": [],
+   "text": [],
+   "sfx": []
+  },
+  {
+   "id": "S49",
+   "ch": 4,
+   "size": "close",
+   "vo": "But wait. Snakes are soft.",
+   "dir": "big, direct",
+   "set": "softsnake",
+   "setp": {},
+   "cam": [
+    [
+     0.48,
+     0.55,
+     1.3
+    ],
+    [
+     0.52,
+     0.5,
+     1.2400000000000002
+    ]
+   ],
+   "pip": {
+    "x": 0.64,
+    "pose": "cheer",
+    "to": "front",
+    "expr": "tired",
+    "rim": "rimR"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "SOFT ANIMAL",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": [
+    {
+     "clip": "title_boom",
+     "at": 0.05,
+     "gain": 0.35
+    }
+   ]
+  },
+  {
+   "id": "S50",
+   "ch": 4,
+   "size": "medium",
+   "vo": "No shell. No rock. Just flesh.",
+   "dir": "payoff, clear",
+   "set": "softsnake",
+   "setp": {},
+   "cam": [
+    [
+     0.45999999999999996,
+     0.55,
+     1.0
+    ],
+    [
+     0.5,
+     0.5,
+     1.28
+    ]
+   ],
+   "pip": {
+    "x": 0.28,
+    "pose": "wave",
+    "to": "threeQuarter",
+    "expr": "neutral",
+    "rim": "rimL"
+   },
+   "props": [],
+   "text": [],
+   "sfx": []
+  },
+  {
+   "id": "S51",
+   "ch": 4,
+   "size": "medium",
+   "vo": "Earth's tides stretch it hard.",
+   "dir": "count it",
+   "set": "tidestretch",
+   "setp": {},
+   "cam": [
+    [
+     0.44,
+     0.55,
+     1.05
+    ],
+    [
+     0.48000000000000004,
+     0.5,
+     1.12
+    ]
+   ],
+   "pip": {
+    "x": 0.34,
+    "pose": "jump",
+    "to": "point",
+    "expr": "neutral",
+    "rim": "rimR"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "STRETCHED",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": []
+  },
+  {
+   "id": "S52",
+   "ch": 4,
+   "size": "close",
+   "vo": "Near Earth, tides beat gravity.",
+   "dir": "stakes, low",
+   "set": "roche",
+   "setp": {},
+   "cam": [
+    [
+     0.42,
+     0.55,
+     1.1
+    ],
+    [
+     0.52,
+     0.5,
+     1.1600000000000001
+    ]
+   ],
+   "pip": {
+    "x": 0.4,
+    "pose": "hold",
+    "to": "think",
+    "expr": "shock",
+    "rim": "rimL"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "ROCHE LIMIT",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": [
+    {
+     "clip": "gasp",
+     "at": 0.05,
+     "gain": 0.35
+    }
+   ]
+  },
+  {
+   "id": "S53",
+   "ch": 4,
+   "size": "wide",
+   "vo": "It starts ripping itself apart.",
+   "dir": "explain, calm",
+   "set": "tearing",
+   "setp": {},
+   "cam": [
+    [
+     0.48,
+     0.55,
+     1.15
+    ],
+    [
+     0.5,
+     0.5,
+     1.2000000000000002
+    ]
+   ],
+   "pip": {
+    "x": 0.46,
+    "pose": "stand",
+    "to": "shrug",
+    "expr": "worried",
+    "rim": "rimR"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "TEARING APART",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": []
+  },
+  {
+   "id": "S54",
+   "ch": 4,
+   "size": "medium",
+   "vo": "Coils unwind across the sky.",
+   "dir": "punchy",
+   "set": "unwind",
+   "setp": {},
+   "cam": [
+    [
+     0.45999999999999996,
+     0.55,
+     1.2
+    ],
+    [
+     0.48000000000000004,
+     0.5,
+     1.2400000000000002
+    ]
+   ],
+   "pip": {
+    "x": 0.52,
+    "pose": "front",
+    "to": "crouch",
+    "expr": "smug",
+    "rim": "rimL"
+   },
+   "props": [],
+   "text": [],
+   "sfx": []
+  },
+  {
+   "id": "S55",
+   "ch": 4,
+   "size": "close",
+   "vo": "Chunks rain down before it lands.",
+   "dir": "head fake, lift",
+   "set": "chunkrain",
+   "setp": {},
+   "cam": [
+    [
+     0.44,
+     0.55,
+     1.25
+    ],
+    [
+     0.52,
+     0.5,
+     1.28
+    ]
+   ],
+   "pip": {
+    "x": 0.5800000000000001,
+    "pose": "threeQuarter",
+    "to": "float",
+    "expr": "oops",
+    "rim": "rimR"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "CHUNK RAIN",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": [
+    {
+     "clip": "sparkle",
+     "at": 0.05,
+     "gain": 0.35
+    }
+   ]
+  },
+  {
+   "id": "S56",
+   "ch": 4,
+   "size": "insert",
+   "vo": "Each chunk is a mountain.",
+   "dir": "quiet",
+   "set": "chunkmountain",
+   "setp": {},
+   "cam": [
+    [
+     0.42,
+     0.55,
+     1.3
+    ],
+    [
+     0.5,
+     0.5,
+     1.12
+    ]
+   ],
+   "pip": {
+    "x": 0.64,
+    "pose": "point",
+    "to": "pointUp",
+    "expr": "happy",
+    "rim": "rimL"
+   },
+   "props": [],
+   "text": [],
+   "sfx": []
+  },
+  {
+   "id": "S57",
+   "ch": 4,
+   "size": "medium",
+   "vo": "The atmosphere barely slows anything.",
+   "dir": "big question, direct",
+   "set": "atmosphere",
+   "setp": {},
+   "cam": [
+    [
+     0.48,
+     0.55,
+     1.0
+    ],
+    [
+     0.48000000000000004,
+     0.5,
+     1.1600000000000001
+    ]
+   ],
+   "pip": {
+    "x": 0.28,
+    "pose": "think",
+    "to": "cheer",
+    "expr": "cool",
+    "rim": "rimR"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "AIR FAILS",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": []
+  },
+  {
+   "id": "S58",
+   "ch": 4,
+   "size": "wide",
+   "vo": "It burns the skin, nothing more.",
+   "dir": "payoff, slow",
+   "set": "skinburn",
+   "setp": {},
+   "cam": [
+    [
+     0.45999999999999996,
+     0.55,
+     1.05
+    ],
+    [
+     0.52,
+     0.5,
+     1.2000000000000002
+    ]
+   ],
+   "pip": {
+    "x": 0.34,
+    "pose": "shrug",
+    "to": "wave",
+    "expr": "dizzy",
+    "rim": "rimL"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "SKIN BURNS",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": [
+    {
+     "clip": "drone_hit",
+     "at": 0.05,
+     "gain": 0.35
+    }
+   ]
+  },
+  {
+   "id": "S59",
+   "ch": 4,
+   "size": "close",
+   "vo": "Underneath, the mass keeps coming.",
+   "dir": "forward",
+   "set": "masscoming",
+   "setp": {},
+   "cam": [
+    [
+     0.44,
+     0.55,
+     1.1
+    ],
+    [
+     0.5,
+     0.5,
+     1.2400000000000002
+    ]
+   ],
+   "pip": {
+    "x": 0.4,
+    "pose": "crouch",
+    "to": "jump",
+    "expr": "tired",
+    "rim": "rimR"
+   },
+   "props": [],
+   "text": [],
+   "sfx": []
+  },
+  {
+   "id": "S60",
+   "ch": 4,
+   "size": "medium",
+   "vo": "A falling ocean of animal.",
+   "dir": "three beats",
+   "set": "animalocean",
+   "setp": {},
+   "cam": [
+    [
+     0.42,
+     0.55,
+     1.15
+    ],
+    [
+     0.48000000000000004,
+     0.5,
+     1.28
+    ]
+   ],
+   "pip": {
+    "x": 0.46,
+    "pose": "float",
+    "to": "hold",
+    "expr": "neutral",
+    "rim": "rimL"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "ANIMAL OCEAN",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": []
+  },
+  {
+   "id": "S61",
+   "ch": 5,
+   "size": "medium",
+   "vo": "Nothing falling here arrives slowly.",
+   "dir": "big, direct",
+   "set": "speed",
+   "setp": {},
+   "cam": [
+    [
+     0.48,
+     0.55,
+     1.2
+    ],
+    [
+     0.52,
+     0.5,
+     1.12
+    ]
+   ],
+   "pip": {
+    "x": 0.52,
+    "pose": "pointUp",
+    "to": "stand",
+    "expr": "neutral",
+    "rim": "rimR"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "MINIMUM SPEED",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": [
+    {
+     "clip": "land",
+     "at": 0.05,
+     "gain": 0.35
+    }
+   ]
+  },
+  {
+   "id": "S62",
+   "ch": 5,
+   "size": "close",
+   "vo": "Eleven kilometres every single second.",
+   "dir": "payoff, clear",
+   "set": "speed",
+   "setp": {},
+   "cam": [
+    [
+     0.45999999999999996,
+     0.55,
+     1.25
+    ],
+    [
+     0.5,
+     0.5,
+     1.1600000000000001
+    ]
+   ],
+   "pip": {
+    "x": 0.5800000000000001,
+    "pose": "cheer",
+    "to": "front",
+    "expr": "shock",
+    "rim": "rimL"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "11 KM/S",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": []
+  },
+  {
+   "id": "S63",
+   "ch": 5,
+   "size": "wide",
+   "vo": "That is Earth's escape speed, reversed.",
+   "dir": "count it",
+   "set": "escape",
+   "setp": {},
+   "cam": [
+    [
+     0.44,
+     0.55,
+     1.3
+    ],
+    [
+     0.48000000000000004,
+     0.5,
+     1.2000000000000002
+    ]
+   ],
+   "pip": {
+    "x": 0.64,
+    "pose": "wave",
+    "to": "threeQuarter",
+    "expr": "worried",
+    "rim": "rimR"
+   },
+   "props": [],
+   "text": [],
+   "sfx": []
+  },
+  {
+   "id": "S64",
+   "ch": 5,
+   "size": "medium",
+   "vo": "Faster than any bullet ever fired.",
+   "dir": "stakes, low",
+   "set": "bullet",
+   "setp": {},
+   "cam": [
+    [
+     0.42,
+     0.55,
+     1.0
+    ],
+    [
+     0.52,
+     0.5,
+     1.2400000000000002
+    ]
+   ],
+   "pip": {
+    "x": 0.28,
+    "pose": "jump",
+    "to": "point",
+    "expr": "smug",
+    "rim": "rimL"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "FASTER",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": [
+    {
+     "clip": "buzzer",
+     "at": 0.05,
+     "gain": 0.35
+    }
+   ]
+  },
+  {
+   "id": "S65",
+   "ch": 5,
+   "size": "close",
+   "vo": "First touch is not a splat.",
+   "dir": "explain, calm",
+   "set": "firsttouch",
+   "setp": {},
+   "cam": [
+    [
+     0.48,
+     0.55,
+     1.05
+    ],
+    [
+     0.5,
+     0.5,
+     1.28
+    ]
+   ],
+   "pip": {
+    "x": 0.34,
+    "pose": "hold",
+    "to": "think",
+    "expr": "oops",
+    "rim": "rimR"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "FIRST TOUCH",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": []
+  },
+  {
+   "id": "S66",
+   "ch": 5,
+   "size": "insert",
+   "vo": "Flesh and crust flash to vapour.",
+   "dir": "punchy",
+   "set": "vapourflash",
+   "setp": {},
+   "cam": [
+    [
+     0.45999999999999996,
+     0.55,
+     1.1
+    ],
+    [
+     0.48000000000000004,
+     0.5,
+     1.12
+    ]
+   ],
+   "pip": {
+    "x": 0.4,
+    "pose": "stand",
+    "to": "shrug",
+    "expr": "happy",
+    "rim": "rimL"
+   },
+   "props": [],
+   "text": [],
+   "sfx": []
+  },
+  {
+   "id": "S67",
+   "ch": 5,
+   "size": "medium",
+   "vo": "Shockwaves race through both worlds.",
+   "dir": "head fake, lift",
+   "set": "shockwave",
+   "setp": {},
+   "cam": [
+    [
+     0.44,
+     0.55,
+     1.15
+    ],
+    [
+     0.52,
+     0.5,
+     1.1600000000000001
+    ]
+   ],
+   "pip": {
+    "x": 0.46,
+    "pose": "front",
+    "to": "crouch",
+    "expr": "cool",
+    "rim": "rimR"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "SHOCKWAVES",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": [
+    {
+     "clip": "ding",
+     "at": 0.05,
+     "gain": 0.35
+    }
+   ]
+  },
+  {
+   "id": "S68",
+   "ch": 5,
+   "size": "wide",
+   "vo": "Mountains fold like paper sheets.",
+   "dir": "quiet",
+   "set": "mountainfold",
+   "setp": {},
+   "cam": [
+    [
+     0.42,
+     0.55,
+     1.2
+    ],
+    [
+     0.5,
+     0.5,
+     1.2000000000000002
+    ]
+   ],
+   "pip": {
+    "x": 0.52,
+    "pose": "threeQuarter",
+    "to": "float",
+    "expr": "dizzy",
+    "rim": "rimL"
+   },
+   "props": [],
+   "text": [],
+   "sfx": []
+  },
+  {
+   "id": "S69",
+   "ch": 5,
+   "size": "close",
+   "vo": "Oceans boil off in hours.",
+   "dir": "big question, direct",
+   "set": "oceanboil",
+   "setp": {},
+   "cam": [
+    [
+     0.48,
+     0.55,
+     1.25
+    ],
+    [
+     0.48000000000000004,
+     0.5,
+     1.2400000000000002
+    ]
+   ],
+   "pip": {
+    "x": 0.5800000000000001,
+    "pose": "point",
+    "to": "pointUp",
+    "expr": "tired",
+    "rim": "rimR"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "OCEANS BOIL",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": []
+  },
+  {
+   "id": "S70",
+   "ch": 5,
+   "size": "medium",
+   "vo": "The crust cracks planet wide.",
+   "dir": "payoff, slow",
+   "set": "crustcrack",
+   "setp": {},
+   "cam": [
+    [
+     0.45999999999999996,
+     0.55,
+     1.3
+    ],
+    [
+     0.52,
+     0.5,
+     1.28
+    ]
+   ],
+   "pip": {
+    "x": 0.64,
+    "pose": "think",
+    "to": "cheer",
+    "expr": "neutral",
+    "rim": "rimL"
+   },
+   "props": [],
+   "text": [],
+   "sfx": [
+    {
+     "clip": "crack",
+     "at": 0.05,
+     "gain": 0.35
+    }
+   ]
+  },
+  {
+   "id": "S71",
+   "ch": 5,
+   "size": "medium",
+   "vo": "Magma floods through every fracture.",
+   "dir": "forward",
+   "set": "magma",
+   "setp": {},
+   "cam": [
+    [
+     0.44,
+     0.55,
+     1.0
+    ],
+    [
+     0.5,
+     0.5,
+     1.12
+    ]
+   ],
+   "pip": {
+    "x": 0.28,
+    "pose": "shrug",
+    "to": "wave",
+    "expr": "neutral",
+    "rim": "rimR"
+   },
+   "props": [],
+   "text": [],
+   "sfx": []
+  },
+  {
+   "id": "S72",
+   "ch": 5,
+   "size": "close",
+   "vo": "Earth stops being Earth, quickly.",
+   "dir": "three beats",
+   "set": "earthgone",
+   "setp": {},
+   "cam": [
+    [
+     0.42,
+     0.55,
+     1.05
+    ],
+    [
+     0.48000000000000004,
+     0.5,
+     1.1600000000000001
+    ]
+   ],
+   "pip": {
+    "x": 0.34,
+    "pose": "crouch",
+    "to": "jump",
+    "expr": "shock",
+    "rim": "rimL"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "EARTH GONE",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": []
+  },
+  {
+   "id": "S73",
+   "ch": 6,
+   "size": "wide",
+   "vo": "Now count the dinosaur killers.",
+   "dir": "big, direct",
+   "set": "countcal",
+   "setp": {},
+   "cam": [
+    [
+     0.48,
+     0.55,
+     1.1
+    ],
+    [
+     0.52,
+     0.5,
+     1.2000000000000002
+    ]
+   ],
+   "pip": {
+    "x": 0.4,
+    "pose": "float",
+    "to": "hold",
+    "expr": "worried",
+    "rim": "rimR"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "COUNT THEM",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": [
+    {
+     "clip": "counter_tick",
+     "at": 0.05,
+     "gain": 0.35
+    }
+   ]
+  },
+  {
+   "id": "S74",
+   "ch": 6,
+   "size": "medium",
+   "vo": "Energy is half mass, speed squared.",
+   "dir": "payoff, clear",
+   "set": "formula",
+   "setp": {},
+   "cam": [
+    [
+     0.45999999999999996,
+     0.55,
+     1.15
+    ],
+    [
+     0.5,
+     0.5,
+     1.2400000000000002
+    ]
+   ],
+   "pip": {
+    "x": 0.46,
+    "pose": "pointUp",
+    "to": "stand",
+    "expr": "smug",
+    "rim": "rimL"
+   },
+   "props": [],
+   "text": [],
+   "sfx": []
+  },
+  {
+   "id": "S75",
+   "ch": 6,
+   "size": "close",
+   "vo": "We have the mass already.",
+   "dir": "count it",
+   "set": "massscale",
+   "setp": {},
+   "cam": [
+    [
+     0.44,
+     0.55,
+     1.2
+    ],
+    [
+     0.48000000000000004,
+     0.5,
+     1.28
+    ]
+   ],
+   "pip": {
+    "x": 0.52,
+    "pose": "cheer",
+    "to": "front",
+    "expr": "oops",
+    "rim": "rimR"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "MASS KNOWN",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": []
+  },
+  {
+   "id": "S76",
+   "ch": 6,
+   "size": "insert",
+   "vo": "We have the minimum speed.",
+   "dir": "stakes, low",
+   "set": "speed",
+   "setp": {},
+   "cam": [
+    [
+     0.42,
+     0.55,
+     1.25
+    ],
+    [
+     0.52,
+     0.5,
+     1.12
+    ]
+   ],
+   "pip": {
+    "x": 0.5800000000000001,
+    "pose": "wave",
+    "to": "threeQuarter",
+    "expr": "happy",
+    "rim": "rimL"
+   },
+   "props": [],
+   "text": [],
+   "sfx": [
+    {
+     "clip": "switch_off",
+     "at": 0.05,
+     "gain": 0.35
+    }
+   ]
+  },
+  {
+   "id": "S77",
+   "ch": 6,
+   "size": "medium",
+   "vo": "Multiply them together, carefully.",
+   "dir": "explain, calm",
+   "set": "calculator",
+   "setp": {},
+   "cam": [
+    [
+     0.48,
+     0.55,
+     1.3
+    ],
+    [
+     0.5,
+     0.5,
+     1.1600000000000001
+    ]
+   ],
+   "pip": {
+    "x": 0.64,
+    "pose": "jump",
+    "to": "point",
+    "expr": "cool",
+    "rim": "rimR"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "DO THE MATHS",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": []
+  },
+  {
+   "id": "S78",
+   "ch": 6,
+   "size": "wide",
+   "vo": "You get an absurd energy.",
+   "dir": "punchy",
+   "set": "energybar",
+   "setp": {},
+   "cam": [
+    [
+     0.45999999999999996,
+     0.55,
+     1.0
+    ],
+    [
+     0.48000000000000004,
+     0.5,
+     1.2000000000000002
+    ]
+   ],
+   "pip": {
+    "x": 0.28,
+    "pose": "hold",
+    "to": "think",
+    "expr": "dizzy",
+    "rim": "rimL"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "ABSURD ENERGY",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": []
+  },
+  {
+   "id": "S79",
+   "ch": 6,
+   "size": "close",
+   "vo": "Divide by one Chicxulub impact.",
+   "dir": "head fake, lift",
+   "set": "chicxrock",
+   "setp": {},
+   "cam": [
+    [
+     0.44,
+     0.55,
+     1.05
+    ],
+    [
+     0.52,
+     0.5,
+     1.2400000000000002
+    ]
+   ],
+   "pip": {
+    "x": 0.34,
+    "pose": "stand",
+    "to": "shrug",
+    "expr": "tired",
+    "rim": "rimR"
+   },
+   "props": [],
+   "text": [],
+   "sfx": [
+    {
+     "clip": "rewind",
+     "at": 0.05,
+     "gain": 0.35
+    }
+   ]
+  },
+  {
+   "id": "S80",
+   "ch": 6,
+   "size": "medium",
+   "vo": "The answer is not ten.",
+   "dir": "quiet",
+   "set": "guesscards",
+   "setp": {},
+   "cam": [
+    [
+     0.42,
+     0.55,
+     1.1
+    ],
+    [
+     0.5,
+     0.5,
+     1.28
+    ]
+   ],
+   "pip": {
+    "x": 0.4,
+    "pose": "front",
+    "to": "crouch",
+    "expr": "neutral",
+    "rim": "rimL"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "NOT TEN",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": []
+  },
+  {
+   "id": "S81",
+   "ch": 6,
+   "size": "medium",
+   "vo": "Not one thousand. Not one million.",
+   "dir": "big question, direct",
+   "set": "guesscards",
+   "setp": {},
+   "cam": [
+    [
+     0.48,
+     0.55,
+     1.15
+    ],
+    [
+     0.48000000000000004,
+     0.5,
+     1.12
+    ]
+   ],
+   "pip": {
+    "x": 0.46,
+    "pose": "threeQuarter",
+    "to": "float",
+    "expr": "neutral",
+    "rim": "rimR"
+   },
+   "props": [],
+   "text": [],
+   "sfx": []
+  },
+  {
+   "id": "S82",
+   "ch": 6,
+   "size": "close",
+   "vo": "One hundred sixty two million.",
+   "dir": "payoff, slow",
+   "set": "number162",
+   "setp": {},
+   "cam": [
+    [
+     0.45999999999999996,
+     0.55,
+     1.2
+    ],
+    [
+     0.52,
+     0.5,
+     1.1600000000000001
+    ]
+   ],
+   "pip": {
+    "x": 0.52,
+    "pose": "point",
+    "to": "pointUp",
+    "expr": "shock",
+    "rim": "rimL"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "162 MILLION",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": [
+    {
+     "clip": "pop",
+     "at": 0.05,
+     "gain": 0.35
+    }
+   ]
+  },
+  {
+   "id": "S83",
+   "ch": 6,
+   "size": "wide",
+   "vo": "Dinosaur killers, all at once.",
+   "dir": "forward",
+   "set": "number162",
+   "setp": {},
+   "cam": [
+    [
+     0.44,
+     0.55,
+     1.25
+    ],
+    [
+     0.5,
+     0.5,
+     1.2000000000000002
+    ]
+   ],
+   "pip": {
+    "x": 0.5800000000000001,
+    "pose": "think",
+    "to": "cheer",
+    "expr": "worried",
+    "rim": "rimR"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "ALL AT ONCE",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": []
+  },
+  {
+   "id": "S84",
+   "ch": 6,
+   "size": "medium",
+   "vo": "That is the number nobody guesses.",
+   "dir": "three beats",
+   "set": "verdict",
+   "setp": {},
+   "cam": [
+    [
+     0.42,
+     0.55,
+     1.3
+    ],
+    [
+     0.48000000000000004,
+     0.5,
+     1.2400000000000002
+    ]
+   ],
+   "pip": {
+    "x": 0.64,
+    "pose": "shrug",
+    "to": "wave",
+    "expr": "smug",
+    "rim": "rimL"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "NOBODY GUESSES",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": []
+  },
+  {
+   "id": "S85",
+   "ch": 7,
+   "size": "close",
+   "vo": "Afterward, there is no surface.",
+   "dir": "big, direct",
+   "set": "molten",
+   "setp": {},
+   "cam": [
+    [
+     0.48,
+     0.55,
+     1.0
+    ],
+    [
+     0.52,
+     0.5,
+     1.28
+    ]
+   ],
+   "pip": {
+    "x": 0.28,
+    "pose": "crouch",
+    "to": "jump",
+    "expr": "oops",
+    "rim": "rimR"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "NO SURFACE",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": [
+    {
+     "clip": "fall_whoosh",
+     "at": 0.05,
+     "gain": 0.35
+    }
+   ]
+  },
+  {
+   "id": "S86",
+   "ch": 7,
+   "size": "insert",
+   "vo": "One molten world spins slowly.",
+   "dir": "payoff, clear",
+   "set": "molten",
+   "setp": {},
+   "cam": [
+    [
+     0.45999999999999996,
+     0.55,
+     1.05
+    ],
+    [
+     0.5,
+     0.5,
+     1.12
+    ]
+   ],
+   "pip": {
+    "x": 0.34,
+    "pose": "float",
+    "to": "hold",
+    "expr": "happy",
+    "rim": "rimL"
+   },
+   "props": [],
+   "text": [],
+   "sfx": []
+  },
+  {
+   "id": "S87",
+   "ch": 7,
+   "size": "medium",
+   "vo": "Heavier than Earth by far.",
+   "dir": "count it",
+   "set": "heavier",
+   "setp": {},
+   "cam": [
+    [
+     0.44,
+     0.55,
+     1.1
+    ],
+    [
+     0.48000000000000004,
+     0.5,
+     1.1600000000000001
+    ]
+   ],
+   "pip": {
+    "x": 0.4,
+    "pose": "pointUp",
+    "to": "stand",
+    "expr": "cool",
+    "rim": "rimR"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "HEAVIER WORLD",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": []
+  },
+  {
+   "id": "S88",
+   "ch": 7,
+   "size": "wide",
+   "vo": "Steam wraps the whole planet.",
+   "dir": "stakes, low",
+   "set": "steamworld",
+   "setp": {},
+   "cam": [
+    [
+     0.42,
+     0.55,
+     1.15
+    ],
+    [
+     0.52,
+     0.5,
+     1.2000000000000002
+    ]
+   ],
+   "pip": {
+    "x": 0.46,
+    "pose": "cheer",
+    "to": "front",
+    "expr": "dizzy",
+    "rim": "rimL"
+   },
+   "props": [],
+   "text": [],
+   "sfx": [
+    {
+     "clip": "clock_back",
+     "at": 0.05,
+     "gain": 0.35
+    }
+   ]
+  },
+  {
+   "id": "S89",
+   "ch": 7,
+   "size": "close",
+   "vo": "Rock vapour rains for centuries.",
+   "dir": "explain, calm",
+   "set": "rockrain",
+   "setp": {},
+   "cam": [
+    [
+     0.48,
+     0.55,
+     1.2
+    ],
+    [
+     0.5,
+     0.5,
+     1.2400000000000002
+    ]
+   ],
+   "pip": {
+    "x": 0.52,
+    "pose": "wave",
+    "to": "threeQuarter",
+    "expr": "tired",
+    "rim": "rimR"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "ROCK RAIN",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": []
+  },
+  {
+   "id": "S90",
+   "ch": 7,
+   "size": "medium",
+   "vo": "A new moon may form later.",
+   "dir": "punchy",
+   "set": "newmoon",
+   "setp": {},
+   "cam": [
+    [
+     0.45999999999999996,
+     0.55,
+     1.25
+    ],
+    [
+     0.48000000000000004,
+     0.5,
+     1.28
+    ]
+   ],
+   "pip": {
+    "x": 0.5800000000000001,
+    "pose": "jump",
+    "to": "point",
+    "expr": "neutral",
+    "rim": "rimL"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "NEW MOON?",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": []
+  },
+  {
+   "id": "S91",
+   "ch": 7,
+   "size": "medium",
+   "vo": "From debris flung into orbit.",
+   "dir": "head fake, lift",
+   "set": "debris",
+   "setp": {},
+   "cam": [
+    [
+     0.44,
+     0.55,
+     1.3
+    ],
+    [
+     0.52,
+     0.5,
+     1.12
+    ]
+   ],
+   "pip": {
+    "x": 0.64,
+    "pose": "hold",
+    "to": "think",
+    "expr": "neutral",
+    "rim": "rimR"
+   },
+   "props": [],
+   "text": [],
+   "sfx": [
+    {
+     "clip": "glitch",
+     "at": 0.05,
+     "gain": 0.35
+    }
+   ]
+  },
+  {
+   "id": "S92",
+   "ch": 7,
+   "size": "close",
+   "vo": "Life does not survive this.",
+   "dir": "quiet",
+   "set": "lifegone",
+   "setp": {},
+   "cam": [
+    [
+     0.42,
+     0.55,
+     1.0
+    ],
+    [
+     0.5,
+     0.5,
+     1.1600000000000001
+    ]
+   ],
+   "pip": {
+    "x": 0.28,
+    "pose": "stand",
+    "to": "shrug",
+    "expr": "shock",
+    "rim": "rimL"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "LIFE GONE",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": []
+  },
+  {
+   "id": "S93",
+   "ch": 7,
+   "size": "wide",
+   "vo": "Not deep. Not buried. Nowhere.",
+   "dir": "big question, direct",
+   "set": "lifegone",
+   "setp": {},
+   "cam": [
+    [
+     0.48,
+     0.55,
+     1.05
+    ],
+    [
+     0.48000000000000004,
+     0.5,
+     1.2000000000000002
+    ]
+   ],
+   "pip": {
+    "x": 0.34,
+    "pose": "front",
+    "to": "crouch",
+    "expr": "worried",
+    "rim": "rimR"
+   },
+   "props": [],
+   "text": [],
+   "sfx": []
+  },
+  {
+   "id": "S94",
+   "ch": 7,
+   "size": "medium",
+   "vo": "Dinosaurs got a warning shot.",
+   "dir": "payoff, slow",
+   "set": "dinofall",
+   "setp": {},
+   "cam": [
+    [
+     0.45999999999999996,
+     0.55,
+     1.1
+    ],
+    [
+     0.52,
+     0.5,
+     1.2400000000000002
+    ]
+   ],
+   "pip": {
+    "x": 0.4,
+    "pose": "threeQuarter",
+    "to": "float",
+    "expr": "smug",
+    "rim": "rimL"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "WARNING SHOT",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": [
+    {
+     "clip": "tumble",
+     "at": 0.05,
+     "gain": 0.35
+    }
+   ]
+  },
+  {
+   "id": "S95",
+   "ch": 7,
+   "size": "close",
+   "vo": "Compared to this, anyway.",
+   "dir": "forward",
+   "set": "compare",
+   "setp": {},
+   "cam": [
+    [
+     0.44,
+     0.55,
+     1.15
+    ],
+    [
+     0.5,
+     0.5,
+     1.28
+    ]
+   ],
+   "pip": {
+    "x": 0.46,
+    "pose": "point",
+    "to": "pointUp",
+    "expr": "oops",
+    "rim": "rimR"
+   },
+   "props": [],
+   "text": [],
+   "sfx": []
+  },
+  {
+   "id": "S96",
+   "ch": 7,
+   "size": "insert",
+   "vo": "This is a planet merger event.",
+   "dir": "three beats",
+   "set": "merger",
+   "setp": {},
+   "cam": [
+    [
+     0.42,
+     0.55,
+     1.2
+    ],
+    [
+     0.48000000000000004,
+     0.5,
+     1.12
+    ]
+   ],
+   "pip": {
+    "x": 0.52,
+    "pose": "think",
+    "to": "cheer",
+    "expr": "happy",
+    "rim": "rimL"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "PLANET MERGER",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": []
+  },
+  {
+   "id": "S97",
+   "ch": 8,
+   "size": "medium",
+   "vo": "Could it ever live, though?",
+   "dir": "big, direct",
+   "set": "livesnake",
+   "setp": {},
+   "cam": [
+    [
+     0.48,
+     0.55,
+     1.25
+    ],
+    [
+     0.52,
+     0.5,
+     1.1600000000000001
+    ]
+   ],
+   "pip": {
+    "x": 0.5800000000000001,
+    "pose": "shrug",
+    "to": "wave",
+    "expr": "cool",
+    "rim": "rimR"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "COULD IT LIVE?",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": [
+    {
+     "clip": "title_boom",
+     "at": 0.05,
+     "gain": 0.35
+    }
+   ]
+  },
+  {
+   "id": "S98",
+   "ch": 8,
+   "size": "wide",
+   "vo": "Place it down gently instead.",
+   "dir": "payoff, clear",
+   "set": "gentle",
+   "setp": {},
+   "cam": [
+    [
+     0.45999999999999996,
+     0.55,
+     1.3
+    ],
+    [
+     0.5,
+     0.5,
+     1.2000000000000002
+    ]
+   ],
+   "pip": {
+    "x": 0.64,
+    "pose": "crouch",
+    "to": "jump",
+    "expr": "dizzy",
+    "rim": "rimL"
+   },
+   "props": [],
+   "text": [],
+   "sfx": []
+  },
+  {
+   "id": "S99",
+   "ch": 8,
+   "size": "close",
+   "vo": "Its own gravity crushes it.",
+   "dir": "count it",
+   "set": "owncrush",
+   "setp": {},
+   "cam": [
+    [
+     0.44,
+     0.55,
+     1.0
+    ],
+    [
+     0.48000000000000004,
+     0.5,
+     1.2400000000000002
+    ]
+   ],
+   "pip": {
+    "x": 0.28,
+    "pose": "float",
+    "to": "hold",
+    "expr": "tired",
+    "rim": "rimR"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "SELF CRUSH",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": []
+  },
+  {
+   "id": "S100",
+   "ch": 8,
+   "size": "medium",
+   "vo": "Square cube law forbids giants.",
+   "dir": "stakes, low",
+   "set": "cube",
+   "setp": {},
+   "cam": [
+    [
+     0.42,
+     0.55,
+     1.05
+    ],
+    [
+     0.52,
+     0.5,
+     1.28
+    ]
+   ],
+   "pip": {
+    "x": 0.34,
+    "pose": "pointUp",
+    "to": "stand",
+    "expr": "neutral",
+    "rim": "rimL"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "SQUARE CUBE",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": [
+    {
+     "clip": "gasp",
+     "at": 0.05,
+     "gain": 0.35
+    }
+   ]
+  },
+  {
+   "id": "S101",
+   "ch": 8,
+   "size": "medium",
+   "vo": "Weight cubes. Strength only squares.",
+   "dir": "explain, calm",
+   "set": "bones",
+   "setp": {},
+   "cam": [
+    [
+     0.48,
+     0.55,
+     1.1
+    ],
+    [
+     0.5,
+     0.5,
+     1.12
+    ]
+   ],
+   "pip": {
+    "x": 0.4,
+    "pose": "cheer",
+    "to": "front",
+    "expr": "neutral",
+    "rim": "rimR"
+   },
+   "props": [],
+   "text": [],
+   "sfx": []
+  },
+  {
+   "id": "S102",
+   "ch": 8,
+   "size": "close",
+   "vo": "Bones snap. Organs flatten slowly.",
+   "dir": "punchy",
+   "set": "bones",
+   "setp": {},
+   "cam": [
+    [
+     0.45999999999999996,
+     0.55,
+     1.15
+    ],
+    [
+     0.48000000000000004,
+     0.5,
+     1.1600000000000001
+    ]
+   ],
+   "pip": {
+    "x": 0.46,
+    "pose": "wave",
+    "to": "threeQuarter",
+    "expr": "shock",
+    "rim": "rimL"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "ORGANS FLATTEN",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": []
+  },
+  {
+   "id": "S103",
+   "ch": 8,
+   "size": "wide",
+   "vo": "Its heart could never pump.",
+   "dir": "head fake, lift",
+   "set": "heart",
+   "setp": {},
+   "cam": [
+    [
+     0.44,
+     0.55,
+     1.2
+    ],
+    [
+     0.52,
+     0.5,
+     1.2000000000000002
+    ]
+   ],
+   "pip": {
+    "x": 0.52,
+    "pose": "jump",
+    "to": "point",
+    "expr": "worried",
+    "rim": "rimR"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "HEART FAILS",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": [
+    {
+     "clip": "sparkle",
+     "at": 0.05,
+     "gain": 0.35
+    }
+   ]
+  },
+  {
+   "id": "S104",
+   "ch": 8,
+   "size": "medium",
+   "vo": "Blood would take years circulating.",
+   "dir": "quiet",
+   "set": "bloodflow",
+   "setp": {},
+   "cam": [
+    [
+     0.42,
+     0.55,
+     1.25
+    ],
+    [
+     0.5,
+     0.5,
+     1.2400000000000002
+    ]
+   ],
+   "pip": {
+    "x": 0.5800000000000001,
+    "pose": "hold",
+    "to": "think",
+    "expr": "smug",
+    "rim": "rimL"
+   },
+   "props": [],
+   "text": [],
+   "sfx": []
+  },
+  {
+   "id": "S105",
+   "ch": 8,
+   "size": "close",
+   "vo": "Heat cannot escape its core.",
+   "dir": "big question, direct",
+   "set": "coreheat",
+   "setp": {},
+   "cam": [
+    [
+     0.48,
+     0.55,
+     1.3
+    ],
+    [
+     0.48000000000000004,
+     0.5,
+     1.28
+    ]
+   ],
+   "pip": {
+    "x": 0.64,
+    "pose": "stand",
+    "to": "shrug",
+    "expr": "oops",
+    "rim": "rimR"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "CORE COOKS",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": []
+  },
+  {
+   "id": "S106",
+   "ch": 8,
+   "size": "insert",
+   "vo": "It cooks itself from inside.",
+   "dir": "payoff, slow",
+   "set": "coreheat",
+   "setp": {},
+   "cam": [
+    [
+     0.45999999999999996,
+     0.55,
+     1.0
+    ],
+    [
+     0.52,
+     0.5,
+     1.12
+    ]
+   ],
+   "pip": {
+    "x": 0.28,
+    "pose": "front",
+    "to": "crouch",
+    "expr": "happy",
+    "rim": "rimL"
+   },
+   "props": [],
+   "text": [],
+   "sfx": [
+    {
+     "clip": "drone_hit",
+     "at": 0.05,
+     "gain": 0.35
+    }
+   ]
+  },
+  {
+   "id": "S107",
+   "ch": 8,
+   "size": "medium",
+   "vo": "Food? It would eat ecosystems daily.",
+   "dir": "forward",
+   "set": "eateco",
+   "setp": {},
+   "cam": [
+    [
+     0.44,
+     0.55,
+     1.05
+    ],
+    [
+     0.5,
+     0.5,
+     1.1600000000000001
+    ]
+   ],
+   "pip": {
+    "x": 0.34,
+    "pose": "threeQuarter",
+    "to": "float",
+    "expr": "cool",
+    "rim": "rimR"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "EATS ALL",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": []
+  },
+  {
+   "id": "S108",
+   "ch": 8,
+   "size": "wide",
+   "vo": "Nature caps animals near blue whales.",
+   "dir": "three beats",
+   "set": "bluewhale",
+   "setp": {},
+   "cam": [
+    [
+     0.42,
+     0.55,
+     1.1
+    ],
+    [
+     0.48000000000000004,
+     0.5,
+     1.2000000000000002
+    ]
+   ],
+   "pip": {
+    "x": 0.4,
+    "pose": "point",
+    "to": "pointUp",
+    "expr": "dizzy",
+    "rim": "rimL"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "NATURE'S CAP",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": []
+  },
+  {
+   "id": "S109",
+   "ch": 9,
+   "size": "close",
+   "vo": "Here is the twist nobody expects.",
+   "dir": "big, direct",
+   "set": "verdict",
+   "setp": {},
+   "cam": [
+    [
+     0.48,
+     0.55,
+     1.15
+    ],
+    [
+     0.52,
+     0.5,
+     1.2400000000000002
+    ]
+   ],
+   "pip": {
+    "x": 0.46,
+    "pose": "think",
+    "to": "cheer",
+    "expr": "tired",
+    "rim": "rimR"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "THE TWIST",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": [
+    {
+     "clip": "land",
+     "at": 0.05,
+     "gain": 0.35
+    }
+   ]
+  },
+  {
+   "id": "S110",
+   "ch": 9,
+   "size": "medium",
+   "vo": "It never lands on you.",
+   "dir": "payoff, clear",
+   "set": "fallup",
+   "setp": {},
+   "cam": [
+    [
+     0.45999999999999996,
+     0.55,
+     1.2
+    ],
+    [
+     0.5,
+     0.5,
+     1.28
+    ]
+   ],
+   "pip": {
+    "x": 0.52,
+    "pose": "shrug",
+    "to": "wave",
+    "expr": "neutral",
+    "rim": "rimL"
+   },
+   "props": [],
+   "text": [],
+   "sfx": []
+  },
+  {
+   "id": "S111",
+   "ch": 9,
+   "size": "medium",
+   "vo": "You meet it halfway up.",
+   "dir": "count it",
+   "set": "meetmid",
+   "setp": {},
+   "cam": [
+    [
+     0.44,
+     0.55,
+     1.25
+    ],
+    [
+     0.48000000000000004,
+     0.5,
+     1.12
+    ]
+   ],
+   "pip": {
+    "x": 0.5800000000000001,
+    "pose": "crouch",
+    "to": "jump",
+    "expr": "neutral",
+    "rim": "rimR"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "MEET HALFWAY",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": []
+  },
+  {
+   "id": "S112",
+   "ch": 9,
+   "size": "close",
+   "vo": "Earth falls toward the snake.",
+   "dir": "stakes, low",
+   "set": "earthpull",
+   "setp": {},
+   "cam": [
+    [
+     0.42,
+     0.55,
+     1.3
+    ],
+    [
+     0.52,
+     0.5,
+     1.1600000000000001
+    ]
+   ],
+   "pip": {
+    "x": 0.64,
+    "pose": "float",
+    "to": "hold",
+    "expr": "shock",
+    "rim": "rimL"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "EARTH FALLS",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": [
+    {
+     "clip": "buzzer",
+     "at": 0.05,
+     "gain": 0.35
+    }
+   ]
+  },
+  {
+   "id": "S113",
+   "ch": 9,
+   "size": "wide",
+   "vo": "The snake falls toward Earth.",
+   "dir": "explain, calm",
+   "set": "twoworlds",
+   "setp": {},
+   "cam": [
+    [
+     0.48,
+     0.55,
+     1.0
+    ],
+    [
+     0.5,
+     0.5,
+     1.2000000000000002
+    ]
+   ],
+   "pip": {
+    "x": 0.28,
+    "pose": "pointUp",
+    "to": "stand",
+    "expr": "worried",
+    "rim": "rimR"
+   },
+   "props": [],
+   "text": [],
+   "sfx": []
+  },
+  {
+   "id": "S114",
+   "ch": 9,
+   "size": "medium",
+   "vo": "Two worlds, one collision.",
+   "dir": "punchy",
+   "set": "merger",
+   "setp": {},
+   "cam": [
+    [
+     0.45999999999999996,
+     0.55,
+     1.05
+    ],
+    [
+     0.48000000000000004,
+     0.5,
+     1.2400000000000002
+    ]
+   ],
+   "pip": {
+    "x": 0.34,
+    "pose": "cheer",
+    "to": "front",
+    "expr": "smug",
+    "rim": "rimL"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "ONE COLLISION",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": []
+  },
+  {
+   "id": "S115",
+   "ch": 9,
+   "size": "close",
+   "vo": "Calling it an animal misses it.",
+   "dir": "head fake, lift",
+   "set": "coilball",
+   "setp": {},
+   "cam": [
+    [
+     0.44,
+     0.55,
+     1.1
+    ],
+    [
+     0.52,
+     0.5,
+     1.28
+    ]
+   ],
+   "pip": {
+    "x": 0.4,
+    "pose": "wave",
+    "to": "threeQuarter",
+    "expr": "oops",
+    "rim": "rimR"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "NOT AN ANIMAL",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": [
+    {
+     "clip": "ding",
+     "at": 0.05,
+     "gain": 0.35
+    }
+   ]
+  },
+  {
+   "id": "S116",
+   "ch": 9,
+   "size": "insert",
+   "vo": "It is a second Earth, falling.",
+   "dir": "quiet",
+   "set": "secondearth",
+   "setp": {},
+   "cam": [
+    [
+     0.42,
+     0.55,
+     1.15
+    ],
+    [
+     0.5,
+     0.5,
+     1.12
+    ]
+   ],
+   "pip": {
+    "x": 0.46,
+    "pose": "jump",
+    "to": "point",
+    "expr": "happy",
+    "rim": "rimL"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "SECOND EARTH",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": []
+  },
+  {
+   "id": "S117",
+   "ch": 9,
+   "size": "medium",
+   "vo": "Made of flesh instead of rock.",
+   "dir": "big question, direct",
+   "set": "fleshwater",
+   "setp": {},
+   "cam": [
+    [
+     0.48,
+     0.55,
+     1.2
+    ],
+    [
+     0.48000000000000004,
+     0.5,
+     1.1600000000000001
+    ]
+   ],
+   "pip": {
+    "x": 0.52,
+    "pose": "hold",
+    "to": "think",
+    "expr": "cool",
+    "rim": "rimR"
+   },
+   "props": [],
+   "text": [],
+   "sfx": []
+  },
+  {
+   "id": "S118",
+   "ch": 9,
+   "size": "wide",
+   "vo": "That changes nothing about impact.",
+   "dir": "payoff, slow",
+   "set": "vapourflash",
+   "setp": {},
+   "cam": [
+    [
+     0.45999999999999996,
+     0.55,
+     1.25
+    ],
+    [
+     0.52,
+     0.5,
+     1.2000000000000002
+    ]
+   ],
+   "pip": {
+    "x": 0.5800000000000001,
+    "pose": "stand",
+    "to": "shrug",
+    "expr": "dizzy",
+    "rim": "rimL"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "NO CHANGE",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": [
+    {
+     "clip": "crack",
+     "at": 0.05,
+     "gain": 0.35
+    }
+   ]
+  },
+  {
+   "id": "S119",
+   "ch": 9,
+   "size": "close",
+   "vo": "Physics does not care about species.",
+   "dir": "forward",
+   "set": "physics",
+   "setp": {},
+   "cam": [
+    [
+     0.44,
+     0.55,
+     1.3
+    ],
+    [
+     0.5,
+     0.5,
+     1.2400000000000002
+    ]
+   ],
+   "pip": {
+    "x": 0.64,
+    "pose": "front",
+    "to": "crouch",
+    "expr": "tired",
+    "rim": "rimR"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "PHYSICS WINS",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": []
+  },
+  {
+   "id": "S120",
+   "ch": 9,
+   "size": "medium",
+   "vo": "Mass is mass. Speed is speed.",
+   "dir": "three beats",
+   "set": "massscale",
+   "setp": {},
+   "cam": [
+    [
+     0.42,
+     0.55,
+     1.0
+    ],
+    [
+     0.48000000000000004,
+     0.5,
+     1.28
+    ]
+   ],
+   "pip": {
+    "x": 0.28,
+    "pose": "threeQuarter",
+    "to": "float",
+    "expr": "neutral",
+    "rim": "rimL"
+   },
+   "props": [],
+   "text": [],
+   "sfx": []
+  },
+  {
+   "id": "S121",
+   "ch": 10,
+   "size": "medium",
+   "vo": "Earth wide. Fifteen Moons heavy.",
+   "dir": "big, direct",
+   "set": "coilsky",
+   "setp": {},
+   "cam": [
+    [
+     0.48,
+     0.55,
+     1.05
+    ],
+    [
+     0.52,
+     0.5,
+     1.12
+    ]
+   ],
+   "pip": {
+    "x": 0.34,
+    "pose": "point",
+    "to": "pointUp",
+    "expr": "neutral",
+    "rim": "rimR"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "EARTH WIDE",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": [
+    {
+     "clip": "counter_tick",
+     "at": 0.05,
+     "gain": 0.35
+    }
+   ]
+  },
+  {
+   "id": "S122",
+   "ch": 10,
+   "size": "close",
+   "vo": "Tearing apart before it lands.",
+   "dir": "payoff, clear",
+   "set": "tearing",
+   "setp": {},
+   "cam": [
+    [
+     0.45999999999999996,
+     0.55,
+     1.1
+    ],
+    [
+     0.5,
+     0.5,
+     1.1600000000000001
+    ]
+   ],
+   "pip": {
+    "x": 0.4,
+    "pose": "think",
+    "to": "cheer",
+    "expr": "shock",
+    "rim": "rimL"
+   },
+   "props": [],
+   "text": [],
+   "sfx": []
+  },
+  {
+   "id": "S123",
+   "ch": 10,
+   "size": "wide",
+   "vo": "Oceans leaning into the sky.",
+   "dir": "count it",
+   "set": "sealean",
+   "setp": {},
+   "cam": [
+    [
+     0.44,
+     0.55,
+     1.15
+    ],
+    [
+     0.48000000000000004,
+     0.5,
+     1.2000000000000002
+    ]
+   ],
+   "pip": {
+    "x": 0.46,
+    "pose": "shrug",
+    "to": "wave",
+    "expr": "worried",
+    "rim": "rimR"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "SEAS LEAN",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": []
+  },
+  {
+   "id": "S124",
+   "ch": 10,
+   "size": "medium",
+   "vo": "One hundred sixty two million impacts.",
+   "dir": "stakes, low",
+   "set": "number162",
+   "setp": {},
+   "cam": [
+    [
+     0.42,
+     0.55,
+     1.2
+    ],
+    [
+     0.52,
+     0.5,
+     1.2400000000000002
+    ]
+   ],
+   "pip": {
+    "x": 0.52,
+    "pose": "crouch",
+    "to": "jump",
+    "expr": "smug",
+    "rim": "rimL"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "162 MILLION",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": [
+    {
+     "clip": "switch_off",
+     "at": 0.05,
+     "gain": 0.35
+    }
+   ]
+  },
+  {
+   "id": "S125",
+   "ch": 10,
+   "size": "close",
+   "vo": "One molten world left spinning.",
+   "dir": "explain, calm",
+   "set": "molten",
+   "setp": {},
+   "cam": [
+    [
+     0.48,
+     0.55,
+     1.25
+    ],
+    [
+     0.5,
+     0.5,
+     1.28
+    ]
+   ],
+   "pip": {
+    "x": 0.5800000000000001,
+    "pose": "float",
+    "to": "hold",
+    "expr": "oops",
+    "rim": "rimR"
+   },
+   "props": [],
+   "text": [],
+   "sfx": []
+  },
+  {
+   "id": "S126",
+   "ch": 10,
+   "size": "insert",
+   "vo": "Blue whales are nature's honest limit.",
+   "dir": "punchy",
+   "set": "bluewhale",
+   "setp": {},
+   "cam": [
+    [
+     0.45999999999999996,
+     0.55,
+     1.3
+    ],
+    [
+     0.48000000000000004,
+     0.5,
+     1.12
+    ]
+   ],
+   "pip": {
+    "x": 0.64,
+    "pose": "pointUp",
+    "to": "stand",
+    "expr": "happy",
+    "rim": "rimL"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "HONEST LIMIT",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": []
+  },
+  {
+   "id": "S127",
+   "ch": 10,
+   "size": "medium",
+   "vo": "Planet snakes belong in questions.",
+   "dir": "head fake, lift",
+   "set": "livesnake",
+   "setp": {},
+   "cam": [
+    [
+     0.44,
+     0.55,
+     1.0
+    ],
+    [
+     0.52,
+     0.5,
+     1.1600000000000001
+    ]
+   ],
+   "pip": {
+    "x": 0.28,
+    "pose": "cheer",
+    "to": "front",
+    "expr": "cool",
+    "rim": "rimR"
+   },
+   "props": [],
+   "text": [],
+   "sfx": [
+    {
+     "clip": "rewind",
+     "at": 0.05,
+     "gain": 0.35
+    }
+   ]
+  },
+  {
+   "id": "S128",
+   "ch": 10,
+   "size": "wide",
+   "vo": "Keep them there, safely hypothetical.",
+   "dir": "quiet",
+   "set": "verdict",
+   "setp": {},
+   "cam": [
+    [
+     0.42,
+     0.55,
+     1.05
+    ],
+    [
+     0.5,
+     0.5,
+     1.2000000000000002
+    ]
+   ],
+   "pip": {
+    "x": 0.34,
+    "pose": "wave",
+    "to": "threeQuarter",
+    "expr": "dizzy",
+    "rim": "rimL"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "HYPOTHETICAL",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": []
+  },
+  {
+   "id": "S129",
+   "ch": 10,
+   "size": "close",
+   "vo": "Would you watch it fall?",
+   "dir": "big question, direct",
+   "set": "fallhero",
+   "setp": {},
+   "cam": [
+    [
+     0.48,
+     0.55,
+     1.1
+    ],
+    [
+     0.48000000000000004,
+     0.5,
+     1.2400000000000002
+    ]
+   ],
+   "pip": {
+    "x": 0.4,
+    "pose": "jump",
+    "to": "point",
+    "expr": "tired",
+    "rim": "rimR"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "WATCH IT?",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": []
+  },
+  {
+   "id": "S130",
+   "ch": 10,
+   "size": "medium",
+   "vo": "Or run, knowing nowhere helps?",
+   "dir": "payoff, slow",
+   "set": "floodcoast",
+   "setp": {},
+   "cam": [
+    [
+     0.45999999999999996,
+     0.55,
+     1.15
+    ],
+    [
+     0.52,
+     0.5,
+     1.28
+    ]
+   ],
+   "pip": {
+    "x": 0.46,
+    "pose": "hold",
+    "to": "think",
+    "expr": "neutral",
+    "rim": "rimL"
+   },
+   "props": [],
+   "text": [],
+   "sfx": [
+    {
+     "clip": "pop",
+     "at": 0.05,
+     "gain": 0.35
+    }
+   ]
+  },
+  {
+   "id": "S131",
+   "ch": 10,
+   "size": "medium",
+   "vo": "Tell me in the comments. Honestly.",
+   "dir": "forward",
+   "set": "verdict",
+   "setp": {},
+   "cam": [
+    [
+     0.44,
+     0.55,
+     1.2
+    ],
+    [
+     0.5,
+     0.5,
+     1.12
+    ]
+   ],
+   "pip": {
+    "x": 0.52,
+    "pose": "stand",
+    "to": "shrug",
+    "expr": "neutral",
+    "rim": "rimR"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "TELL ME",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": []
+  },
+  {
+   "id": "S132",
+   "ch": 10,
+   "size": "close",
+   "vo": "I read every single one.",
+   "dir": "three beats",
+   "set": "countcal",
+   "setp": {},
+   "cam": [
+    [
+     0.42,
+     0.55,
+     1.25
+    ],
+    [
+     0.48000000000000004,
+     0.5,
+     1.1600000000000001
+    ]
+   ],
+   "pip": {
+    "x": 0.5800000000000001,
+    "pose": "front",
+    "to": "crouch",
+    "expr": "shock",
+    "rim": "rimL"
+   },
+   "props": [],
+   "text": [],
+   "sfx": []
+  },
+  {
+   "id": "S133",
+   "ch": 11,
+   "size": "wide",
+   "vo": "Tomorrow: countries delete empty land.",
+   "dir": "big, direct",
+   "set": "landteaser",
+   "setp": {},
+   "cam": [
+    [
+     0.48,
+     0.55,
+     1.3
+    ],
+    [
+     0.52,
+     0.5,
+     1.2000000000000002
+    ]
+   ],
+   "pip": {
+    "x": 0.64,
+    "pose": "threeQuarter",
+    "to": "float",
+    "expr": "worried",
+    "rim": "rimR"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "TOMORROW",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": [
+    {
+     "clip": "fall_whoosh",
+     "at": 0.05,
+     "gain": 0.35
+    }
+   ]
+  },
+  {
+   "id": "S134",
+   "ch": 11,
+   "size": "medium",
+   "vo": "Every country. All at once.",
+   "dir": "payoff, clear",
+   "set": "landteaser",
+   "setp": {},
+   "cam": [
+    [
+     0.45999999999999996,
+     0.55,
+     1.0
+    ],
+    [
+     0.5,
+     0.5,
+     1.2400000000000002
+    ]
+   ],
+   "pip": {
+    "x": 0.28,
+    "pose": "point",
+    "to": "pointUp",
+    "expr": "smug",
+    "rim": "rimL"
+   },
+   "props": [],
+   "text": [],
+   "sfx": []
+  },
+  {
+   "id": "S135",
+   "ch": 11,
+   "size": "close",
+   "vo": "Until then, enjoy solid ground.",
+   "dir": "count it",
+   "set": "ground",
+   "setp": {},
+   "cam": [
+    [
+     0.44,
+     0.55,
+     1.05
+    ],
+    [
+     0.48000000000000004,
+     0.5,
+     1.28
+    ]
+   ],
+   "pip": {
+    "x": 0.34,
+    "pose": "think",
+    "to": "cheer",
+    "expr": "oops",
+    "rim": "rimR"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "SOLID GROUND",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": []
+  },
+  {
+   "id": "S136",
+   "ch": 11,
+   "size": "insert",
+   "vo": "Enjoy a sky with only Moon.",
+   "dir": "stakes, low",
+   "set": "mooncalm",
+   "setp": {},
+   "cam": [
+    [
+     0.42,
+     0.55,
+     1.1
+    ],
+    [
+     0.52,
+     0.5,
+     1.12
+    ]
+   ],
+   "pip": {
+    "x": 0.4,
+    "pose": "shrug",
+    "to": "wave",
+    "expr": "happy",
+    "rim": "rimL"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "ONLY MOON",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": [
+    {
+     "clip": "clock_back",
+     "at": 0.05,
+     "gain": 0.35
+    }
+   ]
+  },
+  {
+   "id": "S137",
+   "ch": 11,
+   "size": "medium",
+   "vo": "No scales on your horizon.",
+   "dir": "explain, calm",
+   "set": "scalesky",
+   "setp": {},
+   "cam": [
+    [
+     0.48,
+     0.55,
+     1.15
+    ],
+    [
+     0.5,
+     0.5,
+     1.1600000000000001
+    ]
+   ],
+   "pip": {
+    "x": 0.46,
+    "pose": "crouch",
+    "to": "jump",
+    "expr": "cool",
+    "rim": "rimR"
+   },
+   "props": [],
+   "text": [],
+   "sfx": []
+  },
+  {
+   "id": "S138",
+   "ch": 11,
+   "size": "wide",
+   "vo": "For now.",
+   "dir": "punchy",
+   "set": "mooncalm",
+   "setp": {},
+   "cam": [
+    [
+     0.45999999999999996,
+     0.55,
+     1.2
+    ],
+    [
+     0.48000000000000004,
+     0.5,
+     1.2000000000000002
+    ]
+   ],
+   "pip": {
+    "x": 0.52,
+    "pose": "float",
+    "to": "hold",
+    "expr": "dizzy",
+    "rim": "rimL"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "FOR NOW",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": []
+  },
+  {
+   "id": "S139",
+   "ch": 11,
+   "size": "close",
+   "vo": "Wait. One more number for you.",
+   "dir": "head fake, lift",
+   "set": "countcal",
+   "setp": {},
+   "cam": [
+    [
+     0.44,
+     0.55,
+     1.25
+    ],
+    [
+     0.52,
+     0.5,
+     1.2400000000000002
+    ]
+   ],
+   "pip": {
+    "x": 0.5800000000000001,
+    "pose": "pointUp",
+    "to": "stand",
+    "expr": "tired",
+    "rim": "rimR"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "ONE MORE",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": [
+    {
+     "clip": "glitch",
+     "at": 0.05,
+     "gain": 0.35
+    }
+   ]
+  },
+  {
+   "id": "S140",
+   "ch": 11,
+   "size": "medium",
+   "vo": "One hundred sixty two million.",
+   "dir": "quiet",
+   "set": "number162",
+   "setp": {},
+   "cam": [
+    [
+     0.42,
+     0.55,
+     1.3
+    ],
+    [
+     0.5,
+     0.5,
+     1.28
+    ]
+   ],
+   "pip": {
+    "x": 0.64,
+    "pose": "cheer",
+    "to": "front",
+    "expr": "neutral",
+    "rim": "rimL"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "162 MILLION",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": []
+  },
+  {
+   "id": "S141",
+   "ch": 11,
+   "size": "medium",
+   "vo": "Dinosaur killers in one snake.",
+   "dir": "big question, direct",
+   "set": "chicx",
+   "setp": {},
+   "cam": [
+    [
+     0.48,
+     0.55,
+     1.0
+    ],
+    [
+     0.48000000000000004,
+     0.5,
+     1.12
+    ]
+   ],
+   "pip": {
+    "x": 0.28,
+    "pose": "wave",
+    "to": "threeQuarter",
+    "expr": "neutral",
+    "rim": "rimR"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "ONE SNAKE",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": []
+  },
+  {
+   "id": "S142",
+   "ch": 11,
+   "size": "close",
+   "vo": "And Earth fell up to meet it.",
+   "dir": "payoff, slow",
+   "set": "fallup",
+   "setp": {},
+   "cam": [
+    [
+     0.45999999999999996,
+     0.55,
+     1.05
+    ],
+    [
+     0.52,
+     0.5,
+     1.1600000000000001
+    ]
+   ],
+   "pip": {
+    "x": 0.34,
+    "pose": "jump",
+    "to": "point",
+    "expr": "shock",
+    "rim": "rimL"
+   },
+   "props": [],
+   "text": [],
+   "sfx": [
+    {
+     "clip": "tumble",
+     "at": 0.05,
+     "gain": 0.35
+    }
+   ]
+  },
+  {
+   "id": "S143",
+   "ch": 11,
+   "size": "wide",
+   "vo": "Physics is showing off again.",
+   "dir": "forward",
+   "set": "physics",
+   "setp": {},
+   "cam": [
+    [
+     0.44,
+     0.55,
+     1.1
+    ],
+    [
+     0.5,
+     0.5,
+     1.2000000000000002
+    ]
+   ],
+   "pip": {
+    "x": 0.4,
+    "pose": "hold",
+    "to": "think",
+    "expr": "worried",
+    "rim": "rimR"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "SHOWING OFF",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": []
+  },
+  {
+   "id": "S144",
+   "ch": 11,
+   "size": "medium",
+   "vo": "Keep your sky empty. For now.",
+   "dir": "three beats",
+   "set": "mooncalm",
+   "setp": {},
+   "cam": [
+    [
+     0.42,
+     0.55,
+     1.15
+    ],
+    [
+     0.48000000000000004,
+     0.5,
+     1.2400000000000002
+    ]
+   ],
+   "pip": {
+    "x": 0.46,
+    "pose": "stand",
+    "to": "shrug",
+    "expr": "smug",
+    "rim": "rimL"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "FOR NOW",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": []
+  }
+ ],
+ "short": [
+  {
+   "id": "S1",
+   "ch": 0,
+   "size": "medium",
+   "vo": "A planet sized snake. Falling on you.",
+   "dir": "punchy, clear",
+   "set": "fallhero",
+   "setp": {},
+   "cam": [
+    [
+     0.48,
+     0.55,
+     1.0
+    ],
+    [
+     0.52,
+     0.5,
+     1.12
+    ]
+   ],
+   "pip": {
+    "x": 0.28,
+    "pose": "stand",
+    "to": "shrug",
+    "expr": "neutral",
+    "rim": "rimR"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "IT FALLS",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": [
+    {
+     "clip": "title_boom",
+     "at": 0.05,
+     "gain": 0.35
+    }
+   ]
+  },
+  {
+   "id": "S2",
+   "ch": 0,
+   "size": "close",
+   "vo": "Coiled as wide as Earth.",
+   "dir": "list, quick",
+   "set": "coilsky",
+   "setp": {},
+   "cam": [
+    [
+     0.45999999999999996,
+     0.55,
+     1.05
+    ],
+    [
+     0.5,
+     0.5,
+     1.1600000000000001
+    ]
+   ],
+   "pip": {
+    "x": 0.34,
+    "pose": "front",
+    "to": "crouch",
+    "expr": "shock",
+    "rim": "rimL"
+   },
+   "props": [],
+   "text": [],
+   "sfx": []
+  },
+  {
+   "id": "S3",
+   "ch": 0,
+   "size": "wide",
+   "vo": "Fifteen Moons worth of animal.",
+   "dir": "payoff, punch",
+   "set": "moons15",
+   "setp": {},
+   "cam": [
+    [
+     0.44,
+     0.55,
+     1.1
+    ],
+    [
+     0.48000000000000004,
+     0.5,
+     1.2000000000000002
+    ]
+   ],
+   "pip": {
+    "x": 0.4,
+    "pose": "threeQuarter",
+    "to": "float",
+    "expr": "worried",
+    "rim": "rimR"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "15 MOONS",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": []
+  },
+  {
+   "id": "S4",
+   "ch": 0,
+   "size": "medium",
+   "vo": "Your oceans lean toward it.",
+   "dir": "count it",
+   "set": "sealean",
+   "setp": {},
+   "cam": [
+    [
+     0.42,
+     0.55,
+     1.15
+    ],
+    [
+     0.52,
+     0.5,
+     1.2400000000000002
+    ]
+   ],
+   "pip": {
+    "x": 0.46,
+    "pose": "point",
+    "to": "pointUp",
+    "expr": "smug",
+    "rim": "rimL"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "SEAS LEAN",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": [
+    {
+     "clip": "gasp",
+     "at": 0.05,
+     "gain": 0.35
+    }
+   ]
+  },
+  {
+   "id": "S5",
+   "ch": 0,
+   "size": "close",
+   "vo": "You start falling up.",
+   "dir": "forward",
+   "set": "fallup",
+   "setp": {},
+   "cam": [
+    [
+     0.48,
+     0.55,
+     1.2
+    ],
+    [
+     0.5,
+     0.5,
+     1.28
+    ]
+   ],
+   "pip": {
+    "x": 0.52,
+    "pose": "think",
+    "to": "cheer",
+    "expr": "oops",
+    "rim": "rimR"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "FALLING UP",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": []
+  },
+  {
+   "id": "S6",
+   "ch": 0,
+   "size": "insert",
+   "vo": "It tears apart before landing.",
+   "dir": "bigger, slow",
+   "set": "tearing",
+   "setp": {},
+   "cam": [
+    [
+     0.45999999999999996,
+     0.55,
+     1.25
+    ],
+    [
+     0.48000000000000004,
+     0.5,
+     1.12
+    ]
+   ],
+   "pip": {
+    "x": 0.5800000000000001,
+    "pose": "shrug",
+    "to": "wave",
+    "expr": "happy",
+    "rim": "rimL"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "TEARING",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": []
+  },
+  {
+   "id": "S7",
+   "ch": 0,
+   "size": "medium",
+   "vo": "Chunks rain like mountains.",
+   "dir": "stakes",
+   "set": "chunkrain",
+   "setp": {},
+   "cam": [
+    [
+     0.44,
+     0.55,
+     1.3
+    ],
+    [
+     0.52,
+     0.5,
+     1.1600000000000001
+    ]
+   ],
+   "pip": {
+    "x": 0.64,
+    "pose": "crouch",
+    "to": "jump",
+    "expr": "cool",
+    "rim": "rimR"
+   },
+   "props": [],
+   "text": [],
+   "sfx": [
+    {
+     "clip": "sparkle",
+     "at": 0.05,
+     "gain": 0.35
+    }
+   ]
+  },
+  {
+   "id": "S8",
+   "ch": 0,
+   "size": "wide",
+   "vo": "Air cannot stop it.",
+   "dir": "head fake, dry",
+   "set": "atmosphere",
+   "setp": {},
+   "cam": [
+    [
+     0.42,
+     0.55,
+     1.0
+    ],
+    [
+     0.5,
+     0.5,
+     1.2000000000000002
+    ]
+   ],
+   "pip": {
+    "x": 0.28,
+    "pose": "float",
+    "to": "hold",
+    "expr": "dizzy",
+    "rim": "rimL"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "AIR FAILS",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": []
+  },
+  {
+   "id": "S9",
+   "ch": 0,
+   "size": "close",
+   "vo": "Earth falls to meet it.",
+   "dir": "lift",
+   "set": "twoworlds",
+   "setp": {},
+   "cam": [
+    [
+     0.48,
+     0.55,
+     1.05
+    ],
+    [
+     0.48000000000000004,
+     0.5,
+     1.2400000000000002
+    ]
+   ],
+   "pip": {
+    "x": 0.34,
+    "pose": "pointUp",
+    "to": "stand",
+    "expr": "tired",
+    "rim": "rimR"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "TWO WORLDS",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": []
+  },
+  {
+   "id": "S10",
+   "ch": 0,
+   "size": "medium",
+   "vo": "So count the dinosaur killers.",
+   "dir": "payoff",
+   "set": "chicx",
+   "setp": {},
+   "cam": [
+    [
+     0.45999999999999996,
+     0.55,
+     1.1
+    ],
+    [
+     0.52,
+     0.5,
+     1.28
+    ]
+   ],
+   "pip": {
+    "x": 0.4,
+    "pose": "cheer",
+    "to": "front",
+    "expr": "neutral",
+    "rim": "rimL"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "COUNT THEM",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": [
+    {
+     "clip": "drone_hit",
+     "at": 0.05,
+     "gain": 0.35
+    }
+   ]
+  },
+  {
+   "id": "S11",
+   "ch": 0,
+   "size": "medium",
+   "vo": "How many Chicxulubs is that?",
+   "dir": "big number",
+   "set": "guesscards",
+   "setp": {},
+   "cam": [
+    [
+     0.44,
+     0.55,
+     1.15
+    ],
+    [
+     0.5,
+     0.5,
+     1.12
+    ]
+   ],
+   "pip": {
+    "x": 0.46,
+    "pose": "wave",
+    "to": "threeQuarter",
+    "expr": "neutral",
+    "rim": "rimR"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "HOW MANY?",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": []
+  },
+  {
+   "id": "S12",
+   "ch": 0,
+   "size": "close",
+   "vo": "Ten? A million? More?",
+   "dir": "payoff, warm",
+   "set": "guesscards",
+   "setp": {},
+   "cam": [
+    [
+     0.42,
+     0.55,
+     1.2
+    ],
+    [
+     0.48000000000000004,
+     0.5,
+     1.1600000000000001
+    ]
+   ],
+   "pip": {
+    "x": 0.52,
+    "pose": "jump",
+    "to": "point",
+    "expr": "shock",
+    "rim": "rimL"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "MORE?",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": []
+  },
+  {
+   "id": "S13",
+   "ch": 0,
+   "size": "wide",
+   "vo": "Would you watch it fall?",
+   "dir": "careful",
+   "set": "fallhero",
+   "setp": {},
+   "cam": [
+    [
+     0.48,
+     0.55,
+     1.25
+    ],
+    [
+     0.52,
+     0.5,
+     1.2000000000000002
+    ]
+   ],
+   "pip": {
+    "x": 0.5800000000000001,
+    "pose": "hold",
+    "to": "think",
+    "expr": "worried",
+    "rim": "rimR"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "WATCH IT?",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": [
+    {
+     "clip": "land",
+     "at": 0.05,
+     "gain": 0.35
+    }
+   ]
+  },
+  {
+   "id": "S14",
+   "ch": 0,
+   "size": "medium",
+   "vo": "Full story is in the film.",
+   "dir": "pointer, forward",
+   "set": "number162",
+   "setp": {},
+   "cam": [
+    [
+     0.45999999999999996,
+     0.55,
+     1.3
+    ],
+    [
+     0.5,
+     0.5,
+     1.2400000000000002
+    ]
+   ],
+   "pip": {
+    "x": 0.64,
+    "pose": "stand",
+    "to": "shrug",
+    "expr": "smug",
+    "rim": "rimL"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "FULL FILM",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": []
+  }
+ ]
+}
