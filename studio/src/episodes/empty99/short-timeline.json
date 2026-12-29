@@ -1,0 +1,223 @@
+{
+ "slug": "empty99",
+ "title": "WHAT IF EVERY COUNTRY DELETED EMPTY LAND?",
+ "fps": 30,
+ "total": 844,
+ "segments": [
+  {
+   "shot": "S1",
+   "a": 0,
+   "b": 89,
+   "t0": 0,
+   "t1": 89,
+   "line": "Your country deleted ninety nine percent of itself."
+  },
+  {
+   "shot": "S2",
+   "a": 89,
+   "b": 172,
+   "t0": 0,
+   "t1": 83,
+   "line": "Your street stayed. Your farms did not."
+  },
+  {
+   "shot": "S3",
+   "a": 172,
+   "b": 234,
+   "t0": 0,
+   "t1": 62,
+   "line": "Every city fits inside Libya."
+  },
+  {
+   "shot": "S4",
+   "a": 234,
+   "b": 317,
+   "t0": 0,
+   "t1": 83,
+   "line": "Eight billion people. One city continent."
+  },
+  {
+   "shot": "S5",
+   "a": 317,
+   "b": 396,
+   "t0": 0,
+   "t1": 79,
+   "line": "Nobody died. The food clock started."
+  },
+  {
+   "shot": "S6",
+   "a": 396,
+   "b": 458,
+   "t0": 0,
+   "t1": 62,
+   "line": "Half the grain sits in one country."
+  },
+  {
+   "shot": "S7",
+   "a": 458,
+   "b": 506,
+   "t0": 0,
+   "t1": 48,
+   "line": "Water runs out first."
+  },
+  {
+   "shot": "S8",
+   "a": 506,
+   "b": 561,
+   "t0": 0,
+   "t1": 55,
+   "line": "Empty land was never empty."
+  },
+  {
+   "shot": "S9",
+   "a": 561,
+   "b": 614,
+   "t0": 0,
+   "t1": 53,
+   "line": "How many days of food remain?"
+  },
+  {
+   "shot": "S10",
+   "a": 614,
+   "b": 690,
+   "t0": 0,
+   "t1": 76,
+   "line": "Ninety nine percent gone. Count them."
+  },
+  {
+   "shot": "S11",
+   "a": 690,
+   "b": 729,
+   "t0": 0,
+   "t1": 39,
+   "line": "Would your country share?"
+  },
+  {
+   "shot": "S12",
+   "a": 729,
+   "b": 844,
+   "t0": 0,
+   "t1": 115,
+   "line": "Full film: What If Every Country Deleted Empty Land?"
+  }
+ ],
+ "shots": [
+  {
+   "id": "S1",
+   "size": "medium",
+   "key": 55,
+   "len": 89,
+   "first": 0,
+   "line": "Your country deleted ninety nine percent of itself.",
+   "note": "ch0"
+  },
+  {
+   "id": "S2",
+   "size": "close",
+   "key": 51,
+   "len": 83,
+   "first": 89,
+   "line": "Your street stayed. Your farms did not.",
+   "note": "ch0"
+  },
+  {
+   "id": "S3",
+   "size": "wide",
+   "key": 38,
+   "len": 62,
+   "first": 172,
+   "line": "Every city fits inside Libya.",
+   "note": "ch0"
+  },
+  {
+   "id": "S4",
+   "size": "medium",
+   "key": 51,
+   "len": 83,
+   "first": 234,
+   "line": "Eight billion people. One city continent.",
+   "note": "ch0"
+  },
+  {
+   "id": "S5",
+   "size": "close",
+   "key": 49,
+   "len": 79,
+   "first": 317,
+   "line": "Nobody died. The food clock started.",
+   "note": "ch0"
+  },
+  {
+   "id": "S6",
+   "size": "insert",
+   "key": 38,
+   "len": 62,
+   "first": 396,
+   "line": "Half the grain sits in one country.",
+   "note": "ch0"
+  },
+  {
+   "id": "S7",
+   "size": "medium",
+   "key": 30,
+   "len": 48,
+   "first": 458,
+   "line": "Water runs out first.",
+   "note": "ch0"
+  },
+  {
+   "id": "S8",
+   "size": "wide",
+   "key": 34,
+   "len": 55,
+   "first": 506,
+   "line": "Empty land was never empty.",
+   "note": "ch0"
+  },
+  {
+   "id": "S9",
+   "size": "close",
+   "key": 33,
+   "len": 53,
+   "first": 561,
+   "line": "How many days of food remain?",
+   "note": "ch0"
+  },
+  {
+   "id": "S10",
+   "size": "medium",
+   "key": 47,
+   "len": 76,
+   "first": 614,
+   "line": "Ninety nine percent gone. Count them.",
+   "note": "ch0"
+  },
+  {
+   "id": "S11",
+   "size": "medium",
+   "key": 24,
+   "len": 39,
+   "first": 690,
+   "line": "Would your country share?",
+   "note": "ch0"
+  },
+  {
+   "id": "S12",
+   "size": "close",
+   "key": 71,
+   "len": 115,
+   "first": 729,
+   "line": "Full film: What If Every Country Deleted Empty Land?",
+   "note": "ch0"
+  }
+ ],
+ "fx": [],
+ "audio": {
+  "voice": "empty99/short-voice.wav",
+  "sfx": "empty99/short-sfx.wav",
+  "music": "empty99/short-music.wav",
+  "voiceVol": 1,
+  "sfxVol": 1,
+  "musicVol": 1
+ }
+}
