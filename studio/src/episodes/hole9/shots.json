@@ -1,0 +1,6265 @@
+{
+ "slug": "hole9",
+ "id": "Hole9",
+ "title": [
+  "WHAT IF THE SPACE STATION",
+  "GOT A HOLE TONIGHT?"
+ ],
+ "accent": [
+  "HOLE TONIGHT"
+ ],
+ "voice": {
+  "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+  "model": "eleven_multilingual_v2",
+  "settings": {
+   "stability": 0.45,
+   "similarity_boost": 0.8,
+   "style": 0.35,
+   "use_speaker_boost": true,
+   "speed": 1.0
+  }
+ },
+ "short_vo": {
+  "stability": 0.42,
+  "style": 0.4,
+  "speed": 1.03
+ },
+ "short_music": {
+  "mood": "mystery",
+  "energy": 0.8
+ },
+ "mix": {
+  "music_under": 19,
+  "sfx_under": 7,
+  "duck_db": 7
+ },
+ "sets": {
+  "stationhole": "Station hero. far: space stars Earth limb; mid: space station modules solar panels, air jet bursting from hull hole; near: sparks.",
+  "aboardnight": "Aboard night. far: station window stars; mid: dim module interior bunks; near: cables.",
+  "airjet": "Air jet. far: dark module; mid: white air stream jetting through hole toward space; near: dust streaks.",
+  "sonicjet": "Sonic jet. far: space; mid: shock cone air jet from hull; near: speed lines.",
+  "noexplosion": "No explosion. far: calm space; mid: intact station, tiny leak only; near: stars.",
+  "hissclose": "Hiss close. far: dark panel; mid: tiny hole with thin air wisps; near: rivets.",
+  "onequestion": "One question. far: dark; mid: giant question mark over station silhouette; near: sparks.",
+  "holewidth": "Hole width. far: hull panel; mid: calipers measuring glowing hole; near: ruler marks.",
+  "mmdays": "MM days. far: dark; mid: calendar pages with tiny hole icon; near: sparks.",
+  "cmsteal": "CM steal. far: dark; mid: calendar pages tearing away fast; near: paper scraps.",
+  "fisthole": "Fist hole. far: module wall; mid: fist-sized glowing hole air rushing; near: dust.",
+  "guesscards": "Guess cards. far: dark stage; mid: three question cards minute numbers hidden; near: GroundPlane.",
+  "happenedbefore": "Happened before. far: space; mid: station 2018 date badge; near: stars.",
+  "realstation": "Real station. far: Earth; mid: detailed station truss panels; near: stars.",
+  "pressurecreep": "Pressure creep. far: control room dark; mid: pressure gauge needle creeping down graph; near: desk lights.",
+  "crewasleep": "Crew asleep. far: dim module; mid: sleeping bags on wall generic; near: soft lamp.",
+  "notwoken": "Not woken. far: control screens; mid: alarm muted icon over sleeping module; near: desk.",
+  "slowleak": "Slow leak. far: dark; mid: single bubble drifting from tiny hole; near: sparks.",
+  "dockedship": "Docked ship. far: space; mid: capsule docked to station module; near: stars.",
+  "twomm": "Two mm. far: hull; mid: 2mm hole magnified in circle inset; near: rivets.",
+  "matchhead": "Match head. far: dark; mid: match head beside tiny hole scale; near: sparks.",
+  "tapepatch": "Tape patch. far: module; mid: tape strips over small hole; near: tools.",
+  "epoxypatch": "Epoxy patch. far: module; mid: gauze wipe with epoxy blob sealing hole; near: gloves generic.",
+  "pressureheld": "Pressure held. far: control; mid: gauge needle steady green; near: lights.",
+  "nopanic": "No panic. far: module; mid: calm station interior, coffee pouch floating; near: cables.",
+  "hugeinside": "Huge inside. far: long module corridor; mid: endless racks tunnel perspective; near: handrails.",
+  "thousandm3": "Thousand m3. far: dark; mid: giant cube diagram labelled volume around station; near: sparks.",
+  "airtonnes": "Air tonnes. far: dark; mid: balance scale air cloud vs weights; near: GroundPlane.",
+  "airescape": "Air escape. far: module; mid: air particles streaming toward hole; near: dust.",
+  "tinydoor": "Tiny door. far: dark; mid: minuscule glowing door in huge wall; near: floor rim.",
+  "sonicdoor": "Sonic door. far: hull; mid: air jet with Mach rings; near: speed lines.",
+  "jetcompare": "Jet compare. far: sky space split; mid: passenger jet silhouette vs air jet; near: clouds.",
+  "minuscule": "Minuscule. far: vast hull; mid: pinpoint hole glowing; near: panel lines.",
+  "areaflow": "Area flow. far: dark; mid: circle area diagram arrows flowing; near: sparks.",
+  "areaevil": "Area evil. far: dark red glow; mid: growing circle swallowing clock; near: embers.",
+  "widthsquared": "Width squared. far: dark; mid: small square vs huge square width diagram; near: sparks.",
+  "maths2mm": "Maths 2mm. far: chalkboard dark; mid: equations and 2mm circle; near: chalk dust.",
+  "gramssec": "Grams sec. far: dark; mid: kitchen scale with air wisps grams counter; near: GroundPlane.",
+  "half16": "Half 16. far: dark; mid: station air gauge half, calendar 16 days; near: sparks.",
+  "meetings": "Meetings. far: module; mid: table laptops generic meeting; near: chairs.",
+  "orderparts": "Order parts. far: module; mid: cargo box with patch kit arriving; near: straps.",
+  "onecm": "One cm. far: hull; mid: 1cm hole ruler glowing; near: rivets.",
+  "fivewider": "Five wider. far: dark; mid: five small circles into one bigger; near: sparks.",
+  "twentyfive": "Twenty five. far: dark; mid: 25x counter arrows multiplying; near: sparks.",
+  "half15h": "Half 15h. far: dark; mid: clock 15 hours air gauge half; near: sparks.",
+  "searchcalm": "Search calm. far: corridor; mid: flashlight beam scanning panels; near: cables.",
+  "closehatch": "Close hatch. far: module doorway; mid: round hatch wheel turning closed; near: handrail.",
+  "pencilhole": "Pencil hole. far: hull; mid: pencil beside hole same width; near: shavings.",
+  "tencm": "Ten cm. far: hull; mid: 10cm hole air roaring out; near: dust streaks.",
+  "fistwidth": "Fist width. far: module; mid: fist silhouette beside hole scale; near: panel.",
+  "fiveagain": "Five again. far: dark; mid: circles growing fivefold steps; near: sparks.",
+  "fasteragain": "Faster again. far: dark; mid: speedometer needle slamming red; near: sparks.",
+  "from2mm": "From 2mm. far: dark; mid: tiny hole morphing huge timeline; near: sparks.",
+  "hundreds": "Hundreds. far: dark; mid: hundreds of air arrows streaming; near: dust.",
+  "kgsec": "Kg sec. far: dark; mid: heavy scale kilograms counter spinning; near: GroundPlane.",
+  "everysecond": "Every second. far: dark; mid: ticking second hand air jet pulses; near: sparks.",
+  "roarjet": "Roar jet. far: module; mid: violent air jet shaking panels; near: loose straps.",
+  "papersfly": "Papers fly. far: module; mid: papers streaming toward hole; near: paper edges.",
+  "duststream": "Dust stream. far: module; mid: dust river flowing past camera to hole; near: motes.",
+  "clockcollapse": "Clock collapse. far: dark; mid: countdown clock cracking minutes falling; near: debris.",
+  "halfgone": "Half gone. far: dark; mid: station outline half filled air gauge; near: sparks.",
+  "ninemin": "Nine min. far: dark; mid: giant 9 minute countdown ring station centre; near: sparks.",
+  "fistnine": "Fist nine. far: hull; mid: fist hole with 9 ring overlay; near: dust.",
+  "halfatmo": "Half atmo. far: space; mid: station air cloud half dissipated; near: stars.",
+  "thirtycm": "Thirty cm. far: hull; mid: huge 30cm breach air blasting; near: debris.",
+  "onemin": "One min. far: dark red; mid: 1 minute countdown ring alarm; near: embers.",
+  "noheroic": "No heroic. far: corridor; mid: abandoned tools floating, empty module; near: straps.",
+  "runorsuff": "Run or suffocate. far: corridor; mid: hatch doorway light, air streaming; near: handrails.",
+  "halftoolate": "Half too late. far: dark; mid: gauge past red zone clock; near: sparks.",
+  "breathehalf": "Breathe half. far: module; mid: oxygen mask icon pressure gauge low; near: cables.",
+  "realdeadline": "Real deadline. far: dark; mid: deadline line on falling pressure graph; near: sparks.",
+  "nasaclock": "NASA clock. far: control room; mid: mission clock reserve timer; near: screens.",
+  "reservetime": "Reserve time. far: dark; mid: reserve tank timer counting; near: sparks.",
+  "pressurefloor": "Pressure floor. far: dark; mid: falling needle toward floor line; near: sparks.",
+  "mm490": "490 mmHg. far: dark; mid: mercury column gauge 490 mark; near: GroundPlane.",
+  "twothirds": "Two thirds. far: dark; mid: pie two thirds air remaining; near: sparks.",
+  "plansstop": "Plans stop. far: control; mid: checklist pages scattering red X; near: desk.",
+  "brutalrule": "Brutal rule. far: dark; mid: rule card stamped red; near: sparks.",
+  "tenreserve": "Ten reserve. far: dark red; mid: 10 minute reserve ring alarm; near: embers.",
+  "stoplooking": "Stop looking. far: corridor; mid: flashlight dropped floating, hatch ahead; near: cables.",
+  "nearlyfound": "Nearly found. far: panel maze; mid: glowing hole just behind panel edge; near: screws.",
+  "retreatsafe": "Retreat safe. far: module; mid: safe module green light hatch closing; near: handrail.",
+  "climbship": "Climb ship. far: space; mid: capsule hatch open light spilling; near: stars.",
+  "replaceyou": "Replace you. far: space; mid: station silhouette vs single heartbeat line; near: stars.",
+  "firstmove": "First move. far: corridor; mid: hatch wheel highlighted first; near: handrail.",
+  "hatchfast": "Hatch fast. far: doorway; mid: hatch slamming motion blur; near: sparks.",
+  "shrinkleak": "Shrink leak. far: station diagram; mid: modules sealing one by one; near: sparks.",
+  "sacrificemod": "Sacrifice module. far: space; mid: one module dark venting, rest lit; near: stars.",
+  "restair": "Rest air. far: module; mid: calm green air gauge safe side; near: plants.",
+  "stationdoors": "Station doors. far: corridor; mid: row of round hatches receding; near: handrails.",
+  "suborbit": "Sub orbit. far: ocean space split; mid: submarine compartments vs station modules; near: bubbles stars.",
+  "righthatch": "Right hatch. far: doorway green; mid: correct hatch glowing green check; near: handrail.",
+  "survivable": "Survivable. far: module calm; mid: green gauge, sunrise window; near: plants.",
+  "wronghatch": "Wrong hatch. far: doorway red; mid: hatch sealing wrong side alarm; near: sparks.",
+  "trapped": "Trapped. far: small module; mid: sealed hatch, hole jetting behind; near: cables.",
+  "holeclock": "Hole clock. far: module; mid: hole and countdown clock side by side; near: dust.",
+  "findnightmare": "Find nightmare. far: maze modules; mid: labyrinth of station corridors top view; near: sparks.",
+  "mazemodules": "Maze modules. far: space; mid: station modules maze highlighted paths; near: stars.",
+  "cablespanels": "Cables panels. far: wall; mid: dense cables panels equipment racks; near: straps.",
+  "rushbreach": "Rush breach. far: corridor; mid: air wind bending straps toward breach; near: papers.",
+  "windclue": "Wind clue. far: module; mid: ribbon fluttering pointing to hole; near: dust.",
+  "scrapsdrift": "Scraps drift. far: module; mid: scraps drifting in line toward hole; near: motes.",
+  "listenHiss": "Listen hiss. far: panel; mid: sound waves from behind panel, microphone; near: cables.",
+  "gauges": "Gauges. far: control wall; mid: row pressure gauges different readings; near: lights.",
+  "watchnumbers": "Watch numbers. far: screen; mid: pressure numbers graph flattening; near: desk.",
+  "steadies": "Steadies. far: screen green; mid: graph line going flat green; near: lights.",
+  "behindhatch": "Behind hatch. far: hatch; mid: air wisps seeping around sealed hatch; near: wheel.",
+  "patchtime": "Patch time. far: module; mid: patch kit and countdown clock; near: tools.",
+  "tapeworked": "Tape worked. far: hull; mid: tape patch holding, calm gauge; near: rivets.",
+  "kapton": "Kapton. far: module; mid: gold tape roll and gauze; near: tools.",
+  "firstaid": "First aid. far: module; mid: first aid kit beside sealed hole; near: straps.",
+  "fistpatch": "Fist patch. far: hull; mid: tape failing over fist hole; near: dust.",
+  "tapeconfetti": "Tape confetti. far: module; mid: tape shreds flying to hole; near: paper bits.",
+  "rigidplate": "Rigid plate. far: hull; mid: metal plate bolted over breach; near: bolts.",
+  "tonnesforce": "Tonnes force. far: dark; mid: plate bending under pressure arrows; near: sparks.",
+  "patchoutward": "Patch outward. far: hull outside; mid: patch bulging outward into space; near: stars.",
+  "suckthrough": "Suck through. far: hull; mid: flexible sheet sucking through hole; near: dust.",
+  "isolateit": "Isolate it. far: station diagram; mid: leaking module highlighted sealed off; near: sparks.",
+  "abandonmod": "Abandon module. far: space; mid: dark module sealed, rest lit; near: stars.",
+  "emptyroom": "Empty room. far: module interior; mid: empty room air gone frost forming; near: cables.",
+  "whosurvives": "Who survives. far: dark; mid: station with question ring; near: sparks.",
+  "hatchfirst": "Hatch first. far: corridor; mid: hatch closing before search tools; near: handrail.",
+  "notheroic": "Not heroic. far: corridor; mid: heroic cape icon crossed out, hatch ahead; near: sparks.",
+  "widthdecides": "Width decides. far: dark; mid: hole sizes ladder days to minutes; near: sparks.",
+  "interview": "Interview. far: module; mid: microphone and calm station window; near: cables.",
+  "longday": "Long day. far: window; mid: Earth sunrises cycling fast clock; near: frame.",
+  "franticnine": "Frantic nine. far: corridor red; mid: papers flying hatch countdown 9; near: straps.",
+  "alreadyover": "Already over. far: space; mid: vented station silent frost; near: stars.",
+  "samestation": "Same station. far: space; mid: same station three hole sizes insets; near: stars.",
+  "onlyhole": "Only hole. far: hull; mid: single hole spotlight rest dark; near: rivets.",
+  "squaredtrap": "Squared trap. far: dark; mid: square trap diagram width squared; near: sparks.",
+  "smallnumbers": "Small numbers. far: dark; mid: tiny numbers casting huge shadows; near: GroundPlane.",
+  "earthstop": "Earth stop. far: space; mid: Earth rotation arrows halting; near: stars.",
+  "onesecond": "One second. far: dark; mid: single second tick giant clock; near: sparks.",
+  "loosemove": "Loose move. far: street; mid: loose objects sliding forward suddenly; near: pavement.",
+  "checkdoors": "Check doors. far: home hallway; mid: doors closing calmly; near: frame.",
+  "hatchheroes": "Hatch heroes. far: corridor; mid: hatch with hero light rays; near: handrail.",
+  "tapegauze": "Tape gauze. far: module; mid: tape and gauze hero spotlight; near: tools.",
+  "realnumber": "Real number. far: dark; mid: number counter settling; near: sparks.",
+  "ninemin2": "Nine min 2. far: dark; mid: 9 minute ring station centre variant; near: sparks.",
+  "halfgone2": "Half gone 2. far: space; mid: air cloud half dissipated variant; near: stars.",
+  "gavedays": "Gave days. far: calendar; mid: days pages calm station icon; near: sparks.",
+  "sizestory": "Size story. far: dark; mid: hole ladder final diagram; near: sparks.",
+  "mindhiss": "Mind hiss. far: station window dawn; mid: calm station Earth sunrise; near: frame."
+ },
+ "props": {
+  "station": "Space station prop, modules panels, dark outline. p.label shown if given.",
+  "hole": "Glowing hole prop with air wisps, dark outline.",
+  "clock": "Countdown clock prop, gold ring, dark outline. p.n shown.",
+  "tape": "Tape roll prop, gold, dark outline.",
+  "hatch": "Round hatch prop with wheel, dark outline.",
+  "gauge": "Pressure gauge prop, needle, dark outline. p.n shown."
+ },
+ "sfx_new": {},
+ "chapters": [
+  {
+   "n": 0,
+   "title": "THE HISS",
+   "sub": "",
+   "music": {
+    "mood": "mystery",
+    "energy": 0.7
+   },
+   "vo": {
+    "stability": 0.45,
+    "style": 0.35,
+    "speed": 0.98
+   },
+   "bed": {
+    "clip": "room_tone",
+    "gain": 0.05
+   }
+  },
+  {
+   "n": 1,
+   "title": "REAL HOLE",
+   "sub": "",
+   "music": {
+    "mood": "quiet",
+    "energy": 0.5
+   },
+   "vo": {
+    "stability": 0.45,
+    "style": 0.35,
+    "speed": 0.98
+   },
+   "bed": {
+    "clip": "room_tone",
+    "gain": 0.05
+   }
+  },
+  {
+   "n": 2,
+   "title": "THE MATHS",
+   "sub": "",
+   "music": {
+    "mood": "wonder",
+    "energy": 0.6
+   },
+   "vo": {
+    "stability": 0.48,
+    "style": 0.32,
+    "speed": 0.96
+   },
+   "bed": {
+    "clip": "room_tone",
+    "gain": 0.05
+   }
+  },
+  {
+   "n": 3,
+   "title": "PENCIL HOLE",
+   "sub": "",
+   "music": {
+    "mood": "mystery",
+    "energy": 0.6
+   },
+   "vo": {
+    "stability": 0.45,
+    "style": 0.35,
+    "speed": 0.98
+   },
+   "bed": {
+    "clip": "room_tone",
+    "gain": 0.05
+   }
+  },
+  {
+   "n": 4,
+   "title": "FIST HOLE",
+   "sub": "",
+   "music": {
+    "mood": "tense",
+    "energy": 0.6
+   },
+   "vo": {
+    "stability": 0.4,
+    "style": 0.4,
+    "speed": 1.02
+   },
+   "bed": {
+    "clip": "room_tone",
+    "gain": 0.05
+   }
+  },
+  {
+   "n": 5,
+   "title": "NINE MINUTES",
+   "sub": "",
+   "music": {
+    "mood": "tense",
+    "energy": 0.7
+   },
+   "vo": {
+    "stability": 0.4,
+    "style": 0.4,
+    "speed": 1.02
+   },
+   "bed": {
+    "clip": "room_tone",
+    "gain": 0.05
+   }
+  },
+  {
+   "n": 6,
+   "title": "RESERVE TIME",
+   "sub": "",
+   "music": {
+    "mood": "quiet",
+    "energy": 0.5
+   },
+   "vo": {
+    "stability": 0.45,
+    "style": 0.35,
+    "speed": 0.98
+   },
+   "bed": {
+    "clip": "room_tone",
+    "gain": 0.05
+   }
+  },
+  {
+   "n": 7,
+   "title": "HATCHES",
+   "sub": "",
+   "music": {
+    "mood": "wonder",
+    "energy": 0.6
+   },
+   "vo": {
+    "stability": 0.48,
+    "style": 0.32,
+    "speed": 0.96
+   },
+   "bed": {
+    "clip": "room_tone",
+    "gain": 0.05
+   }
+  },
+  {
+   "n": 8,
+   "title": "FIND IT",
+   "sub": "",
+   "music": {
+    "mood": "quiet",
+    "energy": 0.5
+   },
+   "vo": {
+    "stability": 0.45,
+    "style": 0.35,
+    "speed": 0.98
+   },
+   "bed": {
+    "clip": "room_tone",
+    "gain": 0.05
+   }
+  },
+  {
+   "n": 9,
+   "title": "THE PATCH",
+   "sub": "",
+   "music": {
+    "mood": "mystery",
+    "energy": 0.6
+   },
+   "vo": {
+    "stability": 0.45,
+    "style": 0.35,
+    "speed": 0.98
+   },
+   "bed": {
+    "clip": "room_tone",
+    "gain": 0.05
+   }
+  },
+  {
+   "n": 10,
+   "title": "VERDICT",
+   "sub": "",
+   "music": {
+    "mood": "quiet",
+    "energy": 0.5
+   },
+   "vo": {
+    "stability": 0.45,
+    "style": 0.35,
+    "speed": 0.98
+   },
+   "bed": {
+    "clip": "room_tone",
+    "gain": 0.05
+   }
+  },
+  {
+   "n": 11,
+   "title": "ENDING",
+   "sub": "",
+   "music": {
+    "mood": "quiet",
+    "energy": 0.5
+   },
+   "vo": {
+    "stability": 0.45,
+    "style": 0.35,
+    "speed": 0.98
+   },
+   "bed": {
+    "clip": "room_tone",
+    "gain": 0.05
+   }
+  }
+ ],
+ "film": [
+  {
+   "id": "S1",
+   "ch": 0,
+   "size": "medium",
+   "vo": "A hole just opened in the space station.",
+   "dir": "big, direct",
+   "set": "stationhole",
+   "setp": {},
+   "cam": [
+    [
+     0.48,
+     0.55,
+     1.0
+    ],
+    [
+     0.52,
+     0.5,
+     1.12
+    ]
+   ],
+   "pip": {
+    "x": 0.28,
+    "pose": "stand",
+    "to": "shrug",
+    "expr": "neutral",
+    "rim": "rimR"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "A HOLE!",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": [
+    {
+     "clip": "title_boom",
+     "at": 0.05,
+     "gain": 0.35
+    }
+   ]
+  },
+  {
+   "id": "S2",
+   "ch": 0,
+   "size": "close",
+   "vo": "Tonight. While you are aboard.",
+   "dir": "payoff, clear",
+   "set": "aboardnight",
+   "setp": {},
+   "cam": [
+    [
+     0.45999999999999996,
+     0.55,
+     1.05
+    ],
+    [
+     0.5,
+     0.5,
+     1.1600000000000001
+    ]
+   ],
+   "pip": {
+    "x": 0.34,
+    "pose": "front",
+    "to": "crouch",
+    "expr": "shock",
+    "rim": "rimL"
+   },
+   "props": [],
+   "text": [],
+   "sfx": []
+  },
+  {
+   "id": "S3",
+   "ch": 0,
+   "size": "wide",
+   "vo": "Your air is leaving right now.",
+   "dir": "count it",
+   "set": "airjet",
+   "setp": {},
+   "cam": [
+    [
+     0.44,
+     0.55,
+     1.1
+    ],
+    [
+     0.48000000000000004,
+     0.5,
+     1.2000000000000002
+    ]
+   ],
+   "pip": {
+    "x": 0.4,
+    "pose": "threeQuarter",
+    "to": "float",
+    "expr": "worried",
+    "rim": "rimR"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "AIR LEAVING",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": []
+  },
+  {
+   "id": "S4",
+   "ch": 0,
+   "size": "medium",
+   "vo": "At the speed of sound.",
+   "dir": "stakes, low",
+   "set": "sonicjet",
+   "setp": {},
+   "cam": [
+    [
+     0.42,
+     0.55,
+     1.15
+    ],
+    [
+     0.52,
+     0.5,
+     1.2400000000000002
+    ]
+   ],
+   "pip": {
+    "x": 0.46,
+    "pose": "point",
+    "to": "pointUp",
+    "expr": "smug",
+    "rim": "rimL"
+   },
+   "props": [],
+   "text": [],
+   "sfx": [
+    {
+     "clip": "gasp",
+     "at": 0.05,
+     "gain": 0.35
+    }
+   ]
+  },
+  {
+   "id": "S5",
+   "ch": 0,
+   "size": "close",
+   "vo": "No explosion. No dramatic fireball.",
+   "dir": "explain, calm",
+   "set": "noexplosion",
+   "setp": {},
+   "cam": [
+    [
+     0.48,
+     0.55,
+     1.2
+    ],
+    [
+     0.5,
+     0.5,
+     1.28
+    ]
+   ],
+   "pip": {
+    "x": 0.52,
+    "pose": "think",
+    "to": "cheer",
+    "expr": "oops",
+    "rim": "rimR"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "NO BOOM",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": []
+  },
+  {
+   "id": "S6",
+   "ch": 0,
+   "size": "insert",
+   "vo": "Just a hiss you might miss.",
+   "dir": "punchy",
+   "set": "hissclose",
+   "setp": {},
+   "cam": [
+    [
+     0.45999999999999996,
+     0.55,
+     1.25
+    ],
+    [
+     0.48000000000000004,
+     0.5,
+     1.12
+    ]
+   ],
+   "pip": {
+    "x": 0.5800000000000001,
+    "pose": "shrug",
+    "to": "wave",
+    "expr": "happy",
+    "rim": "rimL"
+   },
+   "props": [],
+   "text": [],
+   "sfx": []
+  },
+  {
+   "id": "S7",
+   "ch": 0,
+   "size": "medium",
+   "vo": "And one question decides everything.",
+   "dir": "head fake, lift",
+   "set": "onequestion",
+   "setp": {},
+   "cam": [
+    [
+     0.44,
+     0.55,
+     1.3
+    ],
+    [
+     0.52,
+     0.5,
+     1.1600000000000001
+    ]
+   ],
+   "pip": {
+    "x": 0.64,
+    "pose": "crouch",
+    "to": "jump",
+    "expr": "cool",
+    "rim": "rimR"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "ONE QUESTION",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": [
+    {
+     "clip": "sparkle",
+     "at": 0.05,
+     "gain": 0.35
+    }
+   ]
+  },
+  {
+   "id": "S8",
+   "ch": 0,
+   "size": "wide",
+   "vo": "How wide is the hole?",
+   "dir": "quiet",
+   "set": "holewidth",
+   "setp": {},
+   "cam": [
+    [
+     0.42,
+     0.55,
+     1.0
+    ],
+    [
+     0.5,
+     0.5,
+     1.2000000000000002
+    ]
+   ],
+   "pip": {
+    "x": 0.28,
+    "pose": "float",
+    "to": "hold",
+    "expr": "dizzy",
+    "rim": "rimL"
+   },
+   "props": [],
+   "text": [],
+   "sfx": []
+  },
+  {
+   "id": "S9",
+   "ch": 0,
+   "size": "close",
+   "vo": "Millimetres buy you days.",
+   "dir": "big question, direct",
+   "set": "mmdays",
+   "setp": {},
+   "cam": [
+    [
+     0.48,
+     0.55,
+     1.05
+    ],
+    [
+     0.48000000000000004,
+     0.5,
+     1.2400000000000002
+    ]
+   ],
+   "pip": {
+    "x": 0.34,
+    "pose": "pointUp",
+    "to": "stand",
+    "expr": "tired",
+    "rim": "rimR"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "DAYS?",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": []
+  },
+  {
+   "id": "S10",
+   "ch": 0,
+   "size": "medium",
+   "vo": "Centimetres steal those days back.",
+   "dir": "payoff, slow",
+   "set": "cmsteal",
+   "setp": {},
+   "cam": [
+    [
+     0.45999999999999996,
+     0.55,
+     1.1
+    ],
+    [
+     0.52,
+     0.5,
+     1.28
+    ]
+   ],
+   "pip": {
+    "x": 0.4,
+    "pose": "cheer",
+    "to": "front",
+    "expr": "neutral",
+    "rim": "rimL"
+   },
+   "props": [],
+   "text": [],
+   "sfx": [
+    {
+     "clip": "drone_hit",
+     "at": 0.05,
+     "gain": 0.35
+    }
+   ]
+  },
+  {
+   "id": "S11",
+   "ch": 0,
+   "size": "medium",
+   "vo": "A fist sized hole? Minutes.",
+   "dir": "forward",
+   "set": "fisthole",
+   "setp": {},
+   "cam": [
+    [
+     0.44,
+     0.55,
+     1.15
+    ],
+    [
+     0.5,
+     0.5,
+     1.12
+    ]
+   ],
+   "pip": {
+    "x": 0.46,
+    "pose": "wave",
+    "to": "threeQuarter",
+    "expr": "neutral",
+    "rim": "rimR"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "MINUTES?",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": []
+  },
+  {
+   "id": "S12",
+   "ch": 0,
+   "size": "close",
+   "vo": "So how many minutes have you got?",
+   "dir": "three beats",
+   "set": "guesscards",
+   "setp": {},
+   "cam": [
+    [
+     0.42,
+     0.55,
+     1.2
+    ],
+    [
+     0.48000000000000004,
+     0.5,
+     1.1600000000000001
+    ]
+   ],
+   "pip": {
+    "x": 0.52,
+    "pose": "jump",
+    "to": "point",
+    "expr": "shock",
+    "rim": "rimL"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "HOW MANY?",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": []
+  },
+  {
+   "id": "S13",
+   "ch": 1,
+   "size": "wide",
+   "vo": "This has actually happened before.",
+   "dir": "big, direct",
+   "set": "happenedbefore",
+   "setp": {},
+   "cam": [
+    [
+     0.48,
+     0.55,
+     1.25
+    ],
+    [
+     0.52,
+     0.5,
+     1.2000000000000002
+    ]
+   ],
+   "pip": {
+    "x": 0.5800000000000001,
+    "pose": "hold",
+    "to": "think",
+    "expr": "worried",
+    "rim": "rimR"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "IT HAPPENED",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": [
+    {
+     "clip": "land",
+     "at": 0.05,
+     "gain": 0.35
+    }
+   ]
+  },
+  {
+   "id": "S14",
+   "ch": 1,
+   "size": "medium",
+   "vo": "August twenty eighteen. Real station.",
+   "dir": "payoff, clear",
+   "set": "realstation",
+   "setp": {},
+   "cam": [
+    [
+     0.45999999999999996,
+     0.55,
+     1.3
+    ],
+    [
+     0.5,
+     0.5,
+     1.2400000000000002
+    ]
+   ],
+   "pip": {
+    "x": 0.64,
+    "pose": "stand",
+    "to": "shrug",
+    "expr": "smug",
+    "rim": "rimL"
+   },
+   "props": [],
+   "text": [],
+   "sfx": []
+  },
+  {
+   "id": "S15",
+   "ch": 1,
+   "size": "close",
+   "vo": "Controllers watched pressure creep down.",
+   "dir": "count it",
+   "set": "pressurecreep",
+   "setp": {},
+   "cam": [
+    [
+     0.44,
+     0.55,
+     1.0
+    ],
+    [
+     0.48000000000000004,
+     0.5,
+     1.28
+    ]
+   ],
+   "pip": {
+    "x": 0.28,
+    "pose": "front",
+    "to": "crouch",
+    "expr": "oops",
+    "rim": "rimR"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "PRESSURE DOWN",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": []
+  },
+  {
+   "id": "S16",
+   "ch": 1,
+   "size": "insert",
+   "vo": "The crew was asleep at the time.",
+   "dir": "stakes, low",
+   "set": "crewasleep",
+   "setp": {},
+   "cam": [
+    [
+     0.42,
+     0.55,
+     1.05
+    ],
+    [
+     0.52,
+     0.5,
+     1.12
+    ]
+   ],
+   "pip": {
+    "x": 0.34,
+    "pose": "threeQuarter",
+    "to": "float",
+    "expr": "happy",
+    "rim": "rimL"
+   },
+   "props": [],
+   "text": [],
+   "sfx": [
+    {
+     "clip": "buzzer",
+     "at": 0.05,
+     "gain": 0.35
+    }
+   ]
+  },
+  {
+   "id": "S17",
+   "ch": 1,
+   "size": "medium",
+   "vo": "Ground did not even wake them.",
+   "dir": "explain, calm",
+   "set": "notwoken",
+   "setp": {},
+   "cam": [
+    [
+     0.48,
+     0.55,
+     1.1
+    ],
+    [
+     0.5,
+     0.5,
+     1.1600000000000001
+    ]
+   ],
+   "pip": {
+    "x": 0.4,
+    "pose": "point",
+    "to": "pointUp",
+    "expr": "cool",
+    "rim": "rimR"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "NOT WOKEN",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": []
+  },
+  {
+   "id": "S18",
+   "ch": 1,
+   "size": "wide",
+   "vo": "That is how slow it was.",
+   "dir": "punchy",
+   "set": "slowleak",
+   "setp": {},
+   "cam": [
+    [
+     0.45999999999999996,
+     0.55,
+     1.15
+    ],
+    [
+     0.48000000000000004,
+     0.5,
+     1.2000000000000002
+    ]
+   ],
+   "pip": {
+    "x": 0.46,
+    "pose": "think",
+    "to": "cheer",
+    "expr": "dizzy",
+    "rim": "rimL"
+   },
+   "props": [],
+   "text": [],
+   "sfx": []
+  },
+  {
+   "id": "S19",
+   "ch": 1,
+   "size": "close",
+   "vo": "They traced it to a docked ship.",
+   "dir": "head fake, lift",
+   "set": "dockedship",
+   "setp": {},
+   "cam": [
+    [
+     0.44,
+     0.55,
+     1.2
+    ],
+    [
+     0.52,
+     0.5,
+     1.2400000000000002
+    ]
+   ],
+   "pip": {
+    "x": 0.52,
+    "pose": "shrug",
+    "to": "wave",
+    "expr": "tired",
+    "rim": "rimR"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "DOCKED SHIP",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": [
+    {
+     "clip": "ding",
+     "at": 0.05,
+     "gain": 0.35
+    }
+   ]
+  },
+  {
+   "id": "S20",
+   "ch": 1,
+   "size": "medium",
+   "vo": "A hole two millimetres across.",
+   "dir": "quiet",
+   "set": "twomm",
+   "setp": {},
+   "cam": [
+    [
+     0.42,
+     0.55,
+     1.25
+    ],
+    [
+     0.5,
+     0.5,
+     1.28
+    ]
+   ],
+   "pip": {
+    "x": 0.5800000000000001,
+    "pose": "crouch",
+    "to": "jump",
+    "expr": "neutral",
+    "rim": "rimL"
+   },
+   "props": [],
+   "text": [],
+   "sfx": []
+  },
+  {
+   "id": "S21",
+   "ch": 1,
+   "size": "medium",
+   "vo": "Smaller than a match head.",
+   "dir": "big question, direct",
+   "set": "matchhead",
+   "setp": {},
+   "cam": [
+    [
+     0.48,
+     0.55,
+     1.3
+    ],
+    [
+     0.48000000000000004,
+     0.5,
+     1.12
+    ]
+   ],
+   "pip": {
+    "x": 0.64,
+    "pose": "float",
+    "to": "hold",
+    "expr": "neutral",
+    "rim": "rimR"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "TINY",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": []
+  },
+  {
+   "id": "S22",
+   "ch": 1,
+   "size": "close",
+   "vo": "Tape slowed the leak first.",
+   "dir": "payoff, slow",
+   "set": "tapepatch",
+   "setp": {},
+   "cam": [
+    [
+     0.45999999999999996,
+     0.55,
+     1.0
+    ],
+    [
+     0.52,
+     0.5,
+     1.1600000000000001
+    ]
+   ],
+   "pip": {
+    "x": 0.28,
+    "pose": "pointUp",
+    "to": "stand",
+    "expr": "shock",
+    "rim": "rimL"
+   },
+   "props": [],
+   "text": [],
+   "sfx": [
+    {
+     "clip": "crack",
+     "at": 0.05,
+     "gain": 0.35
+    }
+   ]
+  },
+  {
+   "id": "S23",
+   "ch": 1,
+   "size": "wide",
+   "vo": "Then epoxy on a gauze wipe.",
+   "dir": "forward",
+   "set": "epoxypatch",
+   "setp": {},
+   "cam": [
+    [
+     0.44,
+     0.55,
+     1.05
+    ],
+    [
+     0.5,
+     0.5,
+     1.2000000000000002
+    ]
+   ],
+   "pip": {
+    "x": 0.34,
+    "pose": "cheer",
+    "to": "front",
+    "expr": "worried",
+    "rim": "rimR"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "EPOXY PATCH",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": []
+  },
+  {
+   "id": "S24",
+   "ch": 1,
+   "size": "medium",
+   "vo": "Pressure held. Crew carried on.",
+   "dir": "three beats",
+   "set": "pressureheld",
+   "setp": {},
+   "cam": [
+    [
+     0.42,
+     0.55,
+     1.1
+    ],
+    [
+     0.48000000000000004,
+     0.5,
+     1.2400000000000002
+    ]
+   ],
+   "pip": {
+    "x": 0.4,
+    "pose": "wave",
+    "to": "threeQuarter",
+    "expr": "smug",
+    "rim": "rimL"
+   },
+   "props": [],
+   "text": [],
+   "sfx": []
+  },
+  {
+   "id": "S25",
+   "ch": 2,
+   "size": "close",
+   "vo": "So why was nobody panicking?",
+   "dir": "big, direct",
+   "set": "nopanic",
+   "setp": {},
+   "cam": [
+    [
+     0.48,
+     0.55,
+     1.15
+    ],
+    [
+     0.52,
+     0.5,
+     1.28
+    ]
+   ],
+   "pip": {
+    "x": 0.46,
+    "pose": "jump",
+    "to": "point",
+    "expr": "oops",
+    "rim": "rimR"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "WHY CALM?",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": [
+    {
+     "clip": "counter_tick",
+     "at": 0.05,
+     "gain": 0.35
+    }
+   ]
+  },
+  {
+   "id": "S26",
+   "ch": 2,
+   "size": "insert",
+   "vo": "Because the station is enormous inside.",
+   "dir": "payoff, clear",
+   "set": "hugeinside",
+   "setp": {},
+   "cam": [
+    [
+     0.45999999999999996,
+     0.55,
+     1.2
+    ],
+    [
+     0.5,
+     0.5,
+     1.12
+    ]
+   ],
+   "pip": {
+    "x": 0.52,
+    "pose": "hold",
+    "to": "think",
+    "expr": "happy",
+    "rim": "rimL"
+   },
+   "props": [],
+   "text": [],
+   "sfx": []
+  },
+  {
+   "id": "S27",
+   "ch": 2,
+   "size": "medium",
+   "vo": "About a thousand cubic metres of air.",
+   "dir": "count it",
+   "set": "thousandm3",
+   "setp": {},
+   "cam": [
+    [
+     0.44,
+     0.55,
+     1.25
+    ],
+    [
+     0.48000000000000004,
+     0.5,
+     1.1600000000000001
+    ]
+   ],
+   "pip": {
+    "x": 0.5800000000000001,
+    "pose": "stand",
+    "to": "shrug",
+    "expr": "cool",
+    "rim": "rimR"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "1,000 M3",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": []
+  },
+  {
+   "id": "S28",
+   "ch": 2,
+   "size": "wide",
+   "vo": "Roughly one point two tonnes.",
+   "dir": "stakes, low",
+   "set": "airtonnes",
+   "setp": {},
+   "cam": [
+    [
+     0.42,
+     0.55,
+     1.3
+    ],
+    [
+     0.52,
+     0.5,
+     1.2000000000000002
+    ]
+   ],
+   "pip": {
+    "x": 0.64,
+    "pose": "front",
+    "to": "crouch",
+    "expr": "dizzy",
+    "rim": "rimL"
+   },
+   "props": [],
+   "text": [],
+   "sfx": [
+    {
+     "clip": "switch_off",
+     "at": 0.05,
+     "gain": 0.35
+    }
+   ]
+  },
+  {
+   "id": "S29",
+   "ch": 2,
+   "size": "close",
+   "vo": "All of it trying to escape.",
+   "dir": "explain, calm",
+   "set": "airescape",
+   "setp": {},
+   "cam": [
+    [
+     0.48,
+     0.55,
+     1.0
+    ],
+    [
+     0.5,
+     0.5,
+     1.2400000000000002
+    ]
+   ],
+   "pip": {
+    "x": 0.28,
+    "pose": "threeQuarter",
+    "to": "float",
+    "expr": "tired",
+    "rim": "rimR"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "ESCAPING",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": []
+  },
+  {
+   "id": "S30",
+   "ch": 2,
+   "size": "medium",
+   "vo": "Through one tiny doorway.",
+   "dir": "punchy",
+   "set": "tinydoor",
+   "setp": {},
+   "cam": [
+    [
+     0.45999999999999996,
+     0.55,
+     1.05
+    ],
+    [
+     0.48000000000000004,
+     0.5,
+     1.28
+    ]
+   ],
+   "pip": {
+    "x": 0.34,
+    "pose": "point",
+    "to": "pointUp",
+    "expr": "neutral",
+    "rim": "rimL"
+   },
+   "props": [],
+   "text": [],
+   "sfx": []
+  },
+  {
+   "id": "S31",
+   "ch": 2,
+   "size": "medium",
+   "vo": "Air exits at sonic speed.",
+   "dir": "head fake, lift",
+   "set": "sonicdoor",
+   "setp": {},
+   "cam": [
+    [
+     0.44,
+     0.55,
+     1.1
+    ],
+    [
+     0.52,
+     0.5,
+     1.12
+    ]
+   ],
+   "pip": {
+    "x": 0.4,
+    "pose": "think",
+    "to": "cheer",
+    "expr": "neutral",
+    "rim": "rimR"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "SONIC",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": [
+    {
+     "clip": "rewind",
+     "at": 0.05,
+     "gain": 0.35
+    }
+   ]
+  },
+  {
+   "id": "S32",
+   "ch": 2,
+   "size": "close",
+   "vo": "Faster than a passenger jet cruises.",
+   "dir": "quiet",
+   "set": "jetcompare",
+   "setp": {},
+   "cam": [
+    [
+     0.42,
+     0.55,
+     1.15
+    ],
+    [
+     0.5,
+     0.5,
+     1.1600000000000001
+    ]
+   ],
+   "pip": {
+    "x": 0.46,
+    "pose": "shrug",
+    "to": "wave",
+    "expr": "shock",
+    "rim": "rimL"
+   },
+   "props": [],
+   "text": [],
+   "sfx": []
+  },
+  {
+   "id": "S33",
+   "ch": 2,
+   "size": "wide",
+   "vo": "But the doorway is minuscule.",
+   "dir": "big question, direct",
+   "set": "minuscule",
+   "setp": {},
+   "cam": [
+    [
+     0.48,
+     0.55,
+     1.2
+    ],
+    [
+     0.48000000000000004,
+     0.5,
+     1.2000000000000002
+    ]
+   ],
+   "pip": {
+    "x": 0.52,
+    "pose": "crouch",
+    "to": "jump",
+    "expr": "worried",
+    "rim": "rimR"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "MINUSCULE",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": []
+  },
+  {
+   "id": "S34",
+   "ch": 2,
+   "size": "medium",
+   "vo": "Flow depends on hole area.",
+   "dir": "payoff, slow",
+   "set": "areaflow",
+   "setp": {},
+   "cam": [
+    [
+     0.45999999999999996,
+     0.55,
+     1.25
+    ],
+    [
+     0.52,
+     0.5,
+     1.2400000000000002
+    ]
+   ],
+   "pip": {
+    "x": 0.5800000000000001,
+    "pose": "float",
+    "to": "hold",
+    "expr": "smug",
+    "rim": "rimL"
+   },
+   "props": [],
+   "text": [],
+   "sfx": [
+    {
+     "clip": "pop",
+     "at": 0.05,
+     "gain": 0.35
+    }
+   ]
+  },
+  {
+   "id": "S35",
+   "ch": 2,
+   "size": "close",
+   "vo": "Area is where it turns evil.",
+   "dir": "forward",
+   "set": "areaevil",
+   "setp": {},
+   "cam": [
+    [
+     0.44,
+     0.55,
+     1.3
+    ],
+    [
+     0.5,
+     0.5,
+     1.28
+    ]
+   ],
+   "pip": {
+    "x": 0.64,
+    "pose": "pointUp",
+    "to": "stand",
+    "expr": "oops",
+    "rim": "rimR"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "AREA!",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": []
+  },
+  {
+   "id": "S36",
+   "ch": 2,
+   "size": "insert",
+   "vo": "Width counts twice. Squared.",
+   "dir": "three beats",
+   "set": "widthsquared",
+   "setp": {},
+   "cam": [
+    [
+     0.42,
+     0.55,
+     1.0
+    ],
+    [
+     0.48000000000000004,
+     0.5,
+     1.12
+    ]
+   ],
+   "pip": {
+    "x": 0.28,
+    "pose": "cheer",
+    "to": "front",
+    "expr": "happy",
+    "rim": "rimL"
+   },
+   "props": [],
+   "text": [],
+   "sfx": []
+  },
+  {
+   "id": "S37",
+   "ch": 3,
+   "size": "medium",
+   "vo": "Do the maths for two millimetres.",
+   "dir": "big, direct",
+   "set": "maths2mm",
+   "setp": {},
+   "cam": [
+    [
+     0.48,
+     0.55,
+     1.05
+    ],
+    [
+     0.52,
+     0.5,
+     1.1600000000000001
+    ]
+   ],
+   "pip": {
+    "x": 0.34,
+    "pose": "wave",
+    "to": "threeQuarter",
+    "expr": "cool",
+    "rim": "rimR"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "2 MM",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": [
+    {
+     "clip": "fall_whoosh",
+     "at": 0.05,
+     "gain": 0.35
+    }
+   ]
+  },
+  {
+   "id": "S38",
+   "ch": 3,
+   "size": "wide",
+   "vo": "Air leaves at grams per second.",
+   "dir": "payoff, clear",
+   "set": "gramssec",
+   "setp": {},
+   "cam": [
+    [
+     0.45999999999999996,
+     0.55,
+     1.1
+    ],
+    [
+     0.5,
+     0.5,
+     1.2000000000000002
+    ]
+   ],
+   "pip": {
+    "x": 0.4,
+    "pose": "jump",
+    "to": "point",
+    "expr": "dizzy",
+    "rim": "rimL"
+   },
+   "props": [],
+   "text": [],
+   "sfx": []
+  },
+  {
+   "id": "S39",
+   "ch": 3,
+   "size": "close",
+   "vo": "Half the station air? Sixteen days.",
+   "dir": "count it",
+   "set": "half16",
+   "setp": {},
+   "cam": [
+    [
+     0.44,
+     0.55,
+     1.15
+    ],
+    [
+     0.48000000000000004,
+     0.5,
+     1.2400000000000002
+    ]
+   ],
+   "pip": {
+    "x": 0.46,
+    "pose": "hold",
+    "to": "think",
+    "expr": "tired",
+    "rim": "rimR"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "16 DAYS",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": []
+  },
+  {
+   "id": "S40",
+   "ch": 3,
+   "size": "medium",
+   "vo": "You could hold meetings about it.",
+   "dir": "stakes, low",
+   "set": "meetings",
+   "setp": {},
+   "cam": [
+    [
+     0.42,
+     0.55,
+     1.2
+    ],
+    [
+     0.52,
+     0.5,
+     1.28
+    ]
+   ],
+   "pip": {
+    "x": 0.52,
+    "pose": "stand",
+    "to": "shrug",
+    "expr": "neutral",
+    "rim": "rimL"
+   },
+   "props": [],
+   "text": [],
+   "sfx": [
+    {
+     "clip": "clock_back",
+     "at": 0.05,
+     "gain": 0.35
+    }
+   ]
+  },
+  {
+   "id": "S41",
+   "ch": 3,
+   "size": "medium",
+   "vo": "Order parts. Sleep. Argue. Patch.",
+   "dir": "explain, calm",
+   "set": "orderparts",
+   "setp": {},
+   "cam": [
+    [
+     0.48,
+     0.55,
+     1.25
+    ],
+    [
+     0.5,
+     0.5,
+     1.12
+    ]
+   ],
+   "pip": {
+    "x": 0.5800000000000001,
+    "pose": "front",
+    "to": "crouch",
+    "expr": "neutral",
+    "rim": "rimR"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "NO RUSH",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": []
+  },
+  {
+   "id": "S42",
+   "ch": 3,
+   "size": "close",
+   "vo": "Now widen it to one centimetre.",
+   "dir": "punchy",
+   "set": "onecm",
+   "setp": {},
+   "cam": [
+    [
+     0.45999999999999996,
+     0.55,
+     1.3
+    ],
+    [
+     0.48000000000000004,
+     0.5,
+     1.1600000000000001
+    ]
+   ],
+   "pip": {
+    "x": 0.64,
+    "pose": "threeQuarter",
+    "to": "float",
+    "expr": "shock",
+    "rim": "rimL"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "1 CM",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": []
+  },
+  {
+   "id": "S43",
+   "ch": 3,
+   "size": "wide",
+   "vo": "Five times wider than before.",
+   "dir": "head fake, lift",
+   "set": "fivewider",
+   "setp": {},
+   "cam": [
+    [
+     0.44,
+     0.55,
+     1.0
+    ],
+    [
+     0.52,
+     0.5,
+     1.2000000000000002
+    ]
+   ],
+   "pip": {
+    "x": 0.28,
+    "pose": "point",
+    "to": "pointUp",
+    "expr": "worried",
+    "rim": "rimR"
+   },
+   "props": [],
+   "text": [],
+   "sfx": [
+    {
+     "clip": "glitch",
+     "at": 0.05,
+     "gain": 0.35
+    }
+   ]
+  },
+  {
+   "id": "S44",
+   "ch": 3,
+   "size": "medium",
+   "vo": "That means twenty five times faster.",
+   "dir": "quiet",
+   "set": "twentyfive",
+   "setp": {},
+   "cam": [
+    [
+     0.42,
+     0.55,
+     1.05
+    ],
+    [
+     0.5,
+     0.5,
+     1.2400000000000002
+    ]
+   ],
+   "pip": {
+    "x": 0.34,
+    "pose": "think",
+    "to": "cheer",
+    "expr": "smug",
+    "rim": "rimL"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "25X FASTER",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": []
+  },
+  {
+   "id": "S45",
+   "ch": 3,
+   "size": "close",
+   "vo": "Half the air in fifteen hours.",
+   "dir": "big question, direct",
+   "set": "half15h",
+   "setp": {},
+   "cam": [
+    [
+     0.48,
+     0.55,
+     1.1
+    ],
+    [
+     0.48000000000000004,
+     0.5,
+     1.28
+    ]
+   ],
+   "pip": {
+    "x": 0.4,
+    "pose": "shrug",
+    "to": "wave",
+    "expr": "oops",
+    "rim": "rimR"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "15 HOURS",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": []
+  },
+  {
+   "id": "S46",
+   "ch": 3,
+   "size": "insert",
+   "vo": "Still time to search calmly.",
+   "dir": "payoff, slow",
+   "set": "searchcalm",
+   "setp": {},
+   "cam": [
+    [
+     0.45999999999999996,
+     0.55,
+     1.15
+    ],
+    [
+     0.52,
+     0.5,
+     1.12
+    ]
+   ],
+   "pip": {
+    "x": 0.46,
+    "pose": "crouch",
+    "to": "jump",
+    "expr": "happy",
+    "rim": "rimL"
+   },
+   "props": [],
+   "text": [],
+   "sfx": [
+    {
+     "clip": "tumble",
+     "at": 0.05,
+     "gain": 0.35
+    }
+   ]
+  },
+  {
+   "id": "S47",
+   "ch": 3,
+   "size": "medium",
+   "vo": "Still time to close hatches.",
+   "dir": "forward",
+   "set": "closehatch",
+   "setp": {},
+   "cam": [
+    [
+     0.44,
+     0.55,
+     1.2
+    ],
+    [
+     0.5,
+     0.5,
+     1.1600000000000001
+    ]
+   ],
+   "pip": {
+    "x": 0.52,
+    "pose": "float",
+    "to": "hold",
+    "expr": "cool",
+    "rim": "rimR"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "CLOSE HATCHES",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": []
+  },
+  {
+   "id": "S48",
+   "ch": 3,
+   "size": "wide",
+   "vo": "A pencil hole leaves hours.",
+   "dir": "three beats",
+   "set": "pencilhole",
+   "setp": {},
+   "cam": [
+    [
+     0.42,
+     0.55,
+     1.25
+    ],
+    [
+     0.48000000000000004,
+     0.5,
+     1.2000000000000002
+    ]
+   ],
+   "pip": {
+    "x": 0.5800000000000001,
+    "pose": "pointUp",
+    "to": "stand",
+    "expr": "dizzy",
+    "rim": "rimL"
+   },
+   "props": [],
+   "text": [],
+   "sfx": []
+  },
+  {
+   "id": "S49",
+   "ch": 4,
+   "size": "close",
+   "vo": "Now make it ten centimetres wide.",
+   "dir": "big, direct",
+   "set": "tencm",
+   "setp": {},
+   "cam": [
+    [
+     0.48,
+     0.55,
+     1.3
+    ],
+    [
+     0.52,
+     0.5,
+     1.2400000000000002
+    ]
+   ],
+   "pip": {
+    "x": 0.64,
+    "pose": "cheer",
+    "to": "front",
+    "expr": "tired",
+    "rim": "rimR"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "10 CM",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": [
+    {
+     "clip": "title_boom",
+     "at": 0.05,
+     "gain": 0.35
+    }
+   ]
+  },
+  {
+   "id": "S50",
+   "ch": 4,
+   "size": "medium",
+   "vo": "About the width of your fist.",
+   "dir": "payoff, clear",
+   "set": "fistwidth",
+   "setp": {},
+   "cam": [
+    [
+     0.45999999999999996,
+     0.55,
+     1.0
+    ],
+    [
+     0.5,
+     0.5,
+     1.28
+    ]
+   ],
+   "pip": {
+    "x": 0.28,
+    "pose": "wave",
+    "to": "threeQuarter",
+    "expr": "neutral",
+    "rim": "rimL"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "FIST WIDE",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": []
+  },
+  {
+   "id": "S51",
+   "ch": 4,
+   "size": "medium",
+   "vo": "Five times wider again.",
+   "dir": "count it",
+   "set": "fiveagain",
+   "setp": {},
+   "cam": [
+    [
+     0.44,
+     0.55,
+     1.05
+    ],
+    [
+     0.48000000000000004,
+     0.5,
+     1.12
+    ]
+   ],
+   "pip": {
+    "x": 0.34,
+    "pose": "jump",
+    "to": "point",
+    "expr": "neutral",
+    "rim": "rimR"
+   },
+   "props": [],
+   "text": [],
+   "sfx": []
+  },
+  {
+   "id": "S52",
+   "ch": 4,
+   "size": "close",
+   "vo": "Twenty five times faster again.",
+   "dir": "stakes, low",
+   "set": "fasteragain",
+   "setp": {},
+   "cam": [
+    [
+     0.42,
+     0.55,
+     1.1
+    ],
+    [
+     0.52,
+     0.5,
+     1.1600000000000001
+    ]
+   ],
+   "pip": {
+    "x": 0.4,
+    "pose": "hold",
+    "to": "think",
+    "expr": "shock",
+    "rim": "rimL"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "25X AGAIN",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": [
+    {
+     "clip": "gasp",
+     "at": 0.05,
+     "gain": 0.35
+    }
+   ]
+  },
+  {
+   "id": "S53",
+   "ch": 4,
+   "size": "wide",
+   "vo": "From the two millimetre hole?",
+   "dir": "explain, calm",
+   "set": "from2mm",
+   "setp": {},
+   "cam": [
+    [
+     0.48,
+     0.55,
+     1.15
+    ],
+    [
+     0.5,
+     0.5,
+     1.2000000000000002
+    ]
+   ],
+   "pip": {
+    "x": 0.46,
+    "pose": "stand",
+    "to": "shrug",
+    "expr": "worried",
+    "rim": "rimR"
+   },
+   "props": [],
+   "text": [],
+   "sfx": []
+  },
+  {
+   "id": "S54",
+   "ch": 4,
+   "size": "medium",
+   "vo": "That is hundreds of times faster.",
+   "dir": "punchy",
+   "set": "hundreds",
+   "setp": {},
+   "cam": [
+    [
+     0.45999999999999996,
+     0.55,
+     1.2
+    ],
+    [
+     0.48000000000000004,
+     0.5,
+     1.2400000000000002
+    ]
+   ],
+   "pip": {
+    "x": 0.52,
+    "pose": "front",
+    "to": "crouch",
+    "expr": "smug",
+    "rim": "rimL"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "HUNDREDS X",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": []
+  },
+  {
+   "id": "S55",
+   "ch": 4,
+   "size": "close",
+   "vo": "Air now leaves by kilograms.",
+   "dir": "head fake, lift",
+   "set": "kgsec",
+   "setp": {},
+   "cam": [
+    [
+     0.44,
+     0.55,
+     1.25
+    ],
+    [
+     0.52,
+     0.5,
+     1.28
+    ]
+   ],
+   "pip": {
+    "x": 0.5800000000000001,
+    "pose": "threeQuarter",
+    "to": "float",
+    "expr": "oops",
+    "rim": "rimR"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "KG PER SECOND",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": [
+    {
+     "clip": "sparkle",
+     "at": 0.05,
+     "gain": 0.35
+    }
+   ]
+  },
+  {
+   "id": "S56",
+   "ch": 4,
+   "size": "insert",
+   "vo": "Every second. Relentlessly.",
+   "dir": "quiet",
+   "set": "everysecond",
+   "setp": {},
+   "cam": [
+    [
+     0.42,
+     0.55,
+     1.3
+    ],
+    [
+     0.5,
+     0.5,
+     1.12
+    ]
+   ],
+   "pip": {
+    "x": 0.64,
+    "pose": "point",
+    "to": "pointUp",
+    "expr": "happy",
+    "rim": "rimL"
+   },
+   "props": [],
+   "text": [],
+   "sfx": []
+  },
+  {
+   "id": "S57",
+   "ch": 4,
+   "size": "medium",
+   "vo": "The hiss becomes a roar.",
+   "dir": "big question, direct",
+   "set": "roarjet",
+   "setp": {},
+   "cam": [
+    [
+     0.48,
+     0.55,
+     1.0
+    ],
+    [
+     0.48000000000000004,
+     0.5,
+     1.1600000000000001
+    ]
+   ],
+   "pip": {
+    "x": 0.28,
+    "pose": "think",
+    "to": "cheer",
+    "expr": "cool",
+    "rim": "rimR"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "ROAR",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": []
+  },
+  {
+   "id": "S58",
+   "ch": 4,
+   "size": "wide",
+   "vo": "Loose papers fly toward it.",
+   "dir": "payoff, slow",
+   "set": "papersfly",
+   "setp": {},
+   "cam": [
+    [
+     0.45999999999999996,
+     0.55,
+     1.05
+    ],
+    [
+     0.52,
+     0.5,
+     1.2000000000000002
+    ]
+   ],
+   "pip": {
+    "x": 0.34,
+    "pose": "shrug",
+    "to": "wave",
+    "expr": "dizzy",
+    "rim": "rimL"
+   },
+   "props": [],
+   "text": [],
+   "sfx": [
+    {
+     "clip": "drone_hit",
+     "at": 0.05,
+     "gain": 0.35
+    }
+   ]
+  },
+  {
+   "id": "S59",
+   "ch": 4,
+   "size": "close",
+   "vo": "Dust streams past your face.",
+   "dir": "forward",
+   "set": "duststream",
+   "setp": {},
+   "cam": [
+    [
+     0.44,
+     0.55,
+     1.1
+    ],
+    [
+     0.5,
+     0.5,
+     1.2400000000000002
+    ]
+   ],
+   "pip": {
+    "x": 0.4,
+    "pose": "crouch",
+    "to": "jump",
+    "expr": "tired",
+    "rim": "rimR"
+   },
+   "props": [],
+   "text": [],
+   "sfx": []
+  },
+  {
+   "id": "S60",
+   "ch": 4,
+   "size": "medium",
+   "vo": "And the clock collapses.",
+   "dir": "three beats",
+   "set": "clockcollapse",
+   "setp": {},
+   "cam": [
+    [
+     0.42,
+     0.55,
+     1.15
+    ],
+    [
+     0.48000000000000004,
+     0.5,
+     1.28
+    ]
+   ],
+   "pip": {
+    "x": 0.46,
+    "pose": "float",
+    "to": "hold",
+    "expr": "neutral",
+    "rim": "rimL"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "CLOCK!",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": []
+  },
+  {
+   "id": "S61",
+   "ch": 5,
+   "size": "medium",
+   "vo": "Half the station air is gone in.",
+   "dir": "big, direct",
+   "set": "halfgone",
+   "setp": {},
+   "cam": [
+    [
+     0.48,
+     0.55,
+     1.2
+    ],
+    [
+     0.52,
+     0.5,
+     1.12
+    ]
+   ],
+   "pip": {
+    "x": 0.52,
+    "pose": "pointUp",
+    "to": "stand",
+    "expr": "neutral",
+    "rim": "rimR"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "HALF GONE",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": [
+    {
+     "clip": "land",
+     "at": 0.05,
+     "gain": 0.35
+    }
+   ]
+  },
+  {
+   "id": "S62",
+   "ch": 5,
+   "size": "close",
+   "vo": "Nine minutes. That is the answer.",
+   "dir": "payoff, clear",
+   "set": "ninemin",
+   "setp": {},
+   "cam": [
+    [
+     0.45999999999999996,
+     0.55,
+     1.25
+    ],
+    [
+     0.5,
+     0.5,
+     1.1600000000000001
+    ]
+   ],
+   "pip": {
+    "x": 0.5800000000000001,
+    "pose": "cheer",
+    "to": "front",
+    "expr": "shock",
+    "rim": "rimL"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "9 MINUTES",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": []
+  },
+  {
+   "id": "S63",
+   "ch": 5,
+   "size": "wide",
+   "vo": "Nine minutes from fist sized hole.",
+   "dir": "count it",
+   "set": "fistnine",
+   "setp": {},
+   "cam": [
+    [
+     0.44,
+     0.55,
+     1.3
+    ],
+    [
+     0.48000000000000004,
+     0.5,
+     1.2000000000000002
+    ]
+   ],
+   "pip": {
+    "x": 0.64,
+    "pose": "wave",
+    "to": "threeQuarter",
+    "expr": "worried",
+    "rim": "rimR"
+   },
+   "props": [],
+   "text": [],
+   "sfx": []
+  },
+  {
+   "id": "S64",
+   "ch": 5,
+   "size": "medium",
+   "vo": "To half an atmosphere lost.",
+   "dir": "stakes, low",
+   "set": "halfatmo",
+   "setp": {},
+   "cam": [
+    [
+     0.42,
+     0.55,
+     1.0
+    ],
+    [
+     0.52,
+     0.5,
+     1.2400000000000002
+    ]
+   ],
+   "pip": {
+    "x": 0.28,
+    "pose": "jump",
+    "to": "point",
+    "expr": "smug",
+    "rim": "rimL"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "HALF LOST",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": [
+    {
+     "clip": "buzzer",
+     "at": 0.05,
+     "gain": 0.35
+    }
+   ]
+  },
+  {
+   "id": "S65",
+   "ch": 5,
+   "size": "close",
+   "vo": "Make it thirty centimetres instead.",
+   "dir": "explain, calm",
+   "set": "thirtycm",
+   "setp": {},
+   "cam": [
+    [
+     0.48,
+     0.55,
+     1.05
+    ],
+    [
+     0.5,
+     0.5,
+     1.28
+    ]
+   ],
+   "pip": {
+    "x": 0.34,
+    "pose": "hold",
+    "to": "think",
+    "expr": "oops",
+    "rim": "rimR"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "30 CM",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": []
+  },
+  {
+   "id": "S66",
+   "ch": 5,
+   "size": "insert",
+   "vo": "Half gone in about one minute.",
+   "dir": "punchy",
+   "set": "onemin",
+   "setp": {},
+   "cam": [
+    [
+     0.45999999999999996,
+     0.55,
+     1.1
+    ],
+    [
+     0.48000000000000004,
+     0.5,
+     1.12
+    ]
+   ],
+   "pip": {
+    "x": 0.4,
+    "pose": "stand",
+    "to": "shrug",
+    "expr": "happy",
+    "rim": "rimL"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "1 MINUTE",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": []
+  },
+  {
+   "id": "S67",
+   "ch": 5,
+   "size": "medium",
+   "vo": "No searching. No heroic patching.",
+   "dir": "head fake, lift",
+   "set": "noheroic",
+   "setp": {},
+   "cam": [
+    [
+     0.44,
+     0.55,
+     1.15
+    ],
+    [
+     0.52,
+     0.5,
+     1.1600000000000001
+    ]
+   ],
+   "pip": {
+    "x": 0.46,
+    "pose": "front",
+    "to": "crouch",
+    "expr": "cool",
+    "rim": "rimR"
+   },
+   "props": [],
+   "text": [],
+   "sfx": [
+    {
+     "clip": "ding",
+     "at": 0.05,
+     "gain": 0.35
+    }
+   ]
+  },
+  {
+   "id": "S68",
+   "ch": 5,
+   "size": "wide",
+   "vo": "You run, or you suffocate.",
+   "dir": "quiet",
+   "set": "runorsuff",
+   "setp": {},
+   "cam": [
+    [
+     0.42,
+     0.55,
+     1.2
+    ],
+    [
+     0.5,
+     0.5,
+     1.2000000000000002
+    ]
+   ],
+   "pip": {
+    "x": 0.52,
+    "pose": "threeQuarter",
+    "to": "float",
+    "expr": "dizzy",
+    "rim": "rimL"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "RUN",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": []
+  },
+  {
+   "id": "S69",
+   "ch": 5,
+   "size": "close",
+   "vo": "But wait. Half is too late.",
+   "dir": "big question, direct",
+   "set": "halftoolate",
+   "setp": {},
+   "cam": [
+    [
+     0.48,
+     0.55,
+     1.25
+    ],
+    [
+     0.48000000000000004,
+     0.5,
+     1.2400000000000002
+    ]
+   ],
+   "pip": {
+    "x": 0.5800000000000001,
+    "pose": "point",
+    "to": "pointUp",
+    "expr": "tired",
+    "rim": "rimR"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "TOO LATE",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": []
+  },
+  {
+   "id": "S70",
+   "ch": 5,
+   "size": "medium",
+   "vo": "You cannot breathe half pressure happily.",
+   "dir": "payoff, slow",
+   "set": "breathehalf",
+   "setp": {},
+   "cam": [
+    [
+     0.45999999999999996,
+     0.55,
+     1.3
+    ],
+    [
+     0.52,
+     0.5,
+     1.28
+    ]
+   ],
+   "pip": {
+    "x": 0.64,
+    "pose": "think",
+    "to": "cheer",
+    "expr": "neutral",
+    "rim": "rimL"
+   },
+   "props": [],
+   "text": [],
+   "sfx": [
+    {
+     "clip": "crack",
+     "at": 0.05,
+     "gain": 0.35
+    }
+   ]
+  },
+  {
+   "id": "S71",
+   "ch": 5,
+   "size": "medium",
+   "vo": "The real deadline comes earlier.",
+   "dir": "forward",
+   "set": "realdeadline",
+   "setp": {},
+   "cam": [
+    [
+     0.44,
+     0.55,
+     1.0
+    ],
+    [
+     0.5,
+     0.5,
+     1.12
+    ]
+   ],
+   "pip": {
+    "x": 0.28,
+    "pose": "shrug",
+    "to": "wave",
+    "expr": "neutral",
+    "rim": "rimR"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "EARLIER",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": []
+  },
+  {
+   "id": "S72",
+   "ch": 5,
+   "size": "close",
+   "vo": "NASA counts a different clock.",
+   "dir": "three beats",
+   "set": "nasaclock",
+   "setp": {},
+   "cam": [
+    [
+     0.42,
+     0.55,
+     1.05
+    ],
+    [
+     0.48000000000000004,
+     0.5,
+     1.1600000000000001
+    ]
+   ],
+   "pip": {
+    "x": 0.34,
+    "pose": "crouch",
+    "to": "jump",
+    "expr": "shock",
+    "rim": "rimL"
+   },
+   "props": [],
+   "text": [],
+   "sfx": []
+  },
+  {
+   "id": "S73",
+   "ch": 6,
+   "size": "wide",
+   "vo": "They call it reserve time.",
+   "dir": "big, direct",
+   "set": "reservetime",
+   "setp": {},
+   "cam": [
+    [
+     0.48,
+     0.55,
+     1.1
+    ],
+    [
+     0.52,
+     0.5,
+     1.2000000000000002
+    ]
+   ],
+   "pip": {
+    "x": 0.4,
+    "pose": "float",
+    "to": "hold",
+    "expr": "worried",
+    "rim": "rimR"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "RESERVE TIME",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": [
+    {
+     "clip": "counter_tick",
+     "at": 0.05,
+     "gain": 0.35
+    }
+   ]
+  },
+  {
+   "id": "S74",
+   "ch": 6,
+   "size": "medium",
+   "vo": "Minutes until pressure hits a floor.",
+   "dir": "payoff, clear",
+   "set": "pressurefloor",
+   "setp": {},
+   "cam": [
+    [
+     0.45999999999999996,
+     0.55,
+     1.15
+    ],
+    [
+     0.5,
+     0.5,
+     1.2400000000000002
+    ]
+   ],
+   "pip": {
+    "x": 0.46,
+    "pose": "pointUp",
+    "to": "stand",
+    "expr": "smug",
+    "rim": "rimL"
+   },
+   "props": [],
+   "text": [],
+   "sfx": []
+  },
+  {
+   "id": "S75",
+   "ch": 6,
+   "size": "close",
+   "vo": "Four hundred ninety millimetres of mercury.",
+   "dir": "count it",
+   "set": "mm490",
+   "setp": {},
+   "cam": [
+    [
+     0.44,
+     0.55,
+     1.2
+    ],
+    [
+     0.48000000000000004,
+     0.5,
+     1.28
+    ]
+   ],
+   "pip": {
+    "x": 0.52,
+    "pose": "cheer",
+    "to": "front",
+    "expr": "oops",
+    "rim": "rimR"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "490 MMHG",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": []
+  },
+  {
+   "id": "S76",
+   "ch": 6,
+   "size": "insert",
+   "vo": "About two thirds of normal air.",
+   "dir": "stakes, low",
+   "set": "twothirds",
+   "setp": {},
+   "cam": [
+    [
+     0.42,
+     0.55,
+     1.25
+    ],
+    [
+     0.52,
+     0.5,
+     1.12
+    ]
+   ],
+   "pip": {
+    "x": 0.5800000000000001,
+    "pose": "wave",
+    "to": "threeQuarter",
+    "expr": "happy",
+    "rim": "rimL"
+   },
+   "props": [],
+   "text": [],
+   "sfx": [
+    {
+     "clip": "switch_off",
+     "at": 0.05,
+     "gain": 0.35
+    }
+   ]
+  },
+  {
+   "id": "S77",
+   "ch": 6,
+   "size": "medium",
+   "vo": "Below that, plans stop working.",
+   "dir": "explain, calm",
+   "set": "plansstop",
+   "setp": {},
+   "cam": [
+    [
+     0.48,
+     0.55,
+     1.3
+    ],
+    [
+     0.5,
+     0.5,
+     1.1600000000000001
+    ]
+   ],
+   "pip": {
+    "x": 0.64,
+    "pose": "jump",
+    "to": "point",
+    "expr": "cool",
+    "rim": "rimR"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "PLANS STOP",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": []
+  },
+  {
+   "id": "S78",
+   "ch": 6,
+   "size": "wide",
+   "vo": "And here is the brutal rule.",
+   "dir": "punchy",
+   "set": "brutalrule",
+   "setp": {},
+   "cam": [
+    [
+     0.45999999999999996,
+     0.55,
+     1.0
+    ],
+    [
+     0.48000000000000004,
+     0.5,
+     1.2000000000000002
+    ]
+   ],
+   "pip": {
+    "x": 0.28,
+    "pose": "hold",
+    "to": "think",
+    "expr": "dizzy",
+    "rim": "rimL"
+   },
+   "props": [],
+   "text": [],
+   "sfx": []
+  },
+  {
+   "id": "S79",
+   "ch": 6,
+   "size": "close",
+   "vo": "At ten minutes of reserve left.",
+   "dir": "head fake, lift",
+   "set": "tenreserve",
+   "setp": {},
+   "cam": [
+    [
+     0.44,
+     0.55,
+     1.05
+    ],
+    [
+     0.52,
+     0.5,
+     1.2400000000000002
+    ]
+   ],
+   "pip": {
+    "x": 0.34,
+    "pose": "stand",
+    "to": "shrug",
+    "expr": "tired",
+    "rim": "rimR"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "10 LEFT",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": [
+    {
+     "clip": "rewind",
+     "at": 0.05,
+     "gain": 0.35
+    }
+   ]
+  },
+  {
+   "id": "S80",
+   "ch": 6,
+   "size": "medium",
+   "vo": "You stop looking for the hole.",
+   "dir": "quiet",
+   "set": "stoplooking",
+   "setp": {},
+   "cam": [
+    [
+     0.42,
+     0.55,
+     1.1
+    ],
+    [
+     0.5,
+     0.5,
+     1.28
+    ]
+   ],
+   "pip": {
+    "x": 0.4,
+    "pose": "front",
+    "to": "crouch",
+    "expr": "neutral",
+    "rim": "rimL"
+   },
+   "props": [],
+   "text": [],
+   "sfx": []
+  },
+  {
+   "id": "S81",
+   "ch": 6,
+   "size": "medium",
+   "vo": "Even if you nearly found it.",
+   "dir": "big question, direct",
+   "set": "nearlyfound",
+   "setp": {},
+   "cam": [
+    [
+     0.48,
+     0.55,
+     1.15
+    ],
+    [
+     0.48000000000000004,
+     0.5,
+     1.12
+    ]
+   ],
+   "pip": {
+    "x": 0.46,
+    "pose": "threeQuarter",
+    "to": "float",
+    "expr": "neutral",
+    "rim": "rimR"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "NEARLY!",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": []
+  },
+  {
+   "id": "S82",
+   "ch": 6,
+   "size": "close",
+   "vo": "You retreat somewhere safe instead.",
+   "dir": "payoff, slow",
+   "set": "retreatsafe",
+   "setp": {},
+   "cam": [
+    [
+     0.45999999999999996,
+     0.55,
+     1.2
+    ],
+    [
+     0.52,
+     0.5,
+     1.1600000000000001
+    ]
+   ],
+   "pip": {
+    "x": 0.52,
+    "pose": "point",
+    "to": "pointUp",
+    "expr": "shock",
+    "rim": "rimL"
+   },
+   "props": [],
+   "text": [],
+   "sfx": [
+    {
+     "clip": "pop",
+     "at": 0.05,
+     "gain": 0.35
+    }
+   ]
+  },
+  {
+   "id": "S83",
+   "ch": 6,
+   "size": "wide",
+   "vo": "Or climb into your docked ship.",
+   "dir": "forward",
+   "set": "climbship",
+   "setp": {},
+   "cam": [
+    [
+     0.44,
+     0.55,
+     1.25
+    ],
+    [
+     0.5,
+     0.5,
+     1.2000000000000002
+    ]
+   ],
+   "pip": {
+    "x": 0.5800000000000001,
+    "pose": "think",
+    "to": "cheer",
+    "expr": "worried",
+    "rim": "rimR"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "TO THE SHIP",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": []
+  },
+  {
+   "id": "S84",
+   "ch": 6,
+   "size": "medium",
+   "vo": "The station can be replaced. You cannot.",
+   "dir": "three beats",
+   "set": "replaceyou",
+   "setp": {},
+   "cam": [
+    [
+     0.42,
+     0.55,
+     1.3
+    ],
+    [
+     0.48000000000000004,
+     0.5,
+     1.2400000000000002
+    ]
+   ],
+   "pip": {
+    "x": 0.64,
+    "pose": "shrug",
+    "to": "wave",
+    "expr": "smug",
+    "rim": "rimL"
+   },
+   "props": [],
+   "text": [],
+   "sfx": []
+  },
+  {
+   "id": "S85",
+   "ch": 7,
+   "size": "close",
+   "vo": "So your first move is not patching.",
+   "dir": "big, direct",
+   "set": "firstmove",
+   "setp": {},
+   "cam": [
+    [
+     0.48,
+     0.55,
+     1.0
+    ],
+    [
+     0.52,
+     0.5,
+     1.28
+    ]
+   ],
+   "pip": {
+    "x": 0.28,
+    "pose": "crouch",
+    "to": "jump",
+    "expr": "oops",
+    "rim": "rimR"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "FIRST MOVE",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": [
+    {
+     "clip": "fall_whoosh",
+     "at": 0.05,
+     "gain": 0.35
+    }
+   ]
+  },
+  {
+   "id": "S86",
+   "ch": 7,
+   "size": "insert",
+   "vo": "It is closing hatches. Fast.",
+   "dir": "payoff, clear",
+   "set": "hatchfast",
+   "setp": {},
+   "cam": [
+    [
+     0.45999999999999996,
+     0.55,
+     1.05
+    ],
+    [
+     0.5,
+     0.5,
+     1.12
+    ]
+   ],
+   "pip": {
+    "x": 0.34,
+    "pose": "float",
+    "to": "hold",
+    "expr": "happy",
+    "rim": "rimL"
+   },
+   "props": [],
+   "text": [],
+   "sfx": []
+  },
+  {
+   "id": "S87",
+   "ch": 7,
+   "size": "medium",
+   "vo": "Every closed hatch shrinks the leak.",
+   "dir": "count it",
+   "set": "shrinkleak",
+   "setp": {},
+   "cam": [
+    [
+     0.44,
+     0.55,
+     1.1
+    ],
+    [
+     0.48000000000000004,
+     0.5,
+     1.1600000000000001
+    ]
+   ],
+   "pip": {
+    "x": 0.4,
+    "pose": "pointUp",
+    "to": "stand",
+    "expr": "cool",
+    "rim": "rimR"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "SHRINK IT",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": []
+  },
+  {
+   "id": "S88",
+   "ch": 7,
+   "size": "wide",
+   "vo": "One module can sacrifice itself.",
+   "dir": "stakes, low",
+   "set": "sacrificemod",
+   "setp": {},
+   "cam": [
+    [
+     0.42,
+     0.55,
+     1.15
+    ],
+    [
+     0.52,
+     0.5,
+     1.2000000000000002
+    ]
+   ],
+   "pip": {
+    "x": 0.46,
+    "pose": "cheer",
+    "to": "front",
+    "expr": "dizzy",
+    "rim": "rimL"
+   },
+   "props": [],
+   "text": [],
+   "sfx": [
+    {
+     "clip": "clock_back",
+     "at": 0.05,
+     "gain": 0.35
+    }
+   ]
+  },
+  {
+   "id": "S89",
+   "ch": 7,
+   "size": "close",
+   "vo": "While the rest keeps its air.",
+   "dir": "explain, calm",
+   "set": "restair",
+   "setp": {},
+   "cam": [
+    [
+     0.48,
+     0.55,
+     1.2
+    ],
+    [
+     0.5,
+     0.5,
+     1.2400000000000002
+    ]
+   ],
+   "pip": {
+    "x": 0.52,
+    "pose": "wave",
+    "to": "threeQuarter",
+    "expr": "tired",
+    "rim": "rimR"
+   },
+   "props": [],
+   "text": [],
+   "sfx": []
+  },
+  {
+   "id": "S90",
+   "ch": 7,
+   "size": "medium",
+   "vo": "That is why stations have doors.",
+   "dir": "punchy",
+   "set": "stationdoors",
+   "setp": {},
+   "cam": [
+    [
+     0.45999999999999996,
+     0.55,
+     1.25
+    ],
+    [
+     0.48000000000000004,
+     0.5,
+     1.28
+    ]
+   ],
+   "pip": {
+    "x": 0.5800000000000001,
+    "pose": "jump",
+    "to": "point",
+    "expr": "neutral",
+    "rim": "rimL"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "DOORS",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": []
+  },
+  {
+   "id": "S91",
+   "ch": 7,
+   "size": "medium",
+   "vo": "Compartments, like a submarine in orbit.",
+   "dir": "head fake, lift",
+   "set": "suborbit",
+   "setp": {},
+   "cam": [
+    [
+     0.44,
+     0.55,
+     1.3
+    ],
+    [
+     0.52,
+     0.5,
+     1.12
+    ]
+   ],
+   "pip": {
+    "x": 0.64,
+    "pose": "hold",
+    "to": "think",
+    "expr": "neutral",
+    "rim": "rimR"
+   },
+   "props": [],
+   "text": [],
+   "sfx": [
+    {
+     "clip": "glitch",
+     "at": 0.05,
+     "gain": 0.35
+    }
+   ]
+  },
+  {
+   "id": "S92",
+   "ch": 7,
+   "size": "close",
+   "vo": "Close the right hatch in time.",
+   "dir": "quiet",
+   "set": "righthatch",
+   "setp": {},
+   "cam": [
+    [
+     0.42,
+     0.55,
+     1.0
+    ],
+    [
+     0.5,
+     0.5,
+     1.1600000000000001
+    ]
+   ],
+   "pip": {
+    "x": 0.28,
+    "pose": "stand",
+    "to": "shrug",
+    "expr": "shock",
+    "rim": "rimL"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "RIGHT HATCH",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": []
+  },
+  {
+   "id": "S93",
+   "ch": 7,
+   "size": "wide",
+   "vo": "And nine minutes becomes survivable.",
+   "dir": "big question, direct",
+   "set": "survivable",
+   "setp": {},
+   "cam": [
+    [
+     0.48,
+     0.55,
+     1.05
+    ],
+    [
+     0.48000000000000004,
+     0.5,
+     1.2000000000000002
+    ]
+   ],
+   "pip": {
+    "x": 0.34,
+    "pose": "front",
+    "to": "crouch",
+    "expr": "worried",
+    "rim": "rimR"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "SURVIVABLE",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": []
+  },
+  {
+   "id": "S94",
+   "ch": 7,
+   "size": "medium",
+   "vo": "Close the wrong one, though.",
+   "dir": "payoff, slow",
+   "set": "wronghatch",
+   "setp": {},
+   "cam": [
+    [
+     0.45999999999999996,
+     0.55,
+     1.1
+    ],
+    [
+     0.52,
+     0.5,
+     1.2400000000000002
+    ]
+   ],
+   "pip": {
+    "x": 0.4,
+    "pose": "threeQuarter",
+    "to": "float",
+    "expr": "smug",
+    "rim": "rimL"
+   },
+   "props": [],
+   "text": [],
+   "sfx": [
+    {
+     "clip": "tumble",
+     "at": 0.05,
+     "gain": 0.35
+    }
+   ]
+  },
+  {
+   "id": "S95",
+   "ch": 7,
+   "size": "close",
+   "vo": "And you trapped yourself with it.",
+   "dir": "forward",
+   "set": "trapped",
+   "setp": {},
+   "cam": [
+    [
+     0.44,
+     0.55,
+     1.15
+    ],
+    [
+     0.5,
+     0.5,
+     1.28
+    ]
+   ],
+   "pip": {
+    "x": 0.46,
+    "pose": "point",
+    "to": "pointUp",
+    "expr": "oops",
+    "rim": "rimR"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "TRAPPED",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": []
+  },
+  {
+   "id": "S96",
+   "ch": 7,
+   "size": "insert",
+   "vo": "With the hole. And the clock.",
+   "dir": "three beats",
+   "set": "holeclock",
+   "setp": {},
+   "cam": [
+    [
+     0.42,
+     0.55,
+     1.2
+    ],
+    [
+     0.48000000000000004,
+     0.5,
+     1.12
+    ]
+   ],
+   "pip": {
+    "x": 0.52,
+    "pose": "think",
+    "to": "cheer",
+    "expr": "happy",
+    "rim": "rimL"
+   },
+   "props": [],
+   "text": [],
+   "sfx": []
+  },
+  {
+   "id": "S97",
+   "ch": 8,
+   "size": "medium",
+   "vo": "Finding it is its own nightmare.",
+   "dir": "big, direct",
+   "set": "findnightmare",
+   "setp": {},
+   "cam": [
+    [
+     0.48,
+     0.55,
+     1.25
+    ],
+    [
+     0.52,
+     0.5,
+     1.1600000000000001
+    ]
+   ],
+   "pip": {
+    "x": 0.5800000000000001,
+    "pose": "shrug",
+    "to": "wave",
+    "expr": "cool",
+    "rim": "rimR"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "FIND IT",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": [
+    {
+     "clip": "title_boom",
+     "at": 0.05,
+     "gain": 0.35
+    }
+   ]
+  },
+  {
+   "id": "S98",
+   "ch": 8,
+   "size": "wide",
+   "vo": "The station is a maze of modules.",
+   "dir": "payoff, clear",
+   "set": "mazemodules",
+   "setp": {},
+   "cam": [
+    [
+     0.45999999999999996,
+     0.55,
+     1.3
+    ],
+    [
+     0.5,
+     0.5,
+     1.2000000000000002
+    ]
+   ],
+   "pip": {
+    "x": 0.64,
+    "pose": "crouch",
+    "to": "jump",
+    "expr": "dizzy",
+    "rim": "rimL"
+   },
+   "props": [],
+   "text": [],
+   "sfx": []
+  },
+  {
+   "id": "S99",
+   "ch": 8,
+   "size": "close",
+   "vo": "Cables. Panels. Equipment everywhere.",
+   "dir": "count it",
+   "set": "cablespanels",
+   "setp": {},
+   "cam": [
+    [
+     0.44,
+     0.55,
+     1.0
+    ],
+    [
+     0.48000000000000004,
+     0.5,
+     1.2400000000000002
+    ]
+   ],
+   "pip": {
+    "x": 0.28,
+    "pose": "float",
+    "to": "hold",
+    "expr": "tired",
+    "rim": "rimR"
+   },
+   "props": [],
+   "text": [],
+   "sfx": []
+  },
+  {
+   "id": "S100",
+   "ch": 8,
+   "size": "medium",
+   "vo": "Air rushes toward the breach.",
+   "dir": "stakes, low",
+   "set": "rushbreach",
+   "setp": {},
+   "cam": [
+    [
+     0.42,
+     0.55,
+     1.05
+    ],
+    [
+     0.52,
+     0.5,
+     1.28
+    ]
+   ],
+   "pip": {
+    "x": 0.34,
+    "pose": "pointUp",
+    "to": "stand",
+    "expr": "neutral",
+    "rim": "rimL"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "RUSHING",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": [
+    {
+     "clip": "gasp",
+     "at": 0.05,
+     "gain": 0.35
+    }
+   ]
+  },
+  {
+   "id": "S101",
+   "ch": 8,
+   "size": "medium",
+   "vo": "That wind is actually a clue.",
+   "dir": "explain, calm",
+   "set": "windclue",
+   "setp": {},
+   "cam": [
+    [
+     0.48,
+     0.55,
+     1.1
+    ],
+    [
+     0.5,
+     0.5,
+     1.12
+    ]
+   ],
+   "pip": {
+    "x": 0.4,
+    "pose": "cheer",
+    "to": "front",
+    "expr": "neutral",
+    "rim": "rimR"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "A CLUE",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": []
+  },
+  {
+   "id": "S102",
+   "ch": 8,
+   "size": "close",
+   "vo": "Dust and scraps drift toward it.",
+   "dir": "punchy",
+   "set": "scrapsdrift",
+   "setp": {},
+   "cam": [
+    [
+     0.45999999999999996,
+     0.55,
+     1.15
+    ],
+    [
+     0.48000000000000004,
+     0.5,
+     1.1600000000000001
+    ]
+   ],
+   "pip": {
+    "x": 0.46,
+    "pose": "wave",
+    "to": "threeQuarter",
+    "expr": "shock",
+    "rim": "rimL"
+   },
+   "props": [],
+   "text": [],
+   "sfx": []
+  },
+  {
+   "id": "S103",
+   "ch": 8,
+   "size": "wide",
+   "vo": "Crews listen for the hiss.",
+   "dir": "head fake, lift",
+   "set": "listenHiss",
+   "setp": {},
+   "cam": [
+    [
+     0.44,
+     0.55,
+     1.2
+    ],
+    [
+     0.52,
+     0.5,
+     1.2000000000000002
+    ]
+   ],
+   "pip": {
+    "x": 0.52,
+    "pose": "jump",
+    "to": "point",
+    "expr": "worried",
+    "rim": "rimR"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "LISTEN",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": [
+    {
+     "clip": "sparkle",
+     "at": 0.05,
+     "gain": 0.35
+    }
+   ]
+  },
+  {
+   "id": "S104",
+   "ch": 8,
+   "size": "medium",
+   "vo": "Watch pressure gauges module by module.",
+   "dir": "quiet",
+   "set": "gauges",
+   "setp": {},
+   "cam": [
+    [
+     0.42,
+     0.55,
+     1.25
+    ],
+    [
+     0.5,
+     0.5,
+     1.2400000000000002
+    ]
+   ],
+   "pip": {
+    "x": 0.5800000000000001,
+    "pose": "hold",
+    "to": "think",
+    "expr": "smug",
+    "rim": "rimL"
+   },
+   "props": [],
+   "text": [],
+   "sfx": []
+  },
+  {
+   "id": "S105",
+   "ch": 8,
+   "size": "close",
+   "vo": "Close one hatch. Watch the numbers.",
+   "dir": "big question, direct",
+   "set": "watchnumbers",
+   "setp": {},
+   "cam": [
+    [
+     0.48,
+     0.55,
+     1.3
+    ],
+    [
+     0.48000000000000004,
+     0.5,
+     1.28
+    ]
+   ],
+   "pip": {
+    "x": 0.64,
+    "pose": "stand",
+    "to": "shrug",
+    "expr": "oops",
+    "rim": "rimR"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "WATCH",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": []
+  },
+  {
+   "id": "S106",
+   "ch": 8,
+   "size": "insert",
+   "vo": "If pressure steadies, you found it.",
+   "dir": "payoff, slow",
+   "set": "steadies",
+   "setp": {},
+   "cam": [
+    [
+     0.45999999999999996,
+     0.55,
+     1.0
+    ],
+    [
+     0.52,
+     0.5,
+     1.12
+    ]
+   ],
+   "pip": {
+    "x": 0.28,
+    "pose": "front",
+    "to": "crouch",
+    "expr": "happy",
+    "rim": "rimL"
+   },
+   "props": [],
+   "text": [],
+   "sfx": [
+    {
+     "clip": "drone_hit",
+     "at": 0.05,
+     "gain": 0.35
+    }
+   ]
+  },
+  {
+   "id": "S107",
+   "ch": 8,
+   "size": "medium",
+   "vo": "Behind that hatch. Leaking.",
+   "dir": "forward",
+   "set": "behindhatch",
+   "setp": {},
+   "cam": [
+    [
+     0.44,
+     0.55,
+     1.05
+    ],
+    [
+     0.5,
+     0.5,
+     1.1600000000000001
+    ]
+   ],
+   "pip": {
+    "x": 0.34,
+    "pose": "threeQuarter",
+    "to": "float",
+    "expr": "cool",
+    "rim": "rimR"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "BEHIND IT",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": []
+  },
+  {
+   "id": "S108",
+   "ch": 8,
+   "size": "wide",
+   "vo": "Now, can you patch it in time?",
+   "dir": "three beats",
+   "set": "patchtime",
+   "setp": {},
+   "cam": [
+    [
+     0.42,
+     0.55,
+     1.1
+    ],
+    [
+     0.48000000000000004,
+     0.5,
+     1.2000000000000002
+    ]
+   ],
+   "pip": {
+    "x": 0.4,
+    "pose": "point",
+    "to": "pointUp",
+    "expr": "dizzy",
+    "rim": "rimL"
+   },
+   "props": [],
+   "text": [],
+   "sfx": []
+  },
+  {
+   "id": "S109",
+   "ch": 9,
+   "size": "close",
+   "vo": "For two millimetres, tape worked.",
+   "dir": "big, direct",
+   "set": "tapeworked",
+   "setp": {},
+   "cam": [
+    [
+     0.48,
+     0.55,
+     1.15
+    ],
+    [
+     0.52,
+     0.5,
+     1.2400000000000002
+    ]
+   ],
+   "pip": {
+    "x": 0.46,
+    "pose": "think",
+    "to": "cheer",
+    "expr": "tired",
+    "rim": "rimR"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "TAPE WORKED",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": [
+    {
+     "clip": "land",
+     "at": 0.05,
+     "gain": 0.35
+    }
+   ]
+  },
+  {
+   "id": "S110",
+   "ch": 9,
+   "size": "medium",
+   "vo": "Kapton tape, then epoxy and gauze.",
+   "dir": "payoff, clear",
+   "set": "kapton",
+   "setp": {},
+   "cam": [
+    [
+     0.45999999999999996,
+     0.55,
+     1.2
+    ],
+    [
+     0.5,
+     0.5,
+     1.28
+    ]
+   ],
+   "pip": {
+    "x": 0.52,
+    "pose": "shrug",
+    "to": "wave",
+    "expr": "neutral",
+    "rim": "rimL"
+   },
+   "props": [],
+   "text": [],
+   "sfx": []
+  },
+  {
+   "id": "S111",
+   "ch": 9,
+   "size": "medium",
+   "vo": "A first aid kit saved a station.",
+   "dir": "count it",
+   "set": "firstaid",
+   "setp": {},
+   "cam": [
+    [
+     0.44,
+     0.55,
+     1.25
+    ],
+    [
+     0.48000000000000004,
+     0.5,
+     1.12
+    ]
+   ],
+   "pip": {
+    "x": 0.5800000000000001,
+    "pose": "crouch",
+    "to": "jump",
+    "expr": "neutral",
+    "rim": "rimR"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "FIRST AID",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": []
+  },
+  {
+   "id": "S112",
+   "ch": 9,
+   "size": "close",
+   "vo": "For a fist sized hole, though.",
+   "dir": "stakes, low",
+   "set": "fistpatch",
+   "setp": {},
+   "cam": [
+    [
+     0.42,
+     0.55,
+     1.3
+    ],
+    [
+     0.52,
+     0.5,
+     1.1600000000000001
+    ]
+   ],
+   "pip": {
+    "x": 0.64,
+    "pose": "float",
+    "to": "hold",
+    "expr": "shock",
+    "rim": "rimL"
+   },
+   "props": [],
+   "text": [],
+   "sfx": [
+    {
+     "clip": "buzzer",
+     "at": 0.05,
+     "gain": 0.35
+    }
+   ]
+  },
+  {
+   "id": "S113",
+   "ch": 9,
+   "size": "wide",
+   "vo": "Tape becomes confetti instantly.",
+   "dir": "explain, calm",
+   "set": "tapeconfetti",
+   "setp": {},
+   "cam": [
+    [
+     0.48,
+     0.55,
+     1.0
+    ],
+    [
+     0.5,
+     0.5,
+     1.2000000000000002
+    ]
+   ],
+   "pip": {
+    "x": 0.28,
+    "pose": "pointUp",
+    "to": "stand",
+    "expr": "worried",
+    "rim": "rimR"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "CONFETTI",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": []
+  },
+  {
+   "id": "S114",
+   "ch": 9,
+   "size": "medium",
+   "vo": "You need a rigid plate. Sealed.",
+   "dir": "punchy",
+   "set": "rigidplate",
+   "setp": {},
+   "cam": [
+    [
+     0.45999999999999996,
+     0.55,
+     1.05
+    ],
+    [
+     0.48000000000000004,
+     0.5,
+     1.2400000000000002
+    ]
+   ],
+   "pip": {
+    "x": 0.34,
+    "pose": "cheer",
+    "to": "front",
+    "expr": "smug",
+    "rim": "rimL"
+   },
+   "props": [],
+   "text": [],
+   "sfx": []
+  },
+  {
+   "id": "S115",
+   "ch": 9,
+   "size": "close",
+   "vo": "Against air pushing with tonnes of force.",
+   "dir": "head fake, lift",
+   "set": "tonnesforce",
+   "setp": {},
+   "cam": [
+    [
+     0.44,
+     0.55,
+     1.1
+    ],
+    [
+     0.52,
+     0.5,
+     1.28
+    ]
+   ],
+   "pip": {
+    "x": 0.4,
+    "pose": "wave",
+    "to": "threeQuarter",
+    "expr": "oops",
+    "rim": "rimR"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "TONNES",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": [
+    {
+     "clip": "ding",
+     "at": 0.05,
+     "gain": 0.35
+    }
+   ]
+  },
+  {
+   "id": "S116",
+   "ch": 9,
+   "size": "insert",
+   "vo": "Pressure shoves the patch outward.",
+   "dir": "quiet",
+   "set": "patchoutward",
+   "setp": {},
+   "cam": [
+    [
+     0.42,
+     0.55,
+     1.15
+    ],
+    [
+     0.5,
+     0.5,
+     1.12
+    ]
+   ],
+   "pip": {
+    "x": 0.46,
+    "pose": "jump",
+    "to": "point",
+    "expr": "happy",
+    "rim": "rimL"
+   },
+   "props": [],
+   "text": [],
+   "sfx": []
+  },
+  {
+   "id": "S117",
+   "ch": 9,
+   "size": "medium",
+   "vo": "Or sucks it through, if flexible.",
+   "dir": "big question, direct",
+   "set": "suckthrough",
+   "setp": {},
+   "cam": [
+    [
+     0.48,
+     0.55,
+     1.2
+    ],
+    [
+     0.48000000000000004,
+     0.5,
+     1.1600000000000001
+    ]
+   ],
+   "pip": {
+    "x": 0.52,
+    "pose": "hold",
+    "to": "think",
+    "expr": "cool",
+    "rim": "rimR"
+   },
+   "props": [],
+   "text": [],
+   "sfx": []
+  },
+  {
+   "id": "S118",
+   "ch": 9,
+   "size": "wide",
+   "vo": "So realistically, you isolate it.",
+   "dir": "payoff, slow",
+   "set": "isolateit",
+   "setp": {},
+   "cam": [
+    [
+     0.45999999999999996,
+     0.55,
+     1.25
+    ],
+    [
+     0.52,
+     0.5,
+     1.2000000000000002
+    ]
+   ],
+   "pip": {
+    "x": 0.5800000000000001,
+    "pose": "stand",
+    "to": "shrug",
+    "expr": "dizzy",
+    "rim": "rimL"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "ISOLATE",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": [
+    {
+     "clip": "crack",
+     "at": 0.05,
+     "gain": 0.35
+    }
+   ]
+  },
+  {
+   "id": "S119",
+   "ch": 9,
+   "size": "close",
+   "vo": "Seal the module. Abandon it.",
+   "dir": "forward",
+   "set": "abandonmod",
+   "setp": {},
+   "cam": [
+    [
+     0.44,
+     0.55,
+     1.3
+    ],
+    [
+     0.5,
+     0.5,
+     1.2400000000000002
+    ]
+   ],
+   "pip": {
+    "x": 0.64,
+    "pose": "front",
+    "to": "crouch",
+    "expr": "tired",
+    "rim": "rimR"
+   },
+   "props": [],
+   "text": [],
+   "sfx": []
+  },
+  {
+   "id": "S120",
+   "ch": 9,
+   "size": "medium",
+   "vo": "Let that room empty into space.",
+   "dir": "three beats",
+   "set": "emptyroom",
+   "setp": {},
+   "cam": [
+    [
+     0.42,
+     0.55,
+     1.0
+    ],
+    [
+     0.48000000000000004,
+     0.5,
+     1.28
+    ]
+   ],
+   "pip": {
+    "x": 0.28,
+    "pose": "threeQuarter",
+    "to": "float",
+    "expr": "neutral",
+    "rim": "rimL"
+   },
+   "props": [],
+   "text": [],
+   "sfx": []
+  },
+  {
+   "id": "S121",
+   "ch": 10,
+   "size": "medium",
+   "vo": "So who survives a hole tonight?",
+   "dir": "big, direct",
+   "set": "whosurvives",
+   "setp": {},
+   "cam": [
+    [
+     0.48,
+     0.55,
+     1.05
+    ],
+    [
+     0.52,
+     0.5,
+     1.12
+    ]
+   ],
+   "pip": {
+    "x": 0.34,
+    "pose": "point",
+    "to": "pointUp",
+    "expr": "neutral",
+    "rim": "rimR"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "WHO SURVIVES?",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": [
+    {
+     "clip": "counter_tick",
+     "at": 0.05,
+     "gain": 0.35
+    }
+   ]
+  },
+  {
+   "id": "S122",
+   "ch": 10,
+   "size": "close",
+   "vo": "The crew that closes hatches first.",
+   "dir": "payoff, clear",
+   "set": "hatchfirst",
+   "setp": {},
+   "cam": [
+    [
+     0.45999999999999996,
+     0.55,
+     1.1
+    ],
+    [
+     0.5,
+     0.5,
+     1.1600000000000001
+    ]
+   ],
+   "pip": {
+    "x": 0.4,
+    "pose": "think",
+    "to": "cheer",
+    "expr": "shock",
+    "rim": "rimL"
+   },
+   "props": [],
+   "text": [],
+   "sfx": []
+  },
+  {
+   "id": "S123",
+   "ch": 10,
+   "size": "wide",
+   "vo": "Not the crew hunting heroically.",
+   "dir": "count it",
+   "set": "notheroic",
+   "setp": {},
+   "cam": [
+    [
+     0.44,
+     0.55,
+     1.15
+    ],
+    [
+     0.48000000000000004,
+     0.5,
+     1.2000000000000002
+    ]
+   ],
+   "pip": {
+    "x": 0.46,
+    "pose": "shrug",
+    "to": "wave",
+    "expr": "worried",
+    "rim": "rimR"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "NOT HEROES",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": []
+  },
+  {
+   "id": "S124",
+   "ch": 10,
+   "size": "medium",
+   "vo": "Width decides your whole evening.",
+   "dir": "stakes, low",
+   "set": "widthdecides",
+   "setp": {},
+   "cam": [
+    [
+     0.42,
+     0.55,
+     1.2
+    ],
+    [
+     0.52,
+     0.5,
+     1.2400000000000002
+    ]
+   ],
+   "pip": {
+    "x": 0.52,
+    "pose": "crouch",
+    "to": "jump",
+    "expr": "smug",
+    "rim": "rimL"
+   },
+   "props": [],
+   "text": [],
+   "sfx": [
+    {
+     "clip": "switch_off",
+     "at": 0.05,
+     "gain": 0.35
+    }
+   ]
+  },
+  {
+   "id": "S125",
+   "ch": 10,
+   "size": "close",
+   "vo": "Two millimetres, a story for interviews.",
+   "dir": "explain, calm",
+   "set": "interview",
+   "setp": {},
+   "cam": [
+    [
+     0.48,
+     0.55,
+     1.25
+    ],
+    [
+     0.5,
+     0.5,
+     1.28
+    ]
+   ],
+   "pip": {
+    "x": 0.5800000000000001,
+    "pose": "float",
+    "to": "hold",
+    "expr": "oops",
+    "rim": "rimR"
+   },
+   "props": [],
+   "text": [],
+   "sfx": []
+  },
+  {
+   "id": "S126",
+   "ch": 10,
+   "size": "insert",
+   "vo": "One centimetre, a very long day.",
+   "dir": "punchy",
+   "set": "longday",
+   "setp": {},
+   "cam": [
+    [
+     0.45999999999999996,
+     0.55,
+     1.3
+    ],
+    [
+     0.48000000000000004,
+     0.5,
+     1.12
+    ]
+   ],
+   "pip": {
+    "x": 0.64,
+    "pose": "pointUp",
+    "to": "stand",
+    "expr": "happy",
+    "rim": "rimL"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "LONG DAY",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": []
+  },
+  {
+   "id": "S127",
+   "ch": 10,
+   "size": "medium",
+   "vo": "Ten centimetres, nine frantic minutes.",
+   "dir": "head fake, lift",
+   "set": "franticnine",
+   "setp": {},
+   "cam": [
+    [
+     0.44,
+     0.55,
+     1.0
+    ],
+    [
+     0.52,
+     0.5,
+     1.1600000000000001
+    ]
+   ],
+   "pip": {
+    "x": 0.28,
+    "pose": "cheer",
+    "to": "front",
+    "expr": "cool",
+    "rim": "rimR"
+   },
+   "props": [],
+   "text": [],
+   "sfx": [
+    {
+     "clip": "rewind",
+     "at": 0.05,
+     "gain": 0.35
+    }
+   ]
+  },
+  {
+   "id": "S128",
+   "ch": 10,
+   "size": "wide",
+   "vo": "Thirty, and it is already over.",
+   "dir": "quiet",
+   "set": "alreadyover",
+   "setp": {},
+   "cam": [
+    [
+     0.42,
+     0.55,
+     1.05
+    ],
+    [
+     0.5,
+     0.5,
+     1.2000000000000002
+    ]
+   ],
+   "pip": {
+    "x": 0.34,
+    "pose": "wave",
+    "to": "threeQuarter",
+    "expr": "dizzy",
+    "rim": "rimL"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "OVER",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": []
+  },
+  {
+   "id": "S129",
+   "ch": 10,
+   "size": "close",
+   "vo": "Same station. Same air. Same crew.",
+   "dir": "big question, direct",
+   "set": "samestation",
+   "setp": {},
+   "cam": [
+    [
+     0.48,
+     0.55,
+     1.1
+    ],
+    [
+     0.48000000000000004,
+     0.5,
+     1.2400000000000002
+    ]
+   ],
+   "pip": {
+    "x": 0.4,
+    "pose": "jump",
+    "to": "point",
+    "expr": "tired",
+    "rim": "rimR"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "SAME CREW",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": []
+  },
+  {
+   "id": "S130",
+   "ch": 10,
+   "size": "medium",
+   "vo": "Only the hole changed size.",
+   "dir": "payoff, slow",
+   "set": "onlyhole",
+   "setp": {},
+   "cam": [
+    [
+     0.45999999999999996,
+     0.55,
+     1.15
+    ],
+    [
+     0.52,
+     0.5,
+     1.28
+    ]
+   ],
+   "pip": {
+    "x": 0.46,
+    "pose": "hold",
+    "to": "think",
+    "expr": "neutral",
+    "rim": "rimL"
+   },
+   "props": [],
+   "text": [],
+   "sfx": [
+    {
+     "clip": "pop",
+     "at": 0.05,
+     "gain": 0.35
+    }
+   ]
+  },
+  {
+   "id": "S131",
+   "ch": 10,
+   "size": "medium",
+   "vo": "That is the squared trap.",
+   "dir": "forward",
+   "set": "squaredtrap",
+   "setp": {},
+   "cam": [
+    [
+     0.44,
+     0.55,
+     1.2
+    ],
+    [
+     0.5,
+     0.5,
+     1.12
+    ]
+   ],
+   "pip": {
+    "x": 0.52,
+    "pose": "stand",
+    "to": "shrug",
+    "expr": "neutral",
+    "rim": "rimR"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "SQUARED",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": []
+  },
+  {
+   "id": "S132",
+   "ch": 10,
+   "size": "close",
+   "vo": "Small numbers, hiding enormous consequences.",
+   "dir": "three beats",
+   "set": "smallnumbers",
+   "setp": {},
+   "cam": [
+    [
+     0.42,
+     0.55,
+     1.25
+    ],
+    [
+     0.48000000000000004,
+     0.5,
+     1.1600000000000001
+    ]
+   ],
+   "pip": {
+    "x": 0.5800000000000001,
+    "pose": "front",
+    "to": "crouch",
+    "expr": "shock",
+    "rim": "rimL"
+   },
+   "props": [],
+   "text": [],
+   "sfx": []
+  },
+  {
+   "id": "S133",
+   "ch": 11,
+   "size": "wide",
+   "vo": "Tomorrow: Earth stops spinning.",
+   "dir": "big, direct",
+   "set": "earthstop",
+   "setp": {},
+   "cam": [
+    [
+     0.48,
+     0.55,
+     1.3
+    ],
+    [
+     0.52,
+     0.5,
+     1.2000000000000002
+    ]
+   ],
+   "pip": {
+    "x": 0.64,
+    "pose": "threeQuarter",
+    "to": "float",
+    "expr": "worried",
+    "rim": "rimR"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "TOMORROW",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": [
+    {
+     "clip": "fall_whoosh",
+     "at": 0.05,
+     "gain": 0.35
+    }
+   ]
+  },
+  {
+   "id": "S134",
+   "ch": 11,
+   "size": "medium",
+   "vo": "For exactly one second.",
+   "dir": "payoff, clear",
+   "set": "onesecond",
+   "setp": {},
+   "cam": [
+    [
+     0.45999999999999996,
+     0.55,
+     1.0
+    ],
+    [
+     0.5,
+     0.5,
+     1.2400000000000002
+    ]
+   ],
+   "pip": {
+    "x": 0.28,
+    "pose": "point",
+    "to": "pointUp",
+    "expr": "smug",
+    "rim": "rimL"
+   },
+   "props": [],
+   "text": [],
+   "sfx": []
+  },
+  {
+   "id": "S135",
+   "ch": 11,
+   "size": "close",
+   "vo": "Everything loose keeps moving. Fast.",
+   "dir": "count it",
+   "set": "loosemove",
+   "setp": {},
+   "cam": [
+    [
+     0.44,
+     0.55,
+     1.05
+    ],
+    [
+     0.48000000000000004,
+     0.5,
+     1.28
+    ]
+   ],
+   "pip": {
+    "x": 0.34,
+    "pose": "think",
+    "to": "cheer",
+    "expr": "oops",
+    "rim": "rimR"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "STILL MOVING",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": []
+  },
+  {
+   "id": "S136",
+   "ch": 11,
+   "size": "insert",
+   "vo": "Until then, check your doors.",
+   "dir": "stakes, low",
+   "set": "checkdoors",
+   "setp": {},
+   "cam": [
+    [
+     0.42,
+     0.55,
+     1.1
+    ],
+    [
+     0.52,
+     0.5,
+     1.12
+    ]
+   ],
+   "pip": {
+    "x": 0.4,
+    "pose": "shrug",
+    "to": "wave",
+    "expr": "happy",
+    "rim": "rimL"
+   },
+   "props": [],
+   "text": [],
+   "sfx": [
+    {
+     "clip": "clock_back",
+     "at": 0.05,
+     "gain": 0.35
+    }
+   ]
+  },
+  {
+   "id": "S137",
+   "ch": 11,
+   "size": "medium",
+   "vo": "Hatches are unglamorous heroes.",
+   "dir": "explain, calm",
+   "set": "hatchheroes",
+   "setp": {},
+   "cam": [
+    [
+     0.48,
+     0.55,
+     1.15
+    ],
+    [
+     0.5,
+     0.5,
+     1.1600000000000001
+    ]
+   ],
+   "pip": {
+    "x": 0.46,
+    "pose": "crouch",
+    "to": "jump",
+    "expr": "cool",
+    "rim": "rimR"
+   },
+   "props": [],
+   "text": [],
+   "sfx": []
+  },
+  {
+   "id": "S138",
+   "ch": 11,
+   "size": "wide",
+   "vo": "Tape and gauze, too.",
+   "dir": "punchy",
+   "set": "tapegauze",
+   "setp": {},
+   "cam": [
+    [
+     0.45999999999999996,
+     0.55,
+     1.2
+    ],
+    [
+     0.48000000000000004,
+     0.5,
+     1.2000000000000002
+    ]
+   ],
+   "pip": {
+    "x": 0.52,
+    "pose": "float",
+    "to": "hold",
+    "expr": "dizzy",
+    "rim": "rimL"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "TAPE + GAUZE",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": []
+  },
+  {
+   "id": "S139",
+   "ch": 11,
+   "size": "close",
+   "vo": "And remember the real number.",
+   "dir": "head fake, lift",
+   "set": "realnumber",
+   "setp": {},
+   "cam": [
+    [
+     0.44,
+     0.55,
+     1.25
+    ],
+    [
+     0.52,
+     0.5,
+     1.2400000000000002
+    ]
+   ],
+   "pip": {
+    "x": 0.5800000000000001,
+    "pose": "pointUp",
+    "to": "stand",
+    "expr": "tired",
+    "rim": "rimR"
+   },
+   "props": [],
+   "text": [],
+   "sfx": [
+    {
+     "clip": "glitch",
+     "at": 0.05,
+     "gain": 0.35
+    }
+   ]
+  },
+  {
+   "id": "S140",
+   "ch": 11,
+   "size": "medium",
+   "vo": "Nine minutes, fist sized hole.",
+   "dir": "quiet",
+   "set": "ninemin2",
+   "setp": {},
+   "cam": [
+    [
+     0.42,
+     0.55,
+     1.3
+    ],
+    [
+     0.5,
+     0.5,
+     1.28
+    ]
+   ],
+   "pip": {
+    "x": 0.64,
+    "pose": "cheer",
+    "to": "front",
+    "expr": "neutral",
+    "rim": "rimL"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "9 MINUTES",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": []
+  },
+  {
+   "id": "S141",
+   "ch": 11,
+   "size": "medium",
+   "vo": "Half your air, gone.",
+   "dir": "big question, direct",
+   "set": "halfgone2",
+   "setp": {},
+   "cam": [
+    [
+     0.48,
+     0.55,
+     1.0
+    ],
+    [
+     0.48000000000000004,
+     0.5,
+     1.12
+    ]
+   ],
+   "pip": {
+    "x": 0.28,
+    "pose": "wave",
+    "to": "threeQuarter",
+    "expr": "neutral",
+    "rim": "rimR"
+   },
+   "props": [],
+   "text": [],
+   "sfx": []
+  },
+  {
+   "id": "S142",
+   "ch": 11,
+   "size": "close",
+   "vo": "Two millimetres gave them days.",
+   "dir": "payoff, slow",
+   "set": "gavedays",
+   "setp": {},
+   "cam": [
+    [
+     0.45999999999999996,
+     0.55,
+     1.05
+    ],
+    [
+     0.52,
+     0.5,
+     1.1600000000000001
+    ]
+   ],
+   "pip": {
+    "x": 0.34,
+    "pose": "jump",
+    "to": "point",
+    "expr": "shock",
+    "rim": "rimL"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "DAYS",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": [
+    {
+     "clip": "tumble",
+     "at": 0.05,
+     "gain": 0.35
+    }
+   ]
+  },
+  {
+   "id": "S143",
+   "ch": 11,
+   "size": "wide",
+   "vo": "Size is the whole survival story.",
+   "dir": "forward",
+   "set": "sizestory",
+   "setp": {},
+   "cam": [
+    [
+     0.44,
+     0.55,
+     1.1
+    ],
+    [
+     0.5,
+     0.5,
+     1.2000000000000002
+    ]
+   ],
+   "pip": {
+    "x": 0.4,
+    "pose": "hold",
+    "to": "think",
+    "expr": "worried",
+    "rim": "rimR"
+   },
+   "props": [],
+   "text": [],
+   "sfx": []
+  },
+  {
+   "id": "S144",
+   "ch": 11,
+   "size": "medium",
+   "vo": "Mind the hiss. For now.",
+   "dir": "three beats",
+   "set": "mindhiss",
+   "setp": {},
+   "cam": [
+    [
+     0.42,
+     0.55,
+     1.15
+    ],
+    [
+     0.48000000000000004,
+     0.5,
+     1.2400000000000002
+    ]
+   ],
+   "pip": {
+    "x": 0.46,
+    "pose": "stand",
+    "to": "shrug",
+    "expr": "smug",
+    "rim": "rimL"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "FOR NOW",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": []
+  }
+ ],
+ "short": [
+  {
+   "id": "S1",
+   "ch": 0,
+   "size": "medium",
+   "vo": "A hole opened in the space station tonight.",
+   "dir": "punchy, clear",
+   "set": "stationhole",
+   "setp": {},
+   "cam": [
+    [
+     0.48,
+     0.55,
+     1.0
+    ],
+    [
+     0.52,
+     0.5,
+     1.12
+    ]
+   ],
+   "pip": {
+    "x": 0.28,
+    "pose": "stand",
+    "to": "shrug",
+    "expr": "neutral",
+    "rim": "rimR"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "A HOLE!",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": [
+    {
+     "clip": "title_boom",
+     "at": 0.05,
+     "gain": 0.35
+    }
+   ]
+  },
+  {
+   "id": "S2",
+   "ch": 0,
+   "size": "close",
+   "vo": "You are aboard. Your air is leaving.",
+   "dir": "list, quick",
+   "set": "airjet",
+   "setp": {},
+   "cam": [
+    [
+     0.45999999999999996,
+     0.55,
+     1.05
+    ],
+    [
+     0.5,
+     0.5,
+     1.1600000000000001
+    ]
+   ],
+   "pip": {
+    "x": 0.34,
+    "pose": "front",
+    "to": "crouch",
+    "expr": "shock",
+    "rim": "rimL"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "LEAVING!",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": []
+  },
+  {
+   "id": "S3",
+   "ch": 0,
+   "size": "wide",
+   "vo": "At the speed of sound.",
+   "dir": "payoff, punch",
+   "set": "sonicjet",
+   "setp": {},
+   "cam": [
+    [
+     0.44,
+     0.55,
+     1.1
+    ],
+    [
+     0.48000000000000004,
+     0.5,
+     1.2000000000000002
+    ]
+   ],
+   "pip": {
+    "x": 0.4,
+    "pose": "threeQuarter",
+    "to": "float",
+    "expr": "worried",
+    "rim": "rimR"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "SONIC",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": []
+  },
+  {
+   "id": "S4",
+   "ch": 0,
+   "size": "medium",
+   "vo": "Two millimetres? You get sixteen days.",
+   "dir": "count it",
+   "set": "half16",
+   "setp": {},
+   "cam": [
+    [
+     0.42,
+     0.55,
+     1.15
+    ],
+    [
+     0.52,
+     0.5,
+     1.2400000000000002
+    ]
+   ],
+   "pip": {
+    "x": 0.46,
+    "pose": "point",
+    "to": "pointUp",
+    "expr": "smug",
+    "rim": "rimL"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "16 DAYS",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": [
+    {
+     "clip": "gasp",
+     "at": 0.05,
+     "gain": 0.35
+    }
+   ]
+  },
+  {
+   "id": "S5",
+   "ch": 0,
+   "size": "close",
+   "vo": "Ten times wider, a hundred times faster.",
+   "dir": "bigger, slow",
+   "set": "widthsquared",
+   "setp": {},
+   "cam": [
+    [
+     0.48,
+     0.55,
+     1.2
+    ],
+    [
+     0.5,
+     0.5,
+     1.28
+    ]
+   ],
+   "pip": {
+    "x": 0.52,
+    "pose": "think",
+    "to": "cheer",
+    "expr": "oops",
+    "rim": "rimR"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "100X FAST",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": []
+  },
+  {
+   "id": "S6",
+   "ch": 0,
+   "size": "insert",
+   "vo": "A fist sized hole changes everything.",
+   "dir": "stakes",
+   "set": "fisthole",
+   "setp": {},
+   "cam": [
+    [
+     0.45999999999999996,
+     0.55,
+     1.25
+    ],
+    [
+     0.48000000000000004,
+     0.5,
+     1.12
+    ]
+   ],
+   "pip": {
+    "x": 0.5800000000000001,
+    "pose": "shrug",
+    "to": "wave",
+    "expr": "happy",
+    "rim": "rimL"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "FIST WIDE",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": []
+  },
+  {
+   "id": "S7",
+   "ch": 0,
+   "size": "medium",
+   "vo": "At ten minutes left, you stop searching.",
+   "dir": "head fake, dry",
+   "set": "stoplooking",
+   "setp": {},
+   "cam": [
+    [
+     0.44,
+     0.55,
+     1.3
+    ],
+    [
+     0.52,
+     0.5,
+     1.1600000000000001
+    ]
+   ],
+   "pip": {
+    "x": 0.64,
+    "pose": "crouch",
+    "to": "jump",
+    "expr": "cool",
+    "rim": "rimR"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "STOP!",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": [
+    {
+     "clip": "sparkle",
+     "at": 0.05,
+     "gain": 0.35
+    }
+   ]
+  },
+  {
+   "id": "S8",
+   "ch": 0,
+   "size": "wide",
+   "vo": "Tape and gauze saved the real station.",
+   "dir": "lift",
+   "set": "epoxypatch",
+   "setp": {},
+   "cam": [
+    [
+     0.42,
+     0.55,
+     1.0
+    ],
+    [
+     0.5,
+     0.5,
+     1.2000000000000002
+    ]
+   ],
+   "pip": {
+    "x": 0.28,
+    "pose": "float",
+    "to": "hold",
+    "expr": "dizzy",
+    "rim": "rimL"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "TAPE FIX",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": []
+  },
+  {
+   "id": "S9",
+   "ch": 0,
+   "size": "close",
+   "vo": "How many minutes have you got?",
+   "dir": "payoff",
+   "set": "guesscards",
+   "setp": {},
+   "cam": [
+    [
+     0.48,
+     0.55,
+     1.05
+    ],
+    [
+     0.48000000000000004,
+     0.5,
+     1.2400000000000002
+    ]
+   ],
+   "pip": {
+    "x": 0.34,
+    "pose": "pointUp",
+    "to": "stand",
+    "expr": "tired",
+    "rim": "rimR"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "HOW MANY?",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": []
+  },
+  {
+   "id": "S10",
+   "ch": 0,
+   "size": "medium",
+   "vo": "Half your air. Count the minutes.",
+   "dir": "big number",
+   "set": "guesscards",
+   "setp": {},
+   "cam": [
+    [
+     0.45999999999999996,
+     0.55,
+     1.1
+    ],
+    [
+     0.52,
+     0.5,
+     1.28
+    ]
+   ],
+   "pip": {
+    "x": 0.4,
+    "pose": "cheer",
+    "to": "front",
+    "expr": "neutral",
+    "rim": "rimL"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "HALF GONE",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": [
+    {
+     "clip": "drone_hit",
+     "at": 0.05,
+     "gain": 0.35
+    }
+   ]
+  },
+  {
+   "id": "S11",
+   "ch": 0,
+   "size": "medium",
+   "vo": "Would you search, or run?",
+   "dir": "careful",
+   "set": "holeclock",
+   "setp": {},
+   "cam": [
+    [
+     0.44,
+     0.55,
+     1.15
+    ],
+    [
+     0.5,
+     0.5,
+     1.12
+    ]
+   ],
+   "pip": {
+    "x": 0.46,
+    "pose": "wave",
+    "to": "threeQuarter",
+    "expr": "neutral",
+    "rim": "rimR"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "RUN?",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": []
+  },
+  {
+   "id": "S12",
+   "ch": 0,
+   "size": "close",
+   "vo": "Full film: What If the Space Station Got a Hole Tonight?",
+   "dir": "pointer, forward",
+   "set": "stationhole",
+   "setp": {},
+   "cam": [
+    [
+     0.42,
+     0.55,
+     1.2
+    ],
+    [
+     0.48000000000000004,
+     0.5,
+     1.1600000000000001
+    ]
+   ],
+   "pip": {
+    "x": 0.52,
+    "pose": "jump",
+    "to": "point",
+    "expr": "shock",
+    "rim": "rimL"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "FULL FILM",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": []
+  }
+ ]
+}
