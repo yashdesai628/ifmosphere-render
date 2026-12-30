@@ -1,0 +1,2467 @@
+{
+ "slug": "hole9",
+ "title": "WHAT IF THE SPACE STATION GOT A HOLE TONIGHT?",
+ "fps": 30,
+ "total": 9949,
+ "segments": [
+  {
+   "shot": "S1",
+   "a": 0,
+   "b": 77,
+   "t0": 0,
+   "t1": 77,
+   "line": "A hole just opened in the space station."
+  },
+  {
+   "shot": "S2",
+   "a": 77,
+   "b": 144,
+   "t0": 0,
+   "t1": 67,
+   "line": "Tonight. While you are aboard."
+  },
+  {
+   "shot": "S3",
+   "a": 144,
+   "b": 199,
+   "t0": 0,
+   "t1": 55,
+   "line": "Your air is leaving right now."
+  },
+  {
+   "shot": "S4",
+   "a": 199,
+   "b": 247,
+   "t0": 0,
+   "t1": 48,
+   "line": "At the speed of sound."
+  },
+  {
+   "shot": "S5",
+   "a": 247,
+   "b": 338,
+   "t0": 0,
+   "t1": 91,
+   "line": "No explosion. No dramatic fireball."
+  },
+  {
+   "shot": "S6",
+   "a": 338,
+   "b": 388,
+   "t0": 0,
+   "t1": 50,
+   "line": "Just a hiss you might miss."
+  },
+  {
+   "shot": "S7",
+   "a": 388,
+   "b": 457,
+   "t0": 0,
+   "t1": 69,
+   "line": "And one question decides everything."
+  },
+  {
+   "shot": "S8",
+   "a": 457,
+   "b": 500,
+   "t0": 0,
+   "t1": 43,
+   "line": "How wide is the hole?"
+  },
+  {
+   "shot": "S9",
+   "a": 500,
+   "b": 556,
+   "t0": 0,
+   "t1": 56,
+   "line": "Millimetres buy you days."
+  },
+  {
+   "shot": "S10",
+   "a": 556,
+   "b": 627,
+   "t0": 0,
+   "t1": 71,
+   "line": "Centimetres steal those days back."
+  },
+  {
+   "shot": "S11",
+   "a": 627,
+   "b": 707,
+   "t0": 0,
+   "t1": 80,
+   "line": "A fist sized hole? Minutes."
+  },
+  {
+   "shot": "S12",
+   "a": 707,
+   "b": 795,
+   "t0": 0,
+   "t1": 88,
+   "line": "So how many minutes have you got?"
+  },
+  {
+   "shot": "S13",
+   "a": 795,
+   "b": 863,
+   "t0": 0,
+   "t1": 68,
+   "line": "This has actually happened before."
+  },
+  {
+   "shot": "S14",
+   "a": 863,
+   "b": 950,
+   "t0": 0,
+   "t1": 87,
+   "line": "August twenty eighteen. Real station."
+  },
+  {
+   "shot": "S15",
+   "a": 950,
+   "b": 1024,
+   "t0": 0,
+   "t1": 74,
+   "line": "Controllers watched pressure creep down."
+  },
+  {
+   "shot": "S16",
+   "a": 1024,
+   "b": 1088,
+   "t0": 0,
+   "t1": 64,
+   "line": "The crew was asleep at the time."
+  },
+  {
+   "shot": "S17",
+   "a": 1088,
+   "b": 1143,
+   "t0": 0,
+   "t1": 55,
+   "line": "Ground did not even wake them."
+  },
+  {
+   "shot": "S18",
+   "a": 1143,
+   "b": 1193,
+   "t0": 0,
+   "t1": 50,
+   "line": "That is how slow it was."
+  },
+  {
+   "shot": "S19",
+   "a": 1193,
+   "b": 1253,
+   "t0": 0,
+   "t1": 60,
+   "line": "They traced it to a docked ship."
+  },
+  {
+   "shot": "S20",
+   "a": 1253,
+   "b": 1323,
+   "t0": 0,
+   "t1": 70,
+   "line": "A hole two millimetres across."
+  },
+  {
+   "shot": "S21",
+   "a": 1323,
+   "b": 1373,
+   "t0": 0,
+   "t1": 50,
+   "line": "Smaller than a match head."
+  },
+  {
+   "shot": "S22",
+   "a": 1373,
+   "b": 1427,
+   "t0": 0,
+   "t1": 54,
+   "line": "Tape slowed the leak first."
+  },
+  {
+   "shot": "S23",
+   "a": 1427,
+   "b": 1494,
+   "t0": 0,
+   "t1": 67,
+   "line": "Then epoxy on a gauze wipe."
+  },
+  {
+   "shot": "S24",
+   "a": 1494,
+   "b": 1600,
+   "t0": 0,
+   "t1": 106,
+   "line": "Pressure held. Crew carried on."
+  },
+  {
+   "shot": "S25",
+   "a": 1600,
+   "b": 1662,
+   "t0": 0,
+   "t1": 62,
+   "line": "So why was nobody panicking?"
+  },
+  {
+   "shot": "S26",
+   "a": 1662,
+   "b": 1745,
+   "t0": 0,
+   "t1": 83,
+   "line": "Because the station is enormous inside."
+  },
+  {
+   "shot": "S27",
+   "a": 1745,
+   "b": 1822,
+   "t0": 0,
+   "t1": 77,
+   "line": "About a thousand cubic metres of air."
+  },
+  {
+   "shot": "S28",
+   "a": 1822,
+   "b": 1886,
+   "t0": 0,
+   "t1": 64,
+   "line": "Roughly one point two tonnes."
+  },
+  {
+   "shot": "S29",
+   "a": 1886,
+   "b": 1941,
+   "t0": 0,
+   "t1": 55,
+   "line": "All of it trying to escape."
+  },
+  {
+   "shot": "S30",
+   "a": 1941,
+   "b": 1995,
+   "t0": 0,
+   "t1": 54,
+   "line": "Through one tiny doorway."
+  },
+  {
+   "shot": "S31",
+   "a": 1995,
+   "b": 2055,
+   "t0": 0,
+   "t1": 60,
+   "line": "Air exits at sonic speed."
+  },
+  {
+   "shot": "S32",
+   "a": 2055,
+   "b": 2134,
+   "t0": 0,
+   "t1": 79,
+   "line": "Faster than a passenger jet cruises."
+  },
+  {
+   "shot": "S33",
+   "a": 2134,
+   "b": 2198,
+   "t0": 0,
+   "t1": 64,
+   "line": "But the doorway is minuscule."
+  },
+  {
+   "shot": "S34",
+   "a": 2198,
+   "b": 2260,
+   "t0": 0,
+   "t1": 62,
+   "line": "Flow depends on hole area."
+  },
+  {
+   "shot": "S35",
+   "a": 2260,
+   "b": 2323,
+   "t0": 0,
+   "t1": 63,
+   "line": "Area is where it turns evil."
+  },
+  {
+   "shot": "S36",
+   "a": 2323,
+   "b": 2430,
+   "t0": 0,
+   "t1": 107,
+   "line": "Width counts twice. Squared."
+  },
+  {
+   "shot": "S37",
+   "a": 2430,
+   "b": 2495,
+   "t0": 0,
+   "t1": 65,
+   "line": "Do the maths for two millimetres."
+  },
+  {
+   "shot": "S38",
+   "a": 2495,
+   "b": 2559,
+   "t0": 0,
+   "t1": 64,
+   "line": "Air leaves at grams per second."
+  },
+  {
+   "shot": "S39",
+   "a": 2559,
+   "b": 2644,
+   "t0": 0,
+   "t1": 85,
+   "line": "Half the station air? Sixteen days."
+  },
+  {
+   "shot": "S40",
+   "a": 2644,
+   "b": 2701,
+   "t0": 0,
+   "t1": 57,
+   "line": "You could hold meetings about it."
+  },
+  {
+   "shot": "S41",
+   "a": 2701,
+   "b": 2824,
+   "t0": 0,
+   "t1": 123,
+   "line": "Order parts. Sleep. Argue. Patch."
+  },
+  {
+   "shot": "S42",
+   "a": 2824,
+   "b": 2890,
+   "t0": 0,
+   "t1": 66,
+   "line": "Now widen it to one centimetre."
+  },
+  {
+   "shot": "S43",
+   "a": 2890,
+   "b": 2955,
+   "t0": 0,
+   "t1": 65,
+   "line": "Five times wider than before."
+  },
+  {
+   "shot": "S44",
+   "a": 2955,
+   "b": 3031,
+   "t0": 0,
+   "t1": 76,
+   "line": "That means twenty five times faster."
+  },
+  {
+   "shot": "S45",
+   "a": 3031,
+   "b": 3092,
+   "t0": 0,
+   "t1": 61,
+   "line": "Half the air in fifteen hours."
+  },
+  {
+   "shot": "S46",
+   "a": 3092,
+   "b": 3148,
+   "t0": 0,
+   "t1": 56,
+   "line": "Still time to search calmly."
+  },
+  {
+   "shot": "S47",
+   "a": 3148,
+   "b": 3207,
+   "t0": 0,
+   "t1": 59,
+   "line": "Still time to close hatches."
+  },
+  {
+   "shot": "S48",
+   "a": 3207,
+   "b": 3298,
+   "t0": 0,
+   "t1": 91,
+   "line": "A pencil hole leaves hours."
+  },
+  {
+   "shot": "S49",
+   "a": 3298,
+   "b": 3365,
+   "t0": 0,
+   "t1": 67,
+   "line": "Now make it ten centimetres wide."
+  },
+  {
+   "shot": "S50",
+   "a": 3365,
+   "b": 3418,
+   "t0": 0,
+   "t1": 53,
+   "line": "About the width of your fist."
+  },
+  {
+   "shot": "S51",
+   "a": 3418,
+   "b": 3469,
+   "t0": 0,
+   "t1": 51,
+   "line": "Five times wider again."
+  },
+  {
+   "shot": "S52",
+   "a": 3469,
+   "b": 3533,
+   "t0": 0,
+   "t1": 64,
+   "line": "Twenty five times faster again."
+  },
+  {
+   "shot": "S53",
+   "a": 3533,
+   "b": 3584,
+   "t0": 0,
+   "t1": 51,
+   "line": "From the two millimetre hole?"
+  },
+  {
+   "shot": "S54",
+   "a": 3584,
+   "b": 3647,
+   "t0": 0,
+   "t1": 63,
+   "line": "That is hundreds of times faster."
+  },
+  {
+   "shot": "S55",
+   "a": 3647,
+   "b": 3712,
+   "t0": 0,
+   "t1": 65,
+   "line": "Air now leaves by kilograms."
+  },
+  {
+   "shot": "S56",
+   "a": 3712,
+   "b": 3781,
+   "t0": 0,
+   "t1": 69,
+   "line": "Every second. Relentlessly."
+  },
+  {
+   "shot": "S57",
+   "a": 3781,
+   "b": 3831,
+   "t0": 0,
+   "t1": 50,
+   "line": "The hiss becomes a roar."
+  },
+  {
+   "shot": "S58",
+   "a": 3831,
+   "b": 3884,
+   "t0": 0,
+   "t1": 53,
+   "line": "Loose papers fly toward it."
+  },
+  {
+   "shot": "S59",
+   "a": 3884,
+   "b": 3942,
+   "t0": 0,
+   "t1": 58,
+   "line": "Dust streams past your face."
+  },
+  {
+   "shot": "S60",
+   "a": 3942,
+   "b": 4022,
+   "t0": 0,
+   "t1": 80,
+   "line": "And the clock collapses."
+  },
+  {
+   "shot": "S61",
+   "a": 4022,
+   "b": 4081,
+   "t0": 0,
+   "t1": 59,
+   "line": "Half the station air is gone in."
+  },
+  {
+   "shot": "S62",
+   "a": 4081,
+   "b": 4154,
+   "t0": 0,
+   "t1": 73,
+   "line": "Nine minutes. That is the answer."
+  },
+  {
+   "shot": "S63",
+   "a": 4154,
+   "b": 4221,
+   "t0": 0,
+   "t1": 67,
+   "line": "Nine minutes from fist sized hole."
+  },
+  {
+   "shot": "S64",
+   "a": 4221,
+   "b": 4271,
+   "t0": 0,
+   "t1": 50,
+   "line": "To half an atmosphere lost."
+  },
+  {
+   "shot": "S65",
+   "a": 4271,
+   "b": 4337,
+   "t0": 0,
+   "t1": 66,
+   "line": "Make it thirty centimetres instead."
+  },
+  {
+   "shot": "S66",
+   "a": 4337,
+   "b": 4390,
+   "t0": 0,
+   "t1": 53,
+   "line": "Half gone in about one minute."
+  },
+  {
+   "shot": "S67",
+   "a": 4390,
+   "b": 4470,
+   "t0": 0,
+   "t1": 80,
+   "line": "No searching. No heroic patching."
+  },
+  {
+   "shot": "S68",
+   "a": 4470,
+   "b": 4530,
+   "t0": 0,
+   "t1": 60,
+   "line": "You run, or you suffocate."
+  },
+  {
+   "shot": "S69",
+   "a": 4530,
+   "b": 4596,
+   "t0": 0,
+   "t1": 66,
+   "line": "But wait. Half is too late."
+  },
+  {
+   "shot": "S70",
+   "a": 4596,
+   "b": 4667,
+   "t0": 0,
+   "t1": 71,
+   "line": "You cannot breathe half pressure happily."
+  },
+  {
+   "shot": "S71",
+   "a": 4667,
+   "b": 4732,
+   "t0": 0,
+   "t1": 65,
+   "line": "The real deadline comes earlier."
+  },
+  {
+   "shot": "S72",
+   "a": 4732,
+   "b": 4823,
+   "t0": 0,
+   "t1": 91,
+   "line": "NASA counts a different clock."
+  },
+  {
+   "shot": "S73",
+   "a": 4823,
+   "b": 4875,
+   "t0": 0,
+   "t1": 52,
+   "line": "They call it reserve time."
+  },
+  {
+   "shot": "S74",
+   "a": 4875,
+   "b": 4945,
+   "t0": 0,
+   "t1": 70,
+   "line": "Minutes until pressure hits a floor."
+  },
+  {
+   "shot": "S75",
+   "a": 4945,
+   "b": 5021,
+   "t0": 0,
+   "t1": 76,
+   "line": "Four hundred ninety millimetres of mercury."
+  },
+  {
+   "shot": "S76",
+   "a": 5021,
+   "b": 5086,
+   "t0": 0,
+   "t1": 65,
+   "line": "About two thirds of normal air."
+  },
+  {
+   "shot": "S77",
+   "a": 5086,
+   "b": 5157,
+   "t0": 0,
+   "t1": 71,
+   "line": "Below that, plans stop working."
+  },
+  {
+   "shot": "S78",
+   "a": 5157,
+   "b": 5209,
+   "t0": 0,
+   "t1": 52,
+   "line": "And here is the brutal rule."
+  },
+  {
+   "shot": "S79",
+   "a": 5209,
+   "b": 5273,
+   "t0": 0,
+   "t1": 64,
+   "line": "At ten minutes of reserve left."
+  },
+  {
+   "shot": "S80",
+   "a": 5273,
+   "b": 5328,
+   "t0": 0,
+   "t1": 55,
+   "line": "You stop looking for the hole."
+  },
+  {
+   "shot": "S81",
+   "a": 5328,
+   "b": 5382,
+   "t0": 0,
+   "t1": 54,
+   "line": "Even if you nearly found it."
+  },
+  {
+   "shot": "S82",
+   "a": 5382,
+   "b": 5451,
+   "t0": 0,
+   "t1": 69,
+   "line": "You retreat somewhere safe instead."
+  },
+  {
+   "shot": "S83",
+   "a": 5451,
+   "b": 5506,
+   "t0": 0,
+   "t1": 55,
+   "line": "Or climb into your docked ship."
+  },
+  {
+   "shot": "S84",
+   "a": 5506,
+   "b": 5634,
+   "t0": 0,
+   "t1": 128,
+   "line": "The station can be replaced. You cannot."
+  },
+  {
+   "shot": "S85",
+   "a": 5634,
+   "b": 5709,
+   "t0": 0,
+   "t1": 75,
+   "line": "So your first move is not patching."
+  },
+  {
+   "shot": "S86",
+   "a": 5709,
+   "b": 5795,
+   "t0": 0,
+   "t1": 86,
+   "line": "It is closing hatches. Fast."
+  },
+  {
+   "shot": "S87",
+   "a": 5795,
+   "b": 5862,
+   "t0": 0,
+   "t1": 67,
+   "line": "Every closed hatch shrinks the leak."
+  },
+  {
+   "shot": "S88",
+   "a": 5862,
+   "b": 5940,
+   "t0": 0,
+   "t1": 78,
+   "line": "One module can sacrifice itself."
+  },
+  {
+   "shot": "S89",
+   "a": 5940,
+   "b": 5994,
+   "t0": 0,
+   "t1": 54,
+   "line": "While the rest keeps its air."
+  },
+  {
+   "shot": "S90",
+   "a": 5994,
+   "b": 6059,
+   "t0": 0,
+   "t1": 65,
+   "line": "That is why stations have doors."
+  },
+  {
+   "shot": "S91",
+   "a": 6059,
+   "b": 6143,
+   "t0": 0,
+   "t1": 84,
+   "line": "Compartments, like a submarine in orbit."
+  },
+  {
+   "shot": "S92",
+   "a": 6143,
+   "b": 6200,
+   "t0": 0,
+   "t1": 57,
+   "line": "Close the right hatch in time."
+  },
+  {
+   "shot": "S93",
+   "a": 6200,
+   "b": 6271,
+   "t0": 0,
+   "t1": 71,
+   "line": "And nine minutes becomes survivable."
+  },
+  {
+   "shot": "S94",
+   "a": 6271,
+   "b": 6328,
+   "t0": 0,
+   "t1": 57,
+   "line": "Close the wrong one, though."
+  },
+  {
+   "shot": "S95",
+   "a": 6328,
+   "b": 6380,
+   "t0": 0,
+   "t1": 52,
+   "line": "And you trapped yourself with it."
+  },
+  {
+   "shot": "S96",
+   "a": 6380,
+   "b": 6479,
+   "t0": 0,
+   "t1": 99,
+   "line": "With the hole. And the clock."
+  },
+  {
+   "shot": "S97",
+   "a": 6479,
+   "b": 6537,
+   "t0": 0,
+   "t1": 58,
+   "line": "Finding it is its own nightmare."
+  },
+  {
+   "shot": "S98",
+   "a": 6537,
+   "b": 6612,
+   "t0": 0,
+   "t1": 75,
+   "line": "The station is a maze of modules."
+  },
+  {
+   "shot": "S99",
+   "a": 6612,
+   "b": 6719,
+   "t0": 0,
+   "t1": 107,
+   "line": "Cables. Panels. Equipment everywhere."
+  },
+  {
+   "shot": "S100",
+   "a": 6719,
+   "b": 6779,
+   "t0": 0,
+   "t1": 60,
+   "line": "Air rushes toward the breach."
+  },
+  {
+   "shot": "S101",
+   "a": 6779,
+   "b": 6837,
+   "t0": 0,
+   "t1": 58,
+   "line": "That wind is actually a clue."
+  },
+  {
+   "shot": "S102",
+   "a": 6837,
+   "b": 6899,
+   "t0": 0,
+   "t1": 62,
+   "line": "Dust and scraps drift toward it."
+  },
+  {
+   "shot": "S103",
+   "a": 6899,
+   "b": 6953,
+   "t0": 0,
+   "t1": 54,
+   "line": "Crews listen for the hiss."
+  },
+  {
+   "shot": "S104",
+   "a": 6953,
+   "b": 7036,
+   "t0": 0,
+   "t1": 83,
+   "line": "Watch pressure gauges module by module."
+  },
+  {
+   "shot": "S105",
+   "a": 7036,
+   "b": 7120,
+   "t0": 0,
+   "t1": 84,
+   "line": "Close one hatch. Watch the numbers."
+  },
+  {
+   "shot": "S106",
+   "a": 7120,
+   "b": 7191,
+   "t0": 0,
+   "t1": 71,
+   "line": "If pressure steadies, you found it."
+  },
+  {
+   "shot": "S107",
+   "a": 7191,
+   "b": 7259,
+   "t0": 0,
+   "t1": 68,
+   "line": "Behind that hatch. Leaking."
+  },
+  {
+   "shot": "S108",
+   "a": 7259,
+   "b": 7358,
+   "t0": 0,
+   "t1": 99,
+   "line": "Now, can you patch it in time?"
+  },
+  {
+   "shot": "S109",
+   "a": 7358,
+   "b": 7432,
+   "t0": 0,
+   "t1": 74,
+   "line": "For two millimetres, tape worked."
+  },
+  {
+   "shot": "S110",
+   "a": 7432,
+   "b": 7519,
+   "t0": 0,
+   "t1": 87,
+   "line": "Kapton tape, then epoxy and gauze."
+  },
+  {
+   "shot": "S111",
+   "a": 7519,
+   "b": 7593,
+   "t0": 0,
+   "t1": 74,
+   "line": "A first aid kit saved a station."
+  },
+  {
+   "shot": "S112",
+   "a": 7593,
+   "b": 7657,
+   "t0": 0,
+   "t1": 64,
+   "line": "For a fist sized hole, though."
+  },
+  {
+   "shot": "S113",
+   "a": 7657,
+   "b": 7719,
+   "t0": 0,
+   "t1": 62,
+   "line": "Tape becomes confetti instantly."
+  },
+  {
+   "shot": "S114",
+   "a": 7719,
+   "b": 7794,
+   "t0": 0,
+   "t1": 75,
+   "line": "You need a rigid plate. Sealed."
+  },
+  {
+   "shot": "S115",
+   "a": 7794,
+   "b": 7866,
+   "t0": 0,
+   "t1": 72,
+   "line": "Against air pushing with tonnes of force."
+  },
+  {
+   "shot": "S116",
+   "a": 7866,
+   "b": 7926,
+   "t0": 0,
+   "t1": 60,
+   "line": "Pressure shoves the patch outward."
+  },
+  {
+   "shot": "S117",
+   "a": 7926,
+   "b": 7995,
+   "t0": 0,
+   "t1": 69,
+   "line": "Or sucks it through, if flexible."
+  },
+  {
+   "shot": "S118",
+   "a": 7995,
+   "b": 8069,
+   "t0": 0,
+   "t1": 74,
+   "line": "So realistically, you isolate it."
+  },
+  {
+   "shot": "S119",
+   "a": 8069,
+   "b": 8143,
+   "t0": 0,
+   "t1": 74,
+   "line": "Seal the module. Abandon it."
+  },
+  {
+   "shot": "S120",
+   "a": 8143,
+   "b": 8237,
+   "t0": 0,
+   "t1": 94,
+   "line": "Let that room empty into space."
+  },
+  {
+   "shot": "S121",
+   "a": 8237,
+   "b": 8299,
+   "t0": 0,
+   "t1": 62,
+   "line": "So who survives a hole tonight?"
+  },
+  {
+   "shot": "S122",
+   "a": 8299,
+   "b": 8373,
+   "t0": 0,
+   "t1": 74,
+   "line": "The crew that closes hatches first."
+  },
+  {
+   "shot": "S123",
+   "a": 8373,
+   "b": 8433,
+   "t0": 0,
+   "t1": 60,
+   "line": "Not the crew hunting heroically."
+  },
+  {
+   "shot": "S124",
+   "a": 8433,
+   "b": 8487,
+   "t0": 0,
+   "t1": 54,
+   "line": "Width decides your whole evening."
+  },
+  {
+   "shot": "S125",
+   "a": 8487,
+   "b": 8576,
+   "t0": 0,
+   "t1": 89,
+   "line": "Two millimetres, a story for interviews."
+  },
+  {
+   "shot": "S126",
+   "a": 8576,
+   "b": 8653,
+   "t0": 0,
+   "t1": 77,
+   "line": "One centimetre, a very long day."
+  },
+  {
+   "shot": "S127",
+   "a": 8653,
+   "b": 8735,
+   "t0": 0,
+   "t1": 82,
+   "line": "Ten centimetres, nine frantic minutes."
+  },
+  {
+   "shot": "S128",
+   "a": 8735,
+   "b": 8807,
+   "t0": 0,
+   "t1": 72,
+   "line": "Thirty, and it is already over."
+  },
+  {
+   "shot": "S129",
+   "a": 8807,
+   "b": 8908,
+   "t0": 0,
+   "t1": 101,
+   "line": "Same station. Same air. Same crew."
+  },
+  {
+   "shot": "S130",
+   "a": 8908,
+   "b": 8971,
+   "t0": 0,
+   "t1": 63,
+   "line": "Only the hole changed size."
+  },
+  {
+   "shot": "S131",
+   "a": 8971,
+   "b": 9020,
+   "t0": 0,
+   "t1": 49,
+   "line": "That is the squared trap."
+  },
+  {
+   "shot": "S132",
+   "a": 9020,
+   "b": 9145,
+   "t0": 0,
+   "t1": 125,
+   "line": "Small numbers, hiding enormous consequences."
+  },
+  {
+   "shot": "S133",
+   "a": 9145,
+   "b": 9214,
+   "t0": 0,
+   "t1": 69,
+   "line": "Tomorrow: Earth stops spinning."
+  },
+  {
+   "shot": "S134",
+   "a": 9214,
+   "b": 9273,
+   "t0": 0,
+   "t1": 59,
+   "line": "For exactly one second."
+  },
+  {
+   "shot": "S135",
+   "a": 9273,
+   "b": 9359,
+   "t0": 0,
+   "t1": 86,
+   "line": "Everything loose keeps moving. Fast."
+  },
+  {
+   "shot": "S136",
+   "a": 9359,
+   "b": 9425,
+   "t0": 0,
+   "t1": 66,
+   "line": "Until then, check your doors."
+  },
+  {
+   "shot": "S137",
+   "a": 9425,
+   "b": 9492,
+   "t0": 0,
+   "t1": 67,
+   "line": "Hatches are unglamorous heroes."
+  },
+  {
+   "shot": "S138",
+   "a": 9492,
+   "b": 9545,
+   "t0": 0,
+   "t1": 53,
+   "line": "Tape and gauze, too."
+  },
+  {
+   "shot": "S139",
+   "a": 9545,
+   "b": 9599,
+   "t0": 0,
+   "t1": 54,
+   "line": "And remember the real number."
+  },
+  {
+   "shot": "S140",
+   "a": 9599,
+   "b": 9669,
+   "t0": 0,
+   "t1": 70,
+   "line": "Nine minutes, fist sized hole."
+  },
+  {
+   "shot": "S141",
+   "a": 9669,
+   "b": 9720,
+   "t0": 0,
+   "t1": 51,
+   "line": "Half your air, gone."
+  },
+  {
+   "shot": "S142",
+   "a": 9720,
+   "b": 9783,
+   "t0": 0,
+   "t1": 63,
+   "line": "Two millimetres gave them days."
+  },
+  {
+   "shot": "S143",
+   "a": 9783,
+   "b": 9855,
+   "t0": 0,
+   "t1": 72,
+   "line": "Size is the whole survival story."
+  },
+  {
+   "shot": "S144",
+   "a": 9855,
+   "b": 9949,
+   "t0": 0,
+   "t1": 94,
+   "line": "Mind the hiss. For now."
+  }
+ ],
+ "shots": [
+  {
+   "id": "S1",
+   "size": "medium",
+   "key": 48,
+   "len": 77,
+   "first": 0,
+   "line": "A hole just opened in the space station.",
+   "note": "ch0"
+  },
+  {
+   "id": "S2",
+   "size": "close",
+   "key": 42,
+   "len": 67,
+   "first": 77,
+   "line": "Tonight. While you are aboard.",
+   "note": "ch0"
+  },
+  {
+   "id": "S3",
+   "size": "wide",
+   "key": 34,
+   "len": 55,
+   "first": 144,
+   "line": "Your air is leaving right now.",
+   "note": "ch0"
+  },
+  {
+   "id": "S4",
+   "size": "medium",
+   "key": 30,
+   "len": 48,
+   "first": 199,
+   "line": "At the speed of sound.",
+   "note": "ch0"
+  },
+  {
+   "id": "S5",
+   "size": "close",
+   "key": 56,
+   "len": 91,
+   "first": 247,
+   "line": "No explosion. No dramatic fireball.",
+   "note": "ch0"
+  },
+  {
+   "id": "S6",
+   "size": "insert",
+   "key": 31,
+   "len": 50,
+   "first": 338,
+   "line": "Just a hiss you might miss.",
+   "note": "ch0"
+  },
+  {
+   "id": "S7",
+   "size": "medium",
+   "key": 43,
+   "len": 69,
+   "first": 388,
+   "line": "And one question decides everything.",
+   "note": "ch0"
+  },
+  {
+   "id": "S8",
+   "size": "wide",
+   "key": 27,
+   "len": 43,
+   "first": 457,
+   "line": "How wide is the hole?",
+   "note": "ch0"
+  },
+  {
+   "id": "S9",
+   "size": "close",
+   "key": 35,
+   "len": 56,
+   "first": 500,
+   "line": "Millimetres buy you days.",
+   "note": "ch0"
+  },
+  {
+   "id": "S10",
+   "size": "medium",
+   "key": 44,
+   "len": 71,
+   "first": 556,
+   "line": "Centimetres steal those days back.",
+   "note": "ch0"
+  },
+  {
+   "id": "S11",
+   "size": "medium",
+   "key": 50,
+   "len": 80,
+   "first": 627,
+   "line": "A fist sized hole? Minutes.",
+   "note": "ch0"
+  },
+  {
+   "id": "S12",
+   "size": "close",
+   "key": 55,
+   "len": 88,
+   "first": 707,
+   "line": "So how many minutes have you got?",
+   "note": "ch0"
+  },
+  {
+   "id": "S13",
+   "size": "wide",
+   "key": 42,
+   "len": 68,
+   "first": 795,
+   "line": "This has actually happened before.",
+   "note": "ch1"
+  },
+  {
+   "id": "S14",
+   "size": "medium",
+   "key": 54,
+   "len": 87,
+   "first": 863,
+   "line": "August twenty eighteen. Real station.",
+   "note": "ch1"
+  },
+  {
+   "id": "S15",
+   "size": "close",
+   "key": 46,
+   "len": 74,
+   "first": 950,
+   "line": "Controllers watched pressure creep down.",
+   "note": "ch1"
+  },
+  {
+   "id": "S16",
+   "size": "insert",
+   "key": 40,
+   "len": 64,
+   "first": 1024,
+   "line": "The crew was asleep at the time.",
+   "note": "ch1"
+  },
+  {
+   "id": "S17",
+   "size": "medium",
+   "key": 34,
+   "len": 55,
+   "first": 1088,
+   "line": "Ground did not even wake them.",
+   "note": "ch1"
+  },
+  {
+   "id": "S18",
+   "size": "wide",
+   "key": 31,
+   "len": 50,
+   "first": 1143,
+   "line": "That is how slow it was.",
+   "note": "ch1"
+  },
+  {
+   "id": "S19",
+   "size": "close",
+   "key": 37,
+   "len": 60,
+   "first": 1193,
+   "line": "They traced it to a docked ship.",
+   "note": "ch1"
+  },
+  {
+   "id": "S20",
+   "size": "medium",
+   "key": 43,
+   "len": 70,
+   "first": 1253,
+   "line": "A hole two millimetres across.",
+   "note": "ch1"
+  },
+  {
+   "id": "S21",
+   "size": "medium",
+   "key": 31,
+   "len": 50,
+   "first": 1323,
+   "line": "Smaller than a match head.",
+   "note": "ch1"
+  },
+  {
+   "id": "S22",
+   "size": "close",
+   "key": 33,
+   "len": 54,
+   "first": 1373,
+   "line": "Tape slowed the leak first.",
+   "note": "ch1"
+  },
+  {
+   "id": "S23",
+   "size": "wide",
+   "key": 42,
+   "len": 67,
+   "first": 1427,
+   "line": "Then epoxy on a gauze wipe.",
+   "note": "ch1"
+  },
+  {
+   "id": "S24",
+   "size": "medium",
+   "key": 66,
+   "len": 106,
+   "first": 1494,
+   "line": "Pressure held. Crew carried on.",
+   "note": "ch1"
+  },
+  {
+   "id": "S25",
+   "size": "close",
+   "key": 38,
+   "len": 62,
+   "first": 1600,
+   "line": "So why was nobody panicking?",
+   "note": "ch2"
+  },
+  {
+   "id": "S26",
+   "size": "insert",
+   "key": 51,
+   "len": 83,
+   "first": 1662,
+   "line": "Because the station is enormous inside.",
+   "note": "ch2"
+  },
+  {
+   "id": "S27",
+   "size": "medium",
+   "key": 48,
+   "len": 77,
+   "first": 1745,
+   "line": "About a thousand cubic metres of air.",
+   "note": "ch2"
+  },
+  {
+   "id": "S28",
+   "size": "wide",
+   "key": 40,
+   "len": 64,
+   "first": 1822,
+   "line": "Roughly one point two tonnes.",
+   "note": "ch2"
+  },
+  {
+   "id": "S29",
+   "size": "close",
+   "key": 34,
+   "len": 55,
+   "first": 1886,
+   "line": "All of it trying to escape.",
+   "note": "ch2"
+  },
+  {
+   "id": "S30",
+   "size": "medium",
+   "key": 33,
+   "len": 54,
+   "first": 1941,
+   "line": "Through one tiny doorway.",
+   "note": "ch2"
+  },
+  {
+   "id": "S31",
+   "size": "medium",
+   "key": 37,
+   "len": 60,
+   "first": 1995,
+   "line": "Air exits at sonic speed.",
+   "note": "ch2"
+  },
+  {
+   "id": "S32",
+   "size": "close",
+   "key": 49,
+   "len": 79,
+   "first": 2055,
+   "line": "Faster than a passenger jet cruises.",
+   "note": "ch2"
+  },
+  {
+   "id": "S33",
+   "size": "wide",
+   "key": 40,
+   "len": 64,
+   "first": 2134,
+   "line": "But the doorway is minuscule.",
+   "note": "ch2"
+  },
+  {
+   "id": "S34",
+   "size": "medium",
+   "key": 38,
+   "len": 62,
+   "first": 2198,
+   "line": "Flow depends on hole area.",
+   "note": "ch2"
+  },
+  {
+   "id": "S35",
+   "size": "close",
+   "key": 39,
+   "len": 63,
+   "first": 2260,
+   "line": "Area is where it turns evil.",
+   "note": "ch2"
+  },
+  {
+   "id": "S36",
+   "size": "insert",
+   "key": 66,
+   "len": 107,
+   "first": 2323,
+   "line": "Width counts twice. Squared.",
+   "note": "ch2"
+  },
+  {
+   "id": "S37",
+   "size": "medium",
+   "key": 40,
+   "len": 65,
+   "first": 2430,
+   "line": "Do the maths for two millimetres.",
+   "note": "ch3"
+  },
+  {
+   "id": "S38",
+   "size": "wide",
+   "key": 40,
+   "len": 64,
+   "first": 2495,
+   "line": "Air leaves at grams per second.",
+   "note": "ch3"
+  },
+  {
+   "id": "S39",
+   "size": "close",
+   "key": 53,
+   "len": 85,
+   "first": 2559,
+   "line": "Half the station air? Sixteen days.",
+   "note": "ch3"
+  },
+  {
+   "id": "S40",
+   "size": "medium",
+   "key": 35,
+   "len": 57,
+   "first": 2644,
+   "line": "You could hold meetings about it.",
+   "note": "ch3"
+  },
+  {
+   "id": "S41",
+   "size": "medium",
+   "key": 76,
+   "len": 123,
+   "first": 2701,
+   "line": "Order parts. Sleep. Argue. Patch.",
+   "note": "ch3"
+  },
+  {
+   "id": "S42",
+   "size": "close",
+   "key": 41,
+   "len": 66,
+   "first": 2824,
+   "line": "Now widen it to one centimetre.",
+   "note": "ch3"
+  },
+  {
+   "id": "S43",
+   "size": "wide",
+   "key": 40,
+   "len": 65,
+   "first": 2890,
+   "line": "Five times wider than before.",
+   "note": "ch3"
+  },
+  {
+   "id": "S44",
+   "size": "medium",
+   "key": 47,
+   "len": 76,
+   "first": 2955,
+   "line": "That means twenty five times faster.",
+   "note": "ch3"
+  },
+  {
+   "id": "S45",
+   "size": "close",
+   "key": 38,
+   "len": 61,
+   "first": 3031,
+   "line": "Half the air in fifteen hours.",
+   "note": "ch3"
+  },
+  {
+   "id": "S46",
+   "size": "insert",
+   "key": 35,
+   "len": 56,
+   "first": 3092,
+   "line": "Still time to search calmly.",
+   "note": "ch3"
+  },
+  {
+   "id": "S47",
+   "size": "medium",
+   "key": 37,
+   "len": 59,
+   "first": 3148,
+   "line": "Still time to close hatches.",
+   "note": "ch3"
+  },
+  {
+   "id": "S48",
+   "size": "wide",
+   "key": 56,
+   "len": 91,
+   "first": 3207,
+   "line": "A pencil hole leaves hours.",
+   "note": "ch3"
+  },
+  {
+   "id": "S49",
+   "size": "close",
+   "key": 42,
+   "len": 67,
+   "first": 3298,
+   "line": "Now make it ten centimetres wide.",
+   "note": "ch4"
+  },
+  {
+   "id": "S50",
+   "size": "medium",
+   "key": 33,
+   "len": 53,
+   "first": 3365,
+   "line": "About the width of your fist.",
+   "note": "ch4"
+  },
+  {
+   "id": "S51",
+   "size": "medium",
+   "key": 32,
+   "len": 51,
+   "first": 3418,
+   "line": "Five times wider again.",
+   "note": "ch4"
+  },
+  {
+   "id": "S52",
+   "size": "close",
+   "key": 40,
+   "len": 64,
+   "first": 3469,
+   "line": "Twenty five times faster again.",
+   "note": "ch4"
+  },
+  {
+   "id": "S53",
+   "size": "wide",
+   "key": 32,
+   "len": 51,
+   "first": 3533,
+   "line": "From the two millimetre hole?",
+   "note": "ch4"
+  },
+  {
+   "id": "S54",
+   "size": "medium",
+   "key": 39,
+   "len": 63,
+   "first": 3584,
+   "line": "That is hundreds of times faster.",
+   "note": "ch4"
+  },
+  {
+   "id": "S55",
+   "size": "close",
+   "key": 40,
+   "len": 65,
+   "first": 3647,
+   "line": "Air now leaves by kilograms.",
+   "note": "ch4"
+  },
+  {
+   "id": "S56",
+   "size": "insert",
+   "key": 43,
+   "len": 69,
+   "first": 3712,
+   "line": "Every second. Relentlessly.",
+   "note": "ch4"
+  },
+  {
+   "id": "S57",
+   "size": "medium",
+   "key": 31,
+   "len": 50,
+   "first": 3781,
+   "line": "The hiss becomes a roar.",
+   "note": "ch4"
+  },
+  {
+   "id": "S58",
+   "size": "wide",
+   "key": 33,
+   "len": 53,
+   "first": 3831,
+   "line": "Loose papers fly toward it.",
+   "note": "ch4"
+  },
+  {
+   "id": "S59",
+   "size": "close",
+   "key": 36,
+   "len": 58,
+   "first": 3884,
+   "line": "Dust streams past your face.",
+   "note": "ch4"
+  },
+  {
+   "id": "S60",
+   "size": "medium",
+   "key": 50,
+   "len": 80,
+   "first": 3942,
+   "line": "And the clock collapses.",
+   "note": "ch4"
+  },
+  {
+   "id": "S61",
+   "size": "medium",
+   "key": 37,
+   "len": 59,
+   "first": 4022,
+   "line": "Half the station air is gone in.",
+   "note": "ch5"
+  },
+  {
+   "id": "S62",
+   "size": "close",
+   "key": 45,
+   "len": 73,
+   "first": 4081,
+   "line": "Nine minutes. That is the answer.",
+   "note": "ch5"
+  },
+  {
+   "id": "S63",
+   "size": "wide",
+   "key": 42,
+   "len": 67,
+   "first": 4154,
+   "line": "Nine minutes from fist sized hole.",
+   "note": "ch5"
+  },
+  {
+   "id": "S64",
+   "size": "medium",
+   "key": 31,
+   "len": 50,
+   "first": 4221,
+   "line": "To half an atmosphere lost.",
+   "note": "ch5"
+  },
+  {
+   "id": "S65",
+   "size": "close",
+   "key": 41,
+   "len": 66,
+   "first": 4271,
+   "line": "Make it thirty centimetres instead.",
+   "note": "ch5"
+  },
+  {
+   "id": "S66",
+   "size": "insert",
+   "key": 33,
+   "len": 53,
+   "first": 4337,
+   "line": "Half gone in about one minute.",
+   "note": "ch5"
+  },
+  {
+   "id": "S67",
+   "size": "medium",
+   "key": 50,
+   "len": 80,
+   "first": 4390,
+   "line": "No searching. No heroic patching.",
+   "note": "ch5"
+  },
+  {
+   "id": "S68",
+   "size": "wide",
+   "key": 37,
+   "len": 60,
+   "first": 4470,
+   "line": "You run, or you suffocate.",
+   "note": "ch5"
+  },
+  {
+   "id": "S69",
+   "size": "close",
+   "key": 41,
+   "len": 66,
+   "first": 4530,
+   "line": "But wait. Half is too late.",
+   "note": "ch5"
+  },
+  {
+   "id": "S70",
+   "size": "medium",
+   "key": 44,
+   "len": 71,
+   "first": 4596,
+   "line": "You cannot breathe half pressure happily.",
+   "note": "ch5"
+  },
+  {
+   "id": "S71",
+   "size": "medium",
+   "key": 40,
+   "len": 65,
+   "first": 4667,
+   "line": "The real deadline comes earlier.",
+   "note": "ch5"
+  },
+  {
+   "id": "S72",
+   "size": "close",
+   "key": 56,
+   "len": 91,
+   "first": 4732,
+   "line": "NASA counts a different clock.",
+   "note": "ch5"
+  },
+  {
+   "id": "S73",
+   "size": "wide",
+   "key": 32,
+   "len": 52,
+   "first": 4823,
+   "line": "They call it reserve time.",
+   "note": "ch6"
+  },
+  {
+   "id": "S74",
+   "size": "medium",
+   "key": 43,
+   "len": 70,
+   "first": 4875,
+   "line": "Minutes until pressure hits a floor.",
+   "note": "ch6"
+  },
+  {
+   "id": "S75",
+   "size": "close",
+   "key": 47,
+   "len": 76,
+   "first": 4945,
+   "line": "Four hundred ninety millimetres of mercury.",
+   "note": "ch6"
+  },
+  {
+   "id": "S76",
+   "size": "insert",
+   "key": 40,
+   "len": 65,
+   "first": 5021,
+   "line": "About two thirds of normal air.",
+   "note": "ch6"
+  },
+  {
+   "id": "S77",
+   "size": "medium",
+   "key": 44,
+   "len": 71,
+   "first": 5086,
+   "line": "Below that, plans stop working.",
+   "note": "ch6"
+  },
+  {
+   "id": "S78",
+   "size": "wide",
+   "key": 32,
+   "len": 52,
+   "first": 5157,
+   "line": "And here is the brutal rule.",
+   "note": "ch6"
+  },
+  {
+   "id": "S79",
+   "size": "close",
+   "key": 40,
+   "len": 64,
+   "first": 5209,
+   "line": "At ten minutes of reserve left.",
+   "note": "ch6"
+  },
+  {
+   "id": "S80",
+   "size": "medium",
+   "key": 34,
+   "len": 55,
+   "first": 5273,
+   "line": "You stop looking for the hole.",
+   "note": "ch6"
+  },
+  {
+   "id": "S81",
+   "size": "medium",
+   "key": 33,
+   "len": 54,
+   "first": 5328,
+   "line": "Even if you nearly found it.",
+   "note": "ch6"
+  },
+  {
+   "id": "S82",
+   "size": "close",
+   "key": 43,
+   "len": 69,
+   "first": 5382,
+   "line": "You retreat somewhere safe instead.",
+   "note": "ch6"
+  },
+  {
+   "id": "S83",
+   "size": "wide",
+   "key": 34,
+   "len": 55,
+   "first": 5451,
+   "line": "Or climb into your docked ship.",
+   "note": "ch6"
+  },
+  {
+   "id": "S84",
+   "size": "medium",
+   "key": 79,
+   "len": 128,
+   "first": 5506,
+   "line": "The station can be replaced. You cannot.",
+   "note": "ch6"
+  },
+  {
+   "id": "S85",
+   "size": "close",
+   "key": 46,
+   "len": 75,
+   "first": 5634,
+   "line": "So your first move is not patching.",
+   "note": "ch7"
+  },
+  {
+   "id": "S86",
+   "size": "insert",
+   "key": 53,
+   "len": 86,
+   "first": 5709,
+   "line": "It is closing hatches. Fast.",
+   "note": "ch7"
+  },
+  {
+   "id": "S87",
+   "size": "medium",
+   "key": 42,
+   "len": 67,
+   "first": 5795,
+   "line": "Every closed hatch shrinks the leak.",
+   "note": "ch7"
+  },
+  {
+   "id": "S88",
+   "size": "wide",
+   "key": 48,
+   "len": 78,
+   "first": 5862,
+   "line": "One module can sacrifice itself.",
+   "note": "ch7"
+  },
+  {
+   "id": "S89",
+   "size": "close",
+   "key": 33,
+   "len": 54,
+   "first": 5940,
+   "line": "While the rest keeps its air.",
+   "note": "ch7"
+  },
+  {
+   "id": "S90",
+   "size": "medium",
+   "key": 40,
+   "len": 65,
+   "first": 5994,
+   "line": "That is why stations have doors.",
+   "note": "ch7"
+  },
+  {
+   "id": "S91",
+   "size": "medium",
+   "key": 52,
+   "len": 84,
+   "first": 6059,
+   "line": "Compartments, like a submarine in orbit.",
+   "note": "ch7"
+  },
+  {
+   "id": "S92",
+   "size": "close",
+   "key": 35,
+   "len": 57,
+   "first": 6143,
+   "line": "Close the right hatch in time.",
+   "note": "ch7"
+  },
+  {
+   "id": "S93",
+   "size": "wide",
+   "key": 44,
+   "len": 71,
+   "first": 6200,
+   "line": "And nine minutes becomes survivable.",
+   "note": "ch7"
+  },
+  {
+   "id": "S94",
+   "size": "medium",
+   "key": 35,
+   "len": 57,
+   "first": 6271,
+   "line": "Close the wrong one, though.",
+   "note": "ch7"
+  },
+  {
+   "id": "S95",
+   "size": "close",
+   "key": 32,
+   "len": 52,
+   "first": 6328,
+   "line": "And you trapped yourself with it.",
+   "note": "ch7"
+  },
+  {
+   "id": "S96",
+   "size": "insert",
+   "key": 61,
+   "len": 99,
+   "first": 6380,
+   "line": "With the hole. And the clock.",
+   "note": "ch7"
+  },
+  {
+   "id": "S97",
+   "size": "medium",
+   "key": 36,
+   "len": 58,
+   "first": 6479,
+   "line": "Finding it is its own nightmare.",
+   "note": "ch8"
+  },
+  {
+   "id": "S98",
+   "size": "wide",
+   "key": 46,
+   "len": 75,
+   "first": 6537,
+   "line": "The station is a maze of modules.",
+   "note": "ch8"
+  },
+  {
+   "id": "S99",
+   "size": "close",
+   "key": 66,
+   "len": 107,
+   "first": 6612,
+   "line": "Cables. Panels. Equipment everywhere.",
+   "note": "ch8"
+  },
+  {
+   "id": "S100",
+   "size": "medium",
+   "key": 37,
+   "len": 60,
+   "first": 6719,
+   "line": "Air rushes toward the breach.",
+   "note": "ch8"
+  },
+  {
+   "id": "S101",
+   "size": "medium",
+   "key": 36,
+   "len": 58,
+   "first": 6779,
+   "line": "That wind is actually a clue.",
+   "note": "ch8"
+  },
+  {
+   "id": "S102",
+   "size": "close",
+   "key": 38,
+   "len": 62,
+   "first": 6837,
+   "line": "Dust and scraps drift toward it.",
+   "note": "ch8"
+  },
+  {
+   "id": "S103",
+   "size": "wide",
+   "key": 33,
+   "len": 54,
+   "first": 6899,
+   "line": "Crews listen for the hiss.",
+   "note": "ch8"
+  },
+  {
+   "id": "S104",
+   "size": "medium",
+   "key": 51,
+   "len": 83,
+   "first": 6953,
+   "line": "Watch pressure gauges module by module.",
+   "note": "ch8"
+  },
+  {
+   "id": "S105",
+   "size": "close",
+   "key": 52,
+   "len": 84,
+   "first": 7036,
+   "line": "Close one hatch. Watch the numbers.",
+   "note": "ch8"
+  },
+  {
+   "id": "S106",
+   "size": "insert",
+   "key": 44,
+   "len": 71,
+   "first": 7120,
+   "line": "If pressure steadies, you found it.",
+   "note": "ch8"
+  },
+  {
+   "id": "S107",
+   "size": "medium",
+   "key": 42,
+   "len": 68,
+   "first": 7191,
+   "line": "Behind that hatch. Leaking.",
+   "note": "ch8"
+  },
+  {
+   "id": "S108",
+   "size": "wide",
+   "key": 61,
+   "len": 99,
+   "first": 7259,
+   "line": "Now, can you patch it in time?",
+   "note": "ch8"
+  },
+  {
+   "id": "S109",
+   "size": "close",
+   "key": 46,
+   "len": 74,
+   "first": 7358,
+   "line": "For two millimetres, tape worked.",
+   "note": "ch9"
+  },
+  {
+   "id": "S110",
+   "size": "medium",
+   "key": 54,
+   "len": 87,
+   "first": 7432,
+   "line": "Kapton tape, then epoxy and gauze.",
+   "note": "ch9"
+  },
+  {
+   "id": "S111",
+   "size": "medium",
+   "key": 46,
+   "len": 74,
+   "first": 7519,
+   "line": "A first aid kit saved a station.",
+   "note": "ch9"
+  },
+  {
+   "id": "S112",
+   "size": "close",
+   "key": 40,
+   "len": 64,
+   "first": 7593,
+   "line": "For a fist sized hole, though.",
+   "note": "ch9"
+  },
+  {
+   "id": "S113",
+   "size": "wide",
+   "key": 38,
+   "len": 62,
+   "first": 7657,
+   "line": "Tape becomes confetti instantly.",
+   "note": "ch9"
+  },
+  {
+   "id": "S114",
+   "size": "medium",
+   "key": 46,
+   "len": 75,
+   "first": 7719,
+   "line": "You need a rigid plate. Sealed.",
+   "note": "ch9"
+  },
+  {
+   "id": "S115",
+   "size": "close",
+   "key": 45,
+   "len": 72,
+   "first": 7794,
+   "line": "Against air pushing with tonnes of force.",
+   "note": "ch9"
+  },
+  {
+   "id": "S116",
+   "size": "insert",
+   "key": 37,
+   "len": 60,
+   "first": 7866,
+   "line": "Pressure shoves the patch outward.",
+   "note": "ch9"
+  },
+  {
+   "id": "S117",
+   "size": "medium",
+   "key": 43,
+   "len": 69,
+   "first": 7926,
+   "line": "Or sucks it through, if flexible.",
+   "note": "ch9"
+  },
+  {
+   "id": "S118",
+   "size": "wide",
+   "key": 46,
+   "len": 74,
+   "first": 7995,
+   "line": "So realistically, you isolate it.",
+   "note": "ch9"
+  },
+  {
+   "id": "S119",
+   "size": "close",
+   "key": 46,
+   "len": 74,
+   "first": 8069,
+   "line": "Seal the module. Abandon it.",
+   "note": "ch9"
+  },
+  {
+   "id": "S120",
+   "size": "medium",
+   "key": 58,
+   "len": 94,
+   "first": 8143,
+   "line": "Let that room empty into space.",
+   "note": "ch9"
+  },
+  {
+   "id": "S121",
+   "size": "medium",
+   "key": 38,
+   "len": 62,
+   "first": 8237,
+   "line": "So who survives a hole tonight?",
+   "note": "ch10"
+  },
+  {
+   "id": "S122",
+   "size": "close",
+   "key": 46,
+   "len": 74,
+   "first": 8299,
+   "line": "The crew that closes hatches first.",
+   "note": "ch10"
+  },
+  {
+   "id": "S123",
+   "size": "wide",
+   "key": 37,
+   "len": 60,
+   "first": 8373,
+   "line": "Not the crew hunting heroically.",
+   "note": "ch10"
+  },
+  {
+   "id": "S124",
+   "size": "medium",
+   "key": 33,
+   "len": 54,
+   "first": 8433,
+   "line": "Width decides your whole evening.",
+   "note": "ch10"
+  },
+  {
+   "id": "S125",
+   "size": "close",
+   "key": 55,
+   "len": 89,
+   "first": 8487,
+   "line": "Two millimetres, a story for interviews.",
+   "note": "ch10"
+  },
+  {
+   "id": "S126",
+   "size": "insert",
+   "key": 48,
+   "len": 77,
+   "first": 8576,
+   "line": "One centimetre, a very long day.",
+   "note": "ch10"
+  },
+  {
+   "id": "S127",
+   "size": "medium",
+   "key": 51,
+   "len": 82,
+   "first": 8653,
+   "line": "Ten centimetres, nine frantic minutes.",
+   "note": "ch10"
+  },
+  {
+   "id": "S128",
+   "size": "wide",
+   "key": 45,
+   "len": 72,
+   "first": 8735,
+   "line": "Thirty, and it is already over.",
+   "note": "ch10"
+  },
+  {
+   "id": "S129",
+   "size": "close",
+   "key": 63,
+   "len": 101,
+   "first": 8807,
+   "line": "Same station. Same air. Same crew.",
+   "note": "ch10"
+  },
+  {
+   "id": "S130",
+   "size": "medium",
+   "key": 39,
+   "len": 63,
+   "first": 8908,
+   "line": "Only the hole changed size.",
+   "note": "ch10"
+  },
+  {
+   "id": "S131",
+   "size": "medium",
+   "key": 30,
+   "len": 49,
+   "first": 8971,
+   "line": "That is the squared trap.",
+   "note": "ch10"
+  },
+  {
+   "id": "S132",
+   "size": "close",
+   "key": 78,
+   "len": 125,
+   "first": 9020,
+   "line": "Small numbers, hiding enormous consequences.",
+   "note": "ch10"
+  },
+  {
+   "id": "S133",
+   "size": "wide",
+   "key": 43,
+   "len": 69,
+   "first": 9145,
+   "line": "Tomorrow: Earth stops spinning.",
+   "note": "ch11"
+  },
+  {
+   "id": "S134",
+   "size": "medium",
+   "key": 37,
+   "len": 59,
+   "first": 9214,
+   "line": "For exactly one second.",
+   "note": "ch11"
+  },
+  {
+   "id": "S135",
+   "size": "close",
+   "key": 53,
+   "len": 86,
+   "first": 9273,
+   "line": "Everything loose keeps moving. Fast.",
+   "note": "ch11"
+  },
+  {
+   "id": "S136",
+   "size": "insert",
+   "key": 41,
+   "len": 66,
+   "first": 9359,
+   "line": "Until then, check your doors.",
+   "note": "ch11"
+  },
+  {
+   "id": "S137",
+   "size": "medium",
+   "key": 42,
+   "len": 67,
+   "first": 9425,
+   "line": "Hatches are unglamorous heroes.",
+   "note": "ch11"
+  },
+  {
+   "id": "S138",
+   "size": "wide",
+   "key": 33,
+   "len": 53,
+   "first": 9492,
+   "line": "Tape and gauze, too.",
+   "note": "ch11"
+  },
+  {
+   "id": "S139",
+   "size": "close",
+   "key": 33,
+   "len": 54,
+   "first": 9545,
+   "line": "And remember the real number.",
+   "note": "ch11"
+  },
+  {
+   "id": "S140",
+   "size": "medium",
+   "key": 43,
+   "len": 70,
+   "first": 9599,
+   "line": "Nine minutes, fist sized hole.",
+   "note": "ch11"
+  },
+  {
+   "id": "S141",
+   "size": "medium",
+   "key": 32,
+   "len": 51,
+   "first": 9669,
+   "line": "Half your air, gone.",
+   "note": "ch11"
+  },
+  {
+   "id": "S142",
+   "size": "close",
+   "key": 39,
+   "len": 63,
+   "first": 9720,
+   "line": "Two millimetres gave them days.",
+   "note": "ch11"
+  },
+  {
+   "id": "S143",
+   "size": "wide",
+   "key": 45,
+   "len": 72,
+   "first": 9783,
+   "line": "Size is the whole survival story.",
+   "note": "ch11"
+  },
+  {
+   "id": "S144",
+   "size": "medium",
+   "key": 58,
+   "len": 94,
+   "first": 9855,
+   "line": "Mind the hiss. For now.",
+   "note": "ch11"
+  }
+ ],
+ "fx": [],
+ "audio": {
+  "voice": "hole9/voice.wav",
+  "sfx": "hole9/sfx.wav",
+  "music": "hole9/music.wav",
+  "voiceVol": 1,
+  "sfxVol": 1,
+  "musicVol": 1
+ }
+}
