@@ -1,0 +1,223 @@
+{
+ "slug": "hole9",
+ "title": "WHAT IF THE SPACE STATION GOT A HOLE TONIGHT?",
+ "fps": 30,
+ "total": 853,
+ "segments": [
+  {
+   "shot": "S1",
+   "a": 0,
+   "b": 74,
+   "t0": 0,
+   "t1": 74,
+   "line": "A hole opened in the space station tonight."
+  },
+  {
+   "shot": "S2",
+   "a": 74,
+   "b": 144,
+   "t0": 0,
+   "t1": 70,
+   "line": "You are aboard. Your air is leaving."
+  },
+  {
+   "shot": "S3",
+   "a": 144,
+   "b": 188,
+   "t0": 0,
+   "t1": 44,
+   "line": "At the speed of sound."
+  },
+  {
+   "shot": "S4",
+   "a": 188,
+   "b": 276,
+   "t0": 0,
+   "t1": 88,
+   "line": "Two millimetres? You get sixteen days."
+  },
+  {
+   "shot": "S5",
+   "a": 276,
+   "b": 362,
+   "t0": 0,
+   "t1": 86,
+   "line": "Ten times wider, a hundred times faster."
+  },
+  {
+   "shot": "S6",
+   "a": 362,
+   "b": 433,
+   "t0": 0,
+   "t1": 71,
+   "line": "A fist sized hole changes everything."
+  },
+  {
+   "shot": "S7",
+   "a": 433,
+   "b": 505,
+   "t0": 0,
+   "t1": 72,
+   "line": "At ten minutes left, you stop searching."
+  },
+  {
+   "shot": "S8",
+   "a": 505,
+   "b": 573,
+   "t0": 0,
+   "t1": 68,
+   "line": "Tape and gauze saved the real station."
+  },
+  {
+   "shot": "S9",
+   "a": 573,
+   "b": 622,
+   "t0": 0,
+   "t1": 49,
+   "line": "How many minutes have you got?"
+  },
+  {
+   "shot": "S10",
+   "a": 622,
+   "b": 684,
+   "t0": 0,
+   "t1": 62,
+   "line": "Half your air. Count the minutes."
+  },
+  {
+   "shot": "S11",
+   "a": 684,
+   "b": 737,
+   "t0": 0,
+   "t1": 53,
+   "line": "Would you search, or run?"
+  },
+  {
+   "shot": "S12",
+   "a": 737,
+   "b": 853,
+   "t0": 0,
+   "t1": 116,
+   "line": "Full film: What If the Space Station Got a Hole Tonight?"
+  }
+ ],
+ "shots": [
+  {
+   "id": "S1",
+   "size": "medium",
+   "key": 46,
+   "len": 74,
+   "first": 0,
+   "line": "A hole opened in the space station tonight.",
+   "note": "ch0"
+  },
+  {
+   "id": "S2",
+   "size": "close",
+   "key": 43,
+   "len": 70,
+   "first": 74,
+   "line": "You are aboard. Your air is leaving.",
+   "note": "ch0"
+  },
+  {
+   "id": "S3",
+   "size": "wide",
+   "key": 27,
+   "len": 44,
+   "first": 144,
+   "line": "At the speed of sound.",
+   "note": "ch0"
+  },
+  {
+   "id": "S4",
+   "size": "medium",
+   "key": 55,
+   "len": 88,
+   "first": 188,
+   "line": "Two millimetres? You get sixteen days.",
+   "note": "ch0"
+  },
+  {
+   "id": "S5",
+   "size": "close",
+   "key": 53,
+   "len": 86,
+   "first": 276,
+   "line": "Ten times wider, a hundred times faster.",
+   "note": "ch0"
+  },
+  {
+   "id": "S6",
+   "size": "insert",
+   "key": 44,
+   "len": 71,
+   "first": 362,
+   "line": "A fist sized hole changes everything.",
+   "note": "ch0"
+  },
+  {
+   "id": "S7",
+   "size": "medium",
+   "key": 45,
+   "len": 72,
+   "first": 433,
+   "line": "At ten minutes left, you stop searching.",
+   "note": "ch0"
+  },
+  {
+   "id": "S8",
+   "size": "wide",
+   "key": 42,
+   "len": 68,
+   "first": 505,
+   "line": "Tape and gauze saved the real station.",
+   "note": "ch0"
+  },
+  {
+   "id": "S9",
+   "size": "close",
+   "key": 30,
+   "len": 49,
+   "first": 573,
+   "line": "How many minutes have you got?",
+   "note": "ch0"
+  },
+  {
+   "id": "S10",
+   "size": "medium",
+   "key": 38,
+   "len": 62,
+   "first": 622,
+   "line": "Half your air. Count the minutes.",
+   "note": "ch0"
+  },
+  {
+   "id": "S11",
+   "size": "medium",
+   "key": 33,
+   "len": 53,
+   "first": 684,
+   "line": "Would you search, or run?",
+   "note": "ch0"
+  },
+  {
+   "id": "S12",
+   "size": "close",
+   "key": 72,
+   "len": 116,
+   "first": 737,
+   "line": "Full film: What If the Space Station Got a Hole Tonight?",
+   "note": "ch0"
+  }
+ ],
+ "fx": [],
+ "audio": {
+  "voice": "hole9/short-voice.wav",
+  "sfx": "hole9/short-sfx.wav",
+  "music": "hole9/short-music.wav",
+  "voiceVol": 1,
+  "sfxVol": 1,
+  "musicVol": 1
+ }
+}
