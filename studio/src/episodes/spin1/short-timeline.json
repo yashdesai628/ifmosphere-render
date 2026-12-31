@@ -1,0 +1,223 @@
+{
+ "slug": "spin1",
+ "title": "WHAT IF EARTH STOPPED SPINNING FOR ONE SECOND?",
+ "fps": 30,
+ "total": 840,
+ "segments": [
+  {
+   "shot": "S1",
+   "a": 0,
+   "b": 69,
+   "t0": 0,
+   "t1": 69,
+   "line": "Earth stopped spinning for one second."
+  },
+  {
+   "shot": "S2",
+   "a": 69,
+   "b": 116,
+   "t0": 0,
+   "t1": 47,
+   "line": "But you did not stop with it."
+  },
+  {
+   "shot": "S3",
+   "a": 116,
+   "b": 177,
+   "t0": 0,
+   "t1": 61,
+   "line": "Everything loose keeps moving east."
+  },
+  {
+   "shot": "S4",
+   "a": 177,
+   "b": 248,
+   "t0": 0,
+   "t1": 71,
+   "line": "At the equator, that is supersonic."
+  },
+  {
+   "shot": "S5",
+   "a": 248,
+   "b": 355,
+   "t0": 0,
+   "t1": 107,
+   "line": "One thousand, six hundred seventy four kilometres per hour."
+  },
+  {
+   "shot": "S6",
+   "a": 355,
+   "b": 420,
+   "t0": 0,
+   "t1": 65,
+   "line": "The air and oceans keep moving too."
+  },
+  {
+   "shot": "S7",
+   "a": 420,
+   "b": 491,
+   "t0": 0,
+   "t1": 71,
+   "line": "At the poles, your speed is zero."
+  },
+  {
+   "shot": "S8",
+   "a": 491,
+   "b": 566,
+   "t0": 0,
+   "t1": 75,
+   "line": "Then Earth restarts. Second hit."
+  },
+  {
+   "shot": "S9",
+   "a": 566,
+   "b": 629,
+   "t0": 0,
+   "t1": 63,
+   "line": "So how fast is London thrown?"
+  },
+  {
+   "shot": "S10",
+   "a": 629,
+   "b": 682,
+   "t0": 0,
+   "t1": 53,
+   "line": "Count the kilometres per hour."
+  },
+  {
+   "shot": "S11",
+   "a": 682,
+   "b": 726,
+   "t0": 0,
+   "t1": 44,
+   "line": "Would your city survive it?"
+  },
+  {
+   "shot": "S12",
+   "a": 726,
+   "b": 840,
+   "t0": 0,
+   "t1": 114,
+   "line": "Full film: What If Earth Stopped Spinning for One Second?"
+  }
+ ],
+ "shots": [
+  {
+   "id": "S1",
+   "size": "medium",
+   "key": 43,
+   "len": 69,
+   "first": 0,
+   "line": "Earth stopped spinning for one second.",
+   "note": "ch0"
+  },
+  {
+   "id": "S2",
+   "size": "close",
+   "key": 29,
+   "len": 47,
+   "first": 69,
+   "line": "But you did not stop with it.",
+   "note": "ch0"
+  },
+  {
+   "id": "S3",
+   "size": "wide",
+   "key": 38,
+   "len": 61,
+   "first": 116,
+   "line": "Everything loose keeps moving east.",
+   "note": "ch0"
+  },
+  {
+   "id": "S4",
+   "size": "medium",
+   "key": 44,
+   "len": 71,
+   "first": 177,
+   "line": "At the equator, that is supersonic.",
+   "note": "ch0"
+  },
+  {
+   "id": "S5",
+   "size": "close",
+   "key": 66,
+   "len": 107,
+   "first": 248,
+   "line": "One thousand, six hundred seventy four kilometres per hour.",
+   "note": "ch0"
+  },
+  {
+   "id": "S6",
+   "size": "insert",
+   "key": 40,
+   "len": 65,
+   "first": 355,
+   "line": "The air and oceans keep moving too.",
+   "note": "ch0"
+  },
+  {
+   "id": "S7",
+   "size": "medium",
+   "key": 44,
+   "len": 71,
+   "first": 420,
+   "line": "At the poles, your speed is zero.",
+   "note": "ch0"
+  },
+  {
+   "id": "S8",
+   "size": "wide",
+   "key": 46,
+   "len": 75,
+   "first": 491,
+   "line": "Then Earth restarts. Second hit.",
+   "note": "ch0"
+  },
+  {
+   "id": "S9",
+   "size": "close",
+   "key": 39,
+   "len": 63,
+   "first": 566,
+   "line": "So how fast is London thrown?",
+   "note": "ch0"
+  },
+  {
+   "id": "S10",
+   "size": "medium",
+   "key": 33,
+   "len": 53,
+   "first": 629,
+   "line": "Count the kilometres per hour.",
+   "note": "ch0"
+  },
+  {
+   "id": "S11",
+   "size": "medium",
+   "key": 27,
+   "len": 44,
+   "first": 682,
+   "line": "Would your city survive it?",
+   "note": "ch0"
+  },
+  {
+   "id": "S12",
+   "size": "close",
+   "key": 71,
+   "len": 114,
+   "first": 726,
+   "line": "Full film: What If Earth Stopped Spinning for One Second?",
+   "note": "ch0"
+  }
+ ],
+ "fx": [],
+ "audio": {
+  "voice": "spin1/short-voice.wav",
+  "sfx": "spin1/short-sfx.wav",
+  "music": "spin1/short-music.wav",
+  "voiceVol": 1,
+  "sfxVol": 1,
+  "musicVol": 1
+ }
+}
