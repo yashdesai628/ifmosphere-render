@@ -1,0 +1,2467 @@
+{
+ "slug": "spin1",
+ "title": "WHAT IF EARTH STOPPED SPINNING FOR ONE SECOND?",
+ "fps": 30,
+ "total": 11199,
+ "segments": [
+  {
+   "shot": "S1",
+   "a": 0,
+   "b": 53,
+   "t0": 0,
+   "t1": 53,
+   "line": "Earth just stopped spinning."
+  },
+  {
+   "shot": "S2",
+   "a": 53,
+   "b": 113,
+   "t0": 0,
+   "t1": 60,
+   "line": "For exactly one second."
+  },
+  {
+   "shot": "S3",
+   "a": 113,
+   "b": 165,
+   "t0": 0,
+   "t1": 52,
+   "line": "And you did not stop with it."
+  },
+  {
+   "shot": "S4",
+   "a": 165,
+   "b": 231,
+   "t0": 0,
+   "t1": 66,
+   "line": "Everything loose keeps moving east."
+  },
+  {
+   "shot": "S5",
+   "a": 231,
+   "b": 336,
+   "t0": 0,
+   "t1": 105,
+   "line": "Cars. Oceans. Air. You."
+  },
+  {
+   "shot": "S6",
+   "a": 336,
+   "b": 402,
+   "t0": 0,
+   "t1": 66,
+   "line": "At the speed you were already travelling."
+  },
+  {
+   "shot": "S7",
+   "a": 402,
+   "b": 466,
+   "t0": 0,
+   "t1": 64,
+   "line": "Which is much faster than you think."
+  },
+  {
+   "shot": "S8",
+   "a": 466,
+   "b": 553,
+   "t0": 0,
+   "t1": 87,
+   "line": "Right now, standing still, you are moving."
+  },
+  {
+   "shot": "S9",
+   "a": 553,
+   "b": 630,
+   "t0": 0,
+   "t1": 77,
+   "line": "Faster than a passenger jet cruises."
+  },
+  {
+   "shot": "S10",
+   "a": 630,
+   "b": 709,
+   "t0": 0,
+   "t1": 79,
+   "line": "In some places, faster than sound."
+  },
+  {
+   "shot": "S11",
+   "a": 709,
+   "b": 771,
+   "t0": 0,
+   "t1": 62,
+   "line": "One second is all it takes."
+  },
+  {
+   "shot": "S12",
+   "a": 771,
+   "b": 865,
+   "t0": 0,
+   "t1": 94,
+   "line": "So how fast would you be thrown?"
+  },
+  {
+   "shot": "S13",
+   "a": 865,
+   "b": 931,
+   "t0": 0,
+   "t1": 66,
+   "line": "This is not flying into space."
+  },
+  {
+   "shot": "S14",
+   "a": 931,
+   "b": 990,
+   "t0": 0,
+   "t1": 59,
+   "line": "You would not float away upward."
+  },
+  {
+   "shot": "S15",
+   "a": 990,
+   "b": 1065,
+   "t0": 0,
+   "t1": 75,
+   "line": "You would go sideways. East."
+  },
+  {
+   "shot": "S16",
+   "a": 1065,
+   "b": 1136,
+   "t0": 0,
+   "t1": 71,
+   "line": "Because the ground was carrying you east."
+  },
+  {
+   "shot": "S17",
+   "a": 1136,
+   "b": 1186,
+   "t0": 0,
+   "t1": 50,
+   "line": "Every second of every day."
+  },
+  {
+   "shot": "S18",
+   "a": 1186,
+   "b": 1272,
+   "t0": 0,
+   "t1": 86,
+   "line": "You never feel it, because nothing changes."
+  },
+  {
+   "shot": "S19",
+   "a": 1272,
+   "b": 1355,
+   "t0": 0,
+   "t1": 83,
+   "line": "The air moves with you. So does everything."
+  },
+  {
+   "shot": "S20",
+   "a": 1355,
+   "b": 1428,
+   "t0": 0,
+   "t1": 73,
+   "line": "Stop the ground, and the ride ends."
+  },
+  {
+   "shot": "S21",
+   "a": 1428,
+   "b": 1487,
+   "t0": 0,
+   "t1": 59,
+   "line": "But your body keeps its speed."
+  },
+  {
+   "shot": "S22",
+   "a": 1487,
+   "b": 1545,
+   "t0": 0,
+   "t1": 58,
+   "line": "Physics calls that inertia."
+  },
+  {
+   "shot": "S23",
+   "a": 1545,
+   "b": 1619,
+   "t0": 0,
+   "t1": 74,
+   "line": "A seatbelt understands it perfectly."
+  },
+  {
+   "shot": "S24",
+   "a": 1619,
+   "b": 1722,
+   "t0": 0,
+   "t1": 103,
+   "line": "The planet just removed your seatbelt."
+  },
+  {
+   "shot": "S25",
+   "a": 1722,
+   "b": 1807,
+   "t0": 0,
+   "t1": 85,
+   "line": "Start at the equator. The worst seat."
+  },
+  {
+   "shot": "S26",
+   "a": 1807,
+   "b": 1883,
+   "t0": 0,
+   "t1": 76,
+   "line": "The ground there travels farthest each day."
+  },
+  {
+   "shot": "S27",
+   "a": 1883,
+   "b": 1959,
+   "t0": 0,
+   "t1": 76,
+   "line": "Forty thousand kilometres in one turn."
+  },
+  {
+   "shot": "S28",
+   "a": 1959,
+   "b": 2055,
+   "t0": 0,
+   "t1": 96,
+   "line": "That is one thousand, six hundred seventy four."
+  },
+  {
+   "shot": "S29",
+   "a": 2055,
+   "b": 2135,
+   "t0": 0,
+   "t1": 80,
+   "line": "Kilometres per hour. Eastward."
+  },
+  {
+   "shot": "S30",
+   "a": 2135,
+   "b": 2230,
+   "t0": 0,
+   "t1": 95,
+   "line": "Four hundred sixty five metres every second."
+  },
+  {
+   "shot": "S31",
+   "a": 2230,
+   "b": 2307,
+   "t0": 0,
+   "t1": 77,
+   "line": "In the stopped second, the ground misses."
+  },
+  {
+   "shot": "S32",
+   "a": 2307,
+   "b": 2395,
+   "t0": 0,
+   "t1": 88,
+   "line": "Four hundred sixty five metres of travel."
+  },
+  {
+   "shot": "S33",
+   "a": 2395,
+   "b": 2456,
+   "t0": 0,
+   "t1": 61,
+   "line": "You cover that distance anyway."
+  },
+  {
+   "shot": "S34",
+   "a": 2456,
+   "b": 2523,
+   "t0": 0,
+   "t1": 67,
+   "line": "Through whatever was standing in front of you."
+  },
+  {
+   "shot": "S35",
+   "a": 2523,
+   "b": 2616,
+   "t0": 0,
+   "t1": 93,
+   "line": "Sound itself only manages about twelve hundred."
+  },
+  {
+   "shot": "S36",
+   "a": 2616,
+   "b": 2712,
+   "t0": 0,
+   "t1": 96,
+   "line": "You would be the fastest thing around."
+  },
+  {
+   "shot": "S37",
+   "a": 2712,
+   "b": 2782,
+   "t0": 0,
+   "t1": 70,
+   "line": "But maybe you do not live on the equator."
+  },
+  {
+   "shot": "S38",
+   "a": 2782,
+   "b": 2848,
+   "t0": 0,
+   "t1": 66,
+   "line": "Your speed depends on your latitude."
+  },
+  {
+   "shot": "S39",
+   "a": 2848,
+   "b": 2927,
+   "t0": 0,
+   "t1": 79,
+   "line": "Nearer the poles, your circle shrinks."
+  },
+  {
+   "shot": "S40",
+   "a": 2927,
+   "b": 3017,
+   "t0": 0,
+   "t1": 90,
+   "line": "Same one turn per day. Less distance."
+  },
+  {
+   "shot": "S41",
+   "a": 3017,
+   "b": 3107,
+   "t0": 0,
+   "t1": 90,
+   "line": "So less speed. That is your only mercy."
+  },
+  {
+   "shot": "S42",
+   "a": 3107,
+   "b": 3186,
+   "t0": 0,
+   "t1": 79,
+   "line": "New York rides at about twelve seventy."
+  },
+  {
+   "shot": "S43",
+   "a": 3186,
+   "b": 3272,
+   "t0": 0,
+   "t1": 86,
+   "line": "Kilometres per hour, still thrown east."
+  },
+  {
+   "shot": "S44",
+   "a": 3272,
+   "b": 3361,
+   "t0": 0,
+   "t1": 89,
+   "line": "London? About one thousand forty four."
+  },
+  {
+   "shot": "S45",
+   "a": 3361,
+   "b": 3442,
+   "t0": 0,
+   "t1": 81,
+   "line": "Still faster than any airliner cruises."
+  },
+  {
+   "shot": "S46",
+   "a": 3442,
+   "b": 3513,
+   "t0": 0,
+   "t1": 71,
+   "line": "Still nearly the speed of sound itself."
+  },
+  {
+   "shot": "S47",
+   "a": 3513,
+   "b": 3580,
+   "t0": 0,
+   "t1": 67,
+   "line": "Your postcode is your crash speed."
+  },
+  {
+   "shot": "S48",
+   "a": 3580,
+   "b": 3688,
+   "t0": 0,
+   "t1": 108,
+   "line": "Choose your city. Choose your number."
+  },
+  {
+   "shot": "S49",
+   "a": 3688,
+   "b": 3766,
+   "t0": 0,
+   "t1": 78,
+   "line": "Now remember: the air keeps moving too."
+  },
+  {
+   "shot": "S50",
+   "a": 3766,
+   "b": 3843,
+   "t0": 0,
+   "t1": 77,
+   "line": "The whole atmosphere, still travelling east."
+  },
+  {
+   "shot": "S51",
+   "a": 3843,
+   "b": 3925,
+   "t0": 0,
+   "t1": 82,
+   "line": "At the equator, that wind is supersonic."
+  },
+  {
+   "shot": "S52",
+   "a": 3925,
+   "b": 3998,
+   "t0": 0,
+   "t1": 73,
+   "line": "The strongest hurricane winds ever measured?"
+  },
+  {
+   "shot": "S53",
+   "a": 3998,
+   "b": 4069,
+   "t0": 0,
+   "t1": 71,
+   "line": "Around four hundred kilometres per hour."
+  },
+  {
+   "shot": "S54",
+   "a": 4069,
+   "b": 4150,
+   "t0": 0,
+   "t1": 81,
+   "line": "This wind is more than four times faster."
+  },
+  {
+   "shot": "S55",
+   "a": 4150,
+   "b": 4235,
+   "t0": 0,
+   "t1": 85,
+   "line": "It would strip roofs, trees, and soil."
+  },
+  {
+   "shot": "S56",
+   "a": 4235,
+   "b": 4303,
+   "t0": 0,
+   "t1": 68,
+   "line": "Even if you survived the throw itself."
+  },
+  {
+   "shot": "S57",
+   "a": 4303,
+   "b": 4359,
+   "t0": 0,
+   "t1": 56,
+   "line": "The sky becomes a moving wall."
+  },
+  {
+   "shot": "S58",
+   "a": 4359,
+   "b": 4425,
+   "t0": 0,
+   "t1": 66,
+   "line": "Dust and debris ride inside it."
+  },
+  {
+   "shot": "S59",
+   "a": 4425,
+   "b": 4506,
+   "t0": 0,
+   "t1": 81,
+   "line": "One second of stop. Minutes of wind."
+  },
+  {
+   "shot": "S60",
+   "a": 4506,
+   "b": 4599,
+   "t0": 0,
+   "t1": 93,
+   "line": "Because air takes time to slow down."
+  },
+  {
+   "shot": "S61",
+   "a": 4599,
+   "b": 4660,
+   "t0": 0,
+   "t1": 61,
+   "line": "The oceans keep moving as well."
+  },
+  {
+   "shot": "S62",
+   "a": 4660,
+   "b": 4733,
+   "t0": 0,
+   "t1": 73,
+   "line": "Every sea, still sliding eastward."
+  },
+  {
+   "shot": "S63",
+   "a": 4733,
+   "b": 4811,
+   "t0": 0,
+   "t1": 78,
+   "line": "Water piles against eastern coastlines."
+  },
+  {
+   "shot": "S64",
+   "a": 4811,
+   "b": 4894,
+   "t0": 0,
+   "t1": 83,
+   "line": "Waves far beyond any recorded tsunami."
+  },
+  {
+   "shot": "S65",
+   "a": 4894,
+   "b": 4959,
+   "t0": 0,
+   "t1": 65,
+   "line": "Ports flood from the wrong direction."
+  },
+  {
+   "shot": "S66",
+   "a": 4959,
+   "b": 5040,
+   "t0": 0,
+   "t1": 81,
+   "line": "Rivers briefly flow uphill, eastward."
+  },
+  {
+   "shot": "S67",
+   "a": 5040,
+   "b": 5098,
+   "t0": 0,
+   "t1": 58,
+   "line": "Lakes slosh out of their basins."
+  },
+  {
+   "shot": "S68",
+   "a": 5098,
+   "b": 5165,
+   "t0": 0,
+   "t1": 67,
+   "line": "Even a swimming pool becomes a weapon."
+  },
+  {
+   "shot": "S69",
+   "a": 5165,
+   "b": 5224,
+   "t0": 0,
+   "t1": 59,
+   "line": "Your bathwater leaves without you."
+  },
+  {
+   "shot": "S70",
+   "a": 5224,
+   "b": 5285,
+   "t0": 0,
+   "t1": 61,
+   "line": "Then gravity pulls it all back."
+  },
+  {
+   "shot": "S71",
+   "a": 5285,
+   "b": 5364,
+   "t0": 0,
+   "t1": 79,
+   "line": "Second wave. Opposite direction."
+  },
+  {
+   "shot": "S72",
+   "a": 5364,
+   "b": 5480,
+   "t0": 0,
+   "t1": 116,
+   "line": "One second. Two ocean punches."
+  },
+  {
+   "shot": "S73",
+   "a": 5480,
+   "b": 5558,
+   "t0": 0,
+   "t1": 78,
+   "line": "What about buildings? They are attached."
+  },
+  {
+   "shot": "S74",
+   "a": 5558,
+   "b": 5620,
+   "t0": 0,
+   "t1": 62,
+   "line": "Attached to ground that just stopped."
+  },
+  {
+   "shot": "S75",
+   "a": 5620,
+   "b": 5720,
+   "t0": 0,
+   "t1": 100,
+   "line": "Their foundations stop. Their tops try not to."
+  },
+  {
+   "shot": "S76",
+   "a": 5720,
+   "b": 5815,
+   "t0": 0,
+   "t1": 95,
+   "line": "Steel and concrete were not built for sideways."
+  },
+  {
+   "shot": "S77",
+   "a": 5815,
+   "b": 5899,
+   "t0": 0,
+   "t1": 84,
+   "line": "Cars become projectiles with passengers."
+  },
+  {
+   "shot": "S78",
+   "a": 5899,
+   "b": 5976,
+   "t0": 0,
+   "t1": 77,
+   "line": "Trains leave rails that stopped beneath them."
+  },
+  {
+   "shot": "S79",
+   "a": 5976,
+   "b": 6067,
+   "t0": 0,
+   "t1": 91,
+   "line": "Planes already flying? Strangely safer."
+  },
+  {
+   "shot": "S80",
+   "a": 6067,
+   "b": 6132,
+   "t0": 0,
+   "t1": 65,
+   "line": "They were never attached to the ground."
+  },
+  {
+   "shot": "S81",
+   "a": 6132,
+   "b": 6199,
+   "t0": 0,
+   "t1": 67,
+   "line": "But landing just became impossible."
+  },
+  {
+   "shot": "S82",
+   "a": 6199,
+   "b": 6268,
+   "t0": 0,
+   "t1": 69,
+   "line": "Underground might be the best shelter."
+  },
+  {
+   "shot": "S83",
+   "a": 6268,
+   "b": 6332,
+   "t0": 0,
+   "t1": 64,
+   "line": "Rock around you stops with the ground."
+  },
+  {
+   "shot": "S84",
+   "a": 6332,
+   "b": 6427,
+   "t0": 0,
+   "t1": 95,
+   "line": "If the tunnel holds, you hold."
+  },
+  {
+   "shot": "S85",
+   "a": 6427,
+   "b": 6499,
+   "t0": 0,
+   "t1": 72,
+   "line": "So where is the safest place on Earth?"
+  },
+  {
+   "shot": "S86",
+   "a": 6499,
+   "b": 6568,
+   "t0": 0,
+   "t1": 69,
+   "line": "Not a bunker. Not a mountain."
+  },
+  {
+   "shot": "S87",
+   "a": 6568,
+   "b": 6632,
+   "t0": 0,
+   "t1": 64,
+   "line": "The poles. Either one."
+  },
+  {
+   "shot": "S88",
+   "a": 6632,
+   "b": 6712,
+   "t0": 0,
+   "t1": 80,
+   "line": "At the pole, your circle is a point."
+  },
+  {
+   "shot": "S89",
+   "a": 6712,
+   "b": 6771,
+   "t0": 0,
+   "t1": 59,
+   "line": "You turn on the spot once a day."
+  },
+  {
+   "shot": "S90",
+   "a": 6771,
+   "b": 6854,
+   "t0": 0,
+   "t1": 83,
+   "line": "Your eastward speed is exactly zero."
+  },
+  {
+   "shot": "S91",
+   "a": 6854,
+   "b": 6937,
+   "t0": 0,
+   "t1": 83,
+   "line": "Earth stops. You barely notice."
+  },
+  {
+   "shot": "S92",
+   "a": 6937,
+   "b": 7005,
+   "t0": 0,
+   "t1": 68,
+   "line": "A gentle twist, then nothing."
+  },
+  {
+   "shot": "S93",
+   "a": 7005,
+   "b": 7091,
+   "t0": 0,
+   "t1": 86,
+   "line": "The equator gets a supersonic disaster."
+  },
+  {
+   "shot": "S94",
+   "a": 7091,
+   "b": 7142,
+   "t0": 0,
+   "t1": 51,
+   "line": "The pole gets a shrug."
+  },
+  {
+   "shot": "S95",
+   "a": 7142,
+   "b": 7216,
+   "t0": 0,
+   "t1": 74,
+   "line": "Same planet. Same second."
+  },
+  {
+   "shot": "S96",
+   "a": 7216,
+   "b": 7325,
+   "t0": 0,
+   "t1": 109,
+   "line": "Latitude is the whole survival story."
+  },
+  {
+   "shot": "S97",
+   "a": 7325,
+   "b": 7411,
+   "t0": 0,
+   "t1": 86,
+   "line": "Wait. It only stopped for one second."
+  },
+  {
+   "shot": "S98",
+   "a": 7411,
+   "b": 7470,
+   "t0": 0,
+   "t1": 59,
+   "line": "Then Earth starts spinning again."
+  },
+  {
+   "shot": "S99",
+   "a": 7470,
+   "b": 7545,
+   "t0": 0,
+   "t1": 75,
+   "line": "That restart is the second disaster."
+  },
+  {
+   "shot": "S100",
+   "a": 7545,
+   "b": 7621,
+   "t0": 0,
+   "t1": 76,
+   "line": "Anything that slowed to match the ground."
+  },
+  {
+   "shot": "S101",
+   "a": 7621,
+   "b": 7690,
+   "t0": 0,
+   "t1": 69,
+   "line": "Suddenly gets yanked eastward again."
+  },
+  {
+   "shot": "S102",
+   "a": 7690,
+   "b": 7769,
+   "t0": 0,
+   "t1": 79,
+   "line": "From rest to over a thousand kilometres."
+  },
+  {
+   "shot": "S103",
+   "a": 7769,
+   "b": 7832,
+   "t0": 0,
+   "t1": 63,
+   "line": "Per hour. In an instant."
+  },
+  {
+   "shot": "S104",
+   "a": 7832,
+   "b": 7902,
+   "t0": 0,
+   "t1": 70,
+   "line": "Survivors of the stop get the start."
+  },
+  {
+   "shot": "S105",
+   "a": 7902,
+   "b": 7973,
+   "t0": 0,
+   "t1": 71,
+   "line": "Debris that settled gets thrown back."
+  },
+  {
+   "shot": "S106",
+   "a": 7973,
+   "b": 8105,
+   "t0": 0,
+   "t1": 132,
+   "line": "Waves reverse. Winds reverse. Everything reverses."
+  },
+  {
+   "shot": "S107",
+   "a": 8105,
+   "b": 8208,
+   "t0": 0,
+   "t1": 103,
+   "line": "One second off. Two planet-sized jolts."
+  },
+  {
+   "shot": "S108",
+   "a": 8208,
+   "b": 8303,
+   "t0": 0,
+   "t1": 95,
+   "line": "The pause button hits twice."
+  },
+  {
+   "shot": "S109",
+   "a": 8303,
+   "b": 8398,
+   "t0": 0,
+   "t1": 95,
+   "line": "Could this actually happen? Thankfully, no."
+  },
+  {
+   "shot": "S110",
+   "a": 8398,
+   "b": 8460,
+   "t0": 0,
+   "t1": 62,
+   "line": "Nothing out there can brake a planet."
+  },
+  {
+   "shot": "S111",
+   "a": 8460,
+   "b": 8532,
+   "t0": 0,
+   "t1": 72,
+   "line": "Earth's spin holds enormous energy."
+  },
+  {
+   "shot": "S112",
+   "a": 8532,
+   "b": 8616,
+   "t0": 0,
+   "t1": 84,
+   "line": "And angular momentum does not just vanish."
+  },
+  {
+   "shot": "S113",
+   "a": 8616,
+   "b": 8705,
+   "t0": 0,
+   "t1": 89,
+   "line": "The real slowdown is almost comically small."
+  },
+  {
+   "shot": "S114",
+   "a": 8705,
+   "b": 8764,
+   "t0": 0,
+   "t1": 59,
+   "line": "Tides from the Moon lengthen our day."
+  },
+  {
+   "shot": "S115",
+   "a": 8764,
+   "b": 8840,
+   "t0": 0,
+   "t1": 76,
+   "line": "By about two milliseconds per century."
+  },
+  {
+   "shot": "S116",
+   "a": 8840,
+   "b": 8916,
+   "t0": 0,
+   "t1": 76,
+   "line": "At that rate, stopping takes forever."
+  },
+  {
+   "shot": "S117",
+   "a": 8916,
+   "b": 8970,
+   "t0": 0,
+   "t1": 54,
+   "line": "Longer than the Sun will allow."
+  },
+  {
+   "shot": "S118",
+   "a": 8970,
+   "b": 9045,
+   "t0": 0,
+   "t1": 75,
+   "line": "So tonight, you keep your free ride."
+  },
+  {
+   "shot": "S119",
+   "a": 9045,
+   "b": 9141,
+   "t0": 0,
+   "t1": 96,
+   "line": "One thousand kilometres per hour, unnoticed."
+  },
+  {
+   "shot": "S120",
+   "a": 9141,
+   "b": 9244,
+   "t0": 0,
+   "t1": 103,
+   "line": "The best rollercoaster is the ground."
+  },
+  {
+   "shot": "S121",
+   "a": 9244,
+   "b": 9308,
+   "t0": 0,
+   "t1": 64,
+   "line": "So who survives the stopped second?"
+  },
+  {
+   "shot": "S122",
+   "a": 9308,
+   "b": 9405,
+   "t0": 0,
+   "t1": 97,
+   "line": "At the poles: almost everyone, easily."
+  },
+  {
+   "shot": "S123",
+   "a": 9405,
+   "b": 9517,
+   "t0": 0,
+   "t1": 112,
+   "line": "Underground, braced, deep in rock: maybe."
+  },
+  {
+   "shot": "S124",
+   "a": 9517,
+   "b": 9624,
+   "t0": 0,
+   "t1": 107,
+   "line": "In a plane, high up: strangely, possibly."
+  },
+  {
+   "shot": "S125",
+   "a": 9624,
+   "b": 9714,
+   "t0": 0,
+   "t1": 90,
+   "line": "At the equator, outdoors: nobody."
+  },
+  {
+   "shot": "S126",
+   "a": 9714,
+   "b": 9808,
+   "t0": 0,
+   "t1": 94,
+   "line": "In London, your number is one thousand forty four."
+  },
+  {
+   "shot": "S127",
+   "a": 9808,
+   "b": 9862,
+   "t0": 0,
+   "t1": 54,
+   "line": "That is the speed of your throw."
+  },
+  {
+   "shot": "S128",
+   "a": 9862,
+   "b": 9942,
+   "t0": 0,
+   "t1": 80,
+   "line": "Faster than sound is nearly true there."
+  },
+  {
+   "shot": "S129",
+   "a": 9942,
+   "b": 10013,
+   "t0": 0,
+   "t1": 71,
+   "line": "At the equator, it is simply true."
+  },
+  {
+   "shot": "S130",
+   "a": 10013,
+   "b": 10120,
+   "t0": 0,
+   "t1": 107,
+   "line": "One second. One number. Your latitude."
+  },
+  {
+   "shot": "S131",
+   "a": 10120,
+   "b": 10208,
+   "t0": 0,
+   "t1": 88,
+   "line": "The ground is a vehicle. You are cargo."
+  },
+  {
+   "shot": "S132",
+   "a": 10208,
+   "b": 10310,
+   "t0": 0,
+   "t1": 102,
+   "line": "And cargo never chooses the speed."
+  },
+  {
+   "shot": "S133",
+   "a": 10310,
+   "b": 10374,
+   "t0": 0,
+   "t1": 64,
+   "line": "Tomorrow: you build an animal."
+  },
+  {
+   "shot": "S134",
+   "a": 10374,
+   "b": 10444,
+   "t0": 0,
+   "t1": 70,
+   "line": "An animal designed to hunt humans."
+  },
+  {
+   "shot": "S135",
+   "a": 10444,
+   "b": 10546,
+   "t0": 0,
+   "t1": 102,
+   "line": "Teeth, speed, senses, all maxed out."
+  },
+  {
+   "shot": "S136",
+   "a": 10546,
+   "b": 10623,
+   "t0": 0,
+   "t1": 77,
+   "line": "Until then, enjoy the free ride."
+  },
+  {
+   "shot": "S137",
+   "a": 10623,
+   "b": 10687,
+   "t0": 0,
+   "t1": 64,
+   "line": "You are moving faster than a jet."
+  },
+  {
+   "shot": "S138",
+   "a": 10687,
+   "b": 10746,
+   "t0": 0,
+   "t1": 59,
+   "line": "And feeling absolutely nothing."
+  },
+  {
+   "shot": "S139",
+   "a": 10746,
+   "b": 10805,
+   "t0": 0,
+   "t1": 59,
+   "line": "That calm is the real miracle."
+  },
+  {
+   "shot": "S140",
+   "a": 10805,
+   "b": 10863,
+   "t0": 0,
+   "t1": 58,
+   "line": "Remember the number for your city."
+  },
+  {
+   "shot": "S141",
+   "a": 10863,
+   "b": 10937,
+   "t0": 0,
+   "t1": 74,
+   "line": "London, one thousand forty four."
+  },
+  {
+   "shot": "S142",
+   "a": 10937,
+   "b": 11025,
+   "t0": 0,
+   "t1": 88,
+   "line": "Equator, one thousand six seventy four."
+  },
+  {
+   "shot": "S143",
+   "a": 11025,
+   "b": 11090,
+   "t0": 0,
+   "t1": 65,
+   "line": "Poles, a perfect zero."
+  },
+  {
+   "shot": "S144",
+   "a": 11090,
+   "b": 11199,
+   "t0": 0,
+   "t1": 109,
+   "line": "Mind the ground. It is carrying you."
+  }
+ ],
+ "shots": [
+  {
+   "id": "S1",
+   "size": "medium",
+   "key": 33,
+   "len": 53,
+   "first": 0,
+   "line": "Earth just stopped spinning.",
+   "note": "ch0"
+  },
+  {
+   "id": "S2",
+   "size": "close",
+   "key": 37,
+   "len": 60,
+   "first": 53,
+   "line": "For exactly one second.",
+   "note": "ch0"
+  },
+  {
+   "id": "S3",
+   "size": "wide",
+   "key": 32,
+   "len": 52,
+   "first": 113,
+   "line": "And you did not stop with it.",
+   "note": "ch0"
+  },
+  {
+   "id": "S4",
+   "size": "medium",
+   "key": 41,
+   "len": 66,
+   "first": 165,
+   "line": "Everything loose keeps moving east.",
+   "note": "ch0"
+  },
+  {
+   "id": "S5",
+   "size": "close",
+   "key": 65,
+   "len": 105,
+   "first": 231,
+   "line": "Cars. Oceans. Air. You.",
+   "note": "ch0"
+  },
+  {
+   "id": "S6",
+   "size": "insert",
+   "key": 41,
+   "len": 66,
+   "first": 336,
+   "line": "At the speed you were already travelling.",
+   "note": "ch0"
+  },
+  {
+   "id": "S7",
+   "size": "medium",
+   "key": 40,
+   "len": 64,
+   "first": 402,
+   "line": "Which is much faster than you think.",
+   "note": "ch0"
+  },
+  {
+   "id": "S8",
+   "size": "wide",
+   "key": 54,
+   "len": 87,
+   "first": 466,
+   "line": "Right now, standing still, you are moving.",
+   "note": "ch0"
+  },
+  {
+   "id": "S9",
+   "size": "close",
+   "key": 48,
+   "len": 77,
+   "first": 553,
+   "line": "Faster than a passenger jet cruises.",
+   "note": "ch0"
+  },
+  {
+   "id": "S10",
+   "size": "medium",
+   "key": 49,
+   "len": 79,
+   "first": 630,
+   "line": "In some places, faster than sound.",
+   "note": "ch0"
+  },
+  {
+   "id": "S11",
+   "size": "medium",
+   "key": 38,
+   "len": 62,
+   "first": 709,
+   "line": "One second is all it takes.",
+   "note": "ch0"
+  },
+  {
+   "id": "S12",
+   "size": "close",
+   "key": 58,
+   "len": 94,
+   "first": 771,
+   "line": "So how fast would you be thrown?",
+   "note": "ch0"
+  },
+  {
+   "id": "S13",
+   "size": "wide",
+   "key": 41,
+   "len": 66,
+   "first": 865,
+   "line": "This is not flying into space.",
+   "note": "ch1"
+  },
+  {
+   "id": "S14",
+   "size": "medium",
+   "key": 37,
+   "len": 59,
+   "first": 931,
+   "line": "You would not float away upward.",
+   "note": "ch1"
+  },
+  {
+   "id": "S15",
+   "size": "close",
+   "key": 46,
+   "len": 75,
+   "first": 990,
+   "line": "You would go sideways. East.",
+   "note": "ch1"
+  },
+  {
+   "id": "S16",
+   "size": "insert",
+   "key": 44,
+   "len": 71,
+   "first": 1065,
+   "line": "Because the ground was carrying you east.",
+   "note": "ch1"
+  },
+  {
+   "id": "S17",
+   "size": "medium",
+   "key": 31,
+   "len": 50,
+   "first": 1136,
+   "line": "Every second of every day.",
+   "note": "ch1"
+  },
+  {
+   "id": "S18",
+   "size": "wide",
+   "key": 53,
+   "len": 86,
+   "first": 1186,
+   "line": "You never feel it, because nothing changes.",
+   "note": "ch1"
+  },
+  {
+   "id": "S19",
+   "size": "close",
+   "key": 51,
+   "len": 83,
+   "first": 1272,
+   "line": "The air moves with you. So does everything.",
+   "note": "ch1"
+  },
+  {
+   "id": "S20",
+   "size": "medium",
+   "key": 45,
+   "len": 73,
+   "first": 1355,
+   "line": "Stop the ground, and the ride ends.",
+   "note": "ch1"
+  },
+  {
+   "id": "S21",
+   "size": "medium",
+   "key": 37,
+   "len": 59,
+   "first": 1428,
+   "line": "But your body keeps its speed.",
+   "note": "ch1"
+  },
+  {
+   "id": "S22",
+   "size": "close",
+   "key": 36,
+   "len": 58,
+   "first": 1487,
+   "line": "Physics calls that inertia.",
+   "note": "ch1"
+  },
+  {
+   "id": "S23",
+   "size": "wide",
+   "key": 46,
+   "len": 74,
+   "first": 1545,
+   "line": "A seatbelt understands it perfectly.",
+   "note": "ch1"
+  },
+  {
+   "id": "S24",
+   "size": "medium",
+   "key": 64,
+   "len": 103,
+   "first": 1619,
+   "line": "The planet just removed your seatbelt.",
+   "note": "ch1"
+  },
+  {
+   "id": "S25",
+   "size": "close",
+   "key": 53,
+   "len": 85,
+   "first": 1722,
+   "line": "Start at the equator. The worst seat.",
+   "note": "ch2"
+  },
+  {
+   "id": "S26",
+   "size": "insert",
+   "key": 47,
+   "len": 76,
+   "first": 1807,
+   "line": "The ground there travels farthest each day.",
+   "note": "ch2"
+  },
+  {
+   "id": "S27",
+   "size": "medium",
+   "key": 47,
+   "len": 76,
+   "first": 1883,
+   "line": "Forty thousand kilometres in one turn.",
+   "note": "ch2"
+  },
+  {
+   "id": "S28",
+   "size": "wide",
+   "key": 60,
+   "len": 96,
+   "first": 1959,
+   "line": "That is one thousand, six hundred seventy four.",
+   "note": "ch2"
+  },
+  {
+   "id": "S29",
+   "size": "close",
+   "key": 50,
+   "len": 80,
+   "first": 2055,
+   "line": "Kilometres per hour. Eastward.",
+   "note": "ch2"
+  },
+  {
+   "id": "S30",
+   "size": "medium",
+   "key": 59,
+   "len": 95,
+   "first": 2135,
+   "line": "Four hundred sixty five metres every second.",
+   "note": "ch2"
+  },
+  {
+   "id": "S31",
+   "size": "medium",
+   "key": 48,
+   "len": 77,
+   "first": 2230,
+   "line": "In the stopped second, the ground misses.",
+   "note": "ch2"
+  },
+  {
+   "id": "S32",
+   "size": "close",
+   "key": 55,
+   "len": 88,
+   "first": 2307,
+   "line": "Four hundred sixty five metres of travel.",
+   "note": "ch2"
+  },
+  {
+   "id": "S33",
+   "size": "wide",
+   "key": 38,
+   "len": 61,
+   "first": 2395,
+   "line": "You cover that distance anyway.",
+   "note": "ch2"
+  },
+  {
+   "id": "S34",
+   "size": "medium",
+   "key": 42,
+   "len": 67,
+   "first": 2456,
+   "line": "Through whatever was standing in front of you.",
+   "note": "ch2"
+  },
+  {
+   "id": "S35",
+   "size": "close",
+   "key": 58,
+   "len": 93,
+   "first": 2523,
+   "line": "Sound itself only manages about twelve hundred.",
+   "note": "ch2"
+  },
+  {
+   "id": "S36",
+   "size": "insert",
+   "key": 60,
+   "len": 96,
+   "first": 2616,
+   "line": "You would be the fastest thing around.",
+   "note": "ch2"
+  },
+  {
+   "id": "S37",
+   "size": "medium",
+   "key": 43,
+   "len": 70,
+   "first": 2712,
+   "line": "But maybe you do not live on the equator.",
+   "note": "ch3"
+  },
+  {
+   "id": "S38",
+   "size": "wide",
+   "key": 41,
+   "len": 66,
+   "first": 2782,
+   "line": "Your speed depends on your latitude.",
+   "note": "ch3"
+  },
+  {
+   "id": "S39",
+   "size": "close",
+   "key": 49,
+   "len": 79,
+   "first": 2848,
+   "line": "Nearer the poles, your circle shrinks.",
+   "note": "ch3"
+  },
+  {
+   "id": "S40",
+   "size": "medium",
+   "key": 56,
+   "len": 90,
+   "first": 2927,
+   "line": "Same one turn per day. Less distance.",
+   "note": "ch3"
+  },
+  {
+   "id": "S41",
+   "size": "medium",
+   "key": 56,
+   "len": 90,
+   "first": 3017,
+   "line": "So less speed. That is your only mercy.",
+   "note": "ch3"
+  },
+  {
+   "id": "S42",
+   "size": "close",
+   "key": 49,
+   "len": 79,
+   "first": 3107,
+   "line": "New York rides at about twelve seventy.",
+   "note": "ch3"
+  },
+  {
+   "id": "S43",
+   "size": "wide",
+   "key": 53,
+   "len": 86,
+   "first": 3186,
+   "line": "Kilometres per hour, still thrown east.",
+   "note": "ch3"
+  },
+  {
+   "id": "S44",
+   "size": "medium",
+   "key": 55,
+   "len": 89,
+   "first": 3272,
+   "line": "London? About one thousand forty four.",
+   "note": "ch3"
+  },
+  {
+   "id": "S45",
+   "size": "close",
+   "key": 50,
+   "len": 81,
+   "first": 3361,
+   "line": "Still faster than any airliner cruises.",
+   "note": "ch3"
+  },
+  {
+   "id": "S46",
+   "size": "insert",
+   "key": 44,
+   "len": 71,
+   "first": 3442,
+   "line": "Still nearly the speed of sound itself.",
+   "note": "ch3"
+  },
+  {
+   "id": "S47",
+   "size": "medium",
+   "key": 42,
+   "len": 67,
+   "first": 3513,
+   "line": "Your postcode is your crash speed.",
+   "note": "ch3"
+  },
+  {
+   "id": "S48",
+   "size": "wide",
+   "key": 67,
+   "len": 108,
+   "first": 3580,
+   "line": "Choose your city. Choose your number.",
+   "note": "ch3"
+  },
+  {
+   "id": "S49",
+   "size": "close",
+   "key": 48,
+   "len": 78,
+   "first": 3688,
+   "line": "Now remember: the air keeps moving too.",
+   "note": "ch4"
+  },
+  {
+   "id": "S50",
+   "size": "medium",
+   "key": 48,
+   "len": 77,
+   "first": 3766,
+   "line": "The whole atmosphere, still travelling east.",
+   "note": "ch4"
+  },
+  {
+   "id": "S51",
+   "size": "medium",
+   "key": 51,
+   "len": 82,
+   "first": 3843,
+   "line": "At the equator, that wind is supersonic.",
+   "note": "ch4"
+  },
+  {
+   "id": "S52",
+   "size": "close",
+   "key": 45,
+   "len": 73,
+   "first": 3925,
+   "line": "The strongest hurricane winds ever measured?",
+   "note": "ch4"
+  },
+  {
+   "id": "S53",
+   "size": "wide",
+   "key": 44,
+   "len": 71,
+   "first": 3998,
+   "line": "Around four hundred kilometres per hour.",
+   "note": "ch4"
+  },
+  {
+   "id": "S54",
+   "size": "medium",
+   "key": 50,
+   "len": 81,
+   "first": 4069,
+   "line": "This wind is more than four times faster.",
+   "note": "ch4"
+  },
+  {
+   "id": "S55",
+   "size": "close",
+   "key": 53,
+   "len": 85,
+   "first": 4150,
+   "line": "It would strip roofs, trees, and soil.",
+   "note": "ch4"
+  },
+  {
+   "id": "S56",
+   "size": "insert",
+   "key": 42,
+   "len": 68,
+   "first": 4235,
+   "line": "Even if you survived the throw itself.",
+   "note": "ch4"
+  },
+  {
+   "id": "S57",
+   "size": "medium",
+   "key": 35,
+   "len": 56,
+   "first": 4303,
+   "line": "The sky becomes a moving wall.",
+   "note": "ch4"
+  },
+  {
+   "id": "S58",
+   "size": "wide",
+   "key": 41,
+   "len": 66,
+   "first": 4359,
+   "line": "Dust and debris ride inside it.",
+   "note": "ch4"
+  },
+  {
+   "id": "S59",
+   "size": "close",
+   "key": 50,
+   "len": 81,
+   "first": 4425,
+   "line": "One second of stop. Minutes of wind.",
+   "note": "ch4"
+  },
+  {
+   "id": "S60",
+   "size": "medium",
+   "key": 58,
+   "len": 93,
+   "first": 4506,
+   "line": "Because air takes time to slow down.",
+   "note": "ch4"
+  },
+  {
+   "id": "S61",
+   "size": "medium",
+   "key": 38,
+   "len": 61,
+   "first": 4599,
+   "line": "The oceans keep moving as well.",
+   "note": "ch5"
+  },
+  {
+   "id": "S62",
+   "size": "close",
+   "key": 45,
+   "len": 73,
+   "first": 4660,
+   "line": "Every sea, still sliding eastward.",
+   "note": "ch5"
+  },
+  {
+   "id": "S63",
+   "size": "wide",
+   "key": 48,
+   "len": 78,
+   "first": 4733,
+   "line": "Water piles against eastern coastlines.",
+   "note": "ch5"
+  },
+  {
+   "id": "S64",
+   "size": "medium",
+   "key": 51,
+   "len": 83,
+   "first": 4811,
+   "line": "Waves far beyond any recorded tsunami.",
+   "note": "ch5"
+  },
+  {
+   "id": "S65",
+   "size": "close",
+   "key": 40,
+   "len": 65,
+   "first": 4894,
+   "line": "Ports flood from the wrong direction.",
+   "note": "ch5"
+  },
+  {
+   "id": "S66",
+   "size": "insert",
+   "key": 50,
+   "len": 81,
+   "first": 4959,
+   "line": "Rivers briefly flow uphill, eastward.",
+   "note": "ch5"
+  },
+  {
+   "id": "S67",
+   "size": "medium",
+   "key": 36,
+   "len": 58,
+   "first": 5040,
+   "line": "Lakes slosh out of their basins.",
+   "note": "ch5"
+  },
+  {
+   "id": "S68",
+   "size": "wide",
+   "key": 42,
+   "len": 67,
+   "first": 5098,
+   "line": "Even a swimming pool becomes a weapon.",
+   "note": "ch5"
+  },
+  {
+   "id": "S69",
+   "size": "close",
+   "key": 37,
+   "len": 59,
+   "first": 5165,
+   "line": "Your bathwater leaves without you.",
+   "note": "ch5"
+  },
+  {
+   "id": "S70",
+   "size": "medium",
+   "key": 38,
+   "len": 61,
+   "first": 5224,
+   "line": "Then gravity pulls it all back.",
+   "note": "ch5"
+  },
+  {
+   "id": "S71",
+   "size": "medium",
+   "key": 49,
+   "len": 79,
+   "first": 5285,
+   "line": "Second wave. Opposite direction.",
+   "note": "ch5"
+  },
+  {
+   "id": "S72",
+   "size": "close",
+   "key": 72,
+   "len": 116,
+   "first": 5364,
+   "line": "One second. Two ocean punches.",
+   "note": "ch5"
+  },
+  {
+   "id": "S73",
+   "size": "wide",
+   "key": 48,
+   "len": 78,
+   "first": 5480,
+   "line": "What about buildings? They are attached.",
+   "note": "ch6"
+  },
+  {
+   "id": "S74",
+   "size": "medium",
+   "key": 38,
+   "len": 62,
+   "first": 5558,
+   "line": "Attached to ground that just stopped.",
+   "note": "ch6"
+  },
+  {
+   "id": "S75",
+   "size": "close",
+   "key": 62,
+   "len": 100,
+   "first": 5620,
+   "line": "Their foundations stop. Their tops try not to.",
+   "note": "ch6"
+  },
+  {
+   "id": "S76",
+   "size": "insert",
+   "key": 59,
+   "len": 95,
+   "first": 5720,
+   "line": "Steel and concrete were not built for sideways.",
+   "note": "ch6"
+  },
+  {
+   "id": "S77",
+   "size": "medium",
+   "key": 52,
+   "len": 84,
+   "first": 5815,
+   "line": "Cars become projectiles with passengers.",
+   "note": "ch6"
+  },
+  {
+   "id": "S78",
+   "size": "wide",
+   "key": 48,
+   "len": 77,
+   "first": 5899,
+   "line": "Trains leave rails that stopped beneath them.",
+   "note": "ch6"
+  },
+  {
+   "id": "S79",
+   "size": "close",
+   "key": 56,
+   "len": 91,
+   "first": 5976,
+   "line": "Planes already flying? Strangely safer.",
+   "note": "ch6"
+  },
+  {
+   "id": "S80",
+   "size": "medium",
+   "key": 40,
+   "len": 65,
+   "first": 6067,
+   "line": "They were never attached to the ground.",
+   "note": "ch6"
+  },
+  {
+   "id": "S81",
+   "size": "medium",
+   "key": 42,
+   "len": 67,
+   "first": 6132,
+   "line": "But landing just became impossible.",
+   "note": "ch6"
+  },
+  {
+   "id": "S82",
+   "size": "close",
+   "key": 43,
+   "len": 69,
+   "first": 6199,
+   "line": "Underground might be the best shelter.",
+   "note": "ch6"
+  },
+  {
+   "id": "S83",
+   "size": "wide",
+   "key": 40,
+   "len": 64,
+   "first": 6268,
+   "line": "Rock around you stops with the ground.",
+   "note": "ch6"
+  },
+  {
+   "id": "S84",
+   "size": "medium",
+   "key": 59,
+   "len": 95,
+   "first": 6332,
+   "line": "If the tunnel holds, you hold.",
+   "note": "ch6"
+  },
+  {
+   "id": "S85",
+   "size": "close",
+   "key": 45,
+   "len": 72,
+   "first": 6427,
+   "line": "So where is the safest place on Earth?",
+   "note": "ch7"
+  },
+  {
+   "id": "S86",
+   "size": "insert",
+   "key": 43,
+   "len": 69,
+   "first": 6499,
+   "line": "Not a bunker. Not a mountain.",
+   "note": "ch7"
+  },
+  {
+   "id": "S87",
+   "size": "medium",
+   "key": 40,
+   "len": 64,
+   "first": 6568,
+   "line": "The poles. Either one.",
+   "note": "ch7"
+  },
+  {
+   "id": "S88",
+   "size": "wide",
+   "key": 50,
+   "len": 80,
+   "first": 6632,
+   "line": "At the pole, your circle is a point.",
+   "note": "ch7"
+  },
+  {
+   "id": "S89",
+   "size": "close",
+   "key": 37,
+   "len": 59,
+   "first": 6712,
+   "line": "You turn on the spot once a day.",
+   "note": "ch7"
+  },
+  {
+   "id": "S90",
+   "size": "medium",
+   "key": 51,
+   "len": 83,
+   "first": 6771,
+   "line": "Your eastward speed is exactly zero.",
+   "note": "ch7"
+  },
+  {
+   "id": "S91",
+   "size": "medium",
+   "key": 51,
+   "len": 83,
+   "first": 6854,
+   "line": "Earth stops. You barely notice.",
+   "note": "ch7"
+  },
+  {
+   "id": "S92",
+   "size": "close",
+   "key": 42,
+   "len": 68,
+   "first": 6937,
+   "line": "A gentle twist, then nothing.",
+   "note": "ch7"
+  },
+  {
+   "id": "S93",
+   "size": "wide",
+   "key": 53,
+   "len": 86,
+   "first": 7005,
+   "line": "The equator gets a supersonic disaster.",
+   "note": "ch7"
+  },
+  {
+   "id": "S94",
+   "size": "medium",
+   "key": 32,
+   "len": 51,
+   "first": 7091,
+   "line": "The pole gets a shrug.",
+   "note": "ch7"
+  },
+  {
+   "id": "S95",
+   "size": "close",
+   "key": 46,
+   "len": 74,
+   "first": 7142,
+   "line": "Same planet. Same second.",
+   "note": "ch7"
+  },
+  {
+   "id": "S96",
+   "size": "insert",
+   "key": 68,
+   "len": 109,
+   "first": 7216,
+   "line": "Latitude is the whole survival story.",
+   "note": "ch7"
+  },
+  {
+   "id": "S97",
+   "size": "medium",
+   "key": 53,
+   "len": 86,
+   "first": 7325,
+   "line": "Wait. It only stopped for one second.",
+   "note": "ch8"
+  },
+  {
+   "id": "S98",
+   "size": "wide",
+   "key": 37,
+   "len": 59,
+   "first": 7411,
+   "line": "Then Earth starts spinning again.",
+   "note": "ch8"
+  },
+  {
+   "id": "S99",
+   "size": "close",
+   "key": 46,
+   "len": 75,
+   "first": 7470,
+   "line": "That restart is the second disaster.",
+   "note": "ch8"
+  },
+  {
+   "id": "S100",
+   "size": "medium",
+   "key": 47,
+   "len": 76,
+   "first": 7545,
+   "line": "Anything that slowed to match the ground.",
+   "note": "ch8"
+  },
+  {
+   "id": "S101",
+   "size": "medium",
+   "key": 43,
+   "len": 69,
+   "first": 7621,
+   "line": "Suddenly gets yanked eastward again.",
+   "note": "ch8"
+  },
+  {
+   "id": "S102",
+   "size": "close",
+   "key": 49,
+   "len": 79,
+   "first": 7690,
+   "line": "From rest to over a thousand kilometres.",
+   "note": "ch8"
+  },
+  {
+   "id": "S103",
+   "size": "wide",
+   "key": 39,
+   "len": 63,
+   "first": 7769,
+   "line": "Per hour. In an instant.",
+   "note": "ch8"
+  },
+  {
+   "id": "S104",
+   "size": "medium",
+   "key": 43,
+   "len": 70,
+   "first": 7832,
+   "line": "Survivors of the stop get the start.",
+   "note": "ch8"
+  },
+  {
+   "id": "S105",
+   "size": "close",
+   "key": 44,
+   "len": 71,
+   "first": 7902,
+   "line": "Debris that settled gets thrown back.",
+   "note": "ch8"
+  },
+  {
+   "id": "S106",
+   "size": "insert",
+   "key": 82,
+   "len": 132,
+   "first": 7973,
+   "line": "Waves reverse. Winds reverse. Everything reverses.",
+   "note": "ch8"
+  },
+  {
+   "id": "S107",
+   "size": "medium",
+   "key": 64,
+   "len": 103,
+   "first": 8105,
+   "line": "One second off. Two planet-sized jolts.",
+   "note": "ch8"
+  },
+  {
+   "id": "S108",
+   "size": "wide",
+   "key": 59,
+   "len": 95,
+   "first": 8208,
+   "line": "The pause button hits twice.",
+   "note": "ch8"
+  },
+  {
+   "id": "S109",
+   "size": "close",
+   "key": 59,
+   "len": 95,
+   "first": 8303,
+   "line": "Could this actually happen? Thankfully, no.",
+   "note": "ch9"
+  },
+  {
+   "id": "S110",
+   "size": "medium",
+   "key": 38,
+   "len": 62,
+   "first": 8398,
+   "line": "Nothing out there can brake a planet.",
+   "note": "ch9"
+  },
+  {
+   "id": "S111",
+   "size": "medium",
+   "key": 45,
+   "len": 72,
+   "first": 8460,
+   "line": "Earth's spin holds enormous energy.",
+   "note": "ch9"
+  },
+  {
+   "id": "S112",
+   "size": "close",
+   "key": 52,
+   "len": 84,
+   "first": 8532,
+   "line": "And angular momentum does not just vanish.",
+   "note": "ch9"
+  },
+  {
+   "id": "S113",
+   "size": "wide",
+   "key": 55,
+   "len": 89,
+   "first": 8616,
+   "line": "The real slowdown is almost comically small.",
+   "note": "ch9"
+  },
+  {
+   "id": "S114",
+   "size": "medium",
+   "key": 37,
+   "len": 59,
+   "first": 8705,
+   "line": "Tides from the Moon lengthen our day.",
+   "note": "ch9"
+  },
+  {
+   "id": "S115",
+   "size": "close",
+   "key": 47,
+   "len": 76,
+   "first": 8764,
+   "line": "By about two milliseconds per century.",
+   "note": "ch9"
+  },
+  {
+   "id": "S116",
+   "size": "insert",
+   "key": 47,
+   "len": 76,
+   "first": 8840,
+   "line": "At that rate, stopping takes forever.",
+   "note": "ch9"
+  },
+  {
+   "id": "S117",
+   "size": "medium",
+   "key": 33,
+   "len": 54,
+   "first": 8916,
+   "line": "Longer than the Sun will allow.",
+   "note": "ch9"
+  },
+  {
+   "id": "S118",
+   "size": "wide",
+   "key": 46,
+   "len": 75,
+   "first": 8970,
+   "line": "So tonight, you keep your free ride.",
+   "note": "ch9"
+  },
+  {
+   "id": "S119",
+   "size": "close",
+   "key": 60,
+   "len": 96,
+   "first": 9045,
+   "line": "One thousand kilometres per hour, unnoticed.",
+   "note": "ch9"
+  },
+  {
+   "id": "S120",
+   "size": "medium",
+   "key": 64,
+   "len": 103,
+   "first": 9141,
+   "line": "The best rollercoaster is the ground.",
+   "note": "ch9"
+  },
+  {
+   "id": "S121",
+   "size": "medium",
+   "key": 40,
+   "len": 64,
+   "first": 9244,
+   "line": "So who survives the stopped second?",
+   "note": "ch10"
+  },
+  {
+   "id": "S122",
+   "size": "close",
+   "key": 60,
+   "len": 97,
+   "first": 9308,
+   "line": "At the poles: almost everyone, easily.",
+   "note": "ch10"
+  },
+  {
+   "id": "S123",
+   "size": "wide",
+   "key": 69,
+   "len": 112,
+   "first": 9405,
+   "line": "Underground, braced, deep in rock: maybe.",
+   "note": "ch10"
+  },
+  {
+   "id": "S124",
+   "size": "medium",
+   "key": 66,
+   "len": 107,
+   "first": 9517,
+   "line": "In a plane, high up: strangely, possibly.",
+   "note": "ch10"
+  },
+  {
+   "id": "S125",
+   "size": "close",
+   "key": 56,
+   "len": 90,
+   "first": 9624,
+   "line": "At the equator, outdoors: nobody.",
+   "note": "ch10"
+  },
+  {
+   "id": "S126",
+   "size": "insert",
+   "key": 58,
+   "len": 94,
+   "first": 9714,
+   "line": "In London, your number is one thousand forty four.",
+   "note": "ch10"
+  },
+  {
+   "id": "S127",
+   "size": "medium",
+   "key": 33,
+   "len": 54,
+   "first": 9808,
+   "line": "That is the speed of your throw.",
+   "note": "ch10"
+  },
+  {
+   "id": "S128",
+   "size": "wide",
+   "key": 50,
+   "len": 80,
+   "first": 9862,
+   "line": "Faster than sound is nearly true there.",
+   "note": "ch10"
+  },
+  {
+   "id": "S129",
+   "size": "close",
+   "key": 44,
+   "len": 71,
+   "first": 9942,
+   "line": "At the equator, it is simply true.",
+   "note": "ch10"
+  },
+  {
+   "id": "S130",
+   "size": "medium",
+   "key": 66,
+   "len": 107,
+   "first": 10013,
+   "line": "One second. One number. Your latitude.",
+   "note": "ch10"
+  },
+  {
+   "id": "S131",
+   "size": "medium",
+   "key": 55,
+   "len": 88,
+   "first": 10120,
+   "line": "The ground is a vehicle. You are cargo.",
+   "note": "ch10"
+  },
+  {
+   "id": "S132",
+   "size": "close",
+   "key": 63,
+   "len": 102,
+   "first": 10208,
+   "line": "And cargo never chooses the speed.",
+   "note": "ch10"
+  },
+  {
+   "id": "S133",
+   "size": "wide",
+   "key": 40,
+   "len": 64,
+   "first": 10310,
+   "line": "Tomorrow: you build an animal.",
+   "note": "ch11"
+  },
+  {
+   "id": "S134",
+   "size": "medium",
+   "key": 43,
+   "len": 70,
+   "first": 10374,
+   "line": "An animal designed to hunt humans.",
+   "note": "ch11"
+  },
+  {
+   "id": "S135",
+   "size": "close",
+   "key": 63,
+   "len": 102,
+   "first": 10444,
+   "line": "Teeth, speed, senses, all maxed out.",
+   "note": "ch11"
+  },
+  {
+   "id": "S136",
+   "size": "insert",
+   "key": 48,
+   "len": 77,
+   "first": 10546,
+   "line": "Until then, enjoy the free ride.",
+   "note": "ch11"
+  },
+  {
+   "id": "S137",
+   "size": "medium",
+   "key": 40,
+   "len": 64,
+   "first": 10623,
+   "line": "You are moving faster than a jet.",
+   "note": "ch11"
+  },
+  {
+   "id": "S138",
+   "size": "wide",
+   "key": 37,
+   "len": 59,
+   "first": 10687,
+   "line": "And feeling absolutely nothing.",
+   "note": "ch11"
+  },
+  {
+   "id": "S139",
+   "size": "close",
+   "key": 37,
+   "len": 59,
+   "first": 10746,
+   "line": "That calm is the real miracle.",
+   "note": "ch11"
+  },
+  {
+   "id": "S140",
+   "size": "medium",
+   "key": 36,
+   "len": 58,
+   "first": 10805,
+   "line": "Remember the number for your city.",
+   "note": "ch11"
+  },
+  {
+   "id": "S141",
+   "size": "medium",
+   "key": 46,
+   "len": 74,
+   "first": 10863,
+   "line": "London, one thousand forty four.",
+   "note": "ch11"
+  },
+  {
+   "id": "S142",
+   "size": "close",
+   "key": 55,
+   "len": 88,
+   "first": 10937,
+   "line": "Equator, one thousand six seventy four.",
+   "note": "ch11"
+  },
+  {
+   "id": "S143",
+   "size": "wide",
+   "key": 40,
+   "len": 65,
+   "first": 11025,
+   "line": "Poles, a perfect zero.",
+   "note": "ch11"
+  },
+  {
+   "id": "S144",
+   "size": "medium",
+   "key": 68,
+   "len": 109,
+   "first": 11090,
+   "line": "Mind the ground. It is carrying you.",
+   "note": "ch11"
+  }
+ ],
+ "fx": [],
+ "audio": {
+  "voice": "spin1/voice.wav",
+  "sfx": "spin1/sfx.wav",
+  "music": "spin1/music.wav",
+  "voiceVol": 1,
+  "sfxVol": 1,
+  "musicVol": 1
+ }
+}
