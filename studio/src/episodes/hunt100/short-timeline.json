@@ -1,0 +1,206 @@
+{
+ "slug": "hunt100",
+ "title": "WHAT IF YOU BUILT A DEER THAT HUNTS YOU?",
+ "fps": 30,
+ "total": 716,
+ "segments": [
+  {
+   "shot": "S1",
+   "a": 0,
+   "b": 52,
+   "t0": 0,
+   "t1": 52,
+   "line": "You built a deer that hunts you."
+  },
+  {
+   "shot": "S2",
+   "a": 52,
+   "b": 107,
+   "t0": 0,
+   "t1": 55,
+   "line": "Sixty seconds head start."
+  },
+  {
+   "shot": "S3",
+   "a": 107,
+   "b": 154,
+   "t0": 0,
+   "t1": 47,
+   "line": "Then it runs at sixty."
+  },
+  {
+   "shot": "S4",
+   "a": 154,
+   "b": 223,
+   "t0": 0,
+   "t1": 69,
+   "line": "You manage twenty. On a good day."
+  },
+  {
+   "shot": "S5",
+   "a": 223,
+   "b": 292,
+   "t0": 0,
+   "t1": 69,
+   "line": "Hiding fails. It smells you."
+  },
+  {
+   "shot": "S6",
+   "a": 292,
+   "b": 377,
+   "t0": 0,
+   "t1": 85,
+   "line": "Fences fail. It jumps three metres high."
+  },
+  {
+   "shot": "S7",
+   "a": 377,
+   "b": 458,
+   "t0": 0,
+   "t1": 81,
+   "line": "Your endurance superpower arrives too late."
+  },
+  {
+   "shot": "S8",
+   "a": 458,
+   "b": 512,
+   "t0": 0,
+   "t1": 54,
+   "line": "How many seconds do you last?"
+  },
+  {
+   "shot": "S9",
+   "a": 512,
+   "b": 573,
+   "t0": 0,
+   "t1": 61,
+   "line": "Count them. Whistle to catch."
+  },
+  {
+   "shot": "S10",
+   "a": 573,
+   "b": 613,
+   "t0": 0,
+   "t1": 40,
+   "line": "Would a door save you?"
+  },
+  {
+   "shot": "S11",
+   "a": 613,
+   "b": 716,
+   "t0": 0,
+   "t1": 103,
+   "line": "Full film: What If You Built a Deer That Hunts You?"
+  }
+ ],
+ "shots": [
+  {
+   "id": "S1",
+   "size": "medium",
+   "key": 32,
+   "len": 52,
+   "first": 0,
+   "line": "You built a deer that hunts you.",
+   "note": "ch0"
+  },
+  {
+   "id": "S2",
+   "size": "close",
+   "key": 34,
+   "len": 55,
+   "first": 52,
+   "line": "Sixty seconds head start.",
+   "note": "ch0"
+  },
+  {
+   "id": "S3",
+   "size": "wide",
+   "key": 29,
+   "len": 47,
+   "first": 107,
+   "line": "Then it runs at sixty.",
+   "note": "ch0"
+  },
+  {
+   "id": "S4",
+   "size": "medium",
+   "key": 43,
+   "len": 69,
+   "first": 154,
+   "line": "You manage twenty. On a good day.",
+   "note": "ch0"
+  },
+  {
+   "id": "S5",
+   "size": "close",
+   "key": 43,
+   "len": 69,
+   "first": 223,
+   "line": "Hiding fails. It smells you.",
+   "note": "ch0"
+  },
+  {
+   "id": "S6",
+   "size": "insert",
+   "key": 53,
+   "len": 85,
+   "first": 292,
+   "line": "Fences fail. It jumps three metres high.",
+   "note": "ch0"
+  },
+  {
+   "id": "S7",
+   "size": "medium",
+   "key": 50,
+   "len": 81,
+   "first": 377,
+   "line": "Your endurance superpower arrives too late.",
+   "note": "ch0"
+  },
+  {
+   "id": "S8",
+   "size": "wide",
+   "key": 33,
+   "len": 54,
+   "first": 458,
+   "line": "How many seconds do you last?",
+   "note": "ch0"
+  },
+  {
+   "id": "S9",
+   "size": "close",
+   "key": 38,
+   "len": 61,
+   "first": 512,
+   "line": "Count them. Whistle to catch.",
+   "note": "ch0"
+  },
+  {
+   "id": "S10",
+   "size": "medium",
+   "key": 25,
+   "len": 40,
+   "first": 573,
+   "line": "Would a door save you?",
+   "note": "ch0"
+  },
+  {
+   "id": "S11",
+   "size": "medium",
+   "key": 64,
+   "len": 103,
+   "first": 613,
+   "line": "Full film: What If You Built a Deer That Hunts You?",
+   "note": "ch0"
+  }
+ ],
+ "fx": [],
+ "audio": {
+  "voice": "hunt100/short-voice.wav",
+  "sfx": "hunt100/short-sfx.wav",
+  "music": "hunt100/short-music.wav",
+  "voiceVol": 1,
+  "sfxVol": 1,
+  "musicVol": 1
+ }
+}
