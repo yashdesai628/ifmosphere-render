@@ -1,0 +1,6106 @@
+{
+ "slug": "hunt100",
+ "id": "Hunt100",
+ "title": [
+  "WHAT IF YOU BUILT A DEER",
+  "THAT HUNTS YOU?"
+ ],
+ "accent": [
+  "HUNTS YOU"
+ ],
+ "voice": {
+  "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+  "model": "eleven_multilingual_v2",
+  "settings": {
+   "stability": 0.45,
+   "similarity_boost": 0.8,
+   "style": 0.35,
+   "use_speaker_boost": true,
+   "speed": 1.0
+  }
+ },
+ "short_vo": {
+  "stability": 0.42,
+  "style": 0.4,
+  "speed": 1.03
+ },
+ "short_music": {
+  "mood": "mystery",
+  "energy": 0.8
+ },
+ "mix": {
+  "music_under": 19,
+  "sfx_under": 7,
+  "duck_db": 7
+ },
+ "sets": {
+  "deer_looming_forest": "Deer looming forest. far: dark forest canopy and moon glow; mid: deer looming forest as the hero scene, bold flat shapes, antler silhouettes, gold counters; near: pine branches and dust at frame edges.",
+  "not_wolf_lion": "Not wolf lion. far: dusk gradient sky with slow light rays; mid: not wolf lion, layered tree silhouettes, pale ground rim line, red alarm glow; near: foreground ferns at edges only.",
+  "harmless_deer_meadow": "Harmless deer meadow. far: misty meadow horizon under stars; mid: harmless deer meadow centre stage with motion arcs and a big readable diagram element; near: drifting spores and leaves.",
+  "deer_eyes_lock_on": "Deer eyes lock on. far: deep navy night forest; mid: deer eyes lock on, teal and amber planes, speed lines, glowing eyes in the dark; near: foreground grass silhouettes at edges.",
+  "pip_in_crosshairs": "Pip in crosshairs. far: dark stage with concentric rings; mid: pip in crosshairs as a clean infographic scene, counters and arrows; near: soft bokeh sparks.",
+  "head_start_whistle": "Head start whistle. far: dawn forest clearing and god rays; mid: head start whistle, warm rim light, long shadows; near: leaf streaks at edges.",
+  "sixty_second_clock": "Sixty second clock. far: dark forest canopy and moon glow; mid: sixty second clock as the hero scene, bold flat shapes, antler silhouettes, gold counters; near: pine branches and dust at frame edges.",
+  "question_in_forest": "Question in forest. far: dusk gradient sky with slow light rays; mid: question in forest, layered tree silhouettes, pale ground rim line, red alarm glow; near: foreground ferns at edges only.",
+  "pip_sprinting_away": "Pip sprinting away. far: misty meadow horizon under stars; mid: pip sprinting away centre stage with motion arcs and a big readable diagram element; near: drifting spores and leaves.",
+  "real_numbers_board": "Real numbers board. far: deep navy night forest; mid: real numbers board, teal and amber planes, speed lines, glowing eyes in the dark; near: foreground grass silhouettes at edges.",
+  "four_stat_cards": "Four stat cards. far: dark stage with concentric rings; mid: four stat cards as a clean infographic scene, counters and arrows; near: soft bokeh sparks.",
+  "escape_routes_map": "Escape routes map. far: dawn forest clearing and god rays; mid: escape routes map, warm rim light, long shadows; near: leaf streaks at edges.",
+  "whistle_blow_start": "Whistle blow start. far: dark forest canopy and moon glow; mid: whistle blow start as the hero scene, bold flat shapes, antler silhouettes, gold counters; near: pine branches and dust at frame edges.",
+  "sixty_seconds_yours": "Sixty seconds yours. far: dusk gradient sky with slow light rays; mid: sixty seconds yours, layered tree silhouettes, pale ground rim line, red alarm glow; near: foreground ferns at edges only.",
+  "pip_full_sprint": "Pip full sprint. far: misty meadow horizon under stars; mid: pip full sprint centre stage with motion arcs and a big readable diagram element; near: drifting spores and leaves.",
+  "deer_waiting_calm": "Deer waiting calm. far: deep navy night forest; mid: deer waiting calm, teal and amber planes, speed lines, glowing eyes in the dark; near: foreground grass silhouettes at edges.",
+  "human_speedometer": "Human speedometer. far: dark stage with concentric rings; mid: human speedometer as a clean infographic scene, counters and arrows; near: soft bokeh sparks.",
+  "lucky_runner_track": "Lucky runner track. far: dawn forest clearing and god rays; mid: lucky runner track, warm rim light, long shadows; near: leaf streaks at edges.",
+  "tired_runner_slowing": "Tired runner slowing. far: dark forest canopy and moon glow; mid: tired runner slowing as the hero scene, bold flat shapes, antler silhouettes, gold counters; near: pine branches and dust at frame edges.",
+  "distance_counter_rising": "Distance counter rising. far: dusk gradient sky with slow light rays; mid: distance counter rising, layered tree silhouettes, pale ground rim line, red alarm glow; near: foreground ferns at edges only.",
+  "three_hundred_metres_ruler": "Three hundred metres ruler. far: misty meadow horizon under stars; mid: three hundred metres ruler centre stage with motion arcs and a big readable diagram element; near: drifting spores and leaves.",
+  "false_safety_meadow": "False safety meadow. far: deep navy night forest; mid: false safety meadow, teal and amber planes, speed lines, glowing eyes in the dark; near: foreground grass silhouettes at edges.",
+  "deer_stretching_legs": "Deer stretching legs. far: dark stage with concentric rings; mid: deer stretching legs as a clean infographic scene, counters and arrows; near: soft bokeh sparks.",
+  "minute_almost_gone": "Minute almost gone. far: dawn forest clearing and god rays; mid: minute almost gone, warm rim light, long shadows; near: leaf streaks at edges.",
+  "deer_portrait_hero": "Deer portrait hero. far: dark forest canopy and moon glow; mid: deer portrait hero as the hero scene, bold flat shapes, antler silhouettes, gold counters; near: pine branches and dust at frame edges.",
+  "white_tail_deer_full": "White tail deer full. far: dusk gradient sky with slow light rays; mid: white tail deer full, layered tree silhouettes, pale ground rim line, red alarm glow; near: foreground ferns at edges only.",
+  "evolution_escape_artist": "Evolution escape artist. far: misty meadow horizon under stars; mid: evolution escape artist centre stage with motion arcs and a big readable diagram element; near: drifting spores and leaves.",
+  "deer_turns_toward_you": "Deer turns toward you. far: deep navy night forest; mid: deer turns toward you, teal and amber planes, speed lines, glowing eyes in the dark; near: foreground grass silhouettes at edges.",
+  "defensive_weapons_wall": "Defensive weapons wall. far: dark stage with concentric rings; mid: defensive weapons wall as a clean infographic scene, counters and arrows; near: soft bokeh sparks.",
+  "outrunning_wolf_shadow": "Outrunning wolf shadow. far: dawn forest clearing and god rays; mid: outrunning wolf shadow, warm rim light, long shadows; near: leaf streaks at edges.",
+  "leaping_legs_slowmo": "Leaping legs slowmo. far: dark forest canopy and moon glow; mid: leaping legs slowmo as the hero scene, bold flat shapes, antler silhouettes, gold counters; near: pine branches and dust at frame edges.",
+  "senses_radar_deer": "Senses radar deer. far: dusk gradient sky with slow light rays; mid: senses radar deer, layered tree silhouettes, pale ground rim line, red alarm glow; near: foreground ferns at edges only.",
+  "not_a_monster_lab": "Not a monster lab. far: misty meadow horizon under stars; mid: not a monster lab centre stage with motion arcs and a big readable diagram element; near: drifting spores and leaves.",
+  "fear_switch_off": "Fear switch off. far: deep navy night forest; mid: fear switch off, teal and amber planes, speed lines, glowing eyes in the dark; near: foreground grass silhouettes at edges.",
+  "target_lock_pip": "Target lock pip. far: dark stage with concentric rings; mid: target lock pip as a clean infographic scene, counters and arrows; near: soft bokeh sparks.",
+  "running_target_forest": "Running target forest. far: dawn forest clearing and god rays; mid: running target forest, warm rim light, long shadows; near: leaf streaks at edges.",
+  "speed_test_track": "Speed test track. far: dark forest canopy and moon glow; mid: speed test track as the hero scene, bold flat shapes, antler silhouettes, gold counters; near: pine branches and dust at frame edges.",
+  "fastest_human_sprint": "Fastest human sprint. far: dusk gradient sky with slow light rays; mid: fastest human sprint, layered tree silhouettes, pale ground rim line, red alarm glow; near: foreground ferns at edges only.",
+  "human_max_counter": "Human max counter. far: misty meadow horizon under stars; mid: human max counter centre stage with motion arcs and a big readable diagram element; near: drifting spores and leaves.",
+  "sprinter_fading": "Sprinter fading. far: deep navy night forest; mid: sprinter fading, teal and amber planes, speed lines, glowing eyes in the dark; near: foreground grass silhouettes at edges.",
+  "deer_sprint_sixty": "Deer sprint sixty. far: dark stage with concentric rings; mid: deer sprint sixty as a clean infographic scene, counters and arrows; near: soft bokeh sparks.",
+  "terrifying_part_pause": "Terrifying part pause. far: dawn forest clearing and god rays; mid: terrifying part pause, warm rim light, long shadows; near: leaf streaks at edges.",
+  "deer_sustained_fifty": "Deer sustained fifty. far: dark forest canopy and moon glow; mid: deer sustained fifty as the hero scene, bold flat shapes, antler silhouettes, gold counters; near: pine branches and dust at frame edges.",
+  "kilometres_rolling_past": "Kilometres rolling past. far: dusk gradient sky with slow light rays; mid: kilometres rolling past, layered tree silhouettes, pale ground rim line, red alarm glow; near: foreground ferns at edges only.",
+  "you_holding_twenty": "You holding twenty. far: misty meadow horizon under stars; mid: you holding twenty centre stage with motion arcs and a big readable diagram element; near: drifting spores and leaves.",
+  "closing_gap_arrows": "Closing gap arrows. far: deep navy night forest; mid: closing gap arrows, teal and amber planes, speed lines, glowing eyes in the dark; near: foreground grass silhouettes at edges.",
+  "eight_metres_per_second": "Eight metres per second. far: dark stage with concentric rings; mid: eight metres per second as a clean infographic scene, counters and arrows; near: soft bokeh sparks.",
+  "head_start_melting": "Head start melting. far: dawn forest clearing and god rays; mid: head start melting, warm rim light, long shadows; near: leaf streaks at edges.",
+  "hiding_in_bushes": "Hiding in bushes. far: dark forest canopy and moon glow; mid: hiding in bushes as the hero scene, bold flat shapes, antler silhouettes, gold counters; near: pine branches and dust at frame edges.",
+  "frozen_pip_bush": "Frozen pip bush. far: dusk gradient sky with slow light rays; mid: frozen pip bush, layered tree silhouettes, pale ground rim line, red alarm glow; near: foreground ferns at edges only.",
+  "eyes_searching_forest": "Eyes searching forest. far: misty meadow horizon under stars; mid: eyes searching forest centre stage with motion arcs and a big readable diagram element; near: drifting spores and leaves.",
+  "nose_first_hunting": "Nose first hunting. far: deep navy night forest; mid: nose first hunting, teal and amber planes, speed lines, glowing eyes in the dark; near: foreground grass silhouettes at edges.",
+  "nose_alarm_deer": "Nose alarm deer. far: dark stage with concentric rings; mid: nose alarm deer as a clean infographic scene, counters and arrows; near: soft bokeh sparks.",
+  "ninety_metre_scent_ring": "Ninety metre scent ring. far: dawn forest clearing and god rays; mid: ninety metre scent ring, warm rim light, long shadows; near: leaf streaks at edges.",
+  "sweat_trail_glowing": "Sweat trail glowing. far: dark forest canopy and moon glow; mid: sweat trail glowing as the hero scene, bold flat shapes, antler silhouettes, gold counters; near: pine branches and dust at frame edges.",
+  "ears_turning_independently": "Ears turning independently. far: dusk gradient sky with slow light rays; mid: ears turning independently, layered tree silhouettes, pale ground rim line, red alarm glow; near: foreground ferns at edges only.",
+  "snapped_twig_closeup": "Snapped twig closeup. far: misty meadow horizon under stars; mid: snapped twig closeup centre stage with motion arcs and a big readable diagram element; near: drifting spores and leaves.",
+  "dusk_eyes_waking": "Dusk eyes waking. far: deep navy night forest; mid: dusk eyes waking, teal and amber planes, speed lines, glowing eyes in the dark; near: foreground grass silhouettes at edges.",
+  "night_vision_deer_view": "Night vision deer view. far: dark stage with concentric rings; mid: night vision deer view as a clean infographic scene, counters and arrows; near: soft bokeh sparks.",
+  "deer_walking_closer": "Deer walking closer. far: dawn forest clearing and god rays; mid: deer walking closer, warm rim light, long shadows; near: leaf streaks at edges.",
+  "fence_escape_plan": "Fence escape plan. far: dark forest canopy and moon glow; mid: fence escape plan as the hero scene, bold flat shapes, antler silhouettes, gold counters; near: pine branches and dust at frame edges.",
+  "garden_gate_locked": "Garden gate locked. far: dusk gradient sky with slow light rays; mid: garden gate locked, layered tree silhouettes, pale ground rim line, red alarm glow; near: foreground ferns at edges only.",
+  "fence_question_mark": "Fence question mark. far: misty meadow horizon under stars; mid: fence question mark centre stage with motion arcs and a big readable diagram element; near: drifting spores and leaves.",
+  "three_metre_jump": "Three metre jump. far: deep navy night forest; mid: three metre jump, teal and amber planes, speed lines, glowing eyes in the dark; near: foreground grass silhouettes at edges.",
+  "over_basketball_hoop": "Over basketball hoop. far: dark stage with concentric rings; mid: over basketball hoop as a clean infographic scene, counters and arrows; near: soft bokeh sparks.",
+  "nine_metre_bound": "Nine metre bound. far: dawn forest clearing and god rays; mid: nine metre bound, warm rim light, long shadows; near: leaf streaks at edges.",
+  "bus_length_leap": "Bus length leap. far: dark forest canopy and moon glow; mid: bus length leap as the hero scene, bold flat shapes, antler silhouettes, gold counters; near: pine branches and dust at frame edges.",
+  "fence_speed_bump": "Fence speed bump. far: dusk gradient sky with slow light rays; mid: fence speed bump, layered tree silhouettes, pale ground rim line, red alarm glow; near: foreground ferns at edges only.",
+  "deer_waiting_below_tree": "Deer waiting below tree. far: misty meadow horizon under stars; mid: deer waiting below tree centre stage with motion arcs and a big readable diagram element; near: drifting spores and leaves.",
+  "patient_deer_dusk": "Patient deer dusk. far: deep navy night forest; mid: patient deer dusk, teal and amber planes, speed lines, glowing eyes in the dark; near: foreground grass silhouettes at edges.",
+  "coming_down_eventually": "Coming down eventually. far: dark stage with concentric rings; mid: coming down eventually as a clean infographic scene, counters and arrows; near: soft bokeh sparks.",
+  "deer_doing_nothing": "Deer doing nothing. far: dawn forest clearing and god rays; mid: deer doing nothing, warm rim light, long shadows; near: leaf streaks at edges.",
+  "zigzag_escape_trail": "Zigzag escape trail. far: dark forest canopy and moon glow; mid: zigzag escape trail as the hero scene, bold flat shapes, antler silhouettes, gold counters; near: pine branches and dust at frame edges.",
+  "dodge_left_right": "Dodge left right. far: dusk gradient sky with slow light rays; mid: dodge left right, layered tree silhouettes, pale ground rim line, red alarm glow; near: foreground ferns at edges only.",
+  "crocodile_myth_card": "Crocodile myth card. far: misty meadow horizon under stars; mid: crocodile myth card centre stage with motion arcs and a big readable diagram element; near: drifting spores and leaves.",
+  "bounding_turning_deer": "Bounding turning deer. far: deep navy night forest; mid: bounding turning deer, teal and amber planes, speed lines, glowing eyes in the dark; near: foreground grass silhouettes at edges.",
+  "zigzag_escape_move": "Zigzag escape move. far: dark stage with concentric rings; mid: zigzag escape move as a clean infographic scene, counters and arrows; near: soft bokeh sparks.",
+  "home_game_stadium": "Home game stadium. far: dawn forest clearing and god rays; mid: home game stadium, warm rim light, long shadows; near: leaf streaks at edges.",
+  "turns_cost_speed": "Turns cost speed. far: dark forest canopy and moon glow; mid: turns cost speed as the hero scene, bold flat shapes, antler silhouettes, gold counters; near: pine branches and dust at frame edges.",
+  "deer_loses_nothing": "Deer loses nothing. far: dusk gradient sky with slow light rays; mid: deer loses nothing, layered tree silhouettes, pale ground rim line, red alarm glow; near: foreground ferns at edges only.",
+  "river_escape_hope": "River escape hope. far: misty meadow horizon under stars; mid: river escape hope centre stage with motion arcs and a big readable diagram element; near: drifting spores and leaves.",
+  "deer_swimming_river": "Deer swimming river. far: deep navy night forest; mid: deer swimming river, teal and amber planes, speed lines, glowing eyes in the dark; near: foreground grass silhouettes at edges.",
+  "swim_race_lost": "Swim race lost. far: dark stage with concentric rings; mid: swim race lost as a clean infographic scene, counters and arrows; near: soft bokeh sparks.",
+  "escapes_failing_wall": "Escapes failing wall. far: dawn forest clearing and god rays; mid: escapes failing wall, warm rim light, long shadows; near: leaf streaks at edges.",
+  "human_superpower_glow": "Human superpower glow. far: dark forest canopy and moon glow; mid: human superpower glow as the hero scene, bold flat shapes, antler silhouettes, gold counters; near: pine branches and dust at frame edges.",
+  "endurance_runner_dawn": "Endurance runner dawn. far: dusk gradient sky with slow light rays; mid: endurance runner dawn, layered tree silhouettes, pale ground rim line, red alarm glow; near: foreground ferns at edges only.",
+  "ancient_hunters_trail": "Ancient hunters trail. far: misty meadow horizon under stars; mid: ancient hunters trail centre stage with motion arcs and a big readable diagram element; near: drifting spores and leaves.",
+  "sweat_cooling_system": "Sweat cooling system. far: deep navy night forest; mid: sweat cooling system, teal and amber planes, speed lines, glowing eyes in the dark; near: foreground grass silhouettes at edges.",
+  "animals_cooling_stop": "Animals cooling stop. far: dark stage with concentric rings; mid: animals cooling stop as a clean infographic scene, counters and arrows; near: soft bokeh sparks.",
+  "hours_later_human_wins": "Hours later human wins. far: dawn forest clearing and god rays; mid: hours later human wins, warm rim light, long shadows; near: leaf streaks at edges.",
+  "the_catch_pause": "The catch pause. far: dark forest canopy and moon glow; mid: the catch pause as the hero scene, bold flat shapes, antler silhouettes, gold counters; near: pine branches and dust at frame edges.",
+  "no_hours_clock": "No hours clock. far: dusk gradient sky with slow light rays; mid: no hours clock, layered tree silhouettes, pale ground rim line, red alarm glow; near: foreground ferns at edges only.",
+  "closing_gap_forest": "Closing gap forest. far: misty meadow horizon under stars; mid: closing gap forest centre stage with motion arcs and a big readable diagram element; near: drifting spores and leaves.",
+  "survive_first_rule": "Survive first rule. far: deep navy night forest; mid: survive first rule, teal and amber planes, speed lines, glowing eyes in the dark; near: foreground grass silhouettes at edges.",
+  "first_minutes_decide": "First minutes decide. far: dark stage with concentric rings; mid: first minutes decide as a clean infographic scene, counters and arrows; near: soft bokeh sparks.",
+  "minutes_belong_deer": "Minutes belong deer. far: dawn forest clearing and god rays; mid: minutes belong deer, warm rim light, long shadows; near: leaf streaks at edges.",
+  "honest_maths_board": "Honest maths board. far: dark forest canopy and moon glow; mid: honest maths board as the hero scene, bold flat shapes, antler silhouettes, gold counters; near: pine branches and dust at frame edges.",
+  "you_twenty_card": "You twenty card. far: dusk gradient sky with slow light rays; mid: you twenty card, layered tree silhouettes, pale ground rim line, red alarm glow; near: foreground ferns at edges only.",
+  "sixty_second_gap": "Sixty second gap. far: misty meadow horizon under stars; mid: sixty second gap centre stage with motion arcs and a big readable diagram element; near: drifting spores and leaves.",
+  "gap_measured_out": "Gap measured out. far: deep navy night forest; mid: gap measured out, teal and amber planes, speed lines, glowing eyes in the dark; near: foreground grass silhouettes at edges.",
+  "deer_fifty_sustained": "Deer fifty sustained. far: dark stage with concentric rings; mid: deer fifty sustained as a clean infographic scene, counters and arrows; near: soft bokeh sparks.",
+  "closing_thirty_card": "Closing thirty card. far: dawn forest clearing and god rays; mid: closing thirty card, warm rim light, long shadows; near: leaf streaks at edges.",
+  "eight_point_three": "Eight point three. far: dark forest canopy and moon glow; mid: eight point three as the hero scene, bold flat shapes, antler silhouettes, gold counters; near: pine branches and dust at frame edges.",
+  "division_on_board": "Division on board. far: dusk gradient sky with slow light rays; mid: division on board, layered tree silhouettes, pale ground rim line, red alarm glow; near: foreground ferns at edges only.",
+  "forty_seconds_answer": "Forty seconds answer. far: misty meadow horizon under stars; mid: forty seconds answer centre stage with motion arcs and a big readable diagram element; near: drifting spores and leaves.",
+  "deer_starts_running": "Deer starts running. far: deep navy night forest; mid: deer starts running, teal and amber planes, speed lines, glowing eyes in the dark; near: foreground grass silhouettes at edges.",
+  "plus_sixty_seconds": "Plus sixty seconds. far: dark stage with concentric rings; mid: plus sixty seconds as a clean infographic scene, counters and arrows; near: soft bokeh sparks.",
+  "brace_yourself_count": "Brace yourself count. far: dawn forest clearing and god rays; mid: brace yourself count, warm rim light, long shadows; near: leaf streaks at edges.",
+  "one_hundred_seconds_total": "One hundred seconds total. far: dark forest canopy and moon glow; mid: one hundred seconds total as the hero scene, bold flat shapes, antler silhouettes, gold counters; near: pine branches and dust at frame edges.",
+  "whistle_to_catch": "Whistle to catch. far: dusk gradient sky with slow light rays; mid: whistle to catch, layered tree silhouettes, pale ground rim line, red alarm glow; near: foreground ferns at edges only.",
+  "under_two_minutes": "Under two minutes. far: misty meadow horizon under stars; mid: under two minutes centre stage with motion arcs and a big readable diagram element; near: drifting spores and leaves.",
+  "assumed_you_run_well": "Assumed you run well. far: deep navy night forest; mid: assumed you run well, teal and amber planes, speed lines, glowing eyes in the dark; near: foreground grass silhouettes at edges.",
+  "fifteen_kmh_worse": "Fifteen kmh worse. far: dark stage with concentric rings; mid: fifteen kmh worse as a clean infographic scene, counters and arrows; near: soft bokeh sparks.",
+  "trip_once_ends": "Trip once ends. far: dawn forest clearing and god rays; mid: trip once ends, warm rim light, long shadows; near: leaf streaks at edges.",
+  "never_sprinted_deer": "Never sprinted deer. far: dark forest canopy and moon glow; mid: never sprinted deer as the hero scene, bold flat shapes, antler silhouettes, gold counters; near: pine branches and dust at frame edges.",
+  "sixty_catches_faster": "Sixty catches faster. far: dusk gradient sky with slow light rays; mid: sixty catches faster, layered tree silhouettes, pale ground rim line, red alarm glow; near: foreground ferns at edges only.",
+  "deer_being_kind": "Deer being kind. far: misty meadow horizon under stars; mid: deer being kind centre stage with motion arcs and a big readable diagram element; near: drifting spores and leaves.",
+  "only_hope_door": "Only hope door. far: deep navy night forest; mid: only hope door, teal and amber planes, speed lines, glowing eyes in the dark; near: foreground grass silhouettes at edges.",
+  "locked_door_safety": "Locked door safety. far: dark stage with concentric rings; mid: locked door safety as a clean infographic scene, counters and arrows; near: soft bokeh sparks.",
+  "car_building_escape": "Car building escape. far: dawn forest clearing and god rays; mid: car building escape, warm rim light, long shadows; near: leaf streaks at edges.",
+  "strange_twist_reveal": "Strange twist reveal. far: dark forest canopy and moon glow; mid: strange twist reveal as the hero scene, bold flat shapes, antler silhouettes, gold counters; near: pine branches and dust at frame edges.",
+  "real_deer_could": "Real deer could. far: dusk gradient sky with slow light rays; mid: real deer could, layered tree silhouettes, pale ground rim line, red alarm glow; near: foreground ferns at edges only.",
+  "speed_always_there": "Speed always there. far: misty meadow horizon under stars; mid: speed always there centre stage with motion arcs and a big readable diagram element; near: drifting spores and leaves.",
+  "senses_always_there": "Senses always there. far: deep navy night forest; mid: senses always there, teal and amber planes, speed lines, glowing eyes in the dark; near: foreground grass silhouettes at edges.",
+  "intention_missing_piece": "Intention missing piece. far: dark stage with concentric rings; mid: intention missing piece as a clean infographic scene, counters and arrows; near: soft bokeh sparks.",
+  "escape_machine_blueprint": "Escape machine blueprint. far: dawn forest clearing and god rays; mid: escape machine blueprint, warm rim light, long shadows; near: leaf streaks at edges.",
+  "turned_around_hunter": "Turned around hunter. far: dark forest canopy and moon glow; mid: turned around hunter as the hero scene, bold flat shapes, antler silhouettes, gold counters; near: pine branches and dust at frame edges.",
+  "nervous_prey_eyes": "Nervous prey eyes. far: dusk gradient sky with slow light rays; mid: nervous prey eyes, layered tree silhouettes, pale ground rim line, red alarm glow; near: foreground ferns at edges only.",
+  "bodies_can_do": "Bodies can do. far: misty meadow horizon under stars; mid: bodies can do centre stage with motion arcs and a big readable diagram element; near: drifting spores and leaves.",
+  "deer_choose_flight": "Deer choose flight. far: deep navy night forest; mid: deer choose flight, teal and amber planes, speed lines, glowing eyes in the dark; near: foreground grass silhouettes at edges.",
+  "wiring_change_spark": "Wiring change spark. far: dark stage with concentric rings; mid: wiring change spark as a clean infographic scene, counters and arrows; near: soft bokeh sparks.",
+  "meadow_countdown_clock": "Meadow countdown clock. far: dawn forest clearing and god rays; mid: meadow countdown clock, warm rim light, long shadows; near: leaf streaks at edges.",
+  "verdict_one_more_time": "Verdict one more time. far: dark forest canopy and moon glow; mid: verdict one more time as the hero scene, bold flat shapes, antler silhouettes, gold counters; near: pine branches and dust at frame edges.",
+  "verdict_sixty": "Verdict sixty. far: dusk gradient sky with slow light rays; mid: verdict sixty, layered tree silhouettes, pale ground rim line, red alarm glow; near: foreground ferns at edges only.",
+  "verdict_forty": "Verdict forty. far: misty meadow horizon under stars; mid: verdict forty centre stage with motion arcs and a big readable diagram element; near: drifting spores and leaves.",
+  "verdict_hundred": "Verdict hundred. far: deep navy night forest; mid: verdict hundred, teal and amber planes, speed lines, glowing eyes in the dark; near: foreground grass silhouettes at edges.",
+  "unless_find_door": "Unless find door. far: dark stage with concentric rings; mid: unless find door as a clean infographic scene, counters and arrows; near: soft bokeh sparks.",
+  "comments_question_forest": "Comments question forest. far: dawn forest clearing and god rays; mid: comments question forest, warm rim light, long shadows; near: leaf streaks at edges.",
+  "where_run_first": "Where run first. far: dark forest canopy and moon glow; mid: where run first as the hero scene, bold flat shapes, antler silhouettes, gold counters; near: pine branches and dust at frame edges.",
+  "four_choices_cards": "Four choices cards. far: dusk gradient sky with slow light rays; mid: four choices cards, layered tree silhouettes, pale ground rim line, red alarm glow; near: foreground ferns at edges only.",
+  "deer_listening_ears": "Deer listening ears. far: misty meadow horizon under stars; mid: deer listening ears centre stage with motion arcs and a big readable diagram element; near: drifting spores and leaves.",
+  "tomorrow_stranger_teaser": "Tomorrow stranger teaser. far: deep navy night forest; mid: tomorrow stranger teaser, teal and amber planes, speed lines, glowing eyes in the dark; near: foreground grass silhouettes at edges.",
+  "future_travel_teaser": "Future travel teaser. far: dark stage with concentric rings; mid: future travel teaser as a clean infographic scene, counters and arrows; near: soft bokeh sparks.",
+  "lose_years_teaser": "Lose years teaser. far: dawn forest clearing and god rays; mid: lose years teaser, warm rim light, long shadows; near: leaf streaks at edges."
+ },
+ "props": {
+  "deer": "Deer prop, flat vector, antlers, dark outline, glowing eyes. p.label shown if given.",
+  "clock": "Countdown clock prop, gold ring, dark outline. p.n shown.",
+  "speedometer": "Speedometer prop, needle in red, dark outline. p.n shown.",
+  "fence": "Wooden fence prop, dark outline.",
+  "tree": "Pine tree prop, layered branches, dark outline.",
+  "door": "Solid door prop with lock, dark outline."
+ },
+ "sfx_new": {},
+ "chapters": [
+  {
+   "n": 0,
+   "title": "THE BUILD",
+   "sub": "",
+   "music": {
+    "mood": "mystery",
+    "energy": 0.7
+   },
+   "vo": {
+    "stability": 0.45,
+    "style": 0.35,
+    "speed": 0.98
+   },
+   "bed": {
+    "clip": "room_tone",
+    "gain": 0.05
+   }
+  },
+  {
+   "n": 1,
+   "title": "SIXTY SECONDS",
+   "sub": "",
+   "music": {
+    "mood": "quiet",
+    "energy": 0.5
+   },
+   "vo": {
+    "stability": 0.45,
+    "style": 0.35,
+    "speed": 0.98
+   },
+   "bed": {
+    "clip": "room_tone",
+    "gain": 0.05
+   }
+  },
+  {
+   "n": 2,
+   "title": "THE DEER",
+   "sub": "",
+   "music": {
+    "mood": "wonder",
+    "energy": 0.6
+   },
+   "vo": {
+    "stability": 0.48,
+    "style": 0.32,
+    "speed": 0.96
+   },
+   "bed": {
+    "clip": "room_tone",
+    "gain": 0.05
+   }
+  },
+  {
+   "n": 3,
+   "title": "SPEED",
+   "sub": "",
+   "music": {
+    "mood": "mystery",
+    "energy": 0.6
+   },
+   "vo": {
+    "stability": 0.45,
+    "style": 0.35,
+    "speed": 0.98
+   },
+   "bed": {
+    "clip": "room_tone",
+    "gain": 0.05
+   }
+  },
+  {
+   "n": 4,
+   "title": "SENSES",
+   "sub": "",
+   "music": {
+    "mood": "tense",
+    "energy": 0.6
+   },
+   "vo": {
+    "stability": 0.4,
+    "style": 0.4,
+    "speed": 1.02
+   },
+   "bed": {
+    "clip": "room_tone",
+    "gain": 0.05
+   }
+  },
+  {
+   "n": 5,
+   "title": "THE JUMP",
+   "sub": "",
+   "music": {
+    "mood": "tense",
+    "energy": 0.7
+   },
+   "vo": {
+    "stability": 0.4,
+    "style": 0.4,
+    "speed": 1.02
+   },
+   "bed": {
+    "clip": "room_tone",
+    "gain": 0.05
+   }
+  },
+  {
+   "n": 6,
+   "title": "ZIGZAG",
+   "sub": "",
+   "music": {
+    "mood": "quiet",
+    "energy": 0.5
+   },
+   "vo": {
+    "stability": 0.45,
+    "style": 0.35,
+    "speed": 0.98
+   },
+   "bed": {
+    "clip": "room_tone",
+    "gain": 0.05
+   }
+  },
+  {
+   "n": 7,
+   "title": "ENDURANCE",
+   "sub": "",
+   "music": {
+    "mood": "wonder",
+    "energy": 0.6
+   },
+   "vo": {
+    "stability": 0.48,
+    "style": 0.32,
+    "speed": 0.96
+   },
+   "bed": {
+    "clip": "room_tone",
+    "gain": 0.05
+   }
+  },
+  {
+   "n": 8,
+   "title": "THE MATHS",
+   "sub": "",
+   "music": {
+    "mood": "quiet",
+    "energy": 0.5
+   },
+   "vo": {
+    "stability": 0.45,
+    "style": 0.35,
+    "speed": 0.98
+   },
+   "bed": {
+    "clip": "room_tone",
+    "gain": 0.05
+   }
+  },
+  {
+   "n": 9,
+   "title": "ONE HUNDRED",
+   "sub": "",
+   "music": {
+    "mood": "mystery",
+    "energy": 0.6
+   },
+   "vo": {
+    "stability": 0.45,
+    "style": 0.35,
+    "speed": 0.98
+   },
+   "bed": {
+    "clip": "room_tone",
+    "gain": 0.05
+   }
+  },
+  {
+   "n": 10,
+   "title": "THE TWIST",
+   "sub": "",
+   "music": {
+    "mood": "quiet",
+    "energy": 0.5
+   },
+   "vo": {
+    "stability": 0.45,
+    "style": 0.35,
+    "speed": 0.98
+   },
+   "bed": {
+    "clip": "room_tone",
+    "gain": 0.05
+   }
+  },
+  {
+   "n": 11,
+   "title": "ENDING",
+   "sub": "",
+   "music": {
+    "mood": "quiet",
+    "energy": 0.5
+   },
+   "vo": {
+    "stability": 0.45,
+    "style": 0.35,
+    "speed": 0.98
+   },
+   "bed": {
+    "clip": "room_tone",
+    "gain": 0.05
+   }
+  }
+ ],
+ "film": [
+  {
+   "id": "S1",
+   "ch": 0,
+   "size": "medium",
+   "vo": "You built a deer that hunts humans.",
+   "dir": "big, direct",
+   "set": "deer_looming_forest",
+   "setp": {},
+   "cam": [
+    [
+     0.48,
+     0.55,
+     1.0
+    ],
+    [
+     0.52,
+     0.5,
+     1.12
+    ]
+   ],
+   "pip": {
+    "x": 0.28,
+    "pose": "stand",
+    "to": "shrug",
+    "expr": "neutral",
+    "rim": "rimR"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "HUNTS YOU",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": [
+    {
+     "clip": "title_boom",
+     "at": 0.05,
+     "gain": 0.35
+    }
+   ]
+  },
+  {
+   "id": "S2",
+   "ch": 0,
+   "size": "close",
+   "vo": "Not a wolf. Not a lion.",
+   "dir": "payoff, clear",
+   "set": "not_wolf_lion",
+   "setp": {},
+   "cam": [
+    [
+     0.45999999999999996,
+     0.55,
+     1.05
+    ],
+    [
+     0.5,
+     0.5,
+     1.1600000000000001
+    ]
+   ],
+   "pip": {
+    "x": 0.34,
+    "pose": "front",
+    "to": "crouch",
+    "expr": "shock",
+    "rim": "rimL"
+   },
+   "props": [],
+   "text": [],
+   "sfx": []
+  },
+  {
+   "id": "S3",
+   "ch": 0,
+   "size": "wide",
+   "vo": "A deer. The harmless one.",
+   "dir": "count it",
+   "set": "harmless_deer_meadow",
+   "setp": {},
+   "cam": [
+    [
+     0.44,
+     0.55,
+     1.1
+    ],
+    [
+     0.48000000000000004,
+     0.5,
+     1.2000000000000002
+    ]
+   ],
+   "pip": {
+    "x": 0.4,
+    "pose": "threeQuarter",
+    "to": "float",
+    "expr": "worried",
+    "rim": "rimR"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "HARMLESS?",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": []
+  },
+  {
+   "id": "S4",
+   "ch": 0,
+   "size": "medium",
+   "vo": "And now it only wants one thing.",
+   "dir": "stakes, low",
+   "set": "deer_eyes_lock_on",
+   "setp": {},
+   "cam": [
+    [
+     0.42,
+     0.55,
+     1.15
+    ],
+    [
+     0.52,
+     0.5,
+     1.2400000000000002
+    ]
+   ],
+   "pip": {
+    "x": 0.46,
+    "pose": "point",
+    "to": "pointUp",
+    "expr": "smug",
+    "rim": "rimL"
+   },
+   "props": [],
+   "text": [],
+   "sfx": [
+    {
+     "clip": "gasp",
+     "at": 0.05,
+     "gain": 0.35
+    }
+   ]
+  },
+  {
+   "id": "S5",
+   "ch": 0,
+   "size": "close",
+   "vo": "You.",
+   "dir": "explain, calm",
+   "set": "pip_in_crosshairs",
+   "setp": {},
+   "cam": [
+    [
+     0.48,
+     0.55,
+     1.2
+    ],
+    [
+     0.5,
+     0.5,
+     1.28
+    ]
+   ],
+   "pip": {
+    "x": 0.52,
+    "pose": "think",
+    "to": "cheer",
+    "expr": "oops",
+    "rim": "rimR"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "YOU",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": []
+  },
+  {
+   "id": "S6",
+   "ch": 0,
+   "size": "insert",
+   "vo": "It gives you a head start.",
+   "dir": "punchy",
+   "set": "head_start_whistle",
+   "setp": {},
+   "cam": [
+    [
+     0.45999999999999996,
+     0.55,
+     1.25
+    ],
+    [
+     0.48000000000000004,
+     0.5,
+     1.12
+    ]
+   ],
+   "pip": {
+    "x": 0.5800000000000001,
+    "pose": "shrug",
+    "to": "wave",
+    "expr": "happy",
+    "rim": "rimL"
+   },
+   "props": [],
+   "text": [],
+   "sfx": []
+  },
+  {
+   "id": "S7",
+   "ch": 0,
+   "size": "medium",
+   "vo": "Sixty seconds. Then it runs.",
+   "dir": "head fake, lift",
+   "set": "sixty_second_clock",
+   "setp": {},
+   "cam": [
+    [
+     0.44,
+     0.55,
+     1.3
+    ],
+    [
+     0.52,
+     0.5,
+     1.1600000000000001
+    ]
+   ],
+   "pip": {
+    "x": 0.64,
+    "pose": "crouch",
+    "to": "jump",
+    "expr": "cool",
+    "rim": "rimR"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "60 SECONDS",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": [
+    {
+     "clip": "sparkle",
+     "at": 0.05,
+     "gain": 0.35
+    }
+   ]
+  },
+  {
+   "id": "S8",
+   "ch": 0,
+   "size": "wide",
+   "vo": "So here is the only question.",
+   "dir": "quiet",
+   "set": "question_in_forest",
+   "setp": {},
+   "cam": [
+    [
+     0.42,
+     0.55,
+     1.0
+    ],
+    [
+     0.5,
+     0.5,
+     1.2000000000000002
+    ]
+   ],
+   "pip": {
+    "x": 0.28,
+    "pose": "float",
+    "to": "hold",
+    "expr": "dizzy",
+    "rim": "rimL"
+   },
+   "props": [],
+   "text": [],
+   "sfx": []
+  },
+  {
+   "id": "S9",
+   "ch": 0,
+   "size": "close",
+   "vo": "How long do you actually last?",
+   "dir": "big question, direct",
+   "set": "pip_sprinting_away",
+   "setp": {},
+   "cam": [
+    [
+     0.48,
+     0.55,
+     1.05
+    ],
+    [
+     0.48000000000000004,
+     0.5,
+     1.2400000000000002
+    ]
+   ],
+   "pip": {
+    "x": 0.34,
+    "pose": "pointUp",
+    "to": "stand",
+    "expr": "tired",
+    "rim": "rimR"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "HOW LONG?",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": []
+  },
+  {
+   "id": "S10",
+   "ch": 0,
+   "size": "medium",
+   "vo": "Not in a film. In real numbers.",
+   "dir": "payoff, slow",
+   "set": "real_numbers_board",
+   "setp": {},
+   "cam": [
+    [
+     0.45999999999999996,
+     0.55,
+     1.1
+    ],
+    [
+     0.52,
+     0.5,
+     1.28
+    ]
+   ],
+   "pip": {
+    "x": 0.4,
+    "pose": "cheer",
+    "to": "front",
+    "expr": "neutral",
+    "rim": "rimL"
+   },
+   "props": [],
+   "text": [],
+   "sfx": [
+    {
+     "clip": "drone_hit",
+     "at": 0.05,
+     "gain": 0.35
+    }
+   ]
+  },
+  {
+   "id": "S11",
+   "ch": 0,
+   "size": "medium",
+   "vo": "Speed. Senses. Jumping. Endurance.",
+   "dir": "forward",
+   "set": "four_stat_cards",
+   "setp": {},
+   "cam": [
+    [
+     0.44,
+     0.55,
+     1.15
+    ],
+    [
+     0.5,
+     0.5,
+     1.12
+    ]
+   ],
+   "pip": {
+    "x": 0.46,
+    "pose": "wave",
+    "to": "threeQuarter",
+    "expr": "neutral",
+    "rim": "rimR"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "4 TESTS",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": []
+  },
+  {
+   "id": "S12",
+   "ch": 0,
+   "size": "close",
+   "vo": "Every escape you would try, tested.",
+   "dir": "three beats",
+   "set": "escape_routes_map",
+   "setp": {},
+   "cam": [
+    [
+     0.42,
+     0.55,
+     1.2
+    ],
+    [
+     0.48000000000000004,
+     0.5,
+     1.1600000000000001
+    ]
+   ],
+   "pip": {
+    "x": 0.52,
+    "pose": "jump",
+    "to": "point",
+    "expr": "shock",
+    "rim": "rimL"
+   },
+   "props": [],
+   "text": [],
+   "sfx": []
+  },
+  {
+   "id": "S13",
+   "ch": 1,
+   "size": "wide",
+   "vo": "The whistle blows. You run.",
+   "dir": "big, direct",
+   "set": "whistle_blow_start",
+   "setp": {},
+   "cam": [
+    [
+     0.48,
+     0.55,
+     1.25
+    ],
+    [
+     0.52,
+     0.5,
+     1.2000000000000002
+    ]
+   ],
+   "pip": {
+    "x": 0.5800000000000001,
+    "pose": "hold",
+    "to": "think",
+    "expr": "worried",
+    "rim": "rimR"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "GO!",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": [
+    {
+     "clip": "land",
+     "at": 0.05,
+     "gain": 0.35
+    }
+   ]
+  },
+  {
+   "id": "S14",
+   "ch": 1,
+   "size": "medium",
+   "vo": "Sixty seconds, all yours.",
+   "dir": "payoff, clear",
+   "set": "sixty_seconds_yours",
+   "setp": {},
+   "cam": [
+    [
+     0.45999999999999996,
+     0.55,
+     1.3
+    ],
+    [
+     0.5,
+     0.5,
+     1.2400000000000002
+    ]
+   ],
+   "pip": {
+    "x": 0.64,
+    "pose": "stand",
+    "to": "shrug",
+    "expr": "smug",
+    "rim": "rimL"
+   },
+   "props": [],
+   "text": [],
+   "sfx": []
+  },
+  {
+   "id": "S15",
+   "ch": 1,
+   "size": "close",
+   "vo": "Run like your life depends on it.",
+   "dir": "count it",
+   "set": "pip_full_sprint",
+   "setp": {},
+   "cam": [
+    [
+     0.44,
+     0.55,
+     1.0
+    ],
+    [
+     0.48000000000000004,
+     0.5,
+     1.28
+    ]
+   ],
+   "pip": {
+    "x": 0.28,
+    "pose": "front",
+    "to": "crouch",
+    "expr": "oops",
+    "rim": "rimR"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "RUN",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": []
+  },
+  {
+   "id": "S16",
+   "ch": 1,
+   "size": "insert",
+   "vo": "Because in this build, it does.",
+   "dir": "stakes, low",
+   "set": "deer_waiting_calm",
+   "setp": {},
+   "cam": [
+    [
+     0.42,
+     0.55,
+     1.05
+    ],
+    [
+     0.52,
+     0.5,
+     1.12
+    ]
+   ],
+   "pip": {
+    "x": 0.34,
+    "pose": "threeQuarter",
+    "to": "float",
+    "expr": "happy",
+    "rim": "rimL"
+   },
+   "props": [],
+   "text": [],
+   "sfx": [
+    {
+     "clip": "buzzer",
+     "at": 0.05,
+     "gain": 0.35
+    }
+   ]
+  },
+  {
+   "id": "S17",
+   "ch": 1,
+   "size": "medium",
+   "vo": "A fit human holds about twenty.",
+   "dir": "explain, calm",
+   "set": "human_speedometer",
+   "setp": {},
+   "cam": [
+    [
+     0.48,
+     0.55,
+     1.1
+    ],
+    [
+     0.5,
+     0.5,
+     1.1600000000000001
+    ]
+   ],
+   "pip": {
+    "x": 0.4,
+    "pose": "point",
+    "to": "pointUp",
+    "expr": "cool",
+    "rim": "rimR"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "20 KM/H",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": []
+  },
+  {
+   "id": "S18",
+   "ch": 1,
+   "size": "wide",
+   "vo": "Kilometres per hour, if you are lucky.",
+   "dir": "punchy",
+   "set": "lucky_runner_track",
+   "setp": {},
+   "cam": [
+    [
+     0.45999999999999996,
+     0.55,
+     1.15
+    ],
+    [
+     0.48000000000000004,
+     0.5,
+     1.2000000000000002
+    ]
+   ],
+   "pip": {
+    "x": 0.46,
+    "pose": "think",
+    "to": "cheer",
+    "expr": "dizzy",
+    "rim": "rimL"
+   },
+   "props": [],
+   "text": [],
+   "sfx": []
+  },
+  {
+   "id": "S19",
+   "ch": 1,
+   "size": "close",
+   "vo": "Most people manage far less than that.",
+   "dir": "head fake, lift",
+   "set": "tired_runner_slowing",
+   "setp": {},
+   "cam": [
+    [
+     0.44,
+     0.55,
+     1.2
+    ],
+    [
+     0.52,
+     0.5,
+     1.2400000000000002
+    ]
+   ],
+   "pip": {
+    "x": 0.52,
+    "pose": "shrug",
+    "to": "wave",
+    "expr": "tired",
+    "rim": "rimR"
+   },
+   "props": [],
+   "text": [],
+   "sfx": [
+    {
+     "clip": "ding",
+     "at": 0.05,
+     "gain": 0.35
+    }
+   ]
+  },
+  {
+   "id": "S20",
+   "ch": 1,
+   "size": "medium",
+   "vo": "In sixty seconds you cover ground.",
+   "dir": "quiet",
+   "set": "distance_counter_rising",
+   "setp": {},
+   "cam": [
+    [
+     0.42,
+     0.55,
+     1.25
+    ],
+    [
+     0.5,
+     0.5,
+     1.28
+    ]
+   ],
+   "pip": {
+    "x": 0.5800000000000001,
+    "pose": "crouch",
+    "to": "jump",
+    "expr": "neutral",
+    "rim": "rimL"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "333 M",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": []
+  },
+  {
+   "id": "S21",
+   "ch": 1,
+   "size": "medium",
+   "vo": "About three hundred thirty three metres.",
+   "dir": "big question, direct",
+   "set": "three_hundred_metres_ruler",
+   "setp": {},
+   "cam": [
+    [
+     0.48,
+     0.55,
+     1.3
+    ],
+    [
+     0.48000000000000004,
+     0.5,
+     1.12
+    ]
+   ],
+   "pip": {
+    "x": 0.64,
+    "pose": "float",
+    "to": "hold",
+    "expr": "neutral",
+    "rim": "rimR"
+   },
+   "props": [],
+   "text": [],
+   "sfx": []
+  },
+  {
+   "id": "S22",
+   "ch": 1,
+   "size": "close",
+   "vo": "That feels like safety. It is not.",
+   "dir": "payoff, slow",
+   "set": "false_safety_meadow",
+   "setp": {},
+   "cam": [
+    [
+     0.45999999999999996,
+     0.55,
+     1.0
+    ],
+    [
+     0.52,
+     0.5,
+     1.1600000000000001
+    ]
+   ],
+   "pip": {
+    "x": 0.28,
+    "pose": "pointUp",
+    "to": "stand",
+    "expr": "shock",
+    "rim": "rimL"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "SAFE?",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": [
+    {
+     "clip": "crack",
+     "at": 0.05,
+     "gain": 0.35
+    }
+   ]
+  },
+  {
+   "id": "S23",
+   "ch": 1,
+   "size": "wide",
+   "vo": "Behind you, something stretches its legs.",
+   "dir": "forward",
+   "set": "deer_stretching_legs",
+   "setp": {},
+   "cam": [
+    [
+     0.44,
+     0.55,
+     1.05
+    ],
+    [
+     0.5,
+     0.5,
+     1.2000000000000002
+    ]
+   ],
+   "pip": {
+    "x": 0.34,
+    "pose": "cheer",
+    "to": "front",
+    "expr": "worried",
+    "rim": "rimR"
+   },
+   "props": [],
+   "text": [],
+   "sfx": []
+  },
+  {
+   "id": "S24",
+   "ch": 1,
+   "size": "medium",
+   "vo": "Your minute is almost gone.",
+   "dir": "three beats",
+   "set": "minute_almost_gone",
+   "setp": {},
+   "cam": [
+    [
+     0.42,
+     0.55,
+     1.1
+    ],
+    [
+     0.48000000000000004,
+     0.5,
+     1.2400000000000002
+    ]
+   ],
+   "pip": {
+    "x": 0.4,
+    "pose": "wave",
+    "to": "threeQuarter",
+    "expr": "smug",
+    "rim": "rimL"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "TIME UP",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": []
+  },
+  {
+   "id": "S25",
+   "ch": 2,
+   "size": "close",
+   "vo": "Meet your hunter properly.",
+   "dir": "big, direct",
+   "set": "deer_portrait_hero",
+   "setp": {},
+   "cam": [
+    [
+     0.48,
+     0.55,
+     1.15
+    ],
+    [
+     0.52,
+     0.5,
+     1.28
+    ]
+   ],
+   "pip": {
+    "x": 0.46,
+    "pose": "jump",
+    "to": "point",
+    "expr": "oops",
+    "rim": "rimR"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "YOUR HUNTER",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": [
+    {
+     "clip": "counter_tick",
+     "at": 0.05,
+     "gain": 0.35
+    }
+   ]
+  },
+  {
+   "id": "S26",
+   "ch": 2,
+   "size": "insert",
+   "vo": "A white tailed deer, fully grown.",
+   "dir": "payoff, clear",
+   "set": "white_tail_deer_full",
+   "setp": {},
+   "cam": [
+    [
+     0.45999999999999996,
+     0.55,
+     1.2
+    ],
+    [
+     0.5,
+     0.5,
+     1.12
+    ]
+   ],
+   "pip": {
+    "x": 0.52,
+    "pose": "hold",
+    "to": "think",
+    "expr": "happy",
+    "rim": "rimL"
+   },
+   "props": [],
+   "text": [],
+   "sfx": []
+  },
+  {
+   "id": "S27",
+   "ch": 2,
+   "size": "medium",
+   "vo": "Built by evolution to escape predators.",
+   "dir": "count it",
+   "set": "evolution_escape_artist",
+   "setp": {},
+   "cam": [
+    [
+     0.44,
+     0.55,
+     1.25
+    ],
+    [
+     0.48000000000000004,
+     0.5,
+     1.1600000000000001
+    ]
+   ],
+   "pip": {
+    "x": 0.5800000000000001,
+    "pose": "stand",
+    "to": "shrug",
+    "expr": "cool",
+    "rim": "rimR"
+   },
+   "props": [],
+   "text": [],
+   "sfx": []
+  },
+  {
+   "id": "S28",
+   "ch": 2,
+   "size": "wide",
+   "vo": "Now pointed the other way. At you.",
+   "dir": "stakes, low",
+   "set": "deer_turns_toward_you",
+   "setp": {},
+   "cam": [
+    [
+     0.42,
+     0.55,
+     1.3
+    ],
+    [
+     0.52,
+     0.5,
+     1.2000000000000002
+    ]
+   ],
+   "pip": {
+    "x": 0.64,
+    "pose": "front",
+    "to": "crouch",
+    "expr": "dizzy",
+    "rim": "rimL"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "AT YOU",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": [
+    {
+     "clip": "switch_off",
+     "at": 0.05,
+     "gain": 0.35
+    }
+   ]
+  },
+  {
+   "id": "S29",
+   "ch": 2,
+   "size": "close",
+   "vo": "Every weapon it owns is defensive.",
+   "dir": "explain, calm",
+   "set": "defensive_weapons_wall",
+   "setp": {},
+   "cam": [
+    [
+     0.48,
+     0.55,
+     1.0
+    ],
+    [
+     0.5,
+     0.5,
+     1.2400000000000002
+    ]
+   ],
+   "pip": {
+    "x": 0.28,
+    "pose": "threeQuarter",
+    "to": "float",
+    "expr": "tired",
+    "rim": "rimR"
+   },
+   "props": [],
+   "text": [],
+   "sfx": []
+  },
+  {
+   "id": "S30",
+   "ch": 2,
+   "size": "medium",
+   "vo": "Speed to outrun wolves and cougars.",
+   "dir": "punchy",
+   "set": "outrunning_wolf_shadow",
+   "setp": {},
+   "cam": [
+    [
+     0.45999999999999996,
+     0.55,
+     1.05
+    ],
+    [
+     0.48000000000000004,
+     0.5,
+     1.28
+    ]
+   ],
+   "pip": {
+    "x": 0.34,
+    "pose": "point",
+    "to": "pointUp",
+    "expr": "neutral",
+    "rim": "rimL"
+   },
+   "props": [],
+   "text": [],
+   "sfx": []
+  },
+  {
+   "id": "S31",
+   "ch": 2,
+   "size": "medium",
+   "vo": "Legs that leap over anything.",
+   "dir": "head fake, lift",
+   "set": "leaping_legs_slowmo",
+   "setp": {},
+   "cam": [
+    [
+     0.44,
+     0.55,
+     1.1
+    ],
+    [
+     0.52,
+     0.5,
+     1.12
+    ]
+   ],
+   "pip": {
+    "x": 0.4,
+    "pose": "think",
+    "to": "cheer",
+    "expr": "neutral",
+    "rim": "rimR"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "LEAP",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": [
+    {
+     "clip": "rewind",
+     "at": 0.05,
+     "gain": 0.35
+    }
+   ]
+  },
+  {
+   "id": "S32",
+   "ch": 2,
+   "size": "close",
+   "vo": "Senses that spot danger early.",
+   "dir": "quiet",
+   "set": "senses_radar_deer",
+   "setp": {},
+   "cam": [
+    [
+     0.42,
+     0.55,
+     1.15
+    ],
+    [
+     0.5,
+     0.5,
+     1.1600000000000001
+    ]
+   ],
+   "pip": {
+    "x": 0.46,
+    "pose": "shrug",
+    "to": "wave",
+    "expr": "shock",
+    "rim": "rimL"
+   },
+   "props": [],
+   "text": [],
+   "sfx": []
+  },
+  {
+   "id": "S33",
+   "ch": 2,
+   "size": "wide",
+   "vo": "You did not build a monster.",
+   "dir": "big question, direct",
+   "set": "not_a_monster_lab",
+   "setp": {},
+   "cam": [
+    [
+     0.48,
+     0.55,
+     1.2
+    ],
+    [
+     0.48000000000000004,
+     0.5,
+     1.2000000000000002
+    ]
+   ],
+   "pip": {
+    "x": 0.52,
+    "pose": "crouch",
+    "to": "jump",
+    "expr": "worried",
+    "rim": "rimR"
+   },
+   "props": [],
+   "text": [],
+   "sfx": []
+  },
+  {
+   "id": "S34",
+   "ch": 2,
+   "size": "medium",
+   "vo": "You just removed its fear.",
+   "dir": "payoff, slow",
+   "set": "fear_switch_off",
+   "setp": {},
+   "cam": [
+    [
+     0.45999999999999996,
+     0.55,
+     1.25
+    ],
+    [
+     0.52,
+     0.5,
+     1.2400000000000002
+    ]
+   ],
+   "pip": {
+    "x": 0.5800000000000001,
+    "pose": "float",
+    "to": "hold",
+    "expr": "smug",
+    "rim": "rimL"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "FEAR: OFF",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": [
+    {
+     "clip": "pop",
+     "at": 0.05,
+     "gain": 0.35
+    }
+   ]
+  },
+  {
+   "id": "S35",
+   "ch": 2,
+   "size": "close",
+   "vo": "And gave it a target.",
+   "dir": "forward",
+   "set": "target_lock_pip",
+   "setp": {},
+   "cam": [
+    [
+     0.44,
+     0.55,
+     1.3
+    ],
+    [
+     0.5,
+     0.5,
+     1.28
+    ]
+   ],
+   "pip": {
+    "x": 0.64,
+    "pose": "pointUp",
+    "to": "stand",
+    "expr": "oops",
+    "rim": "rimR"
+   },
+   "props": [],
+   "text": [],
+   "sfx": []
+  },
+  {
+   "id": "S36",
+   "ch": 2,
+   "size": "insert",
+   "vo": "That target is currently running.",
+   "dir": "three beats",
+   "set": "running_target_forest",
+   "setp": {},
+   "cam": [
+    [
+     0.42,
+     0.55,
+     1.0
+    ],
+    [
+     0.48000000000000004,
+     0.5,
+     1.12
+    ]
+   ],
+   "pip": {
+    "x": 0.28,
+    "pose": "cheer",
+    "to": "front",
+    "expr": "happy",
+    "rim": "rimL"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "RUNNING",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": []
+  },
+  {
+   "id": "S37",
+   "ch": 3,
+   "size": "medium",
+   "vo": "First test. Pure speed.",
+   "dir": "big, direct",
+   "set": "speed_test_track",
+   "setp": {},
+   "cam": [
+    [
+     0.48,
+     0.55,
+     1.05
+    ],
+    [
+     0.52,
+     0.5,
+     1.1600000000000001
+    ]
+   ],
+   "pip": {
+    "x": 0.34,
+    "pose": "wave",
+    "to": "threeQuarter",
+    "expr": "cool",
+    "rim": "rimR"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "TEST 1: SPEED",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": [
+    {
+     "clip": "fall_whoosh",
+     "at": 0.05,
+     "gain": 0.35
+    }
+   ]
+  },
+  {
+   "id": "S38",
+   "ch": 3,
+   "size": "wide",
+   "vo": "The fastest human alive, flat out.",
+   "dir": "payoff, clear",
+   "set": "fastest_human_sprint",
+   "setp": {},
+   "cam": [
+    [
+     0.45999999999999996,
+     0.55,
+     1.1
+    ],
+    [
+     0.5,
+     0.5,
+     1.2000000000000002
+    ]
+   ],
+   "pip": {
+    "x": 0.4,
+    "pose": "jump",
+    "to": "point",
+    "expr": "dizzy",
+    "rim": "rimL"
+   },
+   "props": [],
+   "text": [],
+   "sfx": []
+  },
+  {
+   "id": "S39",
+   "ch": 3,
+   "size": "close",
+   "vo": "About thirty seven kilometres per hour.",
+   "dir": "count it",
+   "set": "human_max_counter",
+   "setp": {},
+   "cam": [
+    [
+     0.44,
+     0.55,
+     1.15
+    ],
+    [
+     0.48000000000000004,
+     0.5,
+     1.2400000000000002
+    ]
+   ],
+   "pip": {
+    "x": 0.46,
+    "pose": "hold",
+    "to": "think",
+    "expr": "tired",
+    "rim": "rimR"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "37 KM/H",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": []
+  },
+  {
+   "id": "S40",
+   "ch": 3,
+   "size": "medium",
+   "vo": "For a few seconds. Then he fades.",
+   "dir": "stakes, low",
+   "set": "sprinter_fading",
+   "setp": {},
+   "cam": [
+    [
+     0.42,
+     0.55,
+     1.2
+    ],
+    [
+     0.52,
+     0.5,
+     1.28
+    ]
+   ],
+   "pip": {
+    "x": 0.52,
+    "pose": "stand",
+    "to": "shrug",
+    "expr": "neutral",
+    "rim": "rimL"
+   },
+   "props": [],
+   "text": [],
+   "sfx": [
+    {
+     "clip": "clock_back",
+     "at": 0.05,
+     "gain": 0.35
+    }
+   ]
+  },
+  {
+   "id": "S41",
+   "ch": 3,
+   "size": "medium",
+   "vo": "The deer sprints at sixty.",
+   "dir": "explain, calm",
+   "set": "deer_sprint_sixty",
+   "setp": {},
+   "cam": [
+    [
+     0.48,
+     0.55,
+     1.25
+    ],
+    [
+     0.5,
+     0.5,
+     1.12
+    ]
+   ],
+   "pip": {
+    "x": 0.5800000000000001,
+    "pose": "front",
+    "to": "crouch",
+    "expr": "neutral",
+    "rim": "rimR"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "60 KM/H",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": []
+  },
+  {
+   "id": "S42",
+   "ch": 3,
+   "size": "close",
+   "vo": "And here is the terrifying part.",
+   "dir": "punchy",
+   "set": "terrifying_part_pause",
+   "setp": {},
+   "cam": [
+    [
+     0.45999999999999996,
+     0.55,
+     1.3
+    ],
+    [
+     0.48000000000000004,
+     0.5,
+     1.1600000000000001
+    ]
+   ],
+   "pip": {
+    "x": 0.64,
+    "pose": "threeQuarter",
+    "to": "float",
+    "expr": "shock",
+    "rim": "rimL"
+   },
+   "props": [],
+   "text": [],
+   "sfx": []
+  },
+  {
+   "id": "S43",
+   "ch": 3,
+   "size": "wide",
+   "vo": "It sustains about fifty.",
+   "dir": "head fake, lift",
+   "set": "deer_sustained_fifty",
+   "setp": {},
+   "cam": [
+    [
+     0.44,
+     0.55,
+     1.0
+    ],
+    [
+     0.52,
+     0.5,
+     1.2000000000000002
+    ]
+   ],
+   "pip": {
+    "x": 0.28,
+    "pose": "point",
+    "to": "pointUp",
+    "expr": "worried",
+    "rim": "rimR"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "50 KM/H",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": [
+    {
+     "clip": "glitch",
+     "at": 0.05,
+     "gain": 0.35
+    }
+   ]
+  },
+  {
+   "id": "S44",
+   "ch": 3,
+   "size": "medium",
+   "vo": "For five or six kilometres.",
+   "dir": "quiet",
+   "set": "kilometres_rolling_past",
+   "setp": {},
+   "cam": [
+    [
+     0.42,
+     0.55,
+     1.05
+    ],
+    [
+     0.5,
+     0.5,
+     1.2400000000000002
+    ]
+   ],
+   "pip": {
+    "x": 0.34,
+    "pose": "think",
+    "to": "cheer",
+    "expr": "smug",
+    "rim": "rimL"
+   },
+   "props": [],
+   "text": [],
+   "sfx": []
+  },
+  {
+   "id": "S45",
+   "ch": 3,
+   "size": "close",
+   "vo": "You are holding twenty. Maybe.",
+   "dir": "big question, direct",
+   "set": "you_holding_twenty",
+   "setp": {},
+   "cam": [
+    [
+     0.48,
+     0.55,
+     1.1
+    ],
+    [
+     0.48000000000000004,
+     0.5,
+     1.28
+    ]
+   ],
+   "pip": {
+    "x": 0.4,
+    "pose": "shrug",
+    "to": "wave",
+    "expr": "oops",
+    "rim": "rimR"
+   },
+   "props": [],
+   "text": [],
+   "sfx": []
+  },
+  {
+   "id": "S46",
+   "ch": 3,
+   "size": "insert",
+   "vo": "It is closing thirty kilometres per hour faster.",
+   "dir": "payoff, slow",
+   "set": "closing_gap_arrows",
+   "setp": {},
+   "cam": [
+    [
+     0.45999999999999996,
+     0.55,
+     1.15
+    ],
+    [
+     0.52,
+     0.5,
+     1.12
+    ]
+   ],
+   "pip": {
+    "x": 0.46,
+    "pose": "crouch",
+    "to": "jump",
+    "expr": "happy",
+    "rim": "rimL"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "CLOSING",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": [
+    {
+     "clip": "tumble",
+     "at": 0.05,
+     "gain": 0.35
+    }
+   ]
+  },
+  {
+   "id": "S47",
+   "ch": 3,
+   "size": "medium",
+   "vo": "That is eight metres every second.",
+   "dir": "forward",
+   "set": "eight_metres_per_second",
+   "setp": {},
+   "cam": [
+    [
+     0.44,
+     0.55,
+     1.2
+    ],
+    [
+     0.5,
+     0.5,
+     1.1600000000000001
+    ]
+   ],
+   "pip": {
+    "x": 0.52,
+    "pose": "float",
+    "to": "hold",
+    "expr": "cool",
+    "rim": "rimR"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "8 M/S",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": []
+  },
+  {
+   "id": "S48",
+   "ch": 3,
+   "size": "wide",
+   "vo": "Your head start is melting.",
+   "dir": "three beats",
+   "set": "head_start_melting",
+   "setp": {},
+   "cam": [
+    [
+     0.42,
+     0.55,
+     1.25
+    ],
+    [
+     0.48000000000000004,
+     0.5,
+     1.2000000000000002
+    ]
+   ],
+   "pip": {
+    "x": 0.5800000000000001,
+    "pose": "pointUp",
+    "to": "stand",
+    "expr": "dizzy",
+    "rim": "rimL"
+   },
+   "props": [],
+   "text": [],
+   "sfx": []
+  },
+  {
+   "id": "S49",
+   "ch": 4,
+   "size": "close",
+   "vo": "Second test. You hide.",
+   "dir": "big, direct",
+   "set": "hiding_in_bushes",
+   "setp": {},
+   "cam": [
+    [
+     0.48,
+     0.55,
+     1.3
+    ],
+    [
+     0.52,
+     0.5,
+     1.2400000000000002
+    ]
+   ],
+   "pip": {
+    "x": 0.64,
+    "pose": "cheer",
+    "to": "front",
+    "expr": "tired",
+    "rim": "rimR"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "TEST 2: HIDE",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": [
+    {
+     "clip": "title_boom",
+     "at": 0.05,
+     "gain": 0.35
+    }
+   ]
+  },
+  {
+   "id": "S50",
+   "ch": 4,
+   "size": "medium",
+   "vo": "Freeze. Stay quiet. Stay still.",
+   "dir": "payoff, clear",
+   "set": "frozen_pip_bush",
+   "setp": {},
+   "cam": [
+    [
+     0.45999999999999996,
+     0.55,
+     1.0
+    ],
+    [
+     0.5,
+     0.5,
+     1.28
+    ]
+   ],
+   "pip": {
+    "x": 0.28,
+    "pose": "wave",
+    "to": "threeQuarter",
+    "expr": "neutral",
+    "rim": "rimL"
+   },
+   "props": [],
+   "text": [],
+   "sfx": []
+  },
+  {
+   "id": "S51",
+   "ch": 4,
+   "size": "medium",
+   "vo": "Good plan, against eyes.",
+   "dir": "count it",
+   "set": "eyes_searching_forest",
+   "setp": {},
+   "cam": [
+    [
+     0.44,
+     0.55,
+     1.05
+    ],
+    [
+     0.48000000000000004,
+     0.5,
+     1.12
+    ]
+   ],
+   "pip": {
+    "x": 0.34,
+    "pose": "jump",
+    "to": "point",
+    "expr": "neutral",
+    "rim": "rimR"
+   },
+   "props": [],
+   "text": [],
+   "sfx": []
+  },
+  {
+   "id": "S52",
+   "ch": 4,
+   "size": "close",
+   "vo": "But deer do not hunt with eyes first.",
+   "dir": "stakes, low",
+   "set": "nose_first_hunting",
+   "setp": {},
+   "cam": [
+    [
+     0.42,
+     0.55,
+     1.1
+    ],
+    [
+     0.52,
+     0.5,
+     1.1600000000000001
+    ]
+   ],
+   "pip": {
+    "x": 0.4,
+    "pose": "hold",
+    "to": "think",
+    "expr": "shock",
+    "rim": "rimL"
+   },
+   "props": [],
+   "text": [],
+   "sfx": [
+    {
+     "clip": "gasp",
+     "at": 0.05,
+     "gain": 0.35
+    }
+   ]
+  },
+  {
+   "id": "S53",
+   "ch": 4,
+   "size": "wide",
+   "vo": "Their nose is the main alarm.",
+   "dir": "explain, calm",
+   "set": "nose_alarm_deer",
+   "setp": {},
+   "cam": [
+    [
+     0.48,
+     0.55,
+     1.15
+    ],
+    [
+     0.5,
+     0.5,
+     1.2000000000000002
+    ]
+   ],
+   "pip": {
+    "x": 0.46,
+    "pose": "stand",
+    "to": "shrug",
+    "expr": "worried",
+    "rim": "rimR"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "SMELL FIRST",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": []
+  },
+  {
+   "id": "S54",
+   "ch": 4,
+   "size": "medium",
+   "vo": "It can scent danger ninety metres away.",
+   "dir": "punchy",
+   "set": "ninety_metre_scent_ring",
+   "setp": {},
+   "cam": [
+    [
+     0.45999999999999996,
+     0.55,
+     1.2
+    ],
+    [
+     0.48000000000000004,
+     0.5,
+     1.2400000000000002
+    ]
+   ],
+   "pip": {
+    "x": 0.52,
+    "pose": "front",
+    "to": "crouch",
+    "expr": "smug",
+    "rim": "rimL"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "90 M",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": []
+  },
+  {
+   "id": "S55",
+   "ch": 4,
+   "size": "close",
+   "vo": "Your sweat is a glowing trail.",
+   "dir": "head fake, lift",
+   "set": "sweat_trail_glowing",
+   "setp": {},
+   "cam": [
+    [
+     0.44,
+     0.55,
+     1.25
+    ],
+    [
+     0.52,
+     0.5,
+     1.28
+    ]
+   ],
+   "pip": {
+    "x": 0.5800000000000001,
+    "pose": "threeQuarter",
+    "to": "float",
+    "expr": "oops",
+    "rim": "rimR"
+   },
+   "props": [],
+   "text": [],
+   "sfx": [
+    {
+     "clip": "sparkle",
+     "at": 0.05,
+     "gain": 0.35
+    }
+   ]
+  },
+  {
+   "id": "S56",
+   "ch": 4,
+   "size": "insert",
+   "vo": "Those huge ears turn independently.",
+   "dir": "quiet",
+   "set": "ears_turning_independently",
+   "setp": {},
+   "cam": [
+    [
+     0.42,
+     0.55,
+     1.3
+    ],
+    [
+     0.5,
+     0.5,
+     1.12
+    ]
+   ],
+   "pip": {
+    "x": 0.64,
+    "pose": "point",
+    "to": "pointUp",
+    "expr": "happy",
+    "rim": "rimL"
+   },
+   "props": [],
+   "text": [],
+   "sfx": []
+  },
+  {
+   "id": "S57",
+   "ch": 4,
+   "size": "medium",
+   "vo": "Every snapped twig gives you away.",
+   "dir": "big question, direct",
+   "set": "snapped_twig_closeup",
+   "setp": {},
+   "cam": [
+    [
+     0.48,
+     0.55,
+     1.0
+    ],
+    [
+     0.48000000000000004,
+     0.5,
+     1.1600000000000001
+    ]
+   ],
+   "pip": {
+    "x": 0.28,
+    "pose": "think",
+    "to": "cheer",
+    "expr": "cool",
+    "rim": "rimR"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "SNAP",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": []
+  },
+  {
+   "id": "S58",
+   "ch": 4,
+   "size": "wide",
+   "vo": "And at dusk, its eyes wake up.",
+   "dir": "payoff, slow",
+   "set": "dusk_eyes_waking",
+   "setp": {},
+   "cam": [
+    [
+     0.45999999999999996,
+     0.55,
+     1.05
+    ],
+    [
+     0.52,
+     0.5,
+     1.2000000000000002
+    ]
+   ],
+   "pip": {
+    "x": 0.34,
+    "pose": "shrug",
+    "to": "wave",
+    "expr": "dizzy",
+    "rim": "rimL"
+   },
+   "props": [],
+   "text": [],
+   "sfx": [
+    {
+     "clip": "drone_hit",
+     "at": 0.05,
+     "gain": 0.35
+    }
+   ]
+  },
+  {
+   "id": "S59",
+   "ch": 4,
+   "size": "close",
+   "vo": "Night vision far better than yours.",
+   "dir": "forward",
+   "set": "night_vision_deer_view",
+   "setp": {},
+   "cam": [
+    [
+     0.44,
+     0.55,
+     1.1
+    ],
+    [
+     0.5,
+     0.5,
+     1.2400000000000002
+    ]
+   ],
+   "pip": {
+    "x": 0.4,
+    "pose": "crouch",
+    "to": "jump",
+    "expr": "tired",
+    "rim": "rimR"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "NIGHT VISION",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": []
+  },
+  {
+   "id": "S60",
+   "ch": 4,
+   "size": "medium",
+   "vo": "Hiding just lets it walk closer.",
+   "dir": "three beats",
+   "set": "deer_walking_closer",
+   "setp": {},
+   "cam": [
+    [
+     0.42,
+     0.55,
+     1.15
+    ],
+    [
+     0.48000000000000004,
+     0.5,
+     1.28
+    ]
+   ],
+   "pip": {
+    "x": 0.46,
+    "pose": "float",
+    "to": "hold",
+    "expr": "neutral",
+    "rim": "rimL"
+   },
+   "props": [],
+   "text": [],
+   "sfx": []
+  },
+  {
+   "id": "S61",
+   "ch": 5,
+   "size": "medium",
+   "vo": "Third test. You climb or fence.",
+   "dir": "big, direct",
+   "set": "fence_escape_plan",
+   "setp": {},
+   "cam": [
+    [
+     0.48,
+     0.55,
+     1.2
+    ],
+    [
+     0.52,
+     0.5,
+     1.12
+    ]
+   ],
+   "pip": {
+    "x": 0.52,
+    "pose": "pointUp",
+    "to": "stand",
+    "expr": "neutral",
+    "rim": "rimR"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "TEST 3: FENCE",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": [
+    {
+     "clip": "land",
+     "at": 0.05,
+     "gain": 0.35
+    }
+   ]
+  },
+  {
+   "id": "S62",
+   "ch": 5,
+   "size": "close",
+   "vo": "A garden fence. A locked gate.",
+   "dir": "payoff, clear",
+   "set": "garden_gate_locked",
+   "setp": {},
+   "cam": [
+    [
+     0.45999999999999996,
+     0.55,
+     1.25
+    ],
+    [
+     0.5,
+     0.5,
+     1.1600000000000001
+    ]
+   ],
+   "pip": {
+    "x": 0.5800000000000001,
+    "pose": "cheer",
+    "to": "front",
+    "expr": "shock",
+    "rim": "rimL"
+   },
+   "props": [],
+   "text": [],
+   "sfx": []
+  },
+  {
+   "id": "S63",
+   "ch": 5,
+   "size": "wide",
+   "vo": "Surely that stops a deer?",
+   "dir": "count it",
+   "set": "fence_question_mark",
+   "setp": {},
+   "cam": [
+    [
+     0.44,
+     0.55,
+     1.3
+    ],
+    [
+     0.48000000000000004,
+     0.5,
+     1.2000000000000002
+    ]
+   ],
+   "pip": {
+    "x": 0.64,
+    "pose": "wave",
+    "to": "threeQuarter",
+    "expr": "worried",
+    "rim": "rimR"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "STOPS IT?",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": []
+  },
+  {
+   "id": "S64",
+   "ch": 5,
+   "size": "medium",
+   "vo": "Deer jump three metres high.",
+   "dir": "stakes, low",
+   "set": "three_metre_jump",
+   "setp": {},
+   "cam": [
+    [
+     0.42,
+     0.55,
+     1.0
+    ],
+    [
+     0.52,
+     0.5,
+     1.2400000000000002
+    ]
+   ],
+   "pip": {
+    "x": 0.28,
+    "pose": "jump",
+    "to": "point",
+    "expr": "smug",
+    "rim": "rimL"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "3 M HIGH",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": [
+    {
+     "clip": "buzzer",
+     "at": 0.05,
+     "gain": 0.35
+    }
+   ]
+  },
+  {
+   "id": "S65",
+   "ch": 5,
+   "size": "close",
+   "vo": "That is over a basketball hoop.",
+   "dir": "explain, calm",
+   "set": "over_basketball_hoop",
+   "setp": {},
+   "cam": [
+    [
+     0.48,
+     0.55,
+     1.05
+    ],
+    [
+     0.5,
+     0.5,
+     1.28
+    ]
+   ],
+   "pip": {
+    "x": 0.34,
+    "pose": "hold",
+    "to": "think",
+    "expr": "oops",
+    "rim": "rimR"
+   },
+   "props": [],
+   "text": [],
+   "sfx": []
+  },
+  {
+   "id": "S66",
+   "ch": 5,
+   "size": "insert",
+   "vo": "And nine metres forward in one bound.",
+   "dir": "punchy",
+   "set": "nine_metre_bound",
+   "setp": {},
+   "cam": [
+    [
+     0.45999999999999996,
+     0.55,
+     1.1
+    ],
+    [
+     0.48000000000000004,
+     0.5,
+     1.12
+    ]
+   ],
+   "pip": {
+    "x": 0.4,
+    "pose": "stand",
+    "to": "shrug",
+    "expr": "happy",
+    "rim": "rimL"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "9 M",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": []
+  },
+  {
+   "id": "S67",
+   "ch": 5,
+   "size": "medium",
+   "vo": "A whole bus length, airborne.",
+   "dir": "head fake, lift",
+   "set": "bus_length_leap",
+   "setp": {},
+   "cam": [
+    [
+     0.44,
+     0.55,
+     1.15
+    ],
+    [
+     0.52,
+     0.5,
+     1.1600000000000001
+    ]
+   ],
+   "pip": {
+    "x": 0.46,
+    "pose": "front",
+    "to": "crouch",
+    "expr": "cool",
+    "rim": "rimR"
+   },
+   "props": [],
+   "text": [],
+   "sfx": [
+    {
+     "clip": "ding",
+     "at": 0.05,
+     "gain": 0.35
+    }
+   ]
+  },
+  {
+   "id": "S68",
+   "ch": 5,
+   "size": "wide",
+   "vo": "Your fence is a speed bump.",
+   "dir": "quiet",
+   "set": "fence_speed_bump",
+   "setp": {},
+   "cam": [
+    [
+     0.42,
+     0.55,
+     1.2
+    ],
+    [
+     0.5,
+     0.5,
+     1.2000000000000002
+    ]
+   ],
+   "pip": {
+    "x": 0.52,
+    "pose": "threeQuarter",
+    "to": "float",
+    "expr": "dizzy",
+    "rim": "rimL"
+   },
+   "props": [],
+   "text": [],
+   "sfx": []
+  },
+  {
+   "id": "S69",
+   "ch": 5,
+   "size": "close",
+   "vo": "A tree? It waits below you.",
+   "dir": "big question, direct",
+   "set": "deer_waiting_below_tree",
+   "setp": {},
+   "cam": [
+    [
+     0.48,
+     0.55,
+     1.25
+    ],
+    [
+     0.48000000000000004,
+     0.5,
+     1.2400000000000002
+    ]
+   ],
+   "pip": {
+    "x": 0.5800000000000001,
+    "pose": "point",
+    "to": "pointUp",
+    "expr": "tired",
+    "rim": "rimR"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "WAITING",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": []
+  },
+  {
+   "id": "S70",
+   "ch": 5,
+   "size": "medium",
+   "vo": "Deer are patient at dusk.",
+   "dir": "payoff, slow",
+   "set": "patient_deer_dusk",
+   "setp": {},
+   "cam": [
+    [
+     0.45999999999999996,
+     0.55,
+     1.3
+    ],
+    [
+     0.52,
+     0.5,
+     1.28
+    ]
+   ],
+   "pip": {
+    "x": 0.64,
+    "pose": "think",
+    "to": "cheer",
+    "expr": "neutral",
+    "rim": "rimL"
+   },
+   "props": [],
+   "text": [],
+   "sfx": [
+    {
+     "clip": "crack",
+     "at": 0.05,
+     "gain": 0.35
+    }
+   ]
+  },
+  {
+   "id": "S71",
+   "ch": 5,
+   "size": "medium",
+   "vo": "You have to come down eventually.",
+   "dir": "forward",
+   "set": "coming_down_eventually",
+   "setp": {},
+   "cam": [
+    [
+     0.44,
+     0.55,
+     1.0
+    ],
+    [
+     0.5,
+     0.5,
+     1.12
+    ]
+   ],
+   "pip": {
+    "x": 0.28,
+    "pose": "shrug",
+    "to": "wave",
+    "expr": "neutral",
+    "rim": "rimR"
+   },
+   "props": [],
+   "text": [],
+   "sfx": []
+  },
+  {
+   "id": "S72",
+   "ch": 5,
+   "size": "close",
+   "vo": "It does not have to do anything.",
+   "dir": "three beats",
+   "set": "deer_doing_nothing",
+   "setp": {},
+   "cam": [
+    [
+     0.42,
+     0.55,
+     1.05
+    ],
+    [
+     0.48000000000000004,
+     0.5,
+     1.1600000000000001
+    ]
+   ],
+   "pip": {
+    "x": 0.34,
+    "pose": "crouch",
+    "to": "jump",
+    "expr": "shock",
+    "rim": "rimL"
+   },
+   "props": [],
+   "text": [],
+   "sfx": []
+  },
+  {
+   "id": "S73",
+   "ch": 6,
+   "size": "wide",
+   "vo": "Fourth test. You zigzag.",
+   "dir": "big, direct",
+   "set": "zigzag_escape_trail",
+   "setp": {},
+   "cam": [
+    [
+     0.48,
+     0.55,
+     1.1
+    ],
+    [
+     0.52,
+     0.5,
+     1.2000000000000002
+    ]
+   ],
+   "pip": {
+    "x": 0.4,
+    "pose": "float",
+    "to": "hold",
+    "expr": "worried",
+    "rim": "rimR"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "TEST 4: ZIGZAG",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": [
+    {
+     "clip": "counter_tick",
+     "at": 0.05,
+     "gain": 0.35
+    }
+   ]
+  },
+  {
+   "id": "S74",
+   "ch": 6,
+   "size": "medium",
+   "vo": "Dodge left. Dodge right. Confuse it.",
+   "dir": "payoff, clear",
+   "set": "dodge_left_right",
+   "setp": {},
+   "cam": [
+    [
+     0.45999999999999996,
+     0.55,
+     1.15
+    ],
+    [
+     0.5,
+     0.5,
+     1.2400000000000002
+    ]
+   ],
+   "pip": {
+    "x": 0.46,
+    "pose": "pointUp",
+    "to": "stand",
+    "expr": "smug",
+    "rim": "rimL"
+   },
+   "props": [],
+   "text": [],
+   "sfx": []
+  },
+  {
+   "id": "S75",
+   "ch": 6,
+   "size": "close",
+   "vo": "That works on crocodiles, supposedly.",
+   "dir": "count it",
+   "set": "crocodile_myth_card",
+   "setp": {},
+   "cam": [
+    [
+     0.44,
+     0.55,
+     1.2
+    ],
+    [
+     0.48000000000000004,
+     0.5,
+     1.28
+    ]
+   ],
+   "pip": {
+    "x": 0.52,
+    "pose": "cheer",
+    "to": "front",
+    "expr": "oops",
+    "rim": "rimR"
+   },
+   "props": [],
+   "text": [],
+   "sfx": []
+  },
+  {
+   "id": "S76",
+   "ch": 6,
+   "size": "insert",
+   "vo": "Deer bound and turn for a living.",
+   "dir": "stakes, low",
+   "set": "bounding_turning_deer",
+   "setp": {},
+   "cam": [
+    [
+     0.42,
+     0.55,
+     1.25
+    ],
+    [
+     0.52,
+     0.5,
+     1.12
+    ]
+   ],
+   "pip": {
+    "x": 0.5800000000000001,
+    "pose": "wave",
+    "to": "threeQuarter",
+    "expr": "happy",
+    "rim": "rimL"
+   },
+   "props": [],
+   "text": [],
+   "sfx": [
+    {
+     "clip": "switch_off",
+     "at": 0.05,
+     "gain": 0.35
+    }
+   ]
+  },
+  {
+   "id": "S77",
+   "ch": 6,
+   "size": "medium",
+   "vo": "Zigzagging is literally their escape move.",
+   "dir": "explain, calm",
+   "set": "zigzag_escape_move",
+   "setp": {},
+   "cam": [
+    [
+     0.48,
+     0.55,
+     1.3
+    ],
+    [
+     0.5,
+     0.5,
+     1.1600000000000001
+    ]
+   ],
+   "pip": {
+    "x": 0.64,
+    "pose": "jump",
+    "to": "point",
+    "expr": "cool",
+    "rim": "rimR"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "ITS MOVE",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": []
+  },
+  {
+   "id": "S78",
+   "ch": 6,
+   "size": "wide",
+   "vo": "You are playing its home game.",
+   "dir": "punchy",
+   "set": "home_game_stadium",
+   "setp": {},
+   "cam": [
+    [
+     0.45999999999999996,
+     0.55,
+     1.0
+    ],
+    [
+     0.48000000000000004,
+     0.5,
+     1.2000000000000002
+    ]
+   ],
+   "pip": {
+    "x": 0.28,
+    "pose": "hold",
+    "to": "think",
+    "expr": "dizzy",
+    "rim": "rimL"
+   },
+   "props": [],
+   "text": [],
+   "sfx": []
+  },
+  {
+   "id": "S79",
+   "ch": 6,
+   "size": "close",
+   "vo": "Every turn costs you speed.",
+   "dir": "head fake, lift",
+   "set": "turns_cost_speed",
+   "setp": {},
+   "cam": [
+    [
+     0.44,
+     0.55,
+     1.05
+    ],
+    [
+     0.52,
+     0.5,
+     1.2400000000000002
+    ]
+   ],
+   "pip": {
+    "x": 0.34,
+    "pose": "stand",
+    "to": "shrug",
+    "expr": "tired",
+    "rim": "rimR"
+   },
+   "props": [],
+   "text": [],
+   "sfx": [
+    {
+     "clip": "rewind",
+     "at": 0.05,
+     "gain": 0.35
+    }
+   ]
+  },
+  {
+   "id": "S80",
+   "ch": 6,
+   "size": "medium",
+   "vo": "It loses almost nothing.",
+   "dir": "quiet",
+   "set": "deer_loses_nothing",
+   "setp": {},
+   "cam": [
+    [
+     0.42,
+     0.55,
+     1.1
+    ],
+    [
+     0.5,
+     0.5,
+     1.28
+    ]
+   ],
+   "pip": {
+    "x": 0.4,
+    "pose": "front",
+    "to": "crouch",
+    "expr": "neutral",
+    "rim": "rimL"
+   },
+   "props": [],
+   "text": [],
+   "sfx": []
+  },
+  {
+   "id": "S81",
+   "ch": 6,
+   "size": "medium",
+   "vo": "Water, then. Deer hate water?",
+   "dir": "big question, direct",
+   "set": "river_escape_hope",
+   "setp": {},
+   "cam": [
+    [
+     0.48,
+     0.55,
+     1.15
+    ],
+    [
+     0.48000000000000004,
+     0.5,
+     1.12
+    ]
+   ],
+   "pip": {
+    "x": 0.46,
+    "pose": "threeQuarter",
+    "to": "float",
+    "expr": "neutral",
+    "rim": "rimR"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "WATER?",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": []
+  },
+  {
+   "id": "S82",
+   "ch": 6,
+   "size": "close",
+   "vo": "They swim perfectly well, actually.",
+   "dir": "payoff, slow",
+   "set": "deer_swimming_river",
+   "setp": {},
+   "cam": [
+    [
+     0.45999999999999996,
+     0.55,
+     1.2
+    ],
+    [
+     0.52,
+     0.5,
+     1.1600000000000001
+    ]
+   ],
+   "pip": {
+    "x": 0.52,
+    "pose": "point",
+    "to": "pointUp",
+    "expr": "shock",
+    "rim": "rimL"
+   },
+   "props": [],
+   "text": [],
+   "sfx": [
+    {
+     "clip": "pop",
+     "at": 0.05,
+     "gain": 0.35
+    }
+   ]
+  },
+  {
+   "id": "S83",
+   "ch": 6,
+   "size": "wide",
+   "vo": "Faster than you swim, too.",
+   "dir": "forward",
+   "set": "swim_race_lost",
+   "setp": {},
+   "cam": [
+    [
+     0.44,
+     0.55,
+     1.25
+    ],
+    [
+     0.5,
+     0.5,
+     1.2000000000000002
+    ]
+   ],
+   "pip": {
+    "x": 0.5800000000000001,
+    "pose": "think",
+    "to": "cheer",
+    "expr": "worried",
+    "rim": "rimR"
+   },
+   "props": [],
+   "text": [],
+   "sfx": []
+  },
+  {
+   "id": "S84",
+   "ch": 6,
+   "size": "medium",
+   "vo": "Every classic escape is failing.",
+   "dir": "three beats",
+   "set": "escapes_failing_wall",
+   "setp": {},
+   "cam": [
+    [
+     0.42,
+     0.55,
+     1.3
+    ],
+    [
+     0.48000000000000004,
+     0.5,
+     1.2400000000000002
+    ]
+   ],
+   "pip": {
+    "x": 0.64,
+    "pose": "shrug",
+    "to": "wave",
+    "expr": "smug",
+    "rim": "rimL"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "ALL FAIL",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": []
+  },
+  {
+   "id": "S85",
+   "ch": 7,
+   "size": "close",
+   "vo": "But wait. Humans have a superpower.",
+   "dir": "big, direct",
+   "set": "human_superpower_glow",
+   "setp": {},
+   "cam": [
+    [
+     0.48,
+     0.55,
+     1.0
+    ],
+    [
+     0.52,
+     0.5,
+     1.28
+    ]
+   ],
+   "pip": {
+    "x": 0.28,
+    "pose": "crouch",
+    "to": "jump",
+    "expr": "oops",
+    "rim": "rimR"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "SUPERPOWER",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": [
+    {
+     "clip": "fall_whoosh",
+     "at": 0.05,
+     "gain": 0.35
+    }
+   ]
+  },
+  {
+   "id": "S86",
+   "ch": 7,
+   "size": "insert",
+   "vo": "Endurance. We are built to keep going.",
+   "dir": "payoff, clear",
+   "set": "endurance_runner_dawn",
+   "setp": {},
+   "cam": [
+    [
+     0.45999999999999996,
+     0.55,
+     1.05
+    ],
+    [
+     0.5,
+     0.5,
+     1.12
+    ]
+   ],
+   "pip": {
+    "x": 0.34,
+    "pose": "float",
+    "to": "hold",
+    "expr": "happy",
+    "rim": "rimL"
+   },
+   "props": [],
+   "text": [],
+   "sfx": []
+  },
+  {
+   "id": "S87",
+   "ch": 7,
+   "size": "medium",
+   "vo": "Ancient hunters ran prey to exhaustion.",
+   "dir": "count it",
+   "set": "ancient_hunters_trail",
+   "setp": {},
+   "cam": [
+    [
+     0.44,
+     0.55,
+     1.1
+    ],
+    [
+     0.48000000000000004,
+     0.5,
+     1.1600000000000001
+    ]
+   ],
+   "pip": {
+    "x": 0.4,
+    "pose": "pointUp",
+    "to": "stand",
+    "expr": "cool",
+    "rim": "rimR"
+   },
+   "props": [],
+   "text": [],
+   "sfx": []
+  },
+  {
+   "id": "S88",
+   "ch": 7,
+   "size": "wide",
+   "vo": "Sweating cools us while we run.",
+   "dir": "stakes, low",
+   "set": "sweat_cooling_system",
+   "setp": {},
+   "cam": [
+    [
+     0.42,
+     0.55,
+     1.15
+    ],
+    [
+     0.52,
+     0.5,
+     1.2000000000000002
+    ]
+   ],
+   "pip": {
+    "x": 0.46,
+    "pose": "cheer",
+    "to": "front",
+    "expr": "dizzy",
+    "rim": "rimL"
+   },
+   "props": [],
+   "text": [],
+   "sfx": [
+    {
+     "clip": "clock_back",
+     "at": 0.05,
+     "gain": 0.35
+    }
+   ]
+  },
+  {
+   "id": "S89",
+   "ch": 7,
+   "size": "close",
+   "vo": "Most animals must stop to cool down.",
+   "dir": "explain, calm",
+   "set": "animals_cooling_stop",
+   "setp": {},
+   "cam": [
+    [
+     0.48,
+     0.55,
+     1.2
+    ],
+    [
+     0.5,
+     0.5,
+     1.2400000000000002
+    ]
+   ],
+   "pip": {
+    "x": 0.52,
+    "pose": "wave",
+    "to": "threeQuarter",
+    "expr": "tired",
+    "rim": "rimR"
+   },
+   "props": [],
+   "text": [],
+   "sfx": []
+  },
+  {
+   "id": "S90",
+   "ch": 7,
+   "size": "medium",
+   "vo": "Given hours, the human wins.",
+   "dir": "punchy",
+   "set": "hours_later_human_wins",
+   "setp": {},
+   "cam": [
+    [
+     0.45999999999999996,
+     0.55,
+     1.25
+    ],
+    [
+     0.48000000000000004,
+     0.5,
+     1.28
+    ]
+   ],
+   "pip": {
+    "x": 0.5800000000000001,
+    "pose": "jump",
+    "to": "point",
+    "expr": "neutral",
+    "rim": "rimL"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "HOURS LATER",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": []
+  },
+  {
+   "id": "S91",
+   "ch": 7,
+   "size": "medium",
+   "vo": "Here is the catch, though.",
+   "dir": "head fake, lift",
+   "set": "the_catch_pause",
+   "setp": {},
+   "cam": [
+    [
+     0.44,
+     0.55,
+     1.3
+    ],
+    [
+     0.52,
+     0.5,
+     1.12
+    ]
+   ],
+   "pip": {
+    "x": 0.64,
+    "pose": "hold",
+    "to": "think",
+    "expr": "neutral",
+    "rim": "rimR"
+   },
+   "props": [],
+   "text": [],
+   "sfx": [
+    {
+     "clip": "glitch",
+     "at": 0.05,
+     "gain": 0.35
+    }
+   ]
+  },
+  {
+   "id": "S92",
+   "ch": 7,
+   "size": "close",
+   "vo": "You do not have hours.",
+   "dir": "quiet",
+   "set": "no_hours_clock",
+   "setp": {},
+   "cam": [
+    [
+     0.42,
+     0.55,
+     1.0
+    ],
+    [
+     0.5,
+     0.5,
+     1.1600000000000001
+    ]
+   ],
+   "pip": {
+    "x": 0.28,
+    "pose": "stand",
+    "to": "shrug",
+    "expr": "shock",
+    "rim": "rimL"
+   },
+   "props": [],
+   "text": [],
+   "sfx": []
+  },
+  {
+   "id": "S93",
+   "ch": 7,
+   "size": "wide",
+   "vo": "You have a closing gap.",
+   "dir": "big question, direct",
+   "set": "closing_gap_forest",
+   "setp": {},
+   "cam": [
+    [
+     0.48,
+     0.55,
+     1.05
+    ],
+    [
+     0.48000000000000004,
+     0.5,
+     1.2000000000000002
+    ]
+   ],
+   "pip": {
+    "x": 0.34,
+    "pose": "front",
+    "to": "crouch",
+    "expr": "worried",
+    "rim": "rimR"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "GAP CLOSING",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": []
+  },
+  {
+   "id": "S94",
+   "ch": 7,
+   "size": "medium",
+   "vo": "Endurance only matters if you survive.",
+   "dir": "payoff, slow",
+   "set": "survive_first_rule",
+   "setp": {},
+   "cam": [
+    [
+     0.45999999999999996,
+     0.55,
+     1.1
+    ],
+    [
+     0.52,
+     0.5,
+     1.2400000000000002
+    ]
+   ],
+   "pip": {
+    "x": 0.4,
+    "pose": "threeQuarter",
+    "to": "float",
+    "expr": "smug",
+    "rim": "rimL"
+   },
+   "props": [],
+   "text": [],
+   "sfx": [
+    {
+     "clip": "tumble",
+     "at": 0.05,
+     "gain": 0.35
+    }
+   ]
+  },
+  {
+   "id": "S95",
+   "ch": 7,
+   "size": "close",
+   "vo": "The first minutes decide everything.",
+   "dir": "forward",
+   "set": "first_minutes_decide",
+   "setp": {},
+   "cam": [
+    [
+     0.44,
+     0.55,
+     1.15
+    ],
+    [
+     0.5,
+     0.5,
+     1.28
+    ]
+   ],
+   "pip": {
+    "x": 0.46,
+    "pose": "point",
+    "to": "pointUp",
+    "expr": "oops",
+    "rim": "rimR"
+   },
+   "props": [],
+   "text": [],
+   "sfx": []
+  },
+  {
+   "id": "S96",
+   "ch": 7,
+   "size": "insert",
+   "vo": "And the first minutes belong to the deer.",
+   "dir": "three beats",
+   "set": "minutes_belong_deer",
+   "setp": {},
+   "cam": [
+    [
+     0.42,
+     0.55,
+     1.2
+    ],
+    [
+     0.48000000000000004,
+     0.5,
+     1.12
+    ]
+   ],
+   "pip": {
+    "x": 0.52,
+    "pose": "think",
+    "to": "cheer",
+    "expr": "happy",
+    "rim": "rimL"
+   },
+   "props": [],
+   "text": [],
+   "sfx": []
+  },
+  {
+   "id": "S97",
+   "ch": 8,
+   "size": "medium",
+   "vo": "So let us do the maths honestly.",
+   "dir": "big, direct",
+   "set": "honest_maths_board",
+   "setp": {},
+   "cam": [
+    [
+     0.48,
+     0.55,
+     1.25
+    ],
+    [
+     0.52,
+     0.5,
+     1.1600000000000001
+    ]
+   ],
+   "pip": {
+    "x": 0.5800000000000001,
+    "pose": "shrug",
+    "to": "wave",
+    "expr": "cool",
+    "rim": "rimR"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "THE MATHS",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": [
+    {
+     "clip": "title_boom",
+     "at": 0.05,
+     "gain": 0.35
+    }
+   ]
+  },
+  {
+   "id": "S98",
+   "ch": 8,
+   "size": "wide",
+   "vo": "You: twenty kilometres per hour.",
+   "dir": "payoff, clear",
+   "set": "you_twenty_card",
+   "setp": {},
+   "cam": [
+    [
+     0.45999999999999996,
+     0.55,
+     1.3
+    ],
+    [
+     0.5,
+     0.5,
+     1.2000000000000002
+    ]
+   ],
+   "pip": {
+    "x": 0.64,
+    "pose": "crouch",
+    "to": "jump",
+    "expr": "dizzy",
+    "rim": "rimL"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "YOU: 20",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": []
+  },
+  {
+   "id": "S99",
+   "ch": 8,
+   "size": "close",
+   "vo": "Sixty seconds of head start.",
+   "dir": "count it",
+   "set": "sixty_second_gap",
+   "setp": {},
+   "cam": [
+    [
+     0.44,
+     0.55,
+     1.0
+    ],
+    [
+     0.48000000000000004,
+     0.5,
+     1.2400000000000002
+    ]
+   ],
+   "pip": {
+    "x": 0.28,
+    "pose": "float",
+    "to": "hold",
+    "expr": "tired",
+    "rim": "rimR"
+   },
+   "props": [],
+   "text": [],
+   "sfx": []
+  },
+  {
+   "id": "S100",
+   "ch": 8,
+   "size": "medium",
+   "vo": "Three hundred thirty three metres clear.",
+   "dir": "stakes, low",
+   "set": "gap_measured_out",
+   "setp": {},
+   "cam": [
+    [
+     0.42,
+     0.55,
+     1.05
+    ],
+    [
+     0.52,
+     0.5,
+     1.28
+    ]
+   ],
+   "pip": {
+    "x": 0.34,
+    "pose": "pointUp",
+    "to": "stand",
+    "expr": "neutral",
+    "rim": "rimL"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "333 M CLEAR",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": [
+    {
+     "clip": "gasp",
+     "at": 0.05,
+     "gain": 0.35
+    }
+   ]
+  },
+  {
+   "id": "S101",
+   "ch": 8,
+   "size": "medium",
+   "vo": "Deer: fifty, sustained, not sprinting.",
+   "dir": "explain, calm",
+   "set": "deer_fifty_sustained",
+   "setp": {},
+   "cam": [
+    [
+     0.48,
+     0.55,
+     1.1
+    ],
+    [
+     0.5,
+     0.5,
+     1.12
+    ]
+   ],
+   "pip": {
+    "x": 0.4,
+    "pose": "cheer",
+    "to": "front",
+    "expr": "neutral",
+    "rim": "rimR"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "DEER: 50",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": []
+  },
+  {
+   "id": "S102",
+   "ch": 8,
+   "size": "close",
+   "vo": "Closing speed: thirty per hour.",
+   "dir": "punchy",
+   "set": "closing_thirty_card",
+   "setp": {},
+   "cam": [
+    [
+     0.45999999999999996,
+     0.55,
+     1.15
+    ],
+    [
+     0.48000000000000004,
+     0.5,
+     1.1600000000000001
+    ]
+   ],
+   "pip": {
+    "x": 0.46,
+    "pose": "wave",
+    "to": "threeQuarter",
+    "expr": "shock",
+    "rim": "rimL"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "CLOSING: 30",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": []
+  },
+  {
+   "id": "S103",
+   "ch": 8,
+   "size": "wide",
+   "vo": "Eight point three metres a second.",
+   "dir": "head fake, lift",
+   "set": "eight_point_three",
+   "setp": {},
+   "cam": [
+    [
+     0.44,
+     0.55,
+     1.2
+    ],
+    [
+     0.52,
+     0.5,
+     1.2000000000000002
+    ]
+   ],
+   "pip": {
+    "x": 0.52,
+    "pose": "jump",
+    "to": "point",
+    "expr": "worried",
+    "rim": "rimR"
+   },
+   "props": [],
+   "text": [],
+   "sfx": [
+    {
+     "clip": "sparkle",
+     "at": 0.05,
+     "gain": 0.35
+    }
+   ]
+  },
+  {
+   "id": "S104",
+   "ch": 8,
+   "size": "medium",
+   "vo": "Divide the gap by the closing speed.",
+   "dir": "quiet",
+   "set": "division_on_board",
+   "setp": {},
+   "cam": [
+    [
+     0.42,
+     0.55,
+     1.25
+    ],
+    [
+     0.5,
+     0.5,
+     1.2400000000000002
+    ]
+   ],
+   "pip": {
+    "x": 0.5800000000000001,
+    "pose": "hold",
+    "to": "think",
+    "expr": "smug",
+    "rim": "rimL"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "333 / 8.3",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": []
+  },
+  {
+   "id": "S105",
+   "ch": 8,
+   "size": "close",
+   "vo": "Forty seconds. That is all.",
+   "dir": "big question, direct",
+   "set": "forty_seconds_answer",
+   "setp": {},
+   "cam": [
+    [
+     0.48,
+     0.55,
+     1.3
+    ],
+    [
+     0.48000000000000004,
+     0.5,
+     1.28
+    ]
+   ],
+   "pip": {
+    "x": 0.64,
+    "pose": "stand",
+    "to": "shrug",
+    "expr": "oops",
+    "rim": "rimR"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "40 SECONDS",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": []
+  },
+  {
+   "id": "S106",
+   "ch": 8,
+   "size": "insert",
+   "vo": "Forty seconds after it starts running.",
+   "dir": "payoff, slow",
+   "set": "deer_starts_running",
+   "setp": {},
+   "cam": [
+    [
+     0.45999999999999996,
+     0.55,
+     1.0
+    ],
+    [
+     0.52,
+     0.5,
+     1.12
+    ]
+   ],
+   "pip": {
+    "x": 0.28,
+    "pose": "front",
+    "to": "crouch",
+    "expr": "happy",
+    "rim": "rimL"
+   },
+   "props": [],
+   "text": [],
+   "sfx": [
+    {
+     "clip": "drone_hit",
+     "at": 0.05,
+     "gain": 0.35
+    }
+   ]
+  },
+  {
+   "id": "S107",
+   "ch": 8,
+   "size": "medium",
+   "vo": "Plus your sixty second head start.",
+   "dir": "forward",
+   "set": "plus_sixty_seconds",
+   "setp": {},
+   "cam": [
+    [
+     0.44,
+     0.55,
+     1.05
+    ],
+    [
+     0.5,
+     0.5,
+     1.1600000000000001
+    ]
+   ],
+   "pip": {
+    "x": 0.34,
+    "pose": "threeQuarter",
+    "to": "float",
+    "expr": "cool",
+    "rim": "rimR"
+   },
+   "props": [],
+   "text": [],
+   "sfx": []
+  },
+  {
+   "id": "S108",
+   "ch": 8,
+   "size": "wide",
+   "vo": "Add them together and brace yourself.",
+   "dir": "three beats",
+   "set": "brace_yourself_count",
+   "setp": {},
+   "cam": [
+    [
+     0.42,
+     0.55,
+     1.1
+    ],
+    [
+     0.48000000000000004,
+     0.5,
+     1.2000000000000002
+    ]
+   ],
+   "pip": {
+    "x": 0.4,
+    "pose": "point",
+    "to": "pointUp",
+    "expr": "dizzy",
+    "rim": "rimL"
+   },
+   "props": [],
+   "text": [],
+   "sfx": []
+  },
+  {
+   "id": "S109",
+   "ch": 9,
+   "size": "close",
+   "vo": "One hundred seconds. Total.",
+   "dir": "big, direct",
+   "set": "one_hundred_seconds_total",
+   "setp": {},
+   "cam": [
+    [
+     0.48,
+     0.55,
+     1.15
+    ],
+    [
+     0.52,
+     0.5,
+     1.2400000000000002
+    ]
+   ],
+   "pip": {
+    "x": 0.46,
+    "pose": "think",
+    "to": "cheer",
+    "expr": "tired",
+    "rim": "rimR"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "100 SECONDS",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": [
+    {
+     "clip": "land",
+     "at": 0.05,
+     "gain": 0.35
+    }
+   ]
+  },
+  {
+   "id": "S110",
+   "ch": 9,
+   "size": "medium",
+   "vo": "From the whistle to the catch.",
+   "dir": "payoff, clear",
+   "set": "whistle_to_catch",
+   "setp": {},
+   "cam": [
+    [
+     0.45999999999999996,
+     0.55,
+     1.2
+    ],
+    [
+     0.5,
+     0.5,
+     1.28
+    ]
+   ],
+   "pip": {
+    "x": 0.52,
+    "pose": "shrug",
+    "to": "wave",
+    "expr": "neutral",
+    "rim": "rimL"
+   },
+   "props": [],
+   "text": [],
+   "sfx": []
+  },
+  {
+   "id": "S111",
+   "ch": 9,
+   "size": "medium",
+   "vo": "Under two minutes of survival.",
+   "dir": "count it",
+   "set": "under_two_minutes",
+   "setp": {},
+   "cam": [
+    [
+     0.44,
+     0.55,
+     1.25
+    ],
+    [
+     0.48000000000000004,
+     0.5,
+     1.12
+    ]
+   ],
+   "pip": {
+    "x": 0.5800000000000001,
+    "pose": "crouch",
+    "to": "jump",
+    "expr": "neutral",
+    "rim": "rimR"
+   },
+   "props": [],
+   "text": [],
+   "sfx": []
+  },
+  {
+   "id": "S112",
+   "ch": 9,
+   "size": "close",
+   "vo": "And that assumed you run well.",
+   "dir": "stakes, low",
+   "set": "assumed_you_run_well",
+   "setp": {},
+   "cam": [
+    [
+     0.42,
+     0.55,
+     1.3
+    ],
+    [
+     0.52,
+     0.5,
+     1.1600000000000001
+    ]
+   ],
+   "pip": {
+    "x": 0.64,
+    "pose": "float",
+    "to": "hold",
+    "expr": "shock",
+    "rim": "rimL"
+   },
+   "props": [],
+   "text": [],
+   "sfx": [
+    {
+     "clip": "buzzer",
+     "at": 0.05,
+     "gain": 0.35
+    }
+   ]
+  },
+  {
+   "id": "S113",
+   "ch": 9,
+   "size": "wide",
+   "vo": "Run at fifteen, and it is worse.",
+   "dir": "explain, calm",
+   "set": "fifteen_kmh_worse",
+   "setp": {},
+   "cam": [
+    [
+     0.48,
+     0.55,
+     1.0
+    ],
+    [
+     0.5,
+     0.5,
+     1.2000000000000002
+    ]
+   ],
+   "pip": {
+    "x": 0.28,
+    "pose": "pointUp",
+    "to": "stand",
+    "expr": "worried",
+    "rim": "rimR"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "15 KM/H",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": []
+  },
+  {
+   "id": "S114",
+   "ch": 9,
+   "size": "medium",
+   "vo": "Trip once, and it ends sooner.",
+   "dir": "punchy",
+   "set": "trip_once_ends",
+   "setp": {},
+   "cam": [
+    [
+     0.45999999999999996,
+     0.55,
+     1.05
+    ],
+    [
+     0.48000000000000004,
+     0.5,
+     1.2400000000000002
+    ]
+   ],
+   "pip": {
+    "x": 0.34,
+    "pose": "cheer",
+    "to": "front",
+    "expr": "smug",
+    "rim": "rimL"
+   },
+   "props": [],
+   "text": [],
+   "sfx": []
+  },
+  {
+   "id": "S115",
+   "ch": 9,
+   "size": "close",
+   "vo": "The deer never even sprinted.",
+   "dir": "head fake, lift",
+   "set": "never_sprinted_deer",
+   "setp": {},
+   "cam": [
+    [
+     0.44,
+     0.55,
+     1.1
+    ],
+    [
+     0.52,
+     0.5,
+     1.28
+    ]
+   ],
+   "pip": {
+    "x": 0.4,
+    "pose": "wave",
+    "to": "threeQuarter",
+    "expr": "oops",
+    "rim": "rimR"
+   },
+   "props": [],
+   "text": [],
+   "sfx": [
+    {
+     "clip": "ding",
+     "at": 0.05,
+     "gain": 0.35
+    }
+   ]
+  },
+  {
+   "id": "S116",
+   "ch": 9,
+   "size": "insert",
+   "vo": "At sixty, it catches you faster.",
+   "dir": "quiet",
+   "set": "sixty_catches_faster",
+   "setp": {},
+   "cam": [
+    [
+     0.42,
+     0.55,
+     1.15
+    ],
+    [
+     0.5,
+     0.5,
+     1.12
+    ]
+   ],
+   "pip": {
+    "x": 0.46,
+    "pose": "jump",
+    "to": "point",
+    "expr": "happy",
+    "rim": "rimL"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "60 KM/H",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": []
+  },
+  {
+   "id": "S117",
+   "ch": 9,
+   "size": "medium",
+   "vo": "It chose fifty. It was being kind.",
+   "dir": "big question, direct",
+   "set": "deer_being_kind",
+   "setp": {},
+   "cam": [
+    [
+     0.48,
+     0.55,
+     1.2
+    ],
+    [
+     0.48000000000000004,
+     0.5,
+     1.1600000000000001
+    ]
+   ],
+   "pip": {
+    "x": 0.52,
+    "pose": "hold",
+    "to": "think",
+    "expr": "cool",
+    "rim": "rimR"
+   },
+   "props": [],
+   "text": [],
+   "sfx": []
+  },
+  {
+   "id": "S118",
+   "ch": 9,
+   "size": "wide",
+   "vo": "Your only real hope is a door.",
+   "dir": "payoff, slow",
+   "set": "only_hope_door",
+   "setp": {},
+   "cam": [
+    [
+     0.45999999999999996,
+     0.55,
+     1.25
+    ],
+    [
+     0.52,
+     0.5,
+     1.2000000000000002
+    ]
+   ],
+   "pip": {
+    "x": 0.5800000000000001,
+    "pose": "stand",
+    "to": "shrug",
+    "expr": "dizzy",
+    "rim": "rimL"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "A DOOR",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": [
+    {
+     "clip": "crack",
+     "at": 0.05,
+     "gain": 0.35
+    }
+   ]
+  },
+  {
+   "id": "S119",
+   "ch": 9,
+   "size": "close",
+   "vo": "Something solid, with a lock.",
+   "dir": "forward",
+   "set": "locked_door_safety",
+   "setp": {},
+   "cam": [
+    [
+     0.44,
+     0.55,
+     1.3
+    ],
+    [
+     0.5,
+     0.5,
+     1.2400000000000002
+    ]
+   ],
+   "pip": {
+    "x": 0.64,
+    "pose": "front",
+    "to": "crouch",
+    "expr": "tired",
+    "rim": "rimR"
+   },
+   "props": [],
+   "text": [],
+   "sfx": []
+  },
+  {
+   "id": "S120",
+   "ch": 9,
+   "size": "medium",
+   "vo": "Or a car. Or a building. Fast.",
+   "dir": "three beats",
+   "set": "car_building_escape",
+   "setp": {},
+   "cam": [
+    [
+     0.42,
+     0.55,
+     1.0
+    ],
+    [
+     0.48000000000000004,
+     0.5,
+     1.28
+    ]
+   ],
+   "pip": {
+    "x": 0.28,
+    "pose": "threeQuarter",
+    "to": "float",
+    "expr": "neutral",
+    "rim": "rimL"
+   },
+   "props": [],
+   "text": [],
+   "sfx": []
+  },
+  {
+   "id": "S121",
+   "ch": 10,
+   "size": "medium",
+   "vo": "Here is the strange twist.",
+   "dir": "big, direct",
+   "set": "strange_twist_reveal",
+   "setp": {},
+   "cam": [
+    [
+     0.48,
+     0.55,
+     1.05
+    ],
+    [
+     0.52,
+     0.5,
+     1.12
+    ]
+   ],
+   "pip": {
+    "x": 0.34,
+    "pose": "point",
+    "to": "pointUp",
+    "expr": "neutral",
+    "rim": "rimR"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "THE TWIST",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": [
+    {
+     "clip": "counter_tick",
+     "at": 0.05,
+     "gain": 0.35
+    }
+   ]
+  },
+  {
+   "id": "S122",
+   "ch": 10,
+   "size": "close",
+   "vo": "Real deer already could do this.",
+   "dir": "payoff, clear",
+   "set": "real_deer_could",
+   "setp": {},
+   "cam": [
+    [
+     0.45999999999999996,
+     0.55,
+     1.1
+    ],
+    [
+     0.5,
+     0.5,
+     1.1600000000000001
+    ]
+   ],
+   "pip": {
+    "x": 0.4,
+    "pose": "think",
+    "to": "cheer",
+    "expr": "shock",
+    "rim": "rimL"
+   },
+   "props": [],
+   "text": [],
+   "sfx": []
+  },
+  {
+   "id": "S123",
+   "ch": 10,
+   "size": "wide",
+   "vo": "The speed was always there.",
+   "dir": "count it",
+   "set": "speed_always_there",
+   "setp": {},
+   "cam": [
+    [
+     0.44,
+     0.55,
+     1.15
+    ],
+    [
+     0.48000000000000004,
+     0.5,
+     1.2000000000000002
+    ]
+   ],
+   "pip": {
+    "x": 0.46,
+    "pose": "shrug",
+    "to": "wave",
+    "expr": "worried",
+    "rim": "rimR"
+   },
+   "props": [],
+   "text": [],
+   "sfx": []
+  },
+  {
+   "id": "S124",
+   "ch": 10,
+   "size": "medium",
+   "vo": "The senses were always there.",
+   "dir": "stakes, low",
+   "set": "senses_always_there",
+   "setp": {},
+   "cam": [
+    [
+     0.42,
+     0.55,
+     1.2
+    ],
+    [
+     0.52,
+     0.5,
+     1.2400000000000002
+    ]
+   ],
+   "pip": {
+    "x": 0.52,
+    "pose": "crouch",
+    "to": "jump",
+    "expr": "smug",
+    "rim": "rimL"
+   },
+   "props": [],
+   "text": [],
+   "sfx": [
+    {
+     "clip": "switch_off",
+     "at": 0.05,
+     "gain": 0.35
+    }
+   ]
+  },
+  {
+   "id": "S125",
+   "ch": 10,
+   "size": "close",
+   "vo": "Only the intention was missing.",
+   "dir": "explain, calm",
+   "set": "intention_missing_piece",
+   "setp": {},
+   "cam": [
+    [
+     0.48,
+     0.55,
+     1.25
+    ],
+    [
+     0.5,
+     0.5,
+     1.28
+    ]
+   ],
+   "pip": {
+    "x": 0.5800000000000001,
+    "pose": "float",
+    "to": "hold",
+    "expr": "oops",
+    "rim": "rimR"
+   },
+   "props": [],
+   "text": [],
+   "sfx": []
+  },
+  {
+   "id": "S126",
+   "ch": 10,
+   "size": "insert",
+   "vo": "Evolution built a perfect escape machine.",
+   "dir": "punchy",
+   "set": "escape_machine_blueprint",
+   "setp": {},
+   "cam": [
+    [
+     0.45999999999999996,
+     0.55,
+     1.3
+    ],
+    [
+     0.48000000000000004,
+     0.5,
+     1.12
+    ]
+   ],
+   "pip": {
+    "x": 0.64,
+    "pose": "pointUp",
+    "to": "stand",
+    "expr": "happy",
+    "rim": "rimL"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "ESCAPE MACHINE",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": []
+  },
+  {
+   "id": "S127",
+   "ch": 10,
+   "size": "medium",
+   "vo": "Turn it around, and it hunts.",
+   "dir": "head fake, lift",
+   "set": "turned_around_hunter",
+   "setp": {},
+   "cam": [
+    [
+     0.44,
+     0.55,
+     1.0
+    ],
+    [
+     0.52,
+     0.5,
+     1.1600000000000001
+    ]
+   ],
+   "pip": {
+    "x": 0.28,
+    "pose": "cheer",
+    "to": "front",
+    "expr": "cool",
+    "rim": "rimR"
+   },
+   "props": [],
+   "text": [],
+   "sfx": [
+    {
+     "clip": "rewind",
+     "at": 0.05,
+     "gain": 0.35
+    }
+   ]
+  },
+  {
+   "id": "S128",
+   "ch": 10,
+   "size": "wide",
+   "vo": "That is why prey animals look nervous.",
+   "dir": "quiet",
+   "set": "nervous_prey_eyes",
+   "setp": {},
+   "cam": [
+    [
+     0.42,
+     0.55,
+     1.05
+    ],
+    [
+     0.5,
+     0.5,
+     1.2000000000000002
+    ]
+   ],
+   "pip": {
+    "x": 0.34,
+    "pose": "wave",
+    "to": "threeQuarter",
+    "expr": "dizzy",
+    "rim": "rimL"
+   },
+   "props": [],
+   "text": [],
+   "sfx": []
+  },
+  {
+   "id": "S129",
+   "ch": 10,
+   "size": "close",
+   "vo": "They know what their bodies can do.",
+   "dir": "big question, direct",
+   "set": "bodies_can_do",
+   "setp": {},
+   "cam": [
+    [
+     0.48,
+     0.55,
+     1.1
+    ],
+    [
+     0.48000000000000004,
+     0.5,
+     1.2400000000000002
+    ]
+   ],
+   "pip": {
+    "x": 0.4,
+    "pose": "jump",
+    "to": "point",
+    "expr": "tired",
+    "rim": "rimR"
+   },
+   "props": [],
+   "text": [],
+   "sfx": []
+  },
+  {
+   "id": "S130",
+   "ch": 10,
+   "size": "medium",
+   "vo": "You are safe only because deer choose flight.",
+   "dir": "payoff, slow",
+   "set": "deer_choose_flight",
+   "setp": {},
+   "cam": [
+    [
+     0.45999999999999996,
+     0.55,
+     1.15
+    ],
+    [
+     0.52,
+     0.5,
+     1.28
+    ]
+   ],
+   "pip": {
+    "x": 0.46,
+    "pose": "hold",
+    "to": "think",
+    "expr": "neutral",
+    "rim": "rimL"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "FLIGHT",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": [
+    {
+     "clip": "pop",
+     "at": 0.05,
+     "gain": 0.35
+    }
+   ]
+  },
+  {
+   "id": "S131",
+   "ch": 10,
+   "size": "medium",
+   "vo": "One small change in the wiring.",
+   "dir": "forward",
+   "set": "wiring_change_spark",
+   "setp": {},
+   "cam": [
+    [
+     0.44,
+     0.55,
+     1.2
+    ],
+    [
+     0.5,
+     0.5,
+     1.12
+    ]
+   ],
+   "pip": {
+    "x": 0.52,
+    "pose": "stand",
+    "to": "shrug",
+    "expr": "neutral",
+    "rim": "rimR"
+   },
+   "props": [],
+   "text": [],
+   "sfx": []
+  },
+  {
+   "id": "S132",
+   "ch": 10,
+   "size": "close",
+   "vo": "And the meadow becomes a countdown.",
+   "dir": "three beats",
+   "set": "meadow_countdown_clock",
+   "setp": {},
+   "cam": [
+    [
+     0.42,
+     0.55,
+     1.25
+    ],
+    [
+     0.48000000000000004,
+     0.5,
+     1.1600000000000001
+    ]
+   ],
+   "pip": {
+    "x": 0.5800000000000001,
+    "pose": "front",
+    "to": "crouch",
+    "expr": "shock",
+    "rim": "rimL"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "COUNTDOWN",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": []
+  },
+  {
+   "id": "S133",
+   "ch": 11,
+   "size": "wide",
+   "vo": "So, the verdict, one more time.",
+   "dir": "big, direct",
+   "set": "verdict_one_more_time",
+   "setp": {},
+   "cam": [
+    [
+     0.48,
+     0.55,
+     1.3
+    ],
+    [
+     0.52,
+     0.5,
+     1.2000000000000002
+    ]
+   ],
+   "pip": {
+    "x": 0.64,
+    "pose": "threeQuarter",
+    "to": "float",
+    "expr": "worried",
+    "rim": "rimR"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "VERDICT",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": [
+    {
+     "clip": "fall_whoosh",
+     "at": 0.05,
+     "gain": 0.35
+    }
+   ]
+  },
+  {
+   "id": "S134",
+   "ch": 11,
+   "size": "medium",
+   "vo": "Sixty seconds head start.",
+   "dir": "payoff, clear",
+   "set": "verdict_sixty",
+   "setp": {},
+   "cam": [
+    [
+     0.45999999999999996,
+     0.55,
+     1.0
+    ],
+    [
+     0.5,
+     0.5,
+     1.2400000000000002
+    ]
+   ],
+   "pip": {
+    "x": 0.28,
+    "pose": "point",
+    "to": "pointUp",
+    "expr": "smug",
+    "rim": "rimL"
+   },
+   "props": [],
+   "text": [],
+   "sfx": []
+  },
+  {
+   "id": "S135",
+   "ch": 11,
+   "size": "close",
+   "vo": "Forty seconds of being hunted.",
+   "dir": "count it",
+   "set": "verdict_forty",
+   "setp": {},
+   "cam": [
+    [
+     0.44,
+     0.55,
+     1.05
+    ],
+    [
+     0.48000000000000004,
+     0.5,
+     1.28
+    ]
+   ],
+   "pip": {
+    "x": 0.34,
+    "pose": "think",
+    "to": "cheer",
+    "expr": "oops",
+    "rim": "rimR"
+   },
+   "props": [],
+   "text": [],
+   "sfx": []
+  },
+  {
+   "id": "S136",
+   "ch": 11,
+   "size": "insert",
+   "vo": "One hundred seconds, whistle to catch.",
+   "dir": "stakes, low",
+   "set": "verdict_hundred",
+   "setp": {},
+   "cam": [
+    [
+     0.42,
+     0.55,
+     1.1
+    ],
+    [
+     0.52,
+     0.5,
+     1.12
+    ]
+   ],
+   "pip": {
+    "x": 0.4,
+    "pose": "shrug",
+    "to": "wave",
+    "expr": "happy",
+    "rim": "rimL"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "100 SECONDS",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": [
+    {
+     "clip": "clock_back",
+     "at": 0.05,
+     "gain": 0.35
+    }
+   ]
+  },
+  {
+   "id": "S137",
+   "ch": 11,
+   "size": "medium",
+   "vo": "Unless you find a door.",
+   "dir": "explain, calm",
+   "set": "unless_find_door",
+   "setp": {},
+   "cam": [
+    [
+     0.48,
+     0.55,
+     1.15
+    ],
+    [
+     0.5,
+     0.5,
+     1.1600000000000001
+    ]
+   ],
+   "pip": {
+    "x": 0.46,
+    "pose": "crouch",
+    "to": "jump",
+    "expr": "cool",
+    "rim": "rimR"
+   },
+   "props": [],
+   "text": [],
+   "sfx": []
+  },
+  {
+   "id": "S138",
+   "ch": 11,
+   "size": "wide",
+   "vo": "Tell me in the comments, honestly.",
+   "dir": "punchy",
+   "set": "comments_question_forest",
+   "setp": {},
+   "cam": [
+    [
+     0.45999999999999996,
+     0.55,
+     1.2
+    ],
+    [
+     0.48000000000000004,
+     0.5,
+     1.2000000000000002
+    ]
+   ],
+   "pip": {
+    "x": 0.52,
+    "pose": "float",
+    "to": "hold",
+    "expr": "dizzy",
+    "rim": "rimL"
+   },
+   "props": [],
+   "text": [],
+   "sfx": []
+  },
+  {
+   "id": "S139",
+   "ch": 11,
+   "size": "close",
+   "vo": "Where would you run first?",
+   "dir": "head fake, lift",
+   "set": "where_run_first",
+   "setp": {},
+   "cam": [
+    [
+     0.44,
+     0.55,
+     1.25
+    ],
+    [
+     0.52,
+     0.5,
+     1.2400000000000002
+    ]
+   ],
+   "pip": {
+    "x": 0.5800000000000001,
+    "pose": "pointUp",
+    "to": "stand",
+    "expr": "tired",
+    "rim": "rimR"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "WHERE?",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": [
+    {
+     "clip": "glitch",
+     "at": 0.05,
+     "gain": 0.35
+    }
+   ]
+  },
+  {
+   "id": "S140",
+   "ch": 11,
+   "size": "medium",
+   "vo": "Fence, river, tree, or building?",
+   "dir": "quiet",
+   "set": "four_choices_cards",
+   "setp": {},
+   "cam": [
+    [
+     0.42,
+     0.55,
+     1.3
+    ],
+    [
+     0.5,
+     0.5,
+     1.28
+    ]
+   ],
+   "pip": {
+    "x": 0.64,
+    "pose": "cheer",
+    "to": "front",
+    "expr": "neutral",
+    "rim": "rimL"
+   },
+   "props": [],
+   "text": [],
+   "sfx": []
+  },
+  {
+   "id": "S141",
+   "ch": 11,
+   "size": "medium",
+   "vo": "Choose carefully. The deer is listening.",
+   "dir": "big question, direct",
+   "set": "deer_listening_ears",
+   "setp": {},
+   "cam": [
+    [
+     0.48,
+     0.55,
+     1.0
+    ],
+    [
+     0.48000000000000004,
+     0.5,
+     1.12
+    ]
+   ],
+   "pip": {
+    "x": 0.28,
+    "pose": "wave",
+    "to": "threeQuarter",
+    "expr": "neutral",
+    "rim": "rimR"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "LISTENING",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": []
+  },
+  {
+   "id": "S142",
+   "ch": 11,
+   "size": "close",
+   "vo": "Tomorrow, something even stranger.",
+   "dir": "payoff, slow",
+   "set": "tomorrow_stranger_teaser",
+   "setp": {},
+   "cam": [
+    [
+     0.45999999999999996,
+     0.55,
+     1.05
+    ],
+    [
+     0.52,
+     0.5,
+     1.1600000000000001
+    ]
+   ],
+   "pip": {
+    "x": 0.34,
+    "pose": "jump",
+    "to": "point",
+    "expr": "shock",
+    "rim": "rimL"
+   },
+   "props": [],
+   "text": [],
+   "sfx": [
+    {
+     "clip": "tumble",
+     "at": 0.05,
+     "gain": 0.35
+    }
+   ]
+  },
+  {
+   "id": "S143",
+   "ch": 11,
+   "size": "wide",
+   "vo": "You travel to the future.",
+   "dir": "forward",
+   "set": "future_travel_teaser",
+   "setp": {},
+   "cam": [
+    [
+     0.44,
+     0.55,
+     1.1
+    ],
+    [
+     0.5,
+     0.5,
+     1.2000000000000002
+    ]
+   ],
+   "pip": {
+    "x": 0.4,
+    "pose": "hold",
+    "to": "think",
+    "expr": "worried",
+    "rim": "rimR"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "TOMORROW",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": []
+  },
+  {
+   "id": "S144",
+   "ch": 11,
+   "size": "medium",
+   "vo": "And lose years of your life.",
+   "dir": "three beats",
+   "set": "lose_years_teaser",
+   "setp": {},
+   "cam": [
+    [
+     0.42,
+     0.55,
+     1.15
+    ],
+    [
+     0.48000000000000004,
+     0.5,
+     1.2400000000000002
+    ]
+   ],
+   "pip": {
+    "x": 0.46,
+    "pose": "stand",
+    "to": "shrug",
+    "expr": "smug",
+    "rim": "rimL"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "LOSE YEARS",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": []
+  }
+ ],
+ "short": [
+  {
+   "id": "S1",
+   "ch": 0,
+   "size": "medium",
+   "vo": "You built a deer that hunts you.",
+   "dir": "punchy, clear",
+   "set": "deer_looming_forest",
+   "setp": {},
+   "cam": [
+    [
+     0.48,
+     0.55,
+     1.0
+    ],
+    [
+     0.52,
+     0.5,
+     1.12
+    ]
+   ],
+   "pip": {
+    "x": 0.28,
+    "pose": "stand",
+    "to": "shrug",
+    "expr": "neutral",
+    "rim": "rimR"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "HUNTS YOU",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": [
+    {
+     "clip": "title_boom",
+     "at": 0.05,
+     "gain": 0.35
+    }
+   ]
+  },
+  {
+   "id": "S2",
+   "ch": 0,
+   "size": "close",
+   "vo": "Sixty seconds head start.",
+   "dir": "list, quick",
+   "set": "sixty_second_clock",
+   "setp": {},
+   "cam": [
+    [
+     0.45999999999999996,
+     0.55,
+     1.05
+    ],
+    [
+     0.5,
+     0.5,
+     1.1600000000000001
+    ]
+   ],
+   "pip": {
+    "x": 0.34,
+    "pose": "front",
+    "to": "crouch",
+    "expr": "shock",
+    "rim": "rimL"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "60 SECONDS",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": []
+  },
+  {
+   "id": "S3",
+   "ch": 0,
+   "size": "wide",
+   "vo": "Then it runs at sixty.",
+   "dir": "payoff, punch",
+   "set": "deer_sprint_sixty",
+   "setp": {},
+   "cam": [
+    [
+     0.44,
+     0.55,
+     1.1
+    ],
+    [
+     0.48000000000000004,
+     0.5,
+     1.2000000000000002
+    ]
+   ],
+   "pip": {
+    "x": 0.4,
+    "pose": "threeQuarter",
+    "to": "float",
+    "expr": "worried",
+    "rim": "rimR"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "60 KM/H",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": []
+  },
+  {
+   "id": "S4",
+   "ch": 0,
+   "size": "medium",
+   "vo": "You manage twenty. On a good day.",
+   "dir": "count it",
+   "set": "human_speedometer",
+   "setp": {},
+   "cam": [
+    [
+     0.42,
+     0.55,
+     1.15
+    ],
+    [
+     0.52,
+     0.5,
+     1.2400000000000002
+    ]
+   ],
+   "pip": {
+    "x": 0.46,
+    "pose": "point",
+    "to": "pointUp",
+    "expr": "smug",
+    "rim": "rimL"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "YOU: 20",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": [
+    {
+     "clip": "gasp",
+     "at": 0.05,
+     "gain": 0.35
+    }
+   ]
+  },
+  {
+   "id": "S5",
+   "ch": 0,
+   "size": "close",
+   "vo": "Hiding fails. It smells you.",
+   "dir": "bigger, slow",
+   "set": "ninety_metre_scent_ring",
+   "setp": {},
+   "cam": [
+    [
+     0.48,
+     0.55,
+     1.2
+    ],
+    [
+     0.5,
+     0.5,
+     1.28
+    ]
+   ],
+   "pip": {
+    "x": 0.52,
+    "pose": "think",
+    "to": "cheer",
+    "expr": "oops",
+    "rim": "rimR"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "90 M",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": []
+  },
+  {
+   "id": "S6",
+   "ch": 0,
+   "size": "insert",
+   "vo": "Fences fail. It jumps three metres high.",
+   "dir": "stakes",
+   "set": "three_metre_jump",
+   "setp": {},
+   "cam": [
+    [
+     0.45999999999999996,
+     0.55,
+     1.25
+    ],
+    [
+     0.48000000000000004,
+     0.5,
+     1.12
+    ]
+   ],
+   "pip": {
+    "x": 0.5800000000000001,
+    "pose": "shrug",
+    "to": "wave",
+    "expr": "happy",
+    "rim": "rimL"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "3 M HIGH",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": []
+  },
+  {
+   "id": "S7",
+   "ch": 0,
+   "size": "medium",
+   "vo": "Your endurance superpower arrives too late.",
+   "dir": "head fake, dry",
+   "set": "endurance_runner_dawn",
+   "setp": {},
+   "cam": [
+    [
+     0.44,
+     0.55,
+     1.3
+    ],
+    [
+     0.52,
+     0.5,
+     1.1600000000000001
+    ]
+   ],
+   "pip": {
+    "x": 0.64,
+    "pose": "crouch",
+    "to": "jump",
+    "expr": "cool",
+    "rim": "rimR"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "TOO LATE",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": [
+    {
+     "clip": "sparkle",
+     "at": 0.05,
+     "gain": 0.35
+    }
+   ]
+  },
+  {
+   "id": "S8",
+   "ch": 0,
+   "size": "wide",
+   "vo": "How many seconds do you last?",
+   "dir": "lift",
+   "set": "one_hundred_seconds_total",
+   "setp": {},
+   "cam": [
+    [
+     0.42,
+     0.55,
+     1.0
+    ],
+    [
+     0.5,
+     0.5,
+     1.2000000000000002
+    ]
+   ],
+   "pip": {
+    "x": 0.28,
+    "pose": "float",
+    "to": "hold",
+    "expr": "dizzy",
+    "rim": "rimL"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "HOW MANY?",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": []
+  },
+  {
+   "id": "S9",
+   "ch": 0,
+   "size": "close",
+   "vo": "Count them. Whistle to catch.",
+   "dir": "payoff",
+   "set": "whistle_to_catch",
+   "setp": {},
+   "cam": [
+    [
+     0.48,
+     0.55,
+     1.05
+    ],
+    [
+     0.48000000000000004,
+     0.5,
+     1.2400000000000002
+    ]
+   ],
+   "pip": {
+    "x": 0.34,
+    "pose": "pointUp",
+    "to": "stand",
+    "expr": "tired",
+    "rim": "rimR"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "COUNT",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": []
+  },
+  {
+   "id": "S10",
+   "ch": 0,
+   "size": "medium",
+   "vo": "Would a door save you?",
+   "dir": "big number",
+   "set": "only_hope_door",
+   "setp": {},
+   "cam": [
+    [
+     0.45999999999999996,
+     0.55,
+     1.1
+    ],
+    [
+     0.52,
+     0.5,
+     1.28
+    ]
+   ],
+   "pip": {
+    "x": 0.4,
+    "pose": "cheer",
+    "to": "front",
+    "expr": "neutral",
+    "rim": "rimL"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "A DOOR?",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": [
+    {
+     "clip": "drone_hit",
+     "at": 0.05,
+     "gain": 0.35
+    }
+   ]
+  },
+  {
+   "id": "S11",
+   "ch": 0,
+   "size": "medium",
+   "vo": "Full film: What If You Built a Deer That Hunts You?",
+   "dir": "pointer, forward",
+   "set": "deer_looming_forest",
+   "setp": {},
+   "cam": [
+    [
+     0.44,
+     0.55,
+     1.15
+    ],
+    [
+     0.5,
+     0.5,
+     1.12
+    ]
+   ],
+   "pip": {
+    "x": 0.46,
+    "pose": "wave",
+    "to": "threeQuarter",
+    "expr": "neutral",
+    "rim": "rimR"
+   },
+   "props": [],
+   "text": [
+    {
+     "kind": "big",
+     "slot": "top",
+     "text": "FULL FILM",
+     "color": "gold",
+     "at": 0.1
+    }
+   ],
+   "sfx": []
+  }
+ ]
+}
