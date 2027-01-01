@@ -1,0 +1,2467 @@
+{
+ "slug": "hunt100",
+ "title": "WHAT IF YOU BUILT A DEER THAT HUNTS YOU?",
+ "fps": 30,
+ "total": 10072,
+ "segments": [
+  {
+   "shot": "S1",
+   "a": 0,
+   "b": 67,
+   "t0": 0,
+   "t1": 67,
+   "line": "You built a deer that hunts humans."
+  },
+  {
+   "shot": "S2",
+   "a": 67,
+   "b": 131,
+   "t0": 0,
+   "t1": 64,
+   "line": "Not a wolf. Not a lion."
+  },
+  {
+   "shot": "S3",
+   "a": 131,
+   "b": 199,
+   "t0": 0,
+   "t1": 68,
+   "line": "A deer. The harmless one."
+  },
+  {
+   "shot": "S4",
+   "a": 199,
+   "b": 260,
+   "t0": 0,
+   "t1": 61,
+   "line": "And now it only wants one thing."
+  },
+  {
+   "shot": "S5",
+   "a": 260,
+   "b": 283,
+   "t0": 0,
+   "t1": 23,
+   "line": "You."
+  },
+  {
+   "shot": "S6",
+   "a": 283,
+   "b": 332,
+   "t0": 0,
+   "t1": 49,
+   "line": "It gives you a head start."
+  },
+  {
+   "shot": "S7",
+   "a": 332,
+   "b": 414,
+   "t0": 0,
+   "t1": 82,
+   "line": "Sixty seconds. Then it runs."
+  },
+  {
+   "shot": "S8",
+   "a": 414,
+   "b": 472,
+   "t0": 0,
+   "t1": 58,
+   "line": "So here is the only question."
+  },
+  {
+   "shot": "S9",
+   "a": 472,
+   "b": 531,
+   "t0": 0,
+   "t1": 59,
+   "line": "How long do you actually last?"
+  },
+  {
+   "shot": "S10",
+   "a": 531,
+   "b": 611,
+   "t0": 0,
+   "t1": 80,
+   "line": "Not in a film. In real numbers."
+  },
+  {
+   "shot": "S11",
+   "a": 611,
+   "b": 734,
+   "t0": 0,
+   "t1": 123,
+   "line": "Speed. Senses. Jumping. Endurance."
+  },
+  {
+   "shot": "S12",
+   "a": 734,
+   "b": 831,
+   "t0": 0,
+   "t1": 97,
+   "line": "Every escape you would try, tested."
+  },
+  {
+   "shot": "S13",
+   "a": 831,
+   "b": 902,
+   "t0": 0,
+   "t1": 71,
+   "line": "The whistle blows. You run."
+  },
+  {
+   "shot": "S14",
+   "a": 902,
+   "b": 972,
+   "t0": 0,
+   "t1": 70,
+   "line": "Sixty seconds, all yours."
+  },
+  {
+   "shot": "S15",
+   "a": 972,
+   "b": 1032,
+   "t0": 0,
+   "t1": 60,
+   "line": "Run like your life depends on it."
+  },
+  {
+   "shot": "S16",
+   "a": 1032,
+   "b": 1097,
+   "t0": 0,
+   "t1": 65,
+   "line": "Because in this build, it does."
+  },
+  {
+   "shot": "S17",
+   "a": 1097,
+   "b": 1164,
+   "t0": 0,
+   "t1": 67,
+   "line": "A fit human holds about twenty."
+  },
+  {
+   "shot": "S18",
+   "a": 1164,
+   "b": 1242,
+   "t0": 0,
+   "t1": 78,
+   "line": "Kilometres per hour, if you are lucky."
+  },
+  {
+   "shot": "S19",
+   "a": 1242,
+   "b": 1313,
+   "t0": 0,
+   "t1": 71,
+   "line": "Most people manage far less than that."
+  },
+  {
+   "shot": "S20",
+   "a": 1313,
+   "b": 1384,
+   "t0": 0,
+   "t1": 71,
+   "line": "In sixty seconds you cover ground."
+  },
+  {
+   "shot": "S21",
+   "a": 1384,
+   "b": 1463,
+   "t0": 0,
+   "t1": 79,
+   "line": "About three hundred thirty three metres."
+  },
+  {
+   "shot": "S22",
+   "a": 1463,
+   "b": 1542,
+   "t0": 0,
+   "t1": 79,
+   "line": "That feels like safety. It is not."
+  },
+  {
+   "shot": "S23",
+   "a": 1542,
+   "b": 1624,
+   "t0": 0,
+   "t1": 82,
+   "line": "Behind you, something stretches its legs."
+  },
+  {
+   "shot": "S24",
+   "a": 1624,
+   "b": 1709,
+   "t0": 0,
+   "t1": 85,
+   "line": "Your minute is almost gone."
+  },
+  {
+   "shot": "S25",
+   "a": 1709,
+   "b": 1758,
+   "t0": 0,
+   "t1": 49,
+   "line": "Meet your hunter properly."
+  },
+  {
+   "shot": "S26",
+   "a": 1758,
+   "b": 1835,
+   "t0": 0,
+   "t1": 77,
+   "line": "A white tailed deer, fully grown."
+  },
+  {
+   "shot": "S27",
+   "a": 1835,
+   "b": 1916,
+   "t0": 0,
+   "t1": 81,
+   "line": "Built by evolution to escape predators."
+  },
+  {
+   "shot": "S28",
+   "a": 1916,
+   "b": 1994,
+   "t0": 0,
+   "t1": 78,
+   "line": "Now pointed the other way. At you."
+  },
+  {
+   "shot": "S29",
+   "a": 1994,
+   "b": 2060,
+   "t0": 0,
+   "t1": 66,
+   "line": "Every weapon it owns is defensive."
+  },
+  {
+   "shot": "S30",
+   "a": 2060,
+   "b": 2134,
+   "t0": 0,
+   "t1": 74,
+   "line": "Speed to outrun wolves and cougars."
+  },
+  {
+   "shot": "S31",
+   "a": 2134,
+   "b": 2192,
+   "t0": 0,
+   "t1": 58,
+   "line": "Legs that leap over anything."
+  },
+  {
+   "shot": "S32",
+   "a": 2192,
+   "b": 2260,
+   "t0": 0,
+   "t1": 68,
+   "line": "Senses that spot danger early."
+  },
+  {
+   "shot": "S33",
+   "a": 2260,
+   "b": 2316,
+   "t0": 0,
+   "t1": 56,
+   "line": "You did not build a monster."
+  },
+  {
+   "shot": "S34",
+   "a": 2316,
+   "b": 2374,
+   "t0": 0,
+   "t1": 58,
+   "line": "You just removed its fear."
+  },
+  {
+   "shot": "S35",
+   "a": 2374,
+   "b": 2418,
+   "t0": 0,
+   "t1": 44,
+   "line": "And gave it a target."
+  },
+  {
+   "shot": "S36",
+   "a": 2418,
+   "b": 2511,
+   "t0": 0,
+   "t1": 93,
+   "line": "That target is currently running."
+  },
+  {
+   "shot": "S37",
+   "a": 2511,
+   "b": 2579,
+   "t0": 0,
+   "t1": 68,
+   "line": "First test. Pure speed."
+  },
+  {
+   "shot": "S38",
+   "a": 2579,
+   "b": 2660,
+   "t0": 0,
+   "t1": 81,
+   "line": "The fastest human alive, flat out."
+  },
+  {
+   "shot": "S39",
+   "a": 2660,
+   "b": 2738,
+   "t0": 0,
+   "t1": 78,
+   "line": "About thirty seven kilometres per hour."
+  },
+  {
+   "shot": "S40",
+   "a": 2738,
+   "b": 2822,
+   "t0": 0,
+   "t1": 84,
+   "line": "For a few seconds. Then he fades."
+  },
+  {
+   "shot": "S41",
+   "a": 2822,
+   "b": 2878,
+   "t0": 0,
+   "t1": 56,
+   "line": "The deer sprints at sixty."
+  },
+  {
+   "shot": "S42",
+   "a": 2878,
+   "b": 2940,
+   "t0": 0,
+   "t1": 62,
+   "line": "And here is the terrifying part."
+  },
+  {
+   "shot": "S43",
+   "a": 2940,
+   "b": 2994,
+   "t0": 0,
+   "t1": 54,
+   "line": "It sustains about fifty."
+  },
+  {
+   "shot": "S44",
+   "a": 2994,
+   "b": 3066,
+   "t0": 0,
+   "t1": 72,
+   "line": "For five or six kilometres."
+  },
+  {
+   "shot": "S45",
+   "a": 3066,
+   "b": 3139,
+   "t0": 0,
+   "t1": 73,
+   "line": "You are holding twenty. Maybe."
+  },
+  {
+   "shot": "S46",
+   "a": 3139,
+   "b": 3237,
+   "t0": 0,
+   "t1": 98,
+   "line": "It is closing thirty kilometres per hour faster."
+  },
+  {
+   "shot": "S47",
+   "a": 3237,
+   "b": 3302,
+   "t0": 0,
+   "t1": 65,
+   "line": "That is eight metres every second."
+  },
+  {
+   "shot": "S48",
+   "a": 3302,
+   "b": 3381,
+   "t0": 0,
+   "t1": 79,
+   "line": "Your head start is melting."
+  },
+  {
+   "shot": "S49",
+   "a": 3381,
+   "b": 3446,
+   "t0": 0,
+   "t1": 65,
+   "line": "Second test. You hide."
+  },
+  {
+   "shot": "S50",
+   "a": 3446,
+   "b": 3544,
+   "t0": 0,
+   "t1": 98,
+   "line": "Freeze. Stay quiet. Stay still."
+  },
+  {
+   "shot": "S51",
+   "a": 3544,
+   "b": 3605,
+   "t0": 0,
+   "t1": 61,
+   "line": "Good plan, against eyes."
+  },
+  {
+   "shot": "S52",
+   "a": 3605,
+   "b": 3670,
+   "t0": 0,
+   "t1": 65,
+   "line": "But deer do not hunt with eyes first."
+  },
+  {
+   "shot": "S53",
+   "a": 3670,
+   "b": 3726,
+   "t0": 0,
+   "t1": 56,
+   "line": "Their nose is the main alarm."
+  },
+  {
+   "shot": "S54",
+   "a": 3726,
+   "b": 3798,
+   "t0": 0,
+   "t1": 72,
+   "line": "It can scent danger ninety metres away."
+  },
+  {
+   "shot": "S55",
+   "a": 3798,
+   "b": 3855,
+   "t0": 0,
+   "t1": 57,
+   "line": "Your sweat is a glowing trail."
+  },
+  {
+   "shot": "S56",
+   "a": 3855,
+   "b": 3922,
+   "t0": 0,
+   "t1": 67,
+   "line": "Those huge ears turn independently."
+  },
+  {
+   "shot": "S57",
+   "a": 3922,
+   "b": 3983,
+   "t0": 0,
+   "t1": 61,
+   "line": "Every snapped twig gives you away."
+  },
+  {
+   "shot": "S58",
+   "a": 3983,
+   "b": 4044,
+   "t0": 0,
+   "t1": 61,
+   "line": "And at dusk, its eyes wake up."
+  },
+  {
+   "shot": "S59",
+   "a": 4044,
+   "b": 4106,
+   "t0": 0,
+   "t1": 62,
+   "line": "Night vision far better than yours."
+  },
+  {
+   "shot": "S60",
+   "a": 4106,
+   "b": 4198,
+   "t0": 0,
+   "t1": 92,
+   "line": "Hiding just lets it walk closer."
+  },
+  {
+   "shot": "S61",
+   "a": 4198,
+   "b": 4282,
+   "t0": 0,
+   "t1": 84,
+   "line": "Third test. You climb or fence."
+  },
+  {
+   "shot": "S62",
+   "a": 4282,
+   "b": 4357,
+   "t0": 0,
+   "t1": 75,
+   "line": "A garden fence. A locked gate."
+  },
+  {
+   "shot": "S63",
+   "a": 4357,
+   "b": 4407,
+   "t0": 0,
+   "t1": 50,
+   "line": "Surely that stops a deer?"
+  },
+  {
+   "shot": "S64",
+   "a": 4407,
+   "b": 4460,
+   "t0": 0,
+   "t1": 53,
+   "line": "Deer jump three metres high."
+  },
+  {
+   "shot": "S65",
+   "a": 4460,
+   "b": 4521,
+   "t0": 0,
+   "t1": 61,
+   "line": "That is over a basketball hoop."
+  },
+  {
+   "shot": "S66",
+   "a": 4521,
+   "b": 4591,
+   "t0": 0,
+   "t1": 70,
+   "line": "And nine metres forward in one bound."
+  },
+  {
+   "shot": "S67",
+   "a": 4591,
+   "b": 4653,
+   "t0": 0,
+   "t1": 62,
+   "line": "A whole bus length, airborne."
+  },
+  {
+   "shot": "S68",
+   "a": 4653,
+   "b": 4705,
+   "t0": 0,
+   "t1": 52,
+   "line": "Your fence is a speed bump."
+  },
+  {
+   "shot": "S69",
+   "a": 4705,
+   "b": 4776,
+   "t0": 0,
+   "t1": 71,
+   "line": "A tree? It waits below you."
+  },
+  {
+   "shot": "S70",
+   "a": 4776,
+   "b": 4825,
+   "t0": 0,
+   "t1": 49,
+   "line": "Deer are patient at dusk."
+  },
+  {
+   "shot": "S71",
+   "a": 4825,
+   "b": 4879,
+   "t0": 0,
+   "t1": 54,
+   "line": "You have to come down eventually."
+  },
+  {
+   "shot": "S72",
+   "a": 4879,
+   "b": 4967,
+   "t0": 0,
+   "t1": 88,
+   "line": "It does not have to do anything."
+  },
+  {
+   "shot": "S73",
+   "a": 4967,
+   "b": 5039,
+   "t0": 0,
+   "t1": 72,
+   "line": "Fourth test. You zigzag."
+  },
+  {
+   "shot": "S74",
+   "a": 5039,
+   "b": 5139,
+   "t0": 0,
+   "t1": 100,
+   "line": "Dodge left. Dodge right. Confuse it."
+  },
+  {
+   "shot": "S75",
+   "a": 5139,
+   "b": 5220,
+   "t0": 0,
+   "t1": 81,
+   "line": "That works on crocodiles, supposedly."
+  },
+  {
+   "shot": "S76",
+   "a": 5220,
+   "b": 5284,
+   "t0": 0,
+   "t1": 64,
+   "line": "Deer bound and turn for a living."
+  },
+  {
+   "shot": "S77",
+   "a": 5284,
+   "b": 5365,
+   "t0": 0,
+   "t1": 81,
+   "line": "Zigzagging is literally their escape move."
+  },
+  {
+   "shot": "S78",
+   "a": 5365,
+   "b": 5417,
+   "t0": 0,
+   "t1": 52,
+   "line": "You are playing its home game."
+  },
+  {
+   "shot": "S79",
+   "a": 5417,
+   "b": 5476,
+   "t0": 0,
+   "t1": 59,
+   "line": "Every turn costs you speed."
+  },
+  {
+   "shot": "S80",
+   "a": 5476,
+   "b": 5529,
+   "t0": 0,
+   "t1": 53,
+   "line": "It loses almost nothing."
+  },
+  {
+   "shot": "S81",
+   "a": 5529,
+   "b": 5601,
+   "t0": 0,
+   "t1": 72,
+   "line": "Water, then. Deer hate water?"
+  },
+  {
+   "shot": "S82",
+   "a": 5601,
+   "b": 5677,
+   "t0": 0,
+   "t1": 76,
+   "line": "They swim perfectly well, actually."
+  },
+  {
+   "shot": "S83",
+   "a": 5677,
+   "b": 5736,
+   "t0": 0,
+   "t1": 59,
+   "line": "Faster than you swim, too."
+  },
+  {
+   "shot": "S84",
+   "a": 5736,
+   "b": 5833,
+   "t0": 0,
+   "t1": 97,
+   "line": "Every classic escape is failing."
+  },
+  {
+   "shot": "S85",
+   "a": 5833,
+   "b": 5917,
+   "t0": 0,
+   "t1": 84,
+   "line": "But wait. Humans have a superpower."
+  },
+  {
+   "shot": "S86",
+   "a": 5917,
+   "b": 6006,
+   "t0": 0,
+   "t1": 89,
+   "line": "Endurance. We are built to keep going."
+  },
+  {
+   "shot": "S87",
+   "a": 6006,
+   "b": 6085,
+   "t0": 0,
+   "t1": 79,
+   "line": "Ancient hunters ran prey to exhaustion."
+  },
+  {
+   "shot": "S88",
+   "a": 6085,
+   "b": 6147,
+   "t0": 0,
+   "t1": 62,
+   "line": "Sweating cools us while we run."
+  },
+  {
+   "shot": "S89",
+   "a": 6147,
+   "b": 6224,
+   "t0": 0,
+   "t1": 77,
+   "line": "Most animals must stop to cool down."
+  },
+  {
+   "shot": "S90",
+   "a": 6224,
+   "b": 6294,
+   "t0": 0,
+   "t1": 70,
+   "line": "Given hours, the human wins."
+  },
+  {
+   "shot": "S91",
+   "a": 6294,
+   "b": 6337,
+   "t0": 0,
+   "t1": 43,
+   "line": "Here is the catch, though."
+  },
+  {
+   "shot": "S92",
+   "a": 6337,
+   "b": 6385,
+   "t0": 0,
+   "t1": 48,
+   "line": "You do not have hours."
+  },
+  {
+   "shot": "S93",
+   "a": 6385,
+   "b": 6432,
+   "t0": 0,
+   "t1": 47,
+   "line": "You have a closing gap."
+  },
+  {
+   "shot": "S94",
+   "a": 6432,
+   "b": 6513,
+   "t0": 0,
+   "t1": 81,
+   "line": "Endurance only matters if you survive."
+  },
+  {
+   "shot": "S95",
+   "a": 6513,
+   "b": 6584,
+   "t0": 0,
+   "t1": 71,
+   "line": "The first minutes decide everything."
+  },
+  {
+   "shot": "S96",
+   "a": 6584,
+   "b": 6689,
+   "t0": 0,
+   "t1": 105,
+   "line": "And the first minutes belong to the deer."
+  },
+  {
+   "shot": "S97",
+   "a": 6689,
+   "b": 6754,
+   "t0": 0,
+   "t1": 65,
+   "line": "So let us do the maths honestly."
+  },
+  {
+   "shot": "S98",
+   "a": 6754,
+   "b": 6825,
+   "t0": 0,
+   "t1": 71,
+   "line": "You: twenty kilometres per hour."
+  },
+  {
+   "shot": "S99",
+   "a": 6825,
+   "b": 6887,
+   "t0": 0,
+   "t1": 62,
+   "line": "Sixty seconds of head start."
+  },
+  {
+   "shot": "S100",
+   "a": 6887,
+   "b": 6960,
+   "t0": 0,
+   "t1": 73,
+   "line": "Three hundred thirty three metres clear."
+  },
+  {
+   "shot": "S101",
+   "a": 6960,
+   "b": 7065,
+   "t0": 0,
+   "t1": 105,
+   "line": "Deer: fifty, sustained, not sprinting."
+  },
+  {
+   "shot": "S102",
+   "a": 7065,
+   "b": 7139,
+   "t0": 0,
+   "t1": 74,
+   "line": "Closing speed: thirty per hour."
+  },
+  {
+   "shot": "S103",
+   "a": 7139,
+   "b": 7206,
+   "t0": 0,
+   "t1": 67,
+   "line": "Eight point three metres a second."
+  },
+  {
+   "shot": "S104",
+   "a": 7206,
+   "b": 7277,
+   "t0": 0,
+   "t1": 71,
+   "line": "Divide the gap by the closing speed."
+  },
+  {
+   "shot": "S105",
+   "a": 7277,
+   "b": 7349,
+   "t0": 0,
+   "t1": 72,
+   "line": "Forty seconds. That is all."
+  },
+  {
+   "shot": "S106",
+   "a": 7349,
+   "b": 7421,
+   "t0": 0,
+   "t1": 72,
+   "line": "Forty seconds after it starts running."
+  },
+  {
+   "shot": "S107",
+   "a": 7421,
+   "b": 7489,
+   "t0": 0,
+   "t1": 68,
+   "line": "Plus your sixty second head start."
+  },
+  {
+   "shot": "S108",
+   "a": 7489,
+   "b": 7586,
+   "t0": 0,
+   "t1": 97,
+   "line": "Add them together and brace yourself."
+  },
+  {
+   "shot": "S109",
+   "a": 7586,
+   "b": 7659,
+   "t0": 0,
+   "t1": 73,
+   "line": "One hundred seconds. Total."
+  },
+  {
+   "shot": "S110",
+   "a": 7659,
+   "b": 7711,
+   "t0": 0,
+   "t1": 52,
+   "line": "From the whistle to the catch."
+  },
+  {
+   "shot": "S111",
+   "a": 7711,
+   "b": 7773,
+   "t0": 0,
+   "t1": 62,
+   "line": "Under two minutes of survival."
+  },
+  {
+   "shot": "S112",
+   "a": 7773,
+   "b": 7824,
+   "t0": 0,
+   "t1": 51,
+   "line": "And that assumed you run well."
+  },
+  {
+   "shot": "S113",
+   "a": 7824,
+   "b": 7901,
+   "t0": 0,
+   "t1": 77,
+   "line": "Run at fifteen, and it is worse."
+  },
+  {
+   "shot": "S114",
+   "a": 7901,
+   "b": 7971,
+   "t0": 0,
+   "t1": 70,
+   "line": "Trip once, and it ends sooner."
+  },
+  {
+   "shot": "S115",
+   "a": 7971,
+   "b": 8028,
+   "t0": 0,
+   "t1": 57,
+   "line": "The deer never even sprinted."
+  },
+  {
+   "shot": "S116",
+   "a": 8028,
+   "b": 8105,
+   "t0": 0,
+   "t1": 77,
+   "line": "At sixty, it catches you faster."
+  },
+  {
+   "shot": "S117",
+   "a": 8105,
+   "b": 8189,
+   "t0": 0,
+   "t1": 84,
+   "line": "It chose fifty. It was being kind."
+  },
+  {
+   "shot": "S118",
+   "a": 8189,
+   "b": 8253,
+   "t0": 0,
+   "t1": 64,
+   "line": "Your only real hope is a door."
+  },
+  {
+   "shot": "S119",
+   "a": 8253,
+   "b": 8318,
+   "t0": 0,
+   "t1": 65,
+   "line": "Something solid, with a lock."
+  },
+  {
+   "shot": "S120",
+   "a": 8318,
+   "b": 8444,
+   "t0": 0,
+   "t1": 126,
+   "line": "Or a car. Or a building. Fast."
+  },
+  {
+   "shot": "S121",
+   "a": 8444,
+   "b": 8497,
+   "t0": 0,
+   "t1": 53,
+   "line": "Here is the strange twist."
+  },
+  {
+   "shot": "S122",
+   "a": 8497,
+   "b": 8562,
+   "t0": 0,
+   "t1": 65,
+   "line": "Real deer already could do this."
+  },
+  {
+   "shot": "S123",
+   "a": 8562,
+   "b": 8618,
+   "t0": 0,
+   "t1": 56,
+   "line": "The speed was always there."
+  },
+  {
+   "shot": "S124",
+   "a": 8618,
+   "b": 8677,
+   "t0": 0,
+   "t1": 59,
+   "line": "The senses were always there."
+  },
+  {
+   "shot": "S125",
+   "a": 8677,
+   "b": 8738,
+   "t0": 0,
+   "t1": 61,
+   "line": "Only the intention was missing."
+  },
+  {
+   "shot": "S126",
+   "a": 8738,
+   "b": 8816,
+   "t0": 0,
+   "t1": 78,
+   "line": "Evolution built a perfect escape machine."
+  },
+  {
+   "shot": "S127",
+   "a": 8816,
+   "b": 8885,
+   "t0": 0,
+   "t1": 69,
+   "line": "Turn it around, and it hunts."
+  },
+  {
+   "shot": "S128",
+   "a": 8885,
+   "b": 8963,
+   "t0": 0,
+   "t1": 78,
+   "line": "That is why prey animals look nervous."
+  },
+  {
+   "shot": "S129",
+   "a": 8963,
+   "b": 9020,
+   "t0": 0,
+   "t1": 57,
+   "line": "They know what their bodies can do."
+  },
+  {
+   "shot": "S130",
+   "a": 9020,
+   "b": 9102,
+   "t0": 0,
+   "t1": 82,
+   "line": "You are safe only because deer choose flight."
+  },
+  {
+   "shot": "S131",
+   "a": 9102,
+   "b": 9166,
+   "t0": 0,
+   "t1": 64,
+   "line": "One small change in the wiring."
+  },
+  {
+   "shot": "S132",
+   "a": 9166,
+   "b": 9255,
+   "t0": 0,
+   "t1": 89,
+   "line": "And the meadow becomes a countdown."
+  },
+  {
+   "shot": "S133",
+   "a": 9255,
+   "b": 9332,
+   "t0": 0,
+   "t1": 77,
+   "line": "So, the verdict, one more time."
+  },
+  {
+   "shot": "S134",
+   "a": 9332,
+   "b": 9391,
+   "t0": 0,
+   "t1": 59,
+   "line": "Sixty seconds head start."
+  },
+  {
+   "shot": "S135",
+   "a": 9391,
+   "b": 9452,
+   "t0": 0,
+   "t1": 61,
+   "line": "Forty seconds of being hunted."
+  },
+  {
+   "shot": "S136",
+   "a": 9452,
+   "b": 9534,
+   "t0": 0,
+   "t1": 82,
+   "line": "One hundred seconds, whistle to catch."
+  },
+  {
+   "shot": "S137",
+   "a": 9534,
+   "b": 9582,
+   "t0": 0,
+   "t1": 48,
+   "line": "Unless you find a door."
+  },
+  {
+   "shot": "S138",
+   "a": 9582,
+   "b": 9644,
+   "t0": 0,
+   "t1": 62,
+   "line": "Tell me in the comments, honestly."
+  },
+  {
+   "shot": "S139",
+   "a": 9644,
+   "b": 9692,
+   "t0": 0,
+   "t1": 48,
+   "line": "Where would you run first?"
+  },
+  {
+   "shot": "S140",
+   "a": 9692,
+   "b": 9784,
+   "t0": 0,
+   "t1": 92,
+   "line": "Fence, river, tree, or building?"
+  },
+  {
+   "shot": "S141",
+   "a": 9784,
+   "b": 9866,
+   "t0": 0,
+   "t1": 82,
+   "line": "Choose carefully. The deer is listening."
+  },
+  {
+   "shot": "S142",
+   "a": 9866,
+   "b": 9937,
+   "t0": 0,
+   "t1": 71,
+   "line": "Tomorrow, something even stranger."
+  },
+  {
+   "shot": "S143",
+   "a": 9937,
+   "b": 9986,
+   "t0": 0,
+   "t1": 49,
+   "line": "You travel to the future."
+  },
+  {
+   "shot": "S144",
+   "a": 9986,
+   "b": 10072,
+   "t0": 0,
+   "t1": 86,
+   "line": "And lose years of your life."
+  }
+ ],
+ "shots": [
+  {
+   "id": "S1",
+   "size": "medium",
+   "key": 42,
+   "len": 67,
+   "first": 0,
+   "line": "You built a deer that hunts humans.",
+   "note": "ch0"
+  },
+  {
+   "id": "S2",
+   "size": "close",
+   "key": 40,
+   "len": 64,
+   "first": 67,
+   "line": "Not a wolf. Not a lion.",
+   "note": "ch0"
+  },
+  {
+   "id": "S3",
+   "size": "wide",
+   "key": 42,
+   "len": 68,
+   "first": 131,
+   "line": "A deer. The harmless one.",
+   "note": "ch0"
+  },
+  {
+   "id": "S4",
+   "size": "medium",
+   "key": 38,
+   "len": 61,
+   "first": 199,
+   "line": "And now it only wants one thing.",
+   "note": "ch0"
+  },
+  {
+   "id": "S5",
+   "size": "close",
+   "key": 14,
+   "len": 23,
+   "first": 260,
+   "line": "You.",
+   "note": "ch0"
+  },
+  {
+   "id": "S6",
+   "size": "insert",
+   "key": 30,
+   "len": 49,
+   "first": 283,
+   "line": "It gives you a head start.",
+   "note": "ch0"
+  },
+  {
+   "id": "S7",
+   "size": "medium",
+   "key": 51,
+   "len": 82,
+   "first": 332,
+   "line": "Sixty seconds. Then it runs.",
+   "note": "ch0"
+  },
+  {
+   "id": "S8",
+   "size": "wide",
+   "key": 36,
+   "len": 58,
+   "first": 414,
+   "line": "So here is the only question.",
+   "note": "ch0"
+  },
+  {
+   "id": "S9",
+   "size": "close",
+   "key": 37,
+   "len": 59,
+   "first": 472,
+   "line": "How long do you actually last?",
+   "note": "ch0"
+  },
+  {
+   "id": "S10",
+   "size": "medium",
+   "key": 50,
+   "len": 80,
+   "first": 531,
+   "line": "Not in a film. In real numbers.",
+   "note": "ch0"
+  },
+  {
+   "id": "S11",
+   "size": "medium",
+   "key": 76,
+   "len": 123,
+   "first": 611,
+   "line": "Speed. Senses. Jumping. Endurance.",
+   "note": "ch0"
+  },
+  {
+   "id": "S12",
+   "size": "close",
+   "key": 60,
+   "len": 97,
+   "first": 734,
+   "line": "Every escape you would try, tested.",
+   "note": "ch0"
+  },
+  {
+   "id": "S13",
+   "size": "wide",
+   "key": 44,
+   "len": 71,
+   "first": 831,
+   "line": "The whistle blows. You run.",
+   "note": "ch1"
+  },
+  {
+   "id": "S14",
+   "size": "medium",
+   "key": 43,
+   "len": 70,
+   "first": 902,
+   "line": "Sixty seconds, all yours.",
+   "note": "ch1"
+  },
+  {
+   "id": "S15",
+   "size": "close",
+   "key": 37,
+   "len": 60,
+   "first": 972,
+   "line": "Run like your life depends on it.",
+   "note": "ch1"
+  },
+  {
+   "id": "S16",
+   "size": "insert",
+   "key": 40,
+   "len": 65,
+   "first": 1032,
+   "line": "Because in this build, it does.",
+   "note": "ch1"
+  },
+  {
+   "id": "S17",
+   "size": "medium",
+   "key": 42,
+   "len": 67,
+   "first": 1097,
+   "line": "A fit human holds about twenty.",
+   "note": "ch1"
+  },
+  {
+   "id": "S18",
+   "size": "wide",
+   "key": 48,
+   "len": 78,
+   "first": 1164,
+   "line": "Kilometres per hour, if you are lucky.",
+   "note": "ch1"
+  },
+  {
+   "id": "S19",
+   "size": "close",
+   "key": 44,
+   "len": 71,
+   "first": 1242,
+   "line": "Most people manage far less than that.",
+   "note": "ch1"
+  },
+  {
+   "id": "S20",
+   "size": "medium",
+   "key": 44,
+   "len": 71,
+   "first": 1313,
+   "line": "In sixty seconds you cover ground.",
+   "note": "ch1"
+  },
+  {
+   "id": "S21",
+   "size": "medium",
+   "key": 49,
+   "len": 79,
+   "first": 1384,
+   "line": "About three hundred thirty three metres.",
+   "note": "ch1"
+  },
+  {
+   "id": "S22",
+   "size": "close",
+   "key": 49,
+   "len": 79,
+   "first": 1463,
+   "line": "That feels like safety. It is not.",
+   "note": "ch1"
+  },
+  {
+   "id": "S23",
+   "size": "wide",
+   "key": 51,
+   "len": 82,
+   "first": 1542,
+   "line": "Behind you, something stretches its legs.",
+   "note": "ch1"
+  },
+  {
+   "id": "S24",
+   "size": "medium",
+   "key": 53,
+   "len": 85,
+   "first": 1624,
+   "line": "Your minute is almost gone.",
+   "note": "ch1"
+  },
+  {
+   "id": "S25",
+   "size": "close",
+   "key": 30,
+   "len": 49,
+   "first": 1709,
+   "line": "Meet your hunter properly.",
+   "note": "ch2"
+  },
+  {
+   "id": "S26",
+   "size": "insert",
+   "key": 48,
+   "len": 77,
+   "first": 1758,
+   "line": "A white tailed deer, fully grown.",
+   "note": "ch2"
+  },
+  {
+   "id": "S27",
+   "size": "medium",
+   "key": 50,
+   "len": 81,
+   "first": 1835,
+   "line": "Built by evolution to escape predators.",
+   "note": "ch2"
+  },
+  {
+   "id": "S28",
+   "size": "wide",
+   "key": 48,
+   "len": 78,
+   "first": 1916,
+   "line": "Now pointed the other way. At you.",
+   "note": "ch2"
+  },
+  {
+   "id": "S29",
+   "size": "close",
+   "key": 41,
+   "len": 66,
+   "first": 1994,
+   "line": "Every weapon it owns is defensive.",
+   "note": "ch2"
+  },
+  {
+   "id": "S30",
+   "size": "medium",
+   "key": 46,
+   "len": 74,
+   "first": 2060,
+   "line": "Speed to outrun wolves and cougars.",
+   "note": "ch2"
+  },
+  {
+   "id": "S31",
+   "size": "medium",
+   "key": 36,
+   "len": 58,
+   "first": 2134,
+   "line": "Legs that leap over anything.",
+   "note": "ch2"
+  },
+  {
+   "id": "S32",
+   "size": "close",
+   "key": 42,
+   "len": 68,
+   "first": 2192,
+   "line": "Senses that spot danger early.",
+   "note": "ch2"
+  },
+  {
+   "id": "S33",
+   "size": "wide",
+   "key": 35,
+   "len": 56,
+   "first": 2260,
+   "line": "You did not build a monster.",
+   "note": "ch2"
+  },
+  {
+   "id": "S34",
+   "size": "medium",
+   "key": 36,
+   "len": 58,
+   "first": 2316,
+   "line": "You just removed its fear.",
+   "note": "ch2"
+  },
+  {
+   "id": "S35",
+   "size": "close",
+   "key": 27,
+   "len": 44,
+   "first": 2374,
+   "line": "And gave it a target.",
+   "note": "ch2"
+  },
+  {
+   "id": "S36",
+   "size": "insert",
+   "key": 58,
+   "len": 93,
+   "first": 2418,
+   "line": "That target is currently running.",
+   "note": "ch2"
+  },
+  {
+   "id": "S37",
+   "size": "medium",
+   "key": 42,
+   "len": 68,
+   "first": 2511,
+   "line": "First test. Pure speed.",
+   "note": "ch3"
+  },
+  {
+   "id": "S38",
+   "size": "wide",
+   "key": 50,
+   "len": 81,
+   "first": 2579,
+   "line": "The fastest human alive, flat out.",
+   "note": "ch3"
+  },
+  {
+   "id": "S39",
+   "size": "close",
+   "key": 48,
+   "len": 78,
+   "first": 2660,
+   "line": "About thirty seven kilometres per hour.",
+   "note": "ch3"
+  },
+  {
+   "id": "S40",
+   "size": "medium",
+   "key": 52,
+   "len": 84,
+   "first": 2738,
+   "line": "For a few seconds. Then he fades.",
+   "note": "ch3"
+  },
+  {
+   "id": "S41",
+   "size": "medium",
+   "key": 35,
+   "len": 56,
+   "first": 2822,
+   "line": "The deer sprints at sixty.",
+   "note": "ch3"
+  },
+  {
+   "id": "S42",
+   "size": "close",
+   "key": 38,
+   "len": 62,
+   "first": 2878,
+   "line": "And here is the terrifying part.",
+   "note": "ch3"
+  },
+  {
+   "id": "S43",
+   "size": "wide",
+   "key": 33,
+   "len": 54,
+   "first": 2940,
+   "line": "It sustains about fifty.",
+   "note": "ch3"
+  },
+  {
+   "id": "S44",
+   "size": "medium",
+   "key": 45,
+   "len": 72,
+   "first": 2994,
+   "line": "For five or six kilometres.",
+   "note": "ch3"
+  },
+  {
+   "id": "S45",
+   "size": "close",
+   "key": 45,
+   "len": 73,
+   "first": 3066,
+   "line": "You are holding twenty. Maybe.",
+   "note": "ch3"
+  },
+  {
+   "id": "S46",
+   "size": "insert",
+   "key": 61,
+   "len": 98,
+   "first": 3139,
+   "line": "It is closing thirty kilometres per hour faster.",
+   "note": "ch3"
+  },
+  {
+   "id": "S47",
+   "size": "medium",
+   "key": 40,
+   "len": 65,
+   "first": 3237,
+   "line": "That is eight metres every second.",
+   "note": "ch3"
+  },
+  {
+   "id": "S48",
+   "size": "wide",
+   "key": 49,
+   "len": 79,
+   "first": 3302,
+   "line": "Your head start is melting.",
+   "note": "ch3"
+  },
+  {
+   "id": "S49",
+   "size": "close",
+   "key": 40,
+   "len": 65,
+   "first": 3381,
+   "line": "Second test. You hide.",
+   "note": "ch4"
+  },
+  {
+   "id": "S50",
+   "size": "medium",
+   "key": 61,
+   "len": 98,
+   "first": 3446,
+   "line": "Freeze. Stay quiet. Stay still.",
+   "note": "ch4"
+  },
+  {
+   "id": "S51",
+   "size": "medium",
+   "key": 38,
+   "len": 61,
+   "first": 3544,
+   "line": "Good plan, against eyes.",
+   "note": "ch4"
+  },
+  {
+   "id": "S52",
+   "size": "close",
+   "key": 40,
+   "len": 65,
+   "first": 3605,
+   "line": "But deer do not hunt with eyes first.",
+   "note": "ch4"
+  },
+  {
+   "id": "S53",
+   "size": "wide",
+   "key": 35,
+   "len": 56,
+   "first": 3670,
+   "line": "Their nose is the main alarm.",
+   "note": "ch4"
+  },
+  {
+   "id": "S54",
+   "size": "medium",
+   "key": 45,
+   "len": 72,
+   "first": 3726,
+   "line": "It can scent danger ninety metres away.",
+   "note": "ch4"
+  },
+  {
+   "id": "S55",
+   "size": "close",
+   "key": 35,
+   "len": 57,
+   "first": 3798,
+   "line": "Your sweat is a glowing trail.",
+   "note": "ch4"
+  },
+  {
+   "id": "S56",
+   "size": "insert",
+   "key": 42,
+   "len": 67,
+   "first": 3855,
+   "line": "Those huge ears turn independently.",
+   "note": "ch4"
+  },
+  {
+   "id": "S57",
+   "size": "medium",
+   "key": 38,
+   "len": 61,
+   "first": 3922,
+   "line": "Every snapped twig gives you away.",
+   "note": "ch4"
+  },
+  {
+   "id": "S58",
+   "size": "wide",
+   "key": 38,
+   "len": 61,
+   "first": 3983,
+   "line": "And at dusk, its eyes wake up.",
+   "note": "ch4"
+  },
+  {
+   "id": "S59",
+   "size": "close",
+   "key": 38,
+   "len": 62,
+   "first": 4044,
+   "line": "Night vision far better than yours.",
+   "note": "ch4"
+  },
+  {
+   "id": "S60",
+   "size": "medium",
+   "key": 57,
+   "len": 92,
+   "first": 4106,
+   "line": "Hiding just lets it walk closer.",
+   "note": "ch4"
+  },
+  {
+   "id": "S61",
+   "size": "medium",
+   "key": 52,
+   "len": 84,
+   "first": 4198,
+   "line": "Third test. You climb or fence.",
+   "note": "ch5"
+  },
+  {
+   "id": "S62",
+   "size": "close",
+   "key": 46,
+   "len": 75,
+   "first": 4282,
+   "line": "A garden fence. A locked gate.",
+   "note": "ch5"
+  },
+  {
+   "id": "S63",
+   "size": "wide",
+   "key": 31,
+   "len": 50,
+   "first": 4357,
+   "line": "Surely that stops a deer?",
+   "note": "ch5"
+  },
+  {
+   "id": "S64",
+   "size": "medium",
+   "key": 33,
+   "len": 53,
+   "first": 4407,
+   "line": "Deer jump three metres high.",
+   "note": "ch5"
+  },
+  {
+   "id": "S65",
+   "size": "close",
+   "key": 38,
+   "len": 61,
+   "first": 4460,
+   "line": "That is over a basketball hoop.",
+   "note": "ch5"
+  },
+  {
+   "id": "S66",
+   "size": "insert",
+   "key": 43,
+   "len": 70,
+   "first": 4521,
+   "line": "And nine metres forward in one bound.",
+   "note": "ch5"
+  },
+  {
+   "id": "S67",
+   "size": "medium",
+   "key": 38,
+   "len": 62,
+   "first": 4591,
+   "line": "A whole bus length, airborne.",
+   "note": "ch5"
+  },
+  {
+   "id": "S68",
+   "size": "wide",
+   "key": 32,
+   "len": 52,
+   "first": 4653,
+   "line": "Your fence is a speed bump.",
+   "note": "ch5"
+  },
+  {
+   "id": "S69",
+   "size": "close",
+   "key": 44,
+   "len": 71,
+   "first": 4705,
+   "line": "A tree? It waits below you.",
+   "note": "ch5"
+  },
+  {
+   "id": "S70",
+   "size": "medium",
+   "key": 30,
+   "len": 49,
+   "first": 4776,
+   "line": "Deer are patient at dusk.",
+   "note": "ch5"
+  },
+  {
+   "id": "S71",
+   "size": "medium",
+   "key": 33,
+   "len": 54,
+   "first": 4825,
+   "line": "You have to come down eventually.",
+   "note": "ch5"
+  },
+  {
+   "id": "S72",
+   "size": "close",
+   "key": 55,
+   "len": 88,
+   "first": 4879,
+   "line": "It does not have to do anything.",
+   "note": "ch5"
+  },
+  {
+   "id": "S73",
+   "size": "wide",
+   "key": 45,
+   "len": 72,
+   "first": 4967,
+   "line": "Fourth test. You zigzag.",
+   "note": "ch6"
+  },
+  {
+   "id": "S74",
+   "size": "medium",
+   "key": 62,
+   "len": 100,
+   "first": 5039,
+   "line": "Dodge left. Dodge right. Confuse it.",
+   "note": "ch6"
+  },
+  {
+   "id": "S75",
+   "size": "close",
+   "key": 50,
+   "len": 81,
+   "first": 5139,
+   "line": "That works on crocodiles, supposedly.",
+   "note": "ch6"
+  },
+  {
+   "id": "S76",
+   "size": "insert",
+   "key": 40,
+   "len": 64,
+   "first": 5220,
+   "line": "Deer bound and turn for a living.",
+   "note": "ch6"
+  },
+  {
+   "id": "S77",
+   "size": "medium",
+   "key": 50,
+   "len": 81,
+   "first": 5284,
+   "line": "Zigzagging is literally their escape move.",
+   "note": "ch6"
+  },
+  {
+   "id": "S78",
+   "size": "wide",
+   "key": 32,
+   "len": 52,
+   "first": 5365,
+   "line": "You are playing its home game.",
+   "note": "ch6"
+  },
+  {
+   "id": "S79",
+   "size": "close",
+   "key": 37,
+   "len": 59,
+   "first": 5417,
+   "line": "Every turn costs you speed.",
+   "note": "ch6"
+  },
+  {
+   "id": "S80",
+   "size": "medium",
+   "key": 33,
+   "len": 53,
+   "first": 5476,
+   "line": "It loses almost nothing.",
+   "note": "ch6"
+  },
+  {
+   "id": "S81",
+   "size": "medium",
+   "key": 45,
+   "len": 72,
+   "first": 5529,
+   "line": "Water, then. Deer hate water?",
+   "note": "ch6"
+  },
+  {
+   "id": "S82",
+   "size": "close",
+   "key": 47,
+   "len": 76,
+   "first": 5601,
+   "line": "They swim perfectly well, actually.",
+   "note": "ch6"
+  },
+  {
+   "id": "S83",
+   "size": "wide",
+   "key": 37,
+   "len": 59,
+   "first": 5677,
+   "line": "Faster than you swim, too.",
+   "note": "ch6"
+  },
+  {
+   "id": "S84",
+   "size": "medium",
+   "key": 60,
+   "len": 97,
+   "first": 5736,
+   "line": "Every classic escape is failing.",
+   "note": "ch6"
+  },
+  {
+   "id": "S85",
+   "size": "close",
+   "key": 52,
+   "len": 84,
+   "first": 5833,
+   "line": "But wait. Humans have a superpower.",
+   "note": "ch7"
+  },
+  {
+   "id": "S86",
+   "size": "insert",
+   "key": 55,
+   "len": 89,
+   "first": 5917,
+   "line": "Endurance. We are built to keep going.",
+   "note": "ch7"
+  },
+  {
+   "id": "S87",
+   "size": "medium",
+   "key": 49,
+   "len": 79,
+   "first": 6006,
+   "line": "Ancient hunters ran prey to exhaustion.",
+   "note": "ch7"
+  },
+  {
+   "id": "S88",
+   "size": "wide",
+   "key": 38,
+   "len": 62,
+   "first": 6085,
+   "line": "Sweating cools us while we run.",
+   "note": "ch7"
+  },
+  {
+   "id": "S89",
+   "size": "close",
+   "key": 48,
+   "len": 77,
+   "first": 6147,
+   "line": "Most animals must stop to cool down.",
+   "note": "ch7"
+  },
+  {
+   "id": "S90",
+   "size": "medium",
+   "key": 43,
+   "len": 70,
+   "first": 6224,
+   "line": "Given hours, the human wins.",
+   "note": "ch7"
+  },
+  {
+   "id": "S91",
+   "size": "medium",
+   "key": 27,
+   "len": 43,
+   "first": 6294,
+   "line": "Here is the catch, though.",
+   "note": "ch7"
+  },
+  {
+   "id": "S92",
+   "size": "close",
+   "key": 30,
+   "len": 48,
+   "first": 6337,
+   "line": "You do not have hours.",
+   "note": "ch7"
+  },
+  {
+   "id": "S93",
+   "size": "wide",
+   "key": 29,
+   "len": 47,
+   "first": 6385,
+   "line": "You have a closing gap.",
+   "note": "ch7"
+  },
+  {
+   "id": "S94",
+   "size": "medium",
+   "key": 50,
+   "len": 81,
+   "first": 6432,
+   "line": "Endurance only matters if you survive.",
+   "note": "ch7"
+  },
+  {
+   "id": "S95",
+   "size": "close",
+   "key": 44,
+   "len": 71,
+   "first": 6513,
+   "line": "The first minutes decide everything.",
+   "note": "ch7"
+  },
+  {
+   "id": "S96",
+   "size": "insert",
+   "key": 65,
+   "len": 105,
+   "first": 6584,
+   "line": "And the first minutes belong to the deer.",
+   "note": "ch7"
+  },
+  {
+   "id": "S97",
+   "size": "medium",
+   "key": 40,
+   "len": 65,
+   "first": 6689,
+   "line": "So let us do the maths honestly.",
+   "note": "ch8"
+  },
+  {
+   "id": "S98",
+   "size": "wide",
+   "key": 44,
+   "len": 71,
+   "first": 6754,
+   "line": "You: twenty kilometres per hour.",
+   "note": "ch8"
+  },
+  {
+   "id": "S99",
+   "size": "close",
+   "key": 38,
+   "len": 62,
+   "first": 6825,
+   "line": "Sixty seconds of head start.",
+   "note": "ch8"
+  },
+  {
+   "id": "S100",
+   "size": "medium",
+   "key": 45,
+   "len": 73,
+   "first": 6887,
+   "line": "Three hundred thirty three metres clear.",
+   "note": "ch8"
+  },
+  {
+   "id": "S101",
+   "size": "medium",
+   "key": 65,
+   "len": 105,
+   "first": 6960,
+   "line": "Deer: fifty, sustained, not sprinting.",
+   "note": "ch8"
+  },
+  {
+   "id": "S102",
+   "size": "close",
+   "key": 46,
+   "len": 74,
+   "first": 7065,
+   "line": "Closing speed: thirty per hour.",
+   "note": "ch8"
+  },
+  {
+   "id": "S103",
+   "size": "wide",
+   "key": 42,
+   "len": 67,
+   "first": 7139,
+   "line": "Eight point three metres a second.",
+   "note": "ch8"
+  },
+  {
+   "id": "S104",
+   "size": "medium",
+   "key": 44,
+   "len": 71,
+   "first": 7206,
+   "line": "Divide the gap by the closing speed.",
+   "note": "ch8"
+  },
+  {
+   "id": "S105",
+   "size": "close",
+   "key": 45,
+   "len": 72,
+   "first": 7277,
+   "line": "Forty seconds. That is all.",
+   "note": "ch8"
+  },
+  {
+   "id": "S106",
+   "size": "insert",
+   "key": 45,
+   "len": 72,
+   "first": 7349,
+   "line": "Forty seconds after it starts running.",
+   "note": "ch8"
+  },
+  {
+   "id": "S107",
+   "size": "medium",
+   "key": 42,
+   "len": 68,
+   "first": 7421,
+   "line": "Plus your sixty second head start.",
+   "note": "ch8"
+  },
+  {
+   "id": "S108",
+   "size": "wide",
+   "key": 60,
+   "len": 97,
+   "first": 7489,
+   "line": "Add them together and brace yourself.",
+   "note": "ch8"
+  },
+  {
+   "id": "S109",
+   "size": "close",
+   "key": 45,
+   "len": 73,
+   "first": 7586,
+   "line": "One hundred seconds. Total.",
+   "note": "ch9"
+  },
+  {
+   "id": "S110",
+   "size": "medium",
+   "key": 32,
+   "len": 52,
+   "first": 7659,
+   "line": "From the whistle to the catch.",
+   "note": "ch9"
+  },
+  {
+   "id": "S111",
+   "size": "medium",
+   "key": 38,
+   "len": 62,
+   "first": 7711,
+   "line": "Under two minutes of survival.",
+   "note": "ch9"
+  },
+  {
+   "id": "S112",
+   "size": "close",
+   "key": 32,
+   "len": 51,
+   "first": 7773,
+   "line": "And that assumed you run well.",
+   "note": "ch9"
+  },
+  {
+   "id": "S113",
+   "size": "wide",
+   "key": 48,
+   "len": 77,
+   "first": 7824,
+   "line": "Run at fifteen, and it is worse.",
+   "note": "ch9"
+  },
+  {
+   "id": "S114",
+   "size": "medium",
+   "key": 43,
+   "len": 70,
+   "first": 7901,
+   "line": "Trip once, and it ends sooner.",
+   "note": "ch9"
+  },
+  {
+   "id": "S115",
+   "size": "close",
+   "key": 35,
+   "len": 57,
+   "first": 7971,
+   "line": "The deer never even sprinted.",
+   "note": "ch9"
+  },
+  {
+   "id": "S116",
+   "size": "insert",
+   "key": 48,
+   "len": 77,
+   "first": 8028,
+   "line": "At sixty, it catches you faster.",
+   "note": "ch9"
+  },
+  {
+   "id": "S117",
+   "size": "medium",
+   "key": 52,
+   "len": 84,
+   "first": 8105,
+   "line": "It chose fifty. It was being kind.",
+   "note": "ch9"
+  },
+  {
+   "id": "S118",
+   "size": "wide",
+   "key": 40,
+   "len": 64,
+   "first": 8189,
+   "line": "Your only real hope is a door.",
+   "note": "ch9"
+  },
+  {
+   "id": "S119",
+   "size": "close",
+   "key": 40,
+   "len": 65,
+   "first": 8253,
+   "line": "Something solid, with a lock.",
+   "note": "ch9"
+  },
+  {
+   "id": "S120",
+   "size": "medium",
+   "key": 78,
+   "len": 126,
+   "first": 8318,
+   "line": "Or a car. Or a building. Fast.",
+   "note": "ch9"
+  },
+  {
+   "id": "S121",
+   "size": "medium",
+   "key": 33,
+   "len": 53,
+   "first": 8444,
+   "line": "Here is the strange twist.",
+   "note": "ch10"
+  },
+  {
+   "id": "S122",
+   "size": "close",
+   "key": 40,
+   "len": 65,
+   "first": 8497,
+   "line": "Real deer already could do this.",
+   "note": "ch10"
+  },
+  {
+   "id": "S123",
+   "size": "wide",
+   "key": 35,
+   "len": 56,
+   "first": 8562,
+   "line": "The speed was always there.",
+   "note": "ch10"
+  },
+  {
+   "id": "S124",
+   "size": "medium",
+   "key": 37,
+   "len": 59,
+   "first": 8618,
+   "line": "The senses were always there.",
+   "note": "ch10"
+  },
+  {
+   "id": "S125",
+   "size": "close",
+   "key": 38,
+   "len": 61,
+   "first": 8677,
+   "line": "Only the intention was missing.",
+   "note": "ch10"
+  },
+  {
+   "id": "S126",
+   "size": "insert",
+   "key": 48,
+   "len": 78,
+   "first": 8738,
+   "line": "Evolution built a perfect escape machine.",
+   "note": "ch10"
+  },
+  {
+   "id": "S127",
+   "size": "medium",
+   "key": 43,
+   "len": 69,
+   "first": 8816,
+   "line": "Turn it around, and it hunts.",
+   "note": "ch10"
+  },
+  {
+   "id": "S128",
+   "size": "wide",
+   "key": 48,
+   "len": 78,
+   "first": 8885,
+   "line": "That is why prey animals look nervous.",
+   "note": "ch10"
+  },
+  {
+   "id": "S129",
+   "size": "close",
+   "key": 35,
+   "len": 57,
+   "first": 8963,
+   "line": "They know what their bodies can do.",
+   "note": "ch10"
+  },
+  {
+   "id": "S130",
+   "size": "medium",
+   "key": 51,
+   "len": 82,
+   "first": 9020,
+   "line": "You are safe only because deer choose flight.",
+   "note": "ch10"
+  },
+  {
+   "id": "S131",
+   "size": "medium",
+   "key": 40,
+   "len": 64,
+   "first": 9102,
+   "line": "One small change in the wiring.",
+   "note": "ch10"
+  },
+  {
+   "id": "S132",
+   "size": "close",
+   "key": 55,
+   "len": 89,
+   "first": 9166,
+   "line": "And the meadow becomes a countdown.",
+   "note": "ch10"
+  },
+  {
+   "id": "S133",
+   "size": "wide",
+   "key": 48,
+   "len": 77,
+   "first": 9255,
+   "line": "So, the verdict, one more time.",
+   "note": "ch11"
+  },
+  {
+   "id": "S134",
+   "size": "medium",
+   "key": 37,
+   "len": 59,
+   "first": 9332,
+   "line": "Sixty seconds head start.",
+   "note": "ch11"
+  },
+  {
+   "id": "S135",
+   "size": "close",
+   "key": 38,
+   "len": 61,
+   "first": 9391,
+   "line": "Forty seconds of being hunted.",
+   "note": "ch11"
+  },
+  {
+   "id": "S136",
+   "size": "insert",
+   "key": 51,
+   "len": 82,
+   "first": 9452,
+   "line": "One hundred seconds, whistle to catch.",
+   "note": "ch11"
+  },
+  {
+   "id": "S137",
+   "size": "medium",
+   "key": 30,
+   "len": 48,
+   "first": 9534,
+   "line": "Unless you find a door.",
+   "note": "ch11"
+  },
+  {
+   "id": "S138",
+   "size": "wide",
+   "key": 38,
+   "len": 62,
+   "first": 9582,
+   "line": "Tell me in the comments, honestly.",
+   "note": "ch11"
+  },
+  {
+   "id": "S139",
+   "size": "close",
+   "key": 30,
+   "len": 48,
+   "first": 9644,
+   "line": "Where would you run first?",
+   "note": "ch11"
+  },
+  {
+   "id": "S140",
+   "size": "medium",
+   "key": 57,
+   "len": 92,
+   "first": 9692,
+   "line": "Fence, river, tree, or building?",
+   "note": "ch11"
+  },
+  {
+   "id": "S141",
+   "size": "medium",
+   "key": 51,
+   "len": 82,
+   "first": 9784,
+   "line": "Choose carefully. The deer is listening.",
+   "note": "ch11"
+  },
+  {
+   "id": "S142",
+   "size": "close",
+   "key": 44,
+   "len": 71,
+   "first": 9866,
+   "line": "Tomorrow, something even stranger.",
+   "note": "ch11"
+  },
+  {
+   "id": "S143",
+   "size": "wide",
+   "key": 30,
+   "len": 49,
+   "first": 9937,
+   "line": "You travel to the future.",
+   "note": "ch11"
+  },
+  {
+   "id": "S144",
+   "size": "medium",
+   "key": 53,
+   "len": 86,
+   "first": 9986,
+   "line": "And lose years of your life.",
+   "note": "ch11"
+  }
+ ],
+ "fx": [],
+ "audio": {
+  "voice": "hunt100/voice.wav",
+  "sfx": "hunt100/sfx.wav",
+  "music": "hunt100/music.wav",
+  "voiceVol": 1,
+  "sfxVol": 1,
+  "musicVol": 1
+ }
+}
