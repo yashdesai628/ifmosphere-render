@@ -1,0 +1,2475 @@
+{
+ "slug": "future22",
+ "title": "WHAT IF YOU LEFT EARTH FOR ONE YEAR?",
+ "fps": 30,
+ "total": 10115,
+ "segments": [
+  {
+   "shot": "S1",
+   "a": 0,
+   "b": 57,
+   "t0": 0,
+   "t1": 57,
+   "line": "You left Earth for one year."
+  },
+  {
+   "shot": "S2",
+   "a": 57,
+   "b": 123,
+   "t0": 0,
+   "t1": 66,
+   "line": "One year. That was the deal."
+  },
+  {
+   "shot": "S3",
+   "a": 123,
+   "b": 217,
+   "t0": 0,
+   "t1": 94,
+   "line": "Your ship. Your clock. Your twin."
+  },
+  {
+   "shot": "S4",
+   "a": 217,
+   "b": 278,
+   "t0": 0,
+   "t1": 61,
+   "line": "You wave goodbye at the launch pad."
+  },
+  {
+   "shot": "S5",
+   "a": 278,
+   "b": 342,
+   "t0": 0,
+   "t1": 64,
+   "line": "Everyone promises to wait for you."
+  },
+  {
+   "shot": "S6",
+   "a": 342,
+   "b": 419,
+   "t0": 0,
+   "t1": 77,
+   "line": "Your dog does not understand promises."
+  },
+  {
+   "shot": "S7",
+   "a": 419,
+   "b": 496,
+   "t0": 0,
+   "t1": 77,
+   "line": "The engines light. Earth shrinks."
+  },
+  {
+   "shot": "S8",
+   "a": 496,
+   "b": 541,
+   "t0": 0,
+   "t1": 45,
+   "line": "And your year begins."
+  },
+  {
+   "shot": "S9",
+   "a": 541,
+   "b": 607,
+   "t0": 0,
+   "t1": 66,
+   "line": "But here is the catch nobody priced."
+  },
+  {
+   "shot": "S10",
+   "a": 607,
+   "b": 661,
+   "t0": 0,
+   "t1": 54,
+   "line": "Your year is not Earth's year."
+  },
+  {
+   "shot": "S11",
+   "a": 661,
+   "b": 740,
+   "t0": 0,
+   "t1": 79,
+   "line": "Not even close. Not anymore."
+  },
+  {
+   "shot": "S12",
+   "a": 740,
+   "b": 831,
+   "t0": 0,
+   "t1": 91,
+   "line": "So how many years did you lose?"
+  },
+  {
+   "shot": "S13",
+   "a": 831,
+   "b": 893,
+   "t0": 0,
+   "t1": 62,
+   "line": "First, the trip itself."
+  },
+  {
+   "shot": "S14",
+   "a": 893,
+   "b": 979,
+   "t0": 0,
+   "t1": 86,
+   "line": "Six months out. Six months back."
+  },
+  {
+   "shot": "S15",
+   "a": 979,
+   "b": 1025,
+   "t0": 0,
+   "t1": 46,
+   "line": "That is your whole plan."
+  },
+  {
+   "shot": "S16",
+   "a": 1025,
+   "b": 1128,
+   "t0": 0,
+   "t1": 103,
+   "line": "You sleep. You eat. You exercise."
+  },
+  {
+   "shot": "S17",
+   "a": 1128,
+   "b": 1189,
+   "t0": 0,
+   "t1": 61,
+   "line": "Birthdays happen without cake."
+  },
+  {
+   "shot": "S18",
+   "a": 1189,
+   "b": 1246,
+   "t0": 0,
+   "t1": 57,
+   "line": "Your watch ticks like always."
+  },
+  {
+   "shot": "S19",
+   "a": 1246,
+   "b": 1303,
+   "t0": 0,
+   "t1": 57,
+   "line": "Your heart beats like always."
+  },
+  {
+   "shot": "S20",
+   "a": 1303,
+   "b": 1403,
+   "t0": 0,
+   "t1": 100,
+   "line": "Nothing feels slow. Nothing feels strange."
+  },
+  {
+   "shot": "S21",
+   "a": 1403,
+   "b": 1453,
+   "t0": 0,
+   "t1": 50,
+   "line": "That is the first trap."
+  },
+  {
+   "shot": "S22",
+   "a": 1453,
+   "b": 1505,
+   "t0": 0,
+   "t1": 52,
+   "line": "Time never warns you aboard."
+  },
+  {
+   "shot": "S23",
+   "a": 1505,
+   "b": 1560,
+   "t0": 0,
+   "t1": 55,
+   "line": "It only sends the bill later."
+  },
+  {
+   "shot": "S24",
+   "a": 1560,
+   "b": 1642,
+   "t0": 0,
+   "t1": 82,
+   "line": "And the bill is enormous."
+  },
+  {
+   "shot": "S25",
+   "a": 1642,
+   "b": 1719,
+   "t0": 0,
+   "t1": 77,
+   "line": "Now, the speed. Hold on."
+  },
+  {
+   "shot": "S26",
+   "a": 1719,
+   "b": 1784,
+   "t0": 0,
+   "t1": 65,
+   "line": "Ninety nine point nine percent."
+  },
+  {
+   "shot": "S27",
+   "a": 1784,
+   "b": 1841,
+   "t0": 0,
+   "t1": 57,
+   "line": "Of the speed of light itself."
+  },
+  {
+   "shot": "S28",
+   "a": 1841,
+   "b": 1910,
+   "t0": 0,
+   "t1": 69,
+   "line": "Light crosses space in a blink."
+  },
+  {
+   "shot": "S29",
+   "a": 1910,
+   "b": 1961,
+   "t0": 0,
+   "t1": 51,
+   "line": "You are almost keeping up."
+  },
+  {
+   "shot": "S30",
+   "a": 1961,
+   "b": 2031,
+   "t0": 0,
+   "t1": 70,
+   "line": "Almost is doing heavy lifting here."
+  },
+  {
+   "shot": "S31",
+   "a": 2031,
+   "b": 2110,
+   "t0": 0,
+   "t1": 79,
+   "line": "At ninety percent, time bends a little."
+  },
+  {
+   "shot": "S32",
+   "a": 2110,
+   "b": 2178,
+   "t0": 0,
+   "t1": 68,
+   "line": "At ninety nine, it bends hard."
+  },
+  {
+   "shot": "S33",
+   "a": 2178,
+   "b": 2262,
+   "t0": 0,
+   "t1": 84,
+   "line": "At ninety nine point nine, it breaks."
+  },
+  {
+   "shot": "S34",
+   "a": 2262,
+   "b": 2334,
+   "t0": 0,
+   "t1": 72,
+   "line": "Every extra decimal costs years."
+  },
+  {
+   "shot": "S35",
+   "a": 2334,
+   "b": 2409,
+   "t0": 0,
+   "t1": 75,
+   "line": "Speed is not free. Ever."
+  },
+  {
+   "shot": "S36",
+   "a": 2409,
+   "b": 2499,
+   "t0": 0,
+   "t1": 90,
+   "line": "You pay in other people's time."
+  },
+  {
+   "shot": "S37",
+   "a": 2499,
+   "b": 2556,
+   "t0": 0,
+   "t1": 57,
+   "line": "This is not science fiction."
+  },
+  {
+   "shot": "S38",
+   "a": 2556,
+   "b": 2629,
+   "t0": 0,
+   "t1": 73,
+   "line": "Your phone already believes Einstein."
+  },
+  {
+   "shot": "S39",
+   "a": 2629,
+   "b": 2708,
+   "t0": 0,
+   "t1": 79,
+   "line": "Satellite clocks drift every single day."
+  },
+  {
+   "shot": "S40",
+   "a": 2708,
+   "b": 2791,
+   "t0": 0,
+   "t1": 83,
+   "line": "Speed steals about seven microseconds."
+  },
+  {
+   "shot": "S41",
+   "a": 2791,
+   "b": 2859,
+   "t0": 0,
+   "t1": 68,
+   "line": "Height gives back about forty five."
+  },
+  {
+   "shot": "S42",
+   "a": 2859,
+   "b": 2938,
+   "t0": 0,
+   "t1": 79,
+   "line": "Net gain, roughly thirty eight daily."
+  },
+  {
+   "shot": "S43",
+   "a": 2938,
+   "b": 3007,
+   "t0": 0,
+   "t1": 69,
+   "line": "Engineers correct it before launch."
+  },
+  {
+   "shot": "S44",
+   "a": 3007,
+   "b": 3084,
+   "t0": 0,
+   "t1": 77,
+   "line": "Otherwise maps would wander kilometres."
+  },
+  {
+   "shot": "S45",
+   "a": 3084,
+   "b": 3156,
+   "t0": 0,
+   "t1": 72,
+   "line": "An astronaut tested it with his twin."
+  },
+  {
+   "shot": "S46",
+   "a": 3156,
+   "b": 3219,
+   "t0": 0,
+   "t1": 63,
+   "line": "Three hundred forty days in orbit."
+  },
+  {
+   "shot": "S47",
+   "a": 3219,
+   "b": 3296,
+   "t0": 0,
+   "t1": 77,
+   "line": "He came home five milliseconds younger."
+  },
+  {
+   "shot": "S48",
+   "a": 3296,
+   "b": 3370,
+   "t0": 0,
+   "t1": 74,
+   "line": "Tiny. Real. Measured. Yours is bigger."
+  },
+  {
+   "shot": "S48",
+   "a": 3370,
+   "b": 3445,
+   "t0": 74,
+   "t1": 149,
+   "line": "Tiny. Real. Measured. Yours is bigger."
+  },
+  {
+   "shot": "S49",
+   "a": 3445,
+   "b": 3488,
+   "t0": 0,
+   "t1": 43,
+   "line": "Back aboard your ship."
+  },
+  {
+   "shot": "S50",
+   "a": 3488,
+   "b": 3550,
+   "t0": 0,
+   "t1": 62,
+   "line": "Your coffee still cools normally."
+  },
+  {
+   "shot": "S51",
+   "a": 3550,
+   "b": 3611,
+   "t0": 0,
+   "t1": 61,
+   "line": "Your hair grows at normal speed."
+  },
+  {
+   "shot": "S52",
+   "a": 3611,
+   "b": 3666,
+   "t0": 0,
+   "t1": 55,
+   "line": "One year of you, exactly."
+  },
+  {
+   "shot": "S53",
+   "a": 3666,
+   "b": 3750,
+   "t0": 0,
+   "t1": 84,
+   "line": "No slow motion. No frozen sleep."
+  },
+  {
+   "shot": "S54",
+   "a": 3750,
+   "b": 3825,
+   "t0": 0,
+   "t1": 75,
+   "line": "Physics is sneakier than films."
+  },
+  {
+   "shot": "S55",
+   "a": 3825,
+   "b": 3882,
+   "t0": 0,
+   "t1": 57,
+   "line": "You do not feel time stretch."
+  },
+  {
+   "shot": "S56",
+   "a": 3882,
+   "b": 3951,
+   "t0": 0,
+   "t1": 69,
+   "line": "Because locally, nothing stretched."
+  },
+  {
+   "shot": "S57",
+   "a": 3951,
+   "b": 4011,
+   "t0": 0,
+   "t1": 60,
+   "line": "Every clock aboard agrees with you."
+  },
+  {
+   "shot": "S58",
+   "a": 4011,
+   "b": 4062,
+   "t0": 0,
+   "t1": 51,
+   "line": "Every mirror agrees with you."
+  },
+  {
+   "shot": "S59",
+   "a": 4062,
+   "b": 4105,
+   "t0": 0,
+   "t1": 43,
+   "line": "You look one year older."
+  },
+  {
+   "shot": "S60",
+   "a": 4105,
+   "b": 4216,
+   "t0": 0,
+   "t1": 111,
+   "line": "Remember that face. It matters."
+  },
+  {
+   "shot": "S61",
+   "a": 4216,
+   "b": 4254,
+   "t0": 0,
+   "t1": 38,
+   "line": "Now look at Earth."
+  },
+  {
+   "shot": "S62",
+   "a": 4254,
+   "b": 4317,
+   "t0": 0,
+   "t1": 63,
+   "line": "Your twin kept living normally too."
+  },
+  {
+   "shot": "S63",
+   "a": 4317,
+   "b": 4432,
+   "t0": 0,
+   "t1": 115,
+   "line": "Jobs changed. Houses changed. People changed."
+  },
+  {
+   "shot": "S64",
+   "a": 4432,
+   "b": 4495,
+   "t0": 0,
+   "t1": 63,
+   "line": "Your dog grew grey around the muzzle."
+  },
+  {
+   "shot": "S65",
+   "a": 4495,
+   "b": 4562,
+   "t0": 0,
+   "t1": 67,
+   "line": "Messages chased your ship for years."
+  },
+  {
+   "shot": "S66",
+   "a": 4562,
+   "b": 4623,
+   "t0": 0,
+   "t1": 61,
+   "line": "Light itself could barely catch you."
+  },
+  {
+   "shot": "S67",
+   "a": 4623,
+   "b": 4689,
+   "t0": 0,
+   "t1": 66,
+   "line": "News arrived old and out of order."
+  },
+  {
+   "shot": "S68",
+   "a": 4689,
+   "b": 4768,
+   "t0": 0,
+   "t1": 79,
+   "line": "Weddings you missed. Funerals you missed."
+  },
+  {
+   "shot": "S69",
+   "a": 4768,
+   "b": 4832,
+   "t0": 0,
+   "t1": 64,
+   "line": "Nobody paused life for your trip."
+  },
+  {
+   "shot": "S70",
+   "a": 4832,
+   "b": 4888,
+   "t0": 0,
+   "t1": 56,
+   "line": "Why would they? You left."
+  },
+  {
+   "shot": "S71",
+   "a": 4888,
+   "b": 4946,
+   "t0": 0,
+   "t1": 58,
+   "line": "Earth's clock never slowed down."
+  },
+  {
+   "shot": "S72",
+   "a": 4946,
+   "b": 5034,
+   "t0": 0,
+   "t1": 88,
+   "line": "It just kept counting without you."
+  },
+  {
+   "shot": "S73",
+   "a": 5034,
+   "b": 5108,
+   "t0": 0,
+   "t1": 74,
+   "line": "Wait. Here comes the paradox."
+  },
+  {
+   "shot": "S74",
+   "a": 5108,
+   "b": 5180,
+   "t0": 0,
+   "t1": 72,
+   "line": "From your ship, Earth moved fast."
+  },
+  {
+   "shot": "S75",
+   "a": 5180,
+   "b": 5239,
+   "t0": 0,
+   "t1": 59,
+   "line": "So should Earth's clock run slow?"
+  },
+  {
+   "shot": "S76",
+   "a": 5239,
+   "b": 5294,
+   "t0": 0,
+   "t1": 55,
+   "line": "Should your twin come back younger?"
+  },
+  {
+   "shot": "S77",
+   "a": 5294,
+   "b": 5361,
+   "t0": 0,
+   "t1": 67,
+   "line": "No. And the reason is you."
+  },
+  {
+   "shot": "S78",
+   "a": 5361,
+   "b": 5420,
+   "t0": 0,
+   "t1": 59,
+   "line": "You are the one who turned around."
+  },
+  {
+   "shot": "S79",
+   "a": 5420,
+   "b": 5474,
+   "t0": 0,
+   "t1": 54,
+   "line": "You felt the engines fire."
+  },
+  {
+   "shot": "S80",
+   "a": 5474,
+   "b": 5531,
+   "t0": 0,
+   "t1": 57,
+   "line": "Your twin felt nothing at all."
+  },
+  {
+   "shot": "S81",
+   "a": 5531,
+   "b": 5613,
+   "t0": 0,
+   "t1": 82,
+   "line": "Two journeys. Only one is straight."
+  },
+  {
+   "shot": "S82",
+   "a": 5613,
+   "b": 5681,
+   "t0": 0,
+   "t1": 68,
+   "line": "The straight path keeps the most time."
+  },
+  {
+   "shot": "S83",
+   "a": 5681,
+   "b": 5739,
+   "t0": 0,
+   "t1": 58,
+   "line": "The bent path keeps less."
+  },
+  {
+   "shot": "S84",
+   "a": 5739,
+   "b": 5831,
+   "t0": 0,
+   "t1": 92,
+   "line": "That is you. Less time."
+  },
+  {
+   "shot": "S85",
+   "a": 5831,
+   "b": 5888,
+   "t0": 0,
+   "t1": 57,
+   "line": "So let us count it properly."
+  },
+  {
+   "shot": "S86",
+   "a": 5888,
+   "b": 5957,
+   "t0": 0,
+   "t1": 69,
+   "line": "Physicists call the factor gamma."
+  },
+  {
+   "shot": "S87",
+   "a": 5957,
+   "b": 6043,
+   "t0": 0,
+   "t1": 86,
+   "line": "At ninety nine percent, gamma is seven."
+  },
+  {
+   "shot": "S88",
+   "a": 6043,
+   "b": 6115,
+   "t0": 0,
+   "t1": 72,
+   "line": "One year aboard, seven on Earth."
+  },
+  {
+   "shot": "S89",
+   "a": 6115,
+   "b": 6169,
+   "t0": 0,
+   "t1": 54,
+   "line": "Already a brutal trade."
+  },
+  {
+   "shot": "S90",
+   "a": 6169,
+   "b": 6236,
+   "t0": 0,
+   "t1": 67,
+   "line": "But you pushed one decimal further."
+  },
+  {
+   "shot": "S91",
+   "a": 6236,
+   "b": 6300,
+   "t0": 0,
+   "t1": 64,
+   "line": "Ninety nine point nine percent."
+  },
+  {
+   "shot": "S92",
+   "a": 6300,
+   "b": 6362,
+   "t0": 0,
+   "t1": 62,
+   "line": "Gamma jumps past twenty two."
+  },
+  {
+   "shot": "S93",
+   "a": 6362,
+   "b": 6465,
+   "t0": 0,
+   "t1": 103,
+   "line": "Not double. Not triple. Explosive."
+  },
+  {
+   "shot": "S94",
+   "a": 6465,
+   "b": 6540,
+   "t0": 0,
+   "t1": 75,
+   "line": "The last decimal is the expensive one."
+  },
+  {
+   "shot": "S95",
+   "a": 6540,
+   "b": 6598,
+   "t0": 0,
+   "t1": 58,
+   "line": "Your one year gets multiplied."
+  },
+  {
+   "shot": "S96",
+   "a": 6598,
+   "b": 6696,
+   "t0": 0,
+   "t1": 98,
+   "line": "By about twenty two point four."
+  },
+  {
+   "shot": "S97",
+   "a": 6696,
+   "b": 6767,
+   "t0": 0,
+   "t1": 71,
+   "line": "Twenty two years. On Earth."
+  },
+  {
+   "shot": "S98",
+   "a": 6767,
+   "b": 6820,
+   "t0": 0,
+   "t1": 53,
+   "line": "That is how long you were gone."
+  },
+  {
+   "shot": "S99",
+   "a": 6820,
+   "b": 6894,
+   "t0": 0,
+   "t1": 74,
+   "line": "One year for you. Twenty two for them."
+  },
+  {
+   "shot": "S100",
+   "a": 6894,
+   "b": 6961,
+   "t0": 0,
+   "t1": 67,
+   "line": "You lost about twenty one years."
+  },
+  {
+   "shot": "S101",
+   "a": 6961,
+   "b": 7057,
+   "t0": 0,
+   "t1": 96,
+   "line": "Not stolen. Not paused. Lived."
+  },
+  {
+   "shot": "S102",
+   "a": 7057,
+   "b": 7103,
+   "t0": 0,
+   "t1": 46,
+   "line": "By everyone except you."
+  },
+  {
+   "shot": "S103",
+   "a": 7103,
+   "b": 7160,
+   "t0": 0,
+   "t1": 57,
+   "line": "You step off the ship smiling."
+  },
+  {
+   "shot": "S104",
+   "a": 7160,
+   "b": 7229,
+   "t0": 0,
+   "t1": 69,
+   "line": "Your twin steps forward, older."
+  },
+  {
+   "shot": "S105",
+   "a": 7229,
+   "b": 7314,
+   "t0": 0,
+   "t1": 85,
+   "line": "Same birthday. Different faces now."
+  },
+  {
+   "shot": "S106",
+   "a": 7314,
+   "b": 7366,
+   "t0": 0,
+   "t1": 52,
+   "line": "Your dog is long gone."
+  },
+  {
+   "shot": "S107",
+   "a": 7366,
+   "b": 7430,
+   "t0": 0,
+   "t1": 64,
+   "line": "Your home belongs to strangers."
+  },
+  {
+   "shot": "S108",
+   "a": 7430,
+   "b": 7539,
+   "t0": 0,
+   "t1": 109,
+   "line": "Welcome to the future. It cost you."
+  },
+  {
+   "shot": "S109",
+   "a": 7539,
+   "b": 7602,
+   "t0": 0,
+   "t1": 63,
+   "line": "Count what twenty one years holds."
+  },
+  {
+   "shot": "S110",
+   "a": 7602,
+   "b": 7660,
+   "t0": 0,
+   "t1": 58,
+   "line": "A child becomes an adult."
+  },
+  {
+   "shot": "S111",
+   "a": 7660,
+   "b": 7717,
+   "t0": 0,
+   "t1": 57,
+   "line": "A parent becomes a memory."
+  },
+  {
+   "shot": "S112",
+   "a": 7717,
+   "b": 7778,
+   "t0": 0,
+   "t1": 61,
+   "line": "A career rises and ends."
+  },
+  {
+   "shot": "S113",
+   "a": 7778,
+   "b": 7865,
+   "t0": 0,
+   "t1": 87,
+   "line": "Songs you never heard. Slang you miss."
+  },
+  {
+   "shot": "S114",
+   "a": 7865,
+   "b": 7977,
+   "t0": 0,
+   "t1": 112,
+   "line": "Money moved. Prices moved. Borders moved."
+  },
+  {
+   "shot": "S115",
+   "a": 7977,
+   "b": 8061,
+   "t0": 0,
+   "t1": 84,
+   "line": "You are younger. Congratulations?"
+  },
+  {
+   "shot": "S116",
+   "a": 8061,
+   "b": 8139,
+   "t0": 0,
+   "t1": 78,
+   "line": "Younger, and completely out of date."
+  },
+  {
+   "shot": "S117",
+   "a": 8139,
+   "b": 8193,
+   "t0": 0,
+   "t1": 54,
+   "line": "That is the real head fake."
+  },
+  {
+   "shot": "S118",
+   "a": 8193,
+   "b": 8260,
+   "t0": 0,
+   "t1": 67,
+   "line": "Time travel into the future works."
+  },
+  {
+   "shot": "S119",
+   "a": 8260,
+   "b": 8322,
+   "t0": 0,
+   "t1": 62,
+   "line": "It just charges full price."
+  },
+  {
+   "shot": "S120",
+   "a": 8322,
+   "b": 8418,
+   "t0": 0,
+   "t1": 96,
+   "line": "And nobody offers refunds."
+  },
+  {
+   "shot": "S121",
+   "a": 8418,
+   "b": 8465,
+   "t0": 0,
+   "t1": 47,
+   "line": "Could you simply go back?"
+  },
+  {
+   "shot": "S122",
+   "a": 8465,
+   "b": 8534,
+   "t0": 0,
+   "t1": 69,
+   "line": "Fly fast again, the other way?"
+  },
+  {
+   "shot": "S123",
+   "a": 8534,
+   "b": 8612,
+   "t0": 0,
+   "t1": 78,
+   "line": "No. That only adds more years."
+  },
+  {
+   "shot": "S124",
+   "a": 8612,
+   "b": 8677,
+   "t0": 0,
+   "t1": 65,
+   "line": "Every fast trip points forward."
+  },
+  {
+   "shot": "S125",
+   "a": 8677,
+   "b": 8760,
+   "t0": 0,
+   "t1": 83,
+   "line": "The past stays locked. Always."
+  },
+  {
+   "shot": "S126",
+   "a": 8760,
+   "b": 8858,
+   "t0": 0,
+   "t1": 98,
+   "line": "And building your ship? Impossible, currently."
+  },
+  {
+   "shot": "S127",
+   "a": 8858,
+   "b": 8932,
+   "t0": 0,
+   "t1": 74,
+   "line": "Each kilogram needs absurd energy."
+  },
+  {
+   "shot": "S128",
+   "a": 8932,
+   "b": 9006,
+   "t0": 0,
+   "t1": 74,
+   "line": "Hundreds of megatons, per kilogram."
+  },
+  {
+   "shot": "S129",
+   "a": 9006,
+   "b": 9067,
+   "t0": 0,
+   "t1": 61,
+   "line": "Dust grains hit like artillery."
+  },
+  {
+   "shot": "S130",
+   "a": 9067,
+   "b": 9130,
+   "t0": 0,
+   "t1": 63,
+   "line": "Space itself fights the trip."
+  },
+  {
+   "shot": "S131",
+   "a": 9130,
+   "b": 9183,
+   "t0": 0,
+   "t1": 53,
+   "line": "So the physics is real."
+  },
+  {
+   "shot": "S132",
+   "a": 9183,
+   "b": 9278,
+   "t0": 0,
+   "t1": 95,
+   "line": "The ticket is not. Yet."
+  },
+  {
+   "shot": "S133",
+   "a": 9278,
+   "b": 9355,
+   "t0": 0,
+   "t1": 77,
+   "line": "So, the verdict, one more time."
+  },
+  {
+   "shot": "S134",
+   "a": 9355,
+   "b": 9403,
+   "t0": 0,
+   "t1": 48,
+   "line": "One year aboard your ship."
+  },
+  {
+   "shot": "S135",
+   "a": 9403,
+   "b": 9467,
+   "t0": 0,
+   "t1": 64,
+   "line": "About twenty two years on Earth."
+  },
+  {
+   "shot": "S136",
+   "a": 9467,
+   "b": 9540,
+   "t0": 0,
+   "t1": 73,
+   "line": "About twenty one years, lost."
+  },
+  {
+   "shot": "S137",
+   "a": 9540,
+   "b": 9627,
+   "t0": 0,
+   "t1": 87,
+   "line": "Younger than your twin. Older than your life."
+  },
+  {
+   "shot": "S138",
+   "a": 9627,
+   "b": 9688,
+   "t0": 0,
+   "t1": 61,
+   "line": "Tell me in the comments, honestly."
+  },
+  {
+   "shot": "S139",
+   "a": 9688,
+   "b": 9739,
+   "t0": 0,
+   "t1": 51,
+   "line": "Would you still take that trip?"
+  },
+  {
+   "shot": "S140",
+   "a": 9739,
+   "b": 9812,
+   "t0": 0,
+   "t1": 73,
+   "line": "One year away. Twenty two gone."
+  },
+  {
+   "shot": "S141",
+   "a": 9812,
+   "b": 9892,
+   "t0": 0,
+   "t1": 80,
+   "line": "Choose carefully. No refunds."
+  },
+  {
+   "shot": "S142",
+   "a": 9892,
+   "b": 9962,
+   "t0": 0,
+   "t1": 70,
+   "line": "Tomorrow, something even stranger."
+  },
+  {
+   "shot": "S143",
+   "a": 9962,
+   "b": 10027,
+   "t0": 0,
+   "t1": 65,
+   "line": "Your game boundary becomes real."
+  },
+  {
+   "shot": "S144",
+   "a": 10027,
+   "b": 10115,
+   "t0": 0,
+   "t1": 88,
+   "line": "A wall you cannot cross."
+  }
+ ],
+ "shots": [
+  {
+   "id": "S1",
+   "size": "medium",
+   "key": 35,
+   "len": 57,
+   "first": 0,
+   "line": "You left Earth for one year.",
+   "note": "ch0"
+  },
+  {
+   "id": "S2",
+   "size": "close",
+   "key": 41,
+   "len": 66,
+   "first": 57,
+   "line": "One year. That was the deal.",
+   "note": "ch0"
+  },
+  {
+   "id": "S3",
+   "size": "wide",
+   "key": 58,
+   "len": 94,
+   "first": 123,
+   "line": "Your ship. Your clock. Your twin.",
+   "note": "ch0"
+  },
+  {
+   "id": "S4",
+   "size": "medium",
+   "key": 38,
+   "len": 61,
+   "first": 217,
+   "line": "You wave goodbye at the launch pad.",
+   "note": "ch0"
+  },
+  {
+   "id": "S5",
+   "size": "close",
+   "key": 40,
+   "len": 64,
+   "first": 278,
+   "line": "Everyone promises to wait for you.",
+   "note": "ch0"
+  },
+  {
+   "id": "S6",
+   "size": "insert",
+   "key": 48,
+   "len": 77,
+   "first": 342,
+   "line": "Your dog does not understand promises.",
+   "note": "ch0"
+  },
+  {
+   "id": "S7",
+   "size": "medium",
+   "key": 48,
+   "len": 77,
+   "first": 419,
+   "line": "The engines light. Earth shrinks.",
+   "note": "ch0"
+  },
+  {
+   "id": "S8",
+   "size": "wide",
+   "key": 28,
+   "len": 45,
+   "first": 496,
+   "line": "And your year begins.",
+   "note": "ch0"
+  },
+  {
+   "id": "S9",
+   "size": "close",
+   "key": 41,
+   "len": 66,
+   "first": 541,
+   "line": "But here is the catch nobody priced.",
+   "note": "ch0"
+  },
+  {
+   "id": "S10",
+   "size": "medium",
+   "key": 33,
+   "len": 54,
+   "first": 607,
+   "line": "Your year is not Earth's year.",
+   "note": "ch0"
+  },
+  {
+   "id": "S11",
+   "size": "medium",
+   "key": 49,
+   "len": 79,
+   "first": 661,
+   "line": "Not even close. Not anymore.",
+   "note": "ch0"
+  },
+  {
+   "id": "S12",
+   "size": "close",
+   "key": 56,
+   "len": 91,
+   "first": 740,
+   "line": "So how many years did you lose?",
+   "note": "ch0"
+  },
+  {
+   "id": "S13",
+   "size": "wide",
+   "key": 38,
+   "len": 62,
+   "first": 831,
+   "line": "First, the trip itself.",
+   "note": "ch1"
+  },
+  {
+   "id": "S14",
+   "size": "medium",
+   "key": 53,
+   "len": 86,
+   "first": 893,
+   "line": "Six months out. Six months back.",
+   "note": "ch1"
+  },
+  {
+   "id": "S15",
+   "size": "close",
+   "key": 29,
+   "len": 46,
+   "first": 979,
+   "line": "That is your whole plan.",
+   "note": "ch1"
+  },
+  {
+   "id": "S16",
+   "size": "insert",
+   "key": 64,
+   "len": 103,
+   "first": 1025,
+   "line": "You sleep. You eat. You exercise.",
+   "note": "ch1"
+  },
+  {
+   "id": "S17",
+   "size": "medium",
+   "key": 38,
+   "len": 61,
+   "first": 1128,
+   "line": "Birthdays happen without cake.",
+   "note": "ch1"
+  },
+  {
+   "id": "S18",
+   "size": "wide",
+   "key": 35,
+   "len": 57,
+   "first": 1189,
+   "line": "Your watch ticks like always.",
+   "note": "ch1"
+  },
+  {
+   "id": "S19",
+   "size": "close",
+   "key": 35,
+   "len": 57,
+   "first": 1246,
+   "line": "Your heart beats like always.",
+   "note": "ch1"
+  },
+  {
+   "id": "S20",
+   "size": "medium",
+   "key": 62,
+   "len": 100,
+   "first": 1303,
+   "line": "Nothing feels slow. Nothing feels strange.",
+   "note": "ch1"
+  },
+  {
+   "id": "S21",
+   "size": "medium",
+   "key": 31,
+   "len": 50,
+   "first": 1403,
+   "line": "That is the first trap.",
+   "note": "ch1"
+  },
+  {
+   "id": "S22",
+   "size": "close",
+   "key": 32,
+   "len": 52,
+   "first": 1453,
+   "line": "Time never warns you aboard.",
+   "note": "ch1"
+  },
+  {
+   "id": "S23",
+   "size": "wide",
+   "key": 34,
+   "len": 55,
+   "first": 1505,
+   "line": "It only sends the bill later.",
+   "note": "ch1"
+  },
+  {
+   "id": "S24",
+   "size": "medium",
+   "key": 51,
+   "len": 82,
+   "first": 1560,
+   "line": "And the bill is enormous.",
+   "note": "ch1"
+  },
+  {
+   "id": "S25",
+   "size": "close",
+   "key": 48,
+   "len": 77,
+   "first": 1642,
+   "line": "Now, the speed. Hold on.",
+   "note": "ch2"
+  },
+  {
+   "id": "S26",
+   "size": "insert",
+   "key": 40,
+   "len": 65,
+   "first": 1719,
+   "line": "Ninety nine point nine percent.",
+   "note": "ch2"
+  },
+  {
+   "id": "S27",
+   "size": "medium",
+   "key": 35,
+   "len": 57,
+   "first": 1784,
+   "line": "Of the speed of light itself.",
+   "note": "ch2"
+  },
+  {
+   "id": "S28",
+   "size": "wide",
+   "key": 43,
+   "len": 69,
+   "first": 1841,
+   "line": "Light crosses space in a blink.",
+   "note": "ch2"
+  },
+  {
+   "id": "S29",
+   "size": "close",
+   "key": 32,
+   "len": 51,
+   "first": 1910,
+   "line": "You are almost keeping up.",
+   "note": "ch2"
+  },
+  {
+   "id": "S30",
+   "size": "medium",
+   "key": 43,
+   "len": 70,
+   "first": 1961,
+   "line": "Almost is doing heavy lifting here.",
+   "note": "ch2"
+  },
+  {
+   "id": "S31",
+   "size": "medium",
+   "key": 49,
+   "len": 79,
+   "first": 2031,
+   "line": "At ninety percent, time bends a little.",
+   "note": "ch2"
+  },
+  {
+   "id": "S32",
+   "size": "close",
+   "key": 42,
+   "len": 68,
+   "first": 2110,
+   "line": "At ninety nine, it bends hard.",
+   "note": "ch2"
+  },
+  {
+   "id": "S33",
+   "size": "wide",
+   "key": 52,
+   "len": 84,
+   "first": 2178,
+   "line": "At ninety nine point nine, it breaks.",
+   "note": "ch2"
+  },
+  {
+   "id": "S34",
+   "size": "medium",
+   "key": 45,
+   "len": 72,
+   "first": 2262,
+   "line": "Every extra decimal costs years.",
+   "note": "ch2"
+  },
+  {
+   "id": "S35",
+   "size": "close",
+   "key": 46,
+   "len": 75,
+   "first": 2334,
+   "line": "Speed is not free. Ever.",
+   "note": "ch2"
+  },
+  {
+   "id": "S36",
+   "size": "insert",
+   "key": 56,
+   "len": 90,
+   "first": 2409,
+   "line": "You pay in other people's time.",
+   "note": "ch2"
+  },
+  {
+   "id": "S37",
+   "size": "medium",
+   "key": 35,
+   "len": 57,
+   "first": 2499,
+   "line": "This is not science fiction.",
+   "note": "ch3"
+  },
+  {
+   "id": "S38",
+   "size": "wide",
+   "key": 45,
+   "len": 73,
+   "first": 2556,
+   "line": "Your phone already believes Einstein.",
+   "note": "ch3"
+  },
+  {
+   "id": "S39",
+   "size": "close",
+   "key": 49,
+   "len": 79,
+   "first": 2629,
+   "line": "Satellite clocks drift every single day.",
+   "note": "ch3"
+  },
+  {
+   "id": "S40",
+   "size": "medium",
+   "key": 51,
+   "len": 83,
+   "first": 2708,
+   "line": "Speed steals about seven microseconds.",
+   "note": "ch3"
+  },
+  {
+   "id": "S41",
+   "size": "medium",
+   "key": 42,
+   "len": 68,
+   "first": 2791,
+   "line": "Height gives back about forty five.",
+   "note": "ch3"
+  },
+  {
+   "id": "S42",
+   "size": "close",
+   "key": 49,
+   "len": 79,
+   "first": 2859,
+   "line": "Net gain, roughly thirty eight daily.",
+   "note": "ch3"
+  },
+  {
+   "id": "S43",
+   "size": "wide",
+   "key": 43,
+   "len": 69,
+   "first": 2938,
+   "line": "Engineers correct it before launch.",
+   "note": "ch3"
+  },
+  {
+   "id": "S44",
+   "size": "medium",
+   "key": 48,
+   "len": 77,
+   "first": 3007,
+   "line": "Otherwise maps would wander kilometres.",
+   "note": "ch3"
+  },
+  {
+   "id": "S45",
+   "size": "close",
+   "key": 45,
+   "len": 72,
+   "first": 3084,
+   "line": "An astronaut tested it with his twin.",
+   "note": "ch3"
+  },
+  {
+   "id": "S46",
+   "size": "insert",
+   "key": 39,
+   "len": 63,
+   "first": 3156,
+   "line": "Three hundred forty days in orbit.",
+   "note": "ch3"
+  },
+  {
+   "id": "S47",
+   "size": "medium",
+   "key": 48,
+   "len": 77,
+   "first": 3219,
+   "line": "He came home five milliseconds younger.",
+   "note": "ch3"
+  },
+  {
+   "id": "S48",
+   "size": "wide",
+   "key": 92,
+   "len": 149,
+   "first": 3296,
+   "line": "Tiny. Real. Measured. Yours is bigger.",
+   "note": "ch3"
+  },
+  {
+   "id": "S49",
+   "size": "close",
+   "key": 27,
+   "len": 43,
+   "first": 3445,
+   "line": "Back aboard your ship.",
+   "note": "ch4"
+  },
+  {
+   "id": "S50",
+   "size": "medium",
+   "key": 38,
+   "len": 62,
+   "first": 3488,
+   "line": "Your coffee still cools normally.",
+   "note": "ch4"
+  },
+  {
+   "id": "S51",
+   "size": "medium",
+   "key": 38,
+   "len": 61,
+   "first": 3550,
+   "line": "Your hair grows at normal speed.",
+   "note": "ch4"
+  },
+  {
+   "id": "S52",
+   "size": "close",
+   "key": 34,
+   "len": 55,
+   "first": 3611,
+   "line": "One year of you, exactly.",
+   "note": "ch4"
+  },
+  {
+   "id": "S53",
+   "size": "wide",
+   "key": 52,
+   "len": 84,
+   "first": 3666,
+   "line": "No slow motion. No frozen sleep.",
+   "note": "ch4"
+  },
+  {
+   "id": "S54",
+   "size": "medium",
+   "key": 46,
+   "len": 75,
+   "first": 3750,
+   "line": "Physics is sneakier than films.",
+   "note": "ch4"
+  },
+  {
+   "id": "S55",
+   "size": "close",
+   "key": 35,
+   "len": 57,
+   "first": 3825,
+   "line": "You do not feel time stretch.",
+   "note": "ch4"
+  },
+  {
+   "id": "S56",
+   "size": "insert",
+   "key": 43,
+   "len": 69,
+   "first": 3882,
+   "line": "Because locally, nothing stretched.",
+   "note": "ch4"
+  },
+  {
+   "id": "S57",
+   "size": "medium",
+   "key": 37,
+   "len": 60,
+   "first": 3951,
+   "line": "Every clock aboard agrees with you.",
+   "note": "ch4"
+  },
+  {
+   "id": "S58",
+   "size": "wide",
+   "key": 32,
+   "len": 51,
+   "first": 4011,
+   "line": "Every mirror agrees with you.",
+   "note": "ch4"
+  },
+  {
+   "id": "S59",
+   "size": "close",
+   "key": 27,
+   "len": 43,
+   "first": 4062,
+   "line": "You look one year older.",
+   "note": "ch4"
+  },
+  {
+   "id": "S60",
+   "size": "medium",
+   "key": 69,
+   "len": 111,
+   "first": 4105,
+   "line": "Remember that face. It matters.",
+   "note": "ch4"
+  },
+  {
+   "id": "S61",
+   "size": "medium",
+   "key": 24,
+   "len": 38,
+   "first": 4216,
+   "line": "Now look at Earth.",
+   "note": "ch5"
+  },
+  {
+   "id": "S62",
+   "size": "close",
+   "key": 39,
+   "len": 63,
+   "first": 4254,
+   "line": "Your twin kept living normally too.",
+   "note": "ch5"
+  },
+  {
+   "id": "S63",
+   "size": "wide",
+   "key": 71,
+   "len": 115,
+   "first": 4317,
+   "line": "Jobs changed. Houses changed. People changed.",
+   "note": "ch5"
+  },
+  {
+   "id": "S64",
+   "size": "medium",
+   "key": 39,
+   "len": 63,
+   "first": 4432,
+   "line": "Your dog grew grey around the muzzle.",
+   "note": "ch5"
+  },
+  {
+   "id": "S65",
+   "size": "close",
+   "key": 42,
+   "len": 67,
+   "first": 4495,
+   "line": "Messages chased your ship for years.",
+   "note": "ch5"
+  },
+  {
+   "id": "S66",
+   "size": "insert",
+   "key": 38,
+   "len": 61,
+   "first": 4562,
+   "line": "Light itself could barely catch you.",
+   "note": "ch5"
+  },
+  {
+   "id": "S67",
+   "size": "medium",
+   "key": 41,
+   "len": 66,
+   "first": 4623,
+   "line": "News arrived old and out of order.",
+   "note": "ch5"
+  },
+  {
+   "id": "S68",
+   "size": "wide",
+   "key": 49,
+   "len": 79,
+   "first": 4689,
+   "line": "Weddings you missed. Funerals you missed.",
+   "note": "ch5"
+  },
+  {
+   "id": "S69",
+   "size": "close",
+   "key": 40,
+   "len": 64,
+   "first": 4768,
+   "line": "Nobody paused life for your trip.",
+   "note": "ch5"
+  },
+  {
+   "id": "S70",
+   "size": "medium",
+   "key": 35,
+   "len": 56,
+   "first": 4832,
+   "line": "Why would they? You left.",
+   "note": "ch5"
+  },
+  {
+   "id": "S71",
+   "size": "medium",
+   "key": 36,
+   "len": 58,
+   "first": 4888,
+   "line": "Earth's clock never slowed down.",
+   "note": "ch5"
+  },
+  {
+   "id": "S72",
+   "size": "close",
+   "key": 55,
+   "len": 88,
+   "first": 4946,
+   "line": "It just kept counting without you.",
+   "note": "ch5"
+  },
+  {
+   "id": "S73",
+   "size": "wide",
+   "key": 46,
+   "len": 74,
+   "first": 5034,
+   "line": "Wait. Here comes the paradox.",
+   "note": "ch6"
+  },
+  {
+   "id": "S74",
+   "size": "medium",
+   "key": 45,
+   "len": 72,
+   "first": 5108,
+   "line": "From your ship, Earth moved fast.",
+   "note": "ch6"
+  },
+  {
+   "id": "S75",
+   "size": "close",
+   "key": 37,
+   "len": 59,
+   "first": 5180,
+   "line": "So should Earth's clock run slow?",
+   "note": "ch6"
+  },
+  {
+   "id": "S76",
+   "size": "insert",
+   "key": 34,
+   "len": 55,
+   "first": 5239,
+   "line": "Should your twin come back younger?",
+   "note": "ch6"
+  },
+  {
+   "id": "S77",
+   "size": "medium",
+   "key": 42,
+   "len": 67,
+   "first": 5294,
+   "line": "No. And the reason is you.",
+   "note": "ch6"
+  },
+  {
+   "id": "S78",
+   "size": "wide",
+   "key": 37,
+   "len": 59,
+   "first": 5361,
+   "line": "You are the one who turned around.",
+   "note": "ch6"
+  },
+  {
+   "id": "S79",
+   "size": "close",
+   "key": 33,
+   "len": 54,
+   "first": 5420,
+   "line": "You felt the engines fire.",
+   "note": "ch6"
+  },
+  {
+   "id": "S80",
+   "size": "medium",
+   "key": 35,
+   "len": 57,
+   "first": 5474,
+   "line": "Your twin felt nothing at all.",
+   "note": "ch6"
+  },
+  {
+   "id": "S81",
+   "size": "medium",
+   "key": 51,
+   "len": 82,
+   "first": 5531,
+   "line": "Two journeys. Only one is straight.",
+   "note": "ch6"
+  },
+  {
+   "id": "S82",
+   "size": "close",
+   "key": 42,
+   "len": 68,
+   "first": 5613,
+   "line": "The straight path keeps the most time.",
+   "note": "ch6"
+  },
+  {
+   "id": "S83",
+   "size": "wide",
+   "key": 36,
+   "len": 58,
+   "first": 5681,
+   "line": "The bent path keeps less.",
+   "note": "ch6"
+  },
+  {
+   "id": "S84",
+   "size": "medium",
+   "key": 57,
+   "len": 92,
+   "first": 5739,
+   "line": "That is you. Less time.",
+   "note": "ch6"
+  },
+  {
+   "id": "S85",
+   "size": "close",
+   "key": 35,
+   "len": 57,
+   "first": 5831,
+   "line": "So let us count it properly.",
+   "note": "ch7"
+  },
+  {
+   "id": "S86",
+   "size": "insert",
+   "key": 43,
+   "len": 69,
+   "first": 5888,
+   "line": "Physicists call the factor gamma.",
+   "note": "ch7"
+  },
+  {
+   "id": "S87",
+   "size": "medium",
+   "key": 53,
+   "len": 86,
+   "first": 5957,
+   "line": "At ninety nine percent, gamma is seven.",
+   "note": "ch7"
+  },
+  {
+   "id": "S88",
+   "size": "wide",
+   "key": 45,
+   "len": 72,
+   "first": 6043,
+   "line": "One year aboard, seven on Earth.",
+   "note": "ch7"
+  },
+  {
+   "id": "S89",
+   "size": "close",
+   "key": 33,
+   "len": 54,
+   "first": 6115,
+   "line": "Already a brutal trade.",
+   "note": "ch7"
+  },
+  {
+   "id": "S90",
+   "size": "medium",
+   "key": 42,
+   "len": 67,
+   "first": 6169,
+   "line": "But you pushed one decimal further.",
+   "note": "ch7"
+  },
+  {
+   "id": "S91",
+   "size": "medium",
+   "key": 40,
+   "len": 64,
+   "first": 6236,
+   "line": "Ninety nine point nine percent.",
+   "note": "ch7"
+  },
+  {
+   "id": "S92",
+   "size": "close",
+   "key": 38,
+   "len": 62,
+   "first": 6300,
+   "line": "Gamma jumps past twenty two.",
+   "note": "ch7"
+  },
+  {
+   "id": "S93",
+   "size": "wide",
+   "key": 64,
+   "len": 103,
+   "first": 6362,
+   "line": "Not double. Not triple. Explosive.",
+   "note": "ch7"
+  },
+  {
+   "id": "S94",
+   "size": "medium",
+   "key": 46,
+   "len": 75,
+   "first": 6465,
+   "line": "The last decimal is the expensive one.",
+   "note": "ch7"
+  },
+  {
+   "id": "S95",
+   "size": "close",
+   "key": 36,
+   "len": 58,
+   "first": 6540,
+   "line": "Your one year gets multiplied.",
+   "note": "ch7"
+  },
+  {
+   "id": "S96",
+   "size": "insert",
+   "key": 61,
+   "len": 98,
+   "first": 6598,
+   "line": "By about twenty two point four.",
+   "note": "ch7"
+  },
+  {
+   "id": "S97",
+   "size": "medium",
+   "key": 44,
+   "len": 71,
+   "first": 6696,
+   "line": "Twenty two years. On Earth.",
+   "note": "ch8"
+  },
+  {
+   "id": "S98",
+   "size": "wide",
+   "key": 33,
+   "len": 53,
+   "first": 6767,
+   "line": "That is how long you were gone.",
+   "note": "ch8"
+  },
+  {
+   "id": "S99",
+   "size": "close",
+   "key": 46,
+   "len": 74,
+   "first": 6820,
+   "line": "One year for you. Twenty two for them.",
+   "note": "ch8"
+  },
+  {
+   "id": "S100",
+   "size": "medium",
+   "key": 42,
+   "len": 67,
+   "first": 6894,
+   "line": "You lost about twenty one years.",
+   "note": "ch8"
+  },
+  {
+   "id": "S101",
+   "size": "medium",
+   "key": 60,
+   "len": 96,
+   "first": 6961,
+   "line": "Not stolen. Not paused. Lived.",
+   "note": "ch8"
+  },
+  {
+   "id": "S102",
+   "size": "close",
+   "key": 29,
+   "len": 46,
+   "first": 7057,
+   "line": "By everyone except you.",
+   "note": "ch8"
+  },
+  {
+   "id": "S103",
+   "size": "wide",
+   "key": 35,
+   "len": 57,
+   "first": 7103,
+   "line": "You step off the ship smiling.",
+   "note": "ch8"
+  },
+  {
+   "id": "S104",
+   "size": "medium",
+   "key": 43,
+   "len": 69,
+   "first": 7160,
+   "line": "Your twin steps forward, older.",
+   "note": "ch8"
+  },
+  {
+   "id": "S105",
+   "size": "close",
+   "key": 53,
+   "len": 85,
+   "first": 7229,
+   "line": "Same birthday. Different faces now.",
+   "note": "ch8"
+  },
+  {
+   "id": "S106",
+   "size": "insert",
+   "key": 32,
+   "len": 52,
+   "first": 7314,
+   "line": "Your dog is long gone.",
+   "note": "ch8"
+  },
+  {
+   "id": "S107",
+   "size": "medium",
+   "key": 40,
+   "len": 64,
+   "first": 7366,
+   "line": "Your home belongs to strangers.",
+   "note": "ch8"
+  },
+  {
+   "id": "S108",
+   "size": "wide",
+   "key": 68,
+   "len": 109,
+   "first": 7430,
+   "line": "Welcome to the future. It cost you.",
+   "note": "ch8"
+  },
+  {
+   "id": "S109",
+   "size": "close",
+   "key": 39,
+   "len": 63,
+   "first": 7539,
+   "line": "Count what twenty one years holds.",
+   "note": "ch9"
+  },
+  {
+   "id": "S110",
+   "size": "medium",
+   "key": 36,
+   "len": 58,
+   "first": 7602,
+   "line": "A child becomes an adult.",
+   "note": "ch9"
+  },
+  {
+   "id": "S111",
+   "size": "medium",
+   "key": 35,
+   "len": 57,
+   "first": 7660,
+   "line": "A parent becomes a memory.",
+   "note": "ch9"
+  },
+  {
+   "id": "S112",
+   "size": "close",
+   "key": 38,
+   "len": 61,
+   "first": 7717,
+   "line": "A career rises and ends.",
+   "note": "ch9"
+  },
+  {
+   "id": "S113",
+   "size": "wide",
+   "key": 54,
+   "len": 87,
+   "first": 7778,
+   "line": "Songs you never heard. Slang you miss.",
+   "note": "ch9"
+  },
+  {
+   "id": "S114",
+   "size": "medium",
+   "key": 69,
+   "len": 112,
+   "first": 7865,
+   "line": "Money moved. Prices moved. Borders moved.",
+   "note": "ch9"
+  },
+  {
+   "id": "S115",
+   "size": "close",
+   "key": 52,
+   "len": 84,
+   "first": 7977,
+   "line": "You are younger. Congratulations?",
+   "note": "ch9"
+  },
+  {
+   "id": "S116",
+   "size": "insert",
+   "key": 48,
+   "len": 78,
+   "first": 8061,
+   "line": "Younger, and completely out of date.",
+   "note": "ch9"
+  },
+  {
+   "id": "S117",
+   "size": "medium",
+   "key": 33,
+   "len": 54,
+   "first": 8139,
+   "line": "That is the real head fake.",
+   "note": "ch9"
+  },
+  {
+   "id": "S118",
+   "size": "wide",
+   "key": 42,
+   "len": 67,
+   "first": 8193,
+   "line": "Time travel into the future works.",
+   "note": "ch9"
+  },
+  {
+   "id": "S119",
+   "size": "close",
+   "key": 38,
+   "len": 62,
+   "first": 8260,
+   "line": "It just charges full price.",
+   "note": "ch9"
+  },
+  {
+   "id": "S120",
+   "size": "medium",
+   "key": 60,
+   "len": 96,
+   "first": 8322,
+   "line": "And nobody offers refunds.",
+   "note": "ch9"
+  },
+  {
+   "id": "S121",
+   "size": "medium",
+   "key": 29,
+   "len": 47,
+   "first": 8418,
+   "line": "Could you simply go back?",
+   "note": "ch10"
+  },
+  {
+   "id": "S122",
+   "size": "close",
+   "key": 43,
+   "len": 69,
+   "first": 8465,
+   "line": "Fly fast again, the other way?",
+   "note": "ch10"
+  },
+  {
+   "id": "S123",
+   "size": "wide",
+   "key": 48,
+   "len": 78,
+   "first": 8534,
+   "line": "No. That only adds more years.",
+   "note": "ch10"
+  },
+  {
+   "id": "S124",
+   "size": "medium",
+   "key": 40,
+   "len": 65,
+   "first": 8612,
+   "line": "Every fast trip points forward.",
+   "note": "ch10"
+  },
+  {
+   "id": "S125",
+   "size": "close",
+   "key": 51,
+   "len": 83,
+   "first": 8677,
+   "line": "The past stays locked. Always.",
+   "note": "ch10"
+  },
+  {
+   "id": "S126",
+   "size": "insert",
+   "key": 61,
+   "len": 98,
+   "first": 8760,
+   "line": "And building your ship? Impossible, currently.",
+   "note": "ch10"
+  },
+  {
+   "id": "S127",
+   "size": "medium",
+   "key": 46,
+   "len": 74,
+   "first": 8858,
+   "line": "Each kilogram needs absurd energy.",
+   "note": "ch10"
+  },
+  {
+   "id": "S128",
+   "size": "wide",
+   "key": 46,
+   "len": 74,
+   "first": 8932,
+   "line": "Hundreds of megatons, per kilogram.",
+   "note": "ch10"
+  },
+  {
+   "id": "S129",
+   "size": "close",
+   "key": 38,
+   "len": 61,
+   "first": 9006,
+   "line": "Dust grains hit like artillery.",
+   "note": "ch10"
+  },
+  {
+   "id": "S130",
+   "size": "medium",
+   "key": 39,
+   "len": 63,
+   "first": 9067,
+   "line": "Space itself fights the trip.",
+   "note": "ch10"
+  },
+  {
+   "id": "S131",
+   "size": "medium",
+   "key": 33,
+   "len": 53,
+   "first": 9130,
+   "line": "So the physics is real.",
+   "note": "ch10"
+  },
+  {
+   "id": "S132",
+   "size": "close",
+   "key": 59,
+   "len": 95,
+   "first": 9183,
+   "line": "The ticket is not. Yet.",
+   "note": "ch10"
+  },
+  {
+   "id": "S133",
+   "size": "wide",
+   "key": 48,
+   "len": 77,
+   "first": 9278,
+   "line": "So, the verdict, one more time.",
+   "note": "ch11"
+  },
+  {
+   "id": "S134",
+   "size": "medium",
+   "key": 30,
+   "len": 48,
+   "first": 9355,
+   "line": "One year aboard your ship.",
+   "note": "ch11"
+  },
+  {
+   "id": "S135",
+   "size": "close",
+   "key": 40,
+   "len": 64,
+   "first": 9403,
+   "line": "About twenty two years on Earth.",
+   "note": "ch11"
+  },
+  {
+   "id": "S136",
+   "size": "insert",
+   "key": 45,
+   "len": 73,
+   "first": 9467,
+   "line": "About twenty one years, lost.",
+   "note": "ch11"
+  },
+  {
+   "id": "S137",
+   "size": "medium",
+   "key": 54,
+   "len": 87,
+   "first": 9540,
+   "line": "Younger than your twin. Older than your life.",
+   "note": "ch11"
+  },
+  {
+   "id": "S138",
+   "size": "wide",
+   "key": 38,
+   "len": 61,
+   "first": 9627,
+   "line": "Tell me in the comments, honestly.",
+   "note": "ch11"
+  },
+  {
+   "id": "S139",
+   "size": "close",
+   "key": 32,
+   "len": 51,
+   "first": 9688,
+   "line": "Would you still take that trip?",
+   "note": "ch11"
+  },
+  {
+   "id": "S140",
+   "size": "medium",
+   "key": 45,
+   "len": 73,
+   "first": 9739,
+   "line": "One year away. Twenty two gone.",
+   "note": "ch11"
+  },
+  {
+   "id": "S141",
+   "size": "medium",
+   "key": 50,
+   "len": 80,
+   "first": 9812,
+   "line": "Choose carefully. No refunds.",
+   "note": "ch11"
+  },
+  {
+   "id": "S142",
+   "size": "close",
+   "key": 43,
+   "len": 70,
+   "first": 9892,
+   "line": "Tomorrow, something even stranger.",
+   "note": "ch11"
+  },
+  {
+   "id": "S143",
+   "size": "wide",
+   "key": 40,
+   "len": 65,
+   "first": 9962,
+   "line": "Your game boundary becomes real.",
+   "note": "ch11"
+  },
+  {
+   "id": "S144",
+   "size": "medium",
+   "key": 55,
+   "len": 88,
+   "first": 10027,
+   "line": "A wall you cannot cross.",
+   "note": "ch11"
+  }
+ ],
+ "fx": [],
+ "audio": {
+  "voice": "future22/voice.wav",
+  "sfx": "future22/sfx.wav",
+  "music": "future22/music.wav",
+  "voiceVol": 1,
+  "sfxVol": 1,
+  "musicVol": 1
+ }
+}
