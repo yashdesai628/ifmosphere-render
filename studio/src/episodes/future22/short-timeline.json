@@ -1,0 +1,206 @@
+{
+ "slug": "future22",
+ "title": "WHAT IF YOU LEFT EARTH FOR ONE YEAR?",
+ "fps": 30,
+ "total": 661,
+ "segments": [
+  {
+   "shot": "S1",
+   "a": 0,
+   "b": 53,
+   "t0": 0,
+   "t1": 53,
+   "line": "You left Earth for one year."
+  },
+  {
+   "shot": "S2",
+   "a": 53,
+   "b": 106,
+   "t0": 0,
+   "t1": 53,
+   "line": "Your ship flew near light speed."
+  },
+  {
+   "shot": "S3",
+   "a": 106,
+   "b": 150,
+   "t0": 0,
+   "t1": 44,
+   "line": "Your clock ticked normally."
+  },
+  {
+   "shot": "S4",
+   "a": 150,
+   "b": 198,
+   "t0": 0,
+   "t1": 48,
+   "line": "Earth's clock did not."
+  },
+  {
+   "shot": "S5",
+   "a": 198,
+   "b": 257,
+   "t0": 0,
+   "t1": 59,
+   "line": "Your twin kept ageing without you."
+  },
+  {
+   "shot": "S6",
+   "a": 257,
+   "b": 333,
+   "t0": 0,
+   "t1": 76,
+   "line": "Your dog waited. Your home changed."
+  },
+  {
+   "shot": "S7",
+   "a": 333,
+   "b": 395,
+   "t0": 0,
+   "t1": 62,
+   "line": "Messages arrived years too late."
+  },
+  {
+   "shot": "S8",
+   "a": 395,
+   "b": 445,
+   "t0": 0,
+   "t1": 50,
+   "line": "How many years did you lose?"
+  },
+  {
+   "shot": "S9",
+   "a": 445,
+   "b": 518,
+   "t0": 0,
+   "t1": 73,
+   "line": "One year for you. How long for Earth?"
+  },
+  {
+   "shot": "S10",
+   "a": 518,
+   "b": 562,
+   "t0": 0,
+   "t1": 44,
+   "line": "Would you still take the trip?"
+  },
+  {
+   "shot": "S11",
+   "a": 562,
+   "b": 661,
+   "t0": 0,
+   "t1": 99,
+   "line": "Full film: What If You Left Earth for One Year?"
+  }
+ ],
+ "shots": [
+  {
+   "id": "S1",
+   "size": "medium",
+   "key": 33,
+   "len": 53,
+   "first": 0,
+   "line": "You left Earth for one year.",
+   "note": "ch0"
+  },
+  {
+   "id": "S2",
+   "size": "close",
+   "key": 33,
+   "len": 53,
+   "first": 53,
+   "line": "Your ship flew near light speed.",
+   "note": "ch0"
+  },
+  {
+   "id": "S3",
+   "size": "wide",
+   "key": 27,
+   "len": 44,
+   "first": 106,
+   "line": "Your clock ticked normally.",
+   "note": "ch0"
+  },
+  {
+   "id": "S4",
+   "size": "medium",
+   "key": 30,
+   "len": 48,
+   "first": 150,
+   "line": "Earth's clock did not.",
+   "note": "ch0"
+  },
+  {
+   "id": "S5",
+   "size": "close",
+   "key": 37,
+   "len": 59,
+   "first": 198,
+   "line": "Your twin kept ageing without you.",
+   "note": "ch0"
+  },
+  {
+   "id": "S6",
+   "size": "insert",
+   "key": 47,
+   "len": 76,
+   "first": 257,
+   "line": "Your dog waited. Your home changed.",
+   "note": "ch0"
+  },
+  {
+   "id": "S7",
+   "size": "medium",
+   "key": 38,
+   "len": 62,
+   "first": 333,
+   "line": "Messages arrived years too late.",
+   "note": "ch0"
+  },
+  {
+   "id": "S8",
+   "size": "wide",
+   "key": 31,
+   "len": 50,
+   "first": 395,
+   "line": "How many years did you lose?",
+   "note": "ch0"
+  },
+  {
+   "id": "S9",
+   "size": "close",
+   "key": 45,
+   "len": 73,
+   "first": 445,
+   "line": "One year for you. How long for Earth?",
+   "note": "ch0"
+  },
+  {
+   "id": "S10",
+   "size": "medium",
+   "key": 27,
+   "len": 44,
+   "first": 518,
+   "line": "Would you still take the trip?",
+   "note": "ch0"
+  },
+  {
+   "id": "S11",
+   "size": "medium",
+   "key": 61,
+   "len": 99,
+   "first": 562,
+   "line": "Full film: What If You Left Earth for One Year?",
+   "note": "ch0"
+  }
+ ],
+ "fx": [],
+ "audio": {
+  "voice": "future22/short-voice.wav",
+  "sfx": "future22/short-sfx.wav",
+  "music": "future22/short-music.wav",
+  "voiceVol": 1,
+  "sfxVol": 1,
+  "musicVol": 1
+ }
+}
